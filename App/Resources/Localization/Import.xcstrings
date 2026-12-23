@@ -5,10 +5,34 @@
       "comment" : "Prompt the user copies into their AI tool (ChatGPT, Claude, Gemini…). Keep 'HTML', 'CSS', 'JavaScript', 'SVG', 'break-inside: avoid' and 'prefers-color-scheme' untranslated. Plain imperative voice addressed to the AI.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Converteix els meus apunts en un sol arxiu HTML autònom. Posa tot el CSS i el JavaScript dins de l’arxiu i no carreguis res d’internet (ni CDN, ni tipus de lletra web, ni enllaços a imatges; dibuixa les figures amb SVG integrat). Dissenya la pàgina primer per al mòbil, de manera que funcioni en un telèfon de 360 píxels d’amplada, i admet els modes clar i fosc amb prefers-color-scheme. Estructura: títol, índex breu, seccions, un resum i, després, un qüestionari amb correcció immediata i una explicació de cada resposta. Per a la impressió, mantén cada títol amb el text que té a sota i cada pregunta amb les seves respostes a la mateixa pàgina (break-inside: avoid). Respon només amb el codi HTML."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Převeď moje studijní poznámky na jeden samostatný soubor HTML. Všechno CSS a JavaScript vlož přímo do souboru a nic nenačítej z internetu (žádné CDN, webová písma ani odkazy na obrázky; ilustrace vytvoř jako vložené SVG). Navrhni stránku nejdřív pro mobil, aby fungovala na telefonu o šířce 360 pixelů, a přidej podporu světlého i tmavého režimu pomocí prefers-color-scheme. Struktura: nadpis, krátký obsah, jednotlivé části, shrnutí a nakonec kvíz s okamžitým vyhodnocením a vysvětlením každé odpovědi. Pro tisk zajisti, aby každý nadpis zůstal u textu pod ním a každá otázka i s odpověďmi na jedné stránce (break-inside: avoid). Odpověz pouze kódem HTML."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lav mine studienoter om til ét selvstændigt HTML-arkiv. Læg al CSS og JavaScript i arkivet, og indlæs intet fra internettet (ingen CDN’er, webskrifter eller billedlinks; tegn figurer som indlejret SVG). Design til mobilen først, så siden fungerer på en telefon med en bredde på 360 pixels, og understøt lys og mørk tilstand med prefers-color-scheme. Opbygning: titel, kort indholdsfortegnelse, afsnit, en opsummering og derefter en quiz med øjeblikkelig feedback og en forklaring til hvert svar. Ved udskrivning skal hver overskrift stå sammen med teksten under den, og hvert spørgsmål skal stå på samme side som svarmulighederne (break-inside: avoid). Svar kun med HTML-koden."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Mach aus meinen Lernnotizen eine einzige, eigenständige HTML-Datei. Schreibe das gesamte CSS und JavaScript in die Datei und lade nichts aus dem Internet (keine CDNs, Webfonts oder Bildlinks; zeichne Abbildungen als eingebettetes SVG). Gestalte sie zuerst für das Smartphone, sodass sie bei 360 Pixeln Breite funktioniert, und unterstütze hellen und dunklen Modus mit prefers-color-scheme. Aufbau: Titel, kurzes Inhaltsverzeichnis, Abschnitte, Zusammenfassung und am Ende ein Quiz mit sofortigem Feedback und einer Erklärung zu jeder Antwort. Halte beim Drucken jede Überschrift mit dem folgenden Text und jede Frage mit ihren Antworten auf einer Seite zusammen (break-inside: avoid). Antworte nur mit dem HTML-Code."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Μετάτρεψε τις σημειώσεις μελέτης μου σε ένα αυτόνομο αρχείο HTML. Βάλε όλο το CSS και τη JavaScript μέσα στο αρχείο και μη φορτώνεις τίποτα από το διαδίκτυο (χωρίς CDN, γραμματοσειρές ιστού ή συνδέσμους εικόνων· σχεδίασε τα σχήματα με ενσωματωμένο SVG). Σχεδίασε τη σελίδα πρώτα για κινητό, ώστε να λειτουργεί σε τηλέφωνο πλάτους 360 πίξελ, και υποστήριξε ανοιχτόχρωμη και σκούρα εμφάνιση με prefers-color-scheme. Δομή: τίτλος, σύντομος πίνακας περιεχομένων, ενότητες, σύνοψη και μετά ένα κουίζ με άμεση ανατροφοδότηση και εξήγηση για κάθε απάντηση. Για την εκτύπωση, κράτησε κάθε επικεφαλίδα μαζί με το κείμενο που ακολουθεί και κάθε ερώτηση μαζί με τις απαντήσεις της στην ίδια σελίδα (break-inside: avoid). Απάντησε μόνο με τον κώδικα HTML."
           }
         },
         "en" : {
@@ -23,10 +47,22 @@
             "value" : "Convierte mis apuntes en un único archivo HTML autónomo. Incluye todo el CSS y el JavaScript dentro del archivo y no cargues nada de internet (sin CDN, fuentes web ni enlaces a imágenes; dibuja las figuras con SVG integrado). Diséñalo primero para móvil, para que funcione en una pantalla de 360 píxeles de ancho, y admite modo claro y oscuro con prefers-color-scheme. Estructura: título, índice breve, secciones, resumen y, al final, un cuestionario con respuesta inmediata y una explicación para cada respuesta. Para la impresión, mantén cada título junto al texto que le sigue y cada pregunta junto a sus respuestas en la misma página (break-inside: avoid). Responde solo con el código HTML."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Muuta opiskelumuistiinpanoni yhdeksi itsenäiseksi HTML-tiedostoksi. Sijoita kaikki CSS ja JavaScript tiedoston sisään äläkä lataa mitään internetistä (ei CDN-palveluita, verkkofontteja eikä kuvalinkkejä; piirrä kuviot upotettuna SVG:nä). Suunnittele sivu ensin mobiilille niin, että se toimii 360 pikseliä leveässä puhelimessa, ja tue vaaleaa ja tummaa tilaa prefers-color-scheme-määrityksellä. Rakenne: otsikko, lyhyt sisällysluettelo, osiot, yhteenveto ja lopuksi tietovisa, joka antaa palautteen heti ja selittää jokaisen vastauksen. Pidä tulostettaessa jokainen otsikko yhdessä sen alla olevan tekstin kanssa ja jokainen kysymys vastauksineen samalla sivulla (break-inside: avoid). Vastaa pelkällä HTML-koodilla."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Transforme mes notes de cours en un seul fichier HTML autonome. Mets tout le CSS et le JavaScript dans le fichier et ne charge rien depuis Internet (pas de CDN, de polices web ni de liens d’images ; dessine les figures en SVG intégré). Conçois-le d’abord pour mobile afin qu’il fonctionne sur un écran de 360 pixels de large, et prends en charge les modes clair et sombre avec prefers-color-scheme. Structure : titre, courte table des matières, sections, résumé, puis un quiz avec un retour immédiat et une explication pour chaque réponse. Pour l’impression, garde chaque titre avec le texte qui le suit et chaque question avec ses réponses sur la même page (break-inside: avoid). Réponds uniquement avec le code HTML."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Alakítsd a tanulási jegyzeteimet egyetlen önálló HTML-fájllá. Minden CSS és JavaScript legyen a fájlban, és semmit ne tölts be az internetről (ne használj CDN-t, webes betűtípust vagy képhivatkozást; az ábrákat beágyazott SVG-ként rajzold meg). Elsőként mobilra tervezd, hogy 360 képpont széles telefonon is működjön, és a prefers-color-scheme segítségével támogasd a világos és a sötét módot. Felépítés: cím, rövid tartalomjegyzék, szakaszok, összefoglaló, majd egy kvíz azonnali visszajelzéssel és minden válaszhoz magyarázattal. Nyomtatáskor minden címsor maradjon együtt az alatta lévő szöveggel, és minden kérdés a válaszaival egy oldalon (break-inside: avoid). Csak a HTML-kóddal válaszolj."
           }
         },
         "id" : {
@@ -53,16 +89,64 @@
             "value" : "내 공부 노트를 하나로 완결된 HTML 파일로 만들어 주세요. 모든 CSS와 JavaScript를 파일 안에 넣고 인터넷에서는 아무것도 불러오지 마세요(CDN, 웹 폰트, 이미지 링크 없이, 그림은 인라인 SVG로 그려 주세요). 너비 360픽셀 휴대폰에서도 잘 보이도록 모바일 우선으로 만들고, prefers-color-scheme으로 라이트 모드와 다크 모드를 지원해 주세요. 구성: 제목, 짧은 목차, 섹션, 요약, 마지막으로 즉시 피드백과 모든 답에 대한 해설이 있는 퀴즈. 인쇄할 때는 제목과 바로 아래 본문, 문제와 보기가 각각 같은 페이지에 있도록 해 주세요(break-inside: avoid). HTML 코드만 답해 주세요."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gjør studienotatene mine om til én frittstående HTML-fil. Legg all CSS og JavaScript i filen, og ikke last inn noe fra internett (ingen CDN-er, nettskrifter eller bildelenker; tegn figurer som innebygd SVG). Utform siden for mobil først, slik at den fungerer på en telefon som er 360 piksler bred, og støtt lys og mørk modus med prefers-color-scheme. Oppbygning: tittel, kort innholdsfortegnelse, avsnitt, et sammendrag og deretter en quiz med umiddelbar tilbakemelding og en forklaring til hvert svar. Ved utskrift skal hver overskrift stå sammen med teksten under, og hvert spørsmål skal stå på samme side som svarene (break-inside: avoid). Svar bare med HTML-koden."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Maak van mijn studienotities één op zichzelf staand HTML-bestand. Zet alle CSS en JavaScript in het bestand en laad niets van internet (geen CDN’s, webfonts of links naar afbeeldingen; teken figuren als inline SVG). Ontwerp het eerst voor mobiel, zodat het werkt op een telefoon van 360 pixels breed, en ondersteun een lichte en donkere modus met prefers-color-scheme. Opbouw: titel, korte inhoudsopgave, onderdelen, een samenvatting en daarna een quiz met directe feedback en uitleg bij elk antwoord. Houd bij het afdrukken elke kop bij de tekst eronder en elke vraag met de antwoorden op één pagina (break-inside: avoid). Antwoord met alleen de HTML-code."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zamień moje notatki z nauki w jeden samodzielny plik HTML. Umieść cały CSS i JavaScript w pliku i nie wczytuj niczego z internetu (bez CDN, fontów sieciowych i linków do obrazów; rysunki wykonaj jako wbudowane SVG). Projektuj najpierw pod telefon, tak aby strona działała na ekranie o szerokości 360 pikseli, i obsłuż tryb jasny oraz ciemny za pomocą prefers-color-scheme. Struktura: tytuł, krótki spis treści, sekcje, podsumowanie, a na końcu quiz z natychmiastową informacją zwrotną i wyjaśnieniem każdej odpowiedzi. Przy drukowaniu trzymaj każdy nagłówek razem z tekstem pod nim, a każde pytanie z odpowiedziami na jednej stronie (break-inside: avoid). Odpowiedz wyłącznie kodem HTML."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Transforme minhas anotações de estudo em um único arquivo HTML independente. Coloque todo o CSS e o JavaScript dentro do arquivo e não carregue nada da internet (sem CDN, fontes da web ou links de imagens; desenhe as figuras com SVG embutido). Faça pensando primeiro no celular, para funcionar em uma tela de 360 pixels de largura, e suporte modo claro e escuro com prefers-color-scheme. Estrutura: título, sumário curto, seções, um resumo e, por fim, um quiz com feedback imediato e uma explicação para cada resposta. Para impressão, mantenha cada título junto do texto que vem depois e cada pergunta junto das respostas na mesma página (break-inside: avoid). Responda apenas com o código HTML."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Transformă notițele mele de studiu într-un singur fișier HTML de sine stătător. Pune tot codul CSS și JavaScript în fișier și nu încărca nimic de pe internet (fără CDN-uri, fonturi web sau linkuri către imagini; desenează figurile ca SVG integrat). Proiectează pagina mai întâi pentru mobil, astfel încât să funcționeze pe un telefon cu lățimea de 360 de pixeli, și oferă mod luminos și mod întunecat cu prefers-color-scheme. Structură: titlu, cuprins scurt, secțiuni, un rezumat, apoi un quiz cu feedback imediat și o explicație pentru fiecare răspuns. La imprimare, păstrează fiecare titlu împreună cu textul de sub el și fiecare întrebare împreună cu răspunsurile ei pe aceeași pagină (break-inside: avoid). Răspunde doar cu codul HTML."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Преврати мои учебные заметки в один автономный HTML-файл. Помести весь код CSS и JavaScript внутрь файла и ничего не загружай из интернета (не используй CDN, веб-шрифты и ссылки на изображения, а рисунки создавай с помощью встроенного SVG). Сначала разработай страницу для мобильных устройств, чтобы она работала на экране шириной 360 пикселей. Добавь поддержку светлой и тёмной тем с помощью prefers-color-scheme. Структура: заголовок, краткое оглавление, разделы, итоги, а в конце тест с мгновенной обратной связью и объяснением каждого ответа. Настрой печать так, чтобы каждый заголовок оставался на одной странице с текстом под ним, а каждый вопрос — с вариантами ответа (break-inside: avoid). В ответе пришли только HTML-код."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Premeň moje študijné poznámky na jeden samostatný súbor HTML. Všetko CSS a JavaScript vlož priamo do súboru a nič nenačítavaj z internetu (žiadne CDN, webové písma ani odkazy na obrázky; ilustrácie vytvor ako vložené SVG). Navrhni stránku najprv pre mobil, aby fungovala na telefóne so šírkou 360 pixelov, a pridaj podporu svetlého aj tmavého režimu pomocou prefers-color-scheme. Štruktúra: nadpis, krátky obsah, jednotlivé časti, zhrnutie a nakoniec kvíz s okamžitým vyhodnotením a vysvetlením každej odpovede. Pri tlači zabezpeč, aby každý nadpis zostal pri texte pod ním a každá otázka aj s odpoveďami na jednej strane (break-inside: avoid). Odpovedz iba kódom HTML."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gör om mina studieanteckningar till en enda fristående HTML-fil. Lägg all CSS och JavaScript i filen och läs inte in något från internet (inga CDN:er, webbtypsnitt eller bildlänkar; rita figurer som inbäddad SVG). Utforma sidan för mobilen först så att den fungerar på en 360 pixlar bred telefon, och ge stöd för ljust och mörkt läge med prefers-color-scheme. Upplägg: rubrik, kort innehållsförteckning, avsnitt, en sammanfattning och sedan ett quiz med direkt återkoppling och en förklaring till varje svar. Vid utskrift ska varje rubrik hållas ihop med texten under och varje fråga med sina svar på samma sida (break-inside: avoid). Svara bara med HTML-koden."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ders notlarımı kendi içinde eksiksiz, tek bir HTML dosyasına dönüştür. Tüm CSS ve JavaScript’i dosyanın içine yaz ve internetten hiçbir şey yükleme (CDN, web fontu ya da görsel bağlantısı kullanma; şekilleri satır içi SVG ile çiz). Önce telefon için tasarla, 360 piksel genişliğindeki bir ekranda sorunsuz çalışsın; prefers-color-scheme ile açık ve koyu modu destekle. Yapı: başlık, kısa içindekiler, bölümler, özet ve en sonda anında geri bildirim veren, her cevabı açıklayan bir test. Yazdırırken her başlığı altındaki metinle, her soruyu şıklarıyla aynı sayfada tut (break-inside: avoid). Yanıt olarak yalnızca HTML kodunu ver."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Перетвори мої навчальні нотатки на один самодостатній HTML-файл. Помісти весь CSS і JavaScript усередину файлу й нічого не завантажуй з інтернету (без CDN, вебшрифтів і посилань на зображення; створюй рисунки за допомогою вбудованого SVG). Спочатку зверстай сторінку для телефона, щоб вона працювала на екрані завширшки 360 пікселів, і додай підтримку світлої та темної тем через prefers-color-scheme. Структура: заголовок, короткий зміст із переліком розділів, самі розділи, підсумок, а наприкінці тест із миттєвою перевіркою та поясненням кожної відповіді. Для друку зроби так, щоб кожен заголовок і текст під ним, а також кожне запитання та його варіанти відповіді залишалися разом на одній сторінці (break-inside: avoid). У відповіді надішли лише HTML-код."
           }
         },
         "zh-Hans" : {
@@ -77,10 +161,34 @@
       "comment" : "Replaces the Copy Prompt button title after copying; also spoken by VoiceOver. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "S’ha copiat el prompt"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt zkopírován"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompten er kopieret"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prompt kopiert"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Το prompt αντιγράφηκε"
           }
         },
         "en" : {
@@ -95,10 +203,22 @@
             "value" : "Prompt copiado"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kehote kopioitu"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prompt copié"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt másolva"
           }
         },
         "id" : {
@@ -125,16 +245,64 @@
             "value" : "프롬프트를 복사했습니다"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ledetekst kopiert"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt gekopieerd"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Skopiowano prompt"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prompt copiado"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt copiat"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Промпт скопирован"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt skopírovaný"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompten har kopierats"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "İstem Kopyalandı"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Промпт скопійовано"
           }
         },
         "zh-Hans" : {
@@ -149,10 +317,34 @@
       "comment" : "Button that copies the AI prompt to the clipboard. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copia el prompt"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zkopírovat prompt"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopier prompt"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prompt kopieren"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Αντιγραφή prompt"
           }
         },
         "en" : {
@@ -167,10 +359,22 @@
             "value" : "Copiar prompt"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopioi kehote"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Copier le prompt"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt másolása"
           }
         },
         "id" : {
@@ -197,16 +401,64 @@
             "value" : "프롬프트 복사"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopier ledetekst"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopieer prompt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopiuj prompt"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Copiar prompt"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copiați promptul"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Скопировать промпт"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopírovať prompt"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopiera prompt"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "İstemi Kopyala"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Скопіювати промпт"
           }
         },
         "zh-Hans" : {
@@ -221,10 +473,34 @@
       "comment" : "Added at the end of the AI prompt when notes are for classes. Read by an AI model.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Centra’t en la comprensió: explica cada tema amb paraules senzilles, defineix tots els termes clau i afegeix un diagrama amb etiquetes on calgui."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zaměř se na pochopení: každé téma vysvětli jednoduchými slovy, definuj všechny klíčové pojmy a tam, kde to pomůže, přidej schéma s popisky."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fokuser på forståelse: Forklar hvert emne med enkle ord, definer alle vigtige begreber, og tilføj et diagram med etiketter, hvor det hjælper."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Konzentriere dich auf das Verständnis: Erkläre jedes Thema in einfachen Worten, definiere alle Schlüsselbegriffe und füge ein beschriftetes Schaubild ein, wo es hilft."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Εστίασε στην κατανόηση: εξήγησε κάθε θέμα με απλά λόγια, δώσε ορισμό για κάθε βασικό όρο και πρόσθεσε διάγραμμα με ετικέτες όπου βοηθά."
           }
         },
         "en" : {
@@ -239,10 +515,22 @@
             "value" : "Céntrate en la comprensión: explica cada tema con palabras sencillas, define todos los términos clave y añade un diagrama con etiquetas donde ayude."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Keskity ymmärtämiseen: selitä jokainen aihe yksinkertaisin sanoin, määrittele kaikki keskeiset käsitteet ja lisää tarvittaessa kaavio, jonka osat on nimetty."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Concentre-toi sur la compréhension : explique chaque sujet avec des mots simples, définis tous les termes clés et ajoute un schéma légendé quand c’est utile."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Helyezd a hangsúlyt a megértésre: minden témát egyszerű szavakkal magyarázz el, határozz meg minden kulcsfogalmat, és ahol ez segíti a megértést, adj hozzá feliratozott ábrát."
           }
         },
         "id" : {
@@ -269,16 +557,64 @@
             "value" : "이해하기 쉽게 설명하는 데 집중해 주세요. 각 주제를 쉬운 말로 설명하고, 핵심 용어를 모두 정의하고, 도움이 되는 경우 각 부분의 명칭을 표시한 도해를 넣어 주세요."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fokuser på forståelse: Forklar hvert tema med enkle ord, definer alle viktige begreper og legg til et diagram med merkelapper der det hjelper."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Richt je op begrip: leg elk onderwerp in eenvoudige woorden uit, geef een definitie van alle belangrijke begrippen en voeg een schema met labels toe waar dat helpt."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Skup się na zrozumieniu: wyjaśnij każdy temat prostymi słowami, zdefiniuj wszystkie kluczowe pojęcia i dodaj opisany schemat tam, gdzie to pomaga."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Foque na compreensão: explique cada tópico com palavras simples, defina todos os termos-chave e adicione um diagrama com legendas sempre que isso facilitar a compreensão."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Concentrează-te pe înțelegere: explică fiecare temă în cuvinte simple, definește toți termenii-cheie și adaugă o diagramă cu etichete acolo unde ajută."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сделай упор на понимание: объясни каждую тему простыми словами, дай определения всех ключевых терминов и добавь схему с подписями там, где это помогает."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zameraj sa na pochopenie: každú tému vysvetli jednoduchými slovami, definuj všetky kľúčové pojmy a tam, kde to pomôže, pridaj schému s popismi."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fokusera på förståelse: förklara varje ämne med enkla ord, definiera alla viktiga begrepp och lägg till ett diagram med etiketter där det hjälper."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Anlamaya odaklan: her konuyu basit bir dille anlat, bütün önemli terimleri tanımla ve gereken yere etiketli bir şema ekle."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Зосередься на розумінні: поясни кожну тему простими словами, дай визначення всіх ключових термінів і додай схему з підписами там, де це допоможе."
           }
         },
         "zh-Hans" : {
@@ -293,10 +629,34 @@
       "comment" : "Added at the end of the AI prompt when notes are for exams. Read by an AI model.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Centra’t en la pràctica per a l’examen: escriu com a mínim 15 preguntes de dificultat variada que cobreixin tots els temes i explica en què consisteix l’error de cada opció incorrecta."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zaměř se na přípravu na zkoušku: napiš alespoň 15 otázek různé obtížnosti, které pokryjí všechna témata, a u každé nesprávné možnosti vysvětli, v čem je chyba."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fokuser på eksamenstræning: Skriv mindst 15 spørgsmål af varierende sværhedsgrad, der dækker alle emner, og forklar, hvorfor hver forkert svarmulighed er forkert."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Konzentriere dich auf die Prüfungsvorbereitung: Schreibe mindestens 15 Fragen unterschiedlicher Schwierigkeit zu allen Themen und erkläre, warum jede falsche Antwort falsch ist."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Εστίασε στην εξάσκηση για τις εξετάσεις: γράψε τουλάχιστον 15 ερωτήσεις διαφορετικής δυσκολίας που να καλύπτουν όλα τα θέματα και εξήγησε πού βρίσκεται το λάθος σε κάθε λανθασμένη επιλογή."
           }
         },
         "en" : {
@@ -311,10 +671,22 @@
             "value" : "Céntrate en practicar para exámenes: escribe al menos 15 preguntas de dificultad variada que cubran todos los temas y explica por qué cada opción incorrecta lo es."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Keskity koeharjoitteluun: laadi vähintään 15 eritasoista kysymystä, jotka kattavat kaikki aiheet, ja selitä, miksi kukin väärä vastausvaihtoehto on väärä."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Concentre-toi sur l’entraînement aux examens : écris au moins 15 questions de difficulté variée couvrant tous les sujets et explique pourquoi chaque mauvaise réponse est fausse."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Helyezd a hangsúlyt a vizsgára való gyakorlásra: írj legalább 15 különböző nehézségű kérdést, amelyek együttesen minden témát lefednek, és minden helytelen válaszlehetőségnél magyarázd el, miért hibás."
           }
         },
         "id" : {
@@ -341,16 +713,64 @@
             "value" : "시험 연습에 집중해 주세요. 모든 주제를 다루는 다양한 난이도의 문제를 15개 이상 만들고, 틀린 선택지가 왜 틀렸는지도 설명해 주세요."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fokuser på eksamenstrening: Skriv minst 15 spørsmål med varierende vanskelighetsgrad som dekker alle temaene, og forklar hva som er galt med hvert av de gale svaralternativene."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Richt je op oefenen voor examens: schrijf minstens 15 vragen van wisselende moeilijkheid over alle onderwerpen en leg uit waarom elk fout antwoord fout is."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Skup się na przygotowaniu do egzaminu: napisz co najmniej 15 pytań o różnym poziomie trudności, obejmujących wszystkie tematy, i wyjaśnij, dlaczego każda błędna odpowiedź jest błędna."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Foque no treino para provas: escreva pelo menos 15 questões de dificuldade variada que cubram todos os tópicos e explique por que cada opção errada está errada."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Concentrează-te pe pregătirea pentru examen: scrie cel puțin 15 întrebări cu grade diferite de dificultate, care să acopere toate temele, și explică de ce fiecare variantă greșită este greșită."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сделай упор на подготовку к экзамену: составь не менее 15 вопросов разной сложности по всем темам и объясни, почему каждый неверный вариант неверен."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zameraj sa na prípravu na skúšku: napíš aspoň 15 otázok rôznej náročnosti, ktoré pokryjú všetky témy, a pri každej nesprávnej možnosti vysvetli, v čom je chyba."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fokusera på provträning: skriv minst 15 frågor av varierande svårighetsgrad som täcker alla ämnen och förklara varför varje felaktigt alternativ är fel."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Sınava hazırlığa odaklan: bütün konuları kapsayan, farklı zorlukta en az 15 soru yaz ve yanlış şıkların neden yanlış olduğunu da açıkla."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Зосередься на підготовці до іспиту: склади щонайменше 15 запитань різної складності з усіх тем і поясни, у чому полягає помилка в кожному неправильному варіанті відповіді."
           }
         },
         "zh-Hans" : {
@@ -365,10 +785,34 @@
       "comment" : "Added at the end of the AI prompt when notes are for work. Read by an AI model.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Centra’t en la feina: comença amb una visió general de mitja pàgina i, en lloc del qüestionari, acaba amb una taula de decisions, persones responsables i passos següents."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zaměř se na práci: začni půlstránkovým přehledem a místo kvízu zakonči tabulkou rozhodnutí, odpovědných osob a dalších kroků."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fokuser på arbejde: Begynd med et overblik på en halv side, og slut af med en tabel over beslutninger, ansvarlige og næste trin i stedet for quizzen."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Konzentriere dich auf die Arbeit: Beginne mit einem halbseitigen Überblick und ende statt mit dem Quiz mit einer Tabelle aus Entscheidungen, Zuständigen und nächsten Schritten."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Εστίασε στην εργασία: ξεκίνησε με μια επισκόπηση μισής σελίδας και, αντί για το κουίζ, κλείσε με έναν πίνακα με τις αποφάσεις, τους υπευθύνους και τα επόμενα βήματα."
           }
         },
         "en" : {
@@ -383,10 +827,22 @@
             "value" : "Céntrate en el trabajo: empieza con un resumen de media página y, en lugar del cuestionario, termina con una tabla de decisiones, responsables y próximos pasos."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Keskity työhön: aloita puolen sivun yleiskatsauksella ja lopeta tietovisan sijaan taulukkoon, jossa ovat päätökset, vastuuhenkilöt ja seuraavat vaiheet."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Concentre-toi sur le travail : commence par une synthèse d’une demi-page et, à la place du quiz, termine par un tableau des décisions, des responsables et des prochaines étapes."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Helyezd a hangsúlyt a munkára: kezdj egy féloldalas áttekintéssel, és a kvíz helyett a döntések, a felelősök és a következő lépések táblázatával zárd."
           }
         },
         "id" : {
@@ -413,16 +869,64 @@
             "value" : "업무용으로 만들어 주세요. 반 페이지 분량의 개요로 시작하고, 퀴즈 대신 결정 사항, 담당자, 다음 할 일을 정리한 표로 끝내 주세요."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fokuser på arbeid: Begynn med en oversikt på en halv side, og avslutt med en tabell over beslutninger, ansvarlige og neste trinn i stedet for quizen."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Richt je op werk: begin met een overzicht van een halve pagina en sluit af met een tabel met besluiten, verantwoordelijken en volgende stappen in plaats van de quiz."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Skup się na pracy: zacznij od półstronicowego przeglądu, a zamiast quizu zakończ tabelą decyzji, osób odpowiedzialnych i kolejnych kroków."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Foque no trabalho: comece com uma visão geral de meia página e, em vez do quiz, termine com uma tabela de decisões, responsáveis e próximos passos."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Concentrează-te pe muncă: începe cu o prezentare generală de jumătate de pagină și, în locul quizului, încheie cu un tabel cu decizii, persoane responsabile și pașii următori."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сделай упор на работу: начни с обзора на полстраницы, а вместо теста заверши таблицей с решениями, ответственными и следующими шагами."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zameraj sa na prácu: začni polstranovým prehľadom a namiesto kvízu zakonči tabuľkou rozhodnutí, zodpovedných osôb a ďalších krokov."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fokusera på arbete: börja med en översikt på en halv sida och avsluta med en tabell över beslut, ansvariga och nästa steg i stället för quizet."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "İşe odaklan: yarım sayfalık bir özetle başla ve test yerine kararları, sorumluları ve sıradaki adımları gösteren bir tabloyla bitir."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Зосередься на роботі: почни з огляду на пів сторінки, а замість тесту заверши таблицею з рішеннями, відповідальними та наступними кроками."
           }
         },
         "zh-Hans" : {
@@ -437,7 +941,31 @@
       "comment" : "Section header above the prompt text on the Make a Note with AI screen. One word.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
         "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
+        "el" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prompt"
@@ -455,7 +983,19 @@
             "value" : "Prompt"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kehote"
+          }
+        },
         "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
+        "hu" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prompt"
@@ -485,7 +1025,49 @@
             "value" : "프롬프트"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ledetekst"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
         "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Промпт"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
+        "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prompt"
@@ -495,6 +1077,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "İstem"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Промпт"
           }
         },
         "zh-Hans" : {
@@ -509,10 +1097,34 @@
       "comment" : "Button that closes the Make a Note with AI screen and opens the Paste HTML screen for the AI's reply. Short; step 3 quotes it.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Enganxa la resposta de la IA"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vložit odpověď AI"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Indsæt AI-svar"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "KI-Antwort einsetzen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Επικόλληση απάντησης AI"
           }
         },
         "en" : {
@@ -527,10 +1139,22 @@
             "value" : "Pegar respuesta de la IA"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sijoita tekoälyn vastaus"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Coller la réponse de l’IA"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "MI-válasz beillesztése"
           }
         },
         "id" : {
@@ -557,16 +1181,64 @@
             "value" : "AI 답변 붙여넣기"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lim inn KI-svar"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Plak AI-antwoord"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wklej odpowiedź AI"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Colar resposta da IA"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lipiți răspunsul AI"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вставить ответ ИИ"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vložiť odpoveď AI"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Klistra in AI-svar"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Yanıtı Yapıştır"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вставити відповідь ШІ"
           }
         },
         "zh-Hans" : {
@@ -581,10 +1253,34 @@
       "comment" : "Footer under the steps on the Make a Note with AI screen. Reassures that the app itself sends nothing.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tu tries quina app d’IA rep les teves notes. Aquesta app no fa cap petició a la IA ni envia res."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sami si vybíráte, která aplikace AI dostane vaše poznámky. Tato aplikace neposílá AI žádné dotazy a nic neodesílá."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Du vælger, hvilken AI-app der får dine noter. Denne app sender ingen AI-forespørgsler og sender intet videre."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Du entscheidest, welche KI-App deine Notizen bekommt. Diese App stellt keine KI-Anfragen und sendet nichts."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Εσείς επιλέγετε ποια εφαρμογή AI θα λάβει τις σημειώσεις σας. Αυτή η εφαρμογή δεν στέλνει αιτήματα σε AI ούτε οποιαδήποτε δεδομένα."
           }
         },
         "en" : {
@@ -599,10 +1295,22 @@
             "value" : "Tú eliges qué app de IA recibe tus apuntes. Esta app no hace solicitudes a servicios de IA ni envía nada."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sinä valitset, mikä tekoälyappi saa muistiinpanosi. Tämä appi ei tee tekoälypyyntöjä eikä lähetä mitään."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "C’est vous qui choisissez l’app d’IA qui reçoit vos notes. Cette app n’adresse aucune requête à un service d’IA et n’envoie rien."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ön dönti el, melyik MI-app kapja meg a jegyzeteit. Ez az app nem küld kérést MI-nek, és semmit sem továbbít."
           }
         },
         "id" : {
@@ -629,16 +1337,64 @@
             "value" : "노트를 어떤 AI 앱에 보낼지는 직접 선택합니다. 이 앱은 AI에 요청하지 않으며 아무것도 보내지 않습니다."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Du velger hvilken KI-app som får notatene dine. Denne appen sender ingen KI-forespørsler og sender ingenting videre."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jij kiest welke AI-app je notities krijgt. Deze app stelt geen vragen aan AI en verstuurt niets."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "To Ty wybierasz, która aplikacja AI dostanie Twoje notatki. Ta aplikacja nie wysyła zapytań do AI ani żadnych danych."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Você escolhe qual app de IA recebe suas anotações. Este app não faz solicitações a serviços de IA nem envia nada."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dvs. alegeți ce aplicație AI primește notițele. Această aplicație nu face solicitări către servicii AI și nu transmite niciun fel de date."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вы сами выбираете, какое приложение с ИИ получит ваши заметки. Это приложение не обращается к ИИ и ничего не отправляет."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sami si vyberáte, ktorá aplikácia AI dostane vaše poznámky. Táto aplikácia neposiela AI žiadne požiadavky a nič neodosiela."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Du väljer vilken AI-app som får dina anteckningar. Den här appen gör inga AI-anrop och skickar ingenting."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Notlarını hangi yapay zekâ uygulamasına göndereceğini sen seçersin. Bu uygulama yapay zekâya bağlanmaz ve hiçbir şey göndermez."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ви самі обираєте, яка програма зі ШІ отримає ваші нотатки. Ця програма не звертається до ШІ й нічого не надсилає."
           }
         },
         "zh-Hans" : {
@@ -653,10 +1409,34 @@
       "comment" : "Button that opens the share sheet with the AI prompt text. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Comparteix el prompt"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sdílet prompt"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Del prompt"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prompt teilen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Κοινή χρήση prompt"
           }
         },
         "en" : {
@@ -671,10 +1451,22 @@
             "value" : "Compartir prompt"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jaa kehote"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Partager le prompt"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt megosztása"
           }
         },
         "id" : {
@@ -701,16 +1493,64 @@
             "value" : "프롬프트 공유"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Del ledetekst"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Deel prompt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Udostępnij prompt"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Compartilhar prompt"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Partajați promptul"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Поделиться промптом"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zdieľať prompt"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dela prompt"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "İstemi Paylaş"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Поширити промпт"
           }
         },
         "zh-Hans" : {
@@ -725,10 +1565,34 @@
       "comment" : "Step 1 of 3 on the Make a Note with AI screen. The prompt is shown below this list.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copia o comparteix el prompt de sota."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zkopírujte nebo sdílejte prompt níže."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopier eller del prompten herunder."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kopiere oder teile den Prompt unten."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Αντιγράψτε το παρακάτω prompt ή κάντε κοινή χρήση του."
           }
         },
         "en" : {
@@ -743,10 +1607,22 @@
             "value" : "Copia o comparte el prompt de abajo."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopioi tai jaa alla oleva kehote."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Copiez ou partagez le prompt ci-dessous."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Másolja ki vagy ossza meg az alábbi promptot."
           }
         },
         "id" : {
@@ -773,16 +1649,64 @@
             "value" : "아래 프롬프트를 복사하거나 공유하세요."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopier eller del ledeteksten nedenfor."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopieer of deel de prompt hieronder."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Skopiuj lub udostępnij poniższy prompt."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Copie ou compartilhe o prompt abaixo."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copiați sau partajați promptul de mai jos."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Скопируйте промпт ниже или поделитесь им."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Skopírujte alebo zdieľajte prompt nižšie."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopiera eller dela prompten nedan."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Aşağıdaki istemi kopyala veya paylaş."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Скопіюйте або поширте промпт нижче."
           }
         },
         "zh-Hans" : {
@@ -797,10 +1721,34 @@
       "comment" : "Step 2 of 3 on the Make a Note with AI screen. Keep the product names ChatGPT, Claude and Gemini untranslated.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obre ChatGPT, Claude, Gemini o una altra app d’IA. Enganxa-hi el prompt, afegeix les teves notes i envia-ho tot junt."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otevřete ChatGPT, Claude, Gemini nebo jinou aplikaci AI. Vložte prompt, přidejte své poznámky a odešlete vše najednou."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Åbn ChatGPT, Claude, Gemini eller en anden AI-app. Indsæt prompten, tilføj dine noter, og send det hele samlet."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Öffne ChatGPT, Claude, Gemini oder eine andere KI-App. Setze den Prompt ein, füge deine Notizen hinzu und sende beides zusammen ab."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ανοίξτε το ChatGPT, το Claude, το Gemini ή άλλη εφαρμογή AI. Επικολλήστε το prompt, προσθέστε τις σημειώσεις σας και στείλτε τα μαζί."
           }
         },
         "en" : {
@@ -815,10 +1763,22 @@
             "value" : "Abre ChatGPT, Claude, Gemini u otra app de IA. Pega el prompt, añade tus apuntes y envíalo todo junto."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Avaa ChatGPT, Claude, Gemini tai jokin muu tekoälyappi. Sijoita kehote, lisää muistiinpanosi ja lähetä ne yhdessä."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ouvrez ChatGPT, Claude, Gemini ou une autre app d’IA. Collez le prompt, ajoutez vos notes et envoyez le tout ensemble."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nyissa meg a ChatGPT-t, a Claude-ot, a Geminit vagy egy másik MI-appot. Illessze be a promptot, adja hozzá a jegyzeteit, és küldje el őket együtt."
           }
         },
         "id" : {
@@ -845,16 +1805,64 @@
             "value" : "ChatGPT, Claude, Gemini 등 AI 앱을 여세요. 프롬프트를 붙여넣고 내 노트를 추가한 다음 함께 보내세요."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Åpne ChatGPT, Claude, Gemini eller en annen KI-app. Lim inn ledeteksten, legg til notatene dine og send alt samlet."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Open ChatGPT, Claude, Gemini of een andere AI-app. Plak de prompt, voeg je notities toe en verstuur ze samen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otwórz ChatGPT, Claude, Gemini lub inną aplikację AI. Wklej prompt, dodaj swoje notatki i wyślij wszystko razem."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Abra o ChatGPT, Claude, Gemini ou outro app de IA. Cole o prompt, adicione suas anotações e envie tudo junto."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Deschideți ChatGPT, Claude, Gemini sau altă aplicație AI. Lipiți promptul, adăugați notițele și trimiteți totul împreună."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Откройте ChatGPT, Claude, Gemini или другое приложение с ИИ. Вставьте промпт, добавьте свои заметки и отправьте всё вместе."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otvorte ChatGPT, Claude, Gemini alebo inú aplikáciu AI. Vložte prompt, pridajte svoje poznámky a odošlite všetko naraz."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Öppna ChatGPT, Claude, Gemini eller en annan AI-app. Klistra in prompten, lägg till dina anteckningar och skicka allt tillsammans."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "ChatGPT, Claude, Gemini veya başka bir yapay zekâ uygulamasını aç. İstemi yapıştır, notlarını ekle ve ikisini birlikte gönder."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Відкрийте ChatGPT, Claude, Gemini чи іншу програму зі ШІ. Вставте промпт, додайте свої нотатки й надішліть усе разом."
           }
         },
         "zh-Hans" : {
@@ -869,10 +1877,34 @@
       "comment" : "Step 3 of 3 on the Make a Note with AI screen. The quoted button name must match the translation of aiPromptPasteReply exactly.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copia tota la resposta de la IA, torna aquí i toca “Enganxa la resposta de la IA”."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zkopírujte celou odpověď AI, vraťte se sem a klepněte na „Vložit odpověď AI“."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopier hele svaret fra AI’en, vend tilbage, og tryk på “Indsæt AI-svar”."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kopiere die ganze Antwort der KI, komm zurück und tippe auf „KI-Antwort einsetzen“."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Αντιγράψτε ολόκληρη την απάντηση του AI, επιστρέψτε εδώ και αγγίξτε «Επικόλληση απάντησης AI»."
           }
         },
         "en" : {
@@ -887,10 +1919,22 @@
             "value" : "Copia la respuesta completa de la IA, vuelve y toca «Pegar respuesta de la IA»."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopioi tekoälyn koko vastaus, palaa tänne ja napauta ”Sijoita tekoälyn vastaus”."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Copiez toute la réponse de l’IA, revenez ici et touchez « Coller la réponse de l’IA »."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Másolja ki az MI teljes válaszát, térjen vissza ide, és koppintson az „MI-válasz beillesztése” gombra."
           }
         },
         "id" : {
@@ -917,16 +1961,64 @@
             "value" : "AI의 답변 전체를 복사한 다음 여기로 돌아와 ‘AI 답변 붙여넣기’를 탭하세요."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopier hele svaret fra KI-en, kom tilbake og trykk på «Lim inn KI-svar»."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopieer het hele antwoord van de AI, kom terug en tik op ‘Plak AI-antwoord’."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Skopiuj całą odpowiedź AI, wróć tutaj i stuknij w „Wklej odpowiedź AI”."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Copie a resposta inteira da IA, volte e toque em “Colar resposta da IA”."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copiați tot răspunsul AI-ului, reveniți aici și apăsați „Lipiți răspunsul AI”."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Скопируйте ответ ИИ целиком, вернитесь сюда и коснитесь «Вставить ответ ИИ»."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Skopírujte celú odpoveď AI, vráťte sa sem a klepnite na „Vložiť odpoveď AI“."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopiera hela svaret från AI:n, kom tillbaka och tryck på ”Klistra in AI-svar”."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Yanıtın tamamını kopyala, buraya dön ve “Yanıtı Yapıştır”a dokun."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Скопіюйте всю відповідь ШІ, поверніться сюди й торкніть «Вставити відповідь ШІ»."
           }
         },
         "zh-Hans" : {
@@ -941,10 +2033,34 @@
       "comment" : "Title of the free screen that shows a prompt to use in an AI app (ChatGPT, Claude, Gemini) to turn notes into an HTML page; also a Library menu item and button. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Crea una nota amb IA"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vytvořit poznámku s AI"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lav en note med AI"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Notiz mit KI erstellen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Δημιουργία σημείωσης με AI"
           }
         },
         "en" : {
@@ -959,10 +2075,22 @@
             "value" : "Crear nota con IA"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Luo muistiinpano tekoälyllä"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Créer une note avec l’IA"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jegyzet készítése MI-vel"
           }
         },
         "id" : {
@@ -989,16 +2117,64 @@
             "value" : "AI로 노트 만들기"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lag et notat med KI"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Maak een notitie met AI"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Utwórz notatkę z AI"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Criar nota com IA"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Creați o notiță cu AI"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Создать заметку с ИИ"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vytvoriť poznámku s AI"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Skapa en anteckning med AI"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Yapay Zekâyla Not Hazırla"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Створити нотатку зі ШІ"
           }
         },
         "zh-Hans" : {
@@ -1013,10 +2189,34 @@
       "comment" : "Closes the paste sheet without importing.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Cancel·la"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zrušit"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Annuller"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Abbrechen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ακύρωση"
           }
         },
         "en" : {
@@ -1031,10 +2231,22 @@
             "value" : "Cancelar"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kumoa"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Annuler"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mégsem"
           }
         },
         "id" : {
@@ -1061,16 +2273,64 @@
             "value" : "취소"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Avbryt"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Annuleer"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Anuluj"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Cancelar"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Anulați"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Отменить"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zrušiť"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Avbryt"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Vazgeç"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Скасувати"
           }
         },
         "zh-Hans" : {
@@ -1085,10 +2345,34 @@
       "comment" : "Status under the paste editor: a complete HTML page was detected.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "S’ha trobat una pàgina HTML"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML stránka nalezena"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML-side fundet"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "HTML-Seite gefunden"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Βρέθηκε σελίδα HTML"
           }
         },
         "en" : {
@@ -1103,10 +2387,22 @@
             "value" : "Página HTML encontrada"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML-sivu löytyi"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Page HTML trouvée"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML-oldal megtalálva"
           }
         },
         "id" : {
@@ -1133,16 +2429,64 @@
             "value" : "HTML 페이지를 찾았습니다"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML-side funnet"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML-pagina gevonden"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Znaleziono stronę HTML"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Página HTML encontrada"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pagină HTML găsită"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML-страница найдена"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML stránka sa našla"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML-sida hittad"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "HTML sayfası bulundu"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML-сторінку знайдено"
           }
         },
         "zh-Hans" : {
@@ -1157,10 +2501,34 @@
       "comment" : "Status under the paste editor: no complete HTML page detected yet.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Encara no hi ha cap pàgina HTML completa"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zatím žádná úplná HTML stránka"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ingen komplet HTML-side endnu"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Noch keine vollständige HTML-Seite"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Δεν υπάρχει ακόμη πλήρης σελίδα HTML"
           }
         },
         "en" : {
@@ -1175,10 +2543,22 @@
             "value" : "Aún no hay una página HTML completa"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ei vielä kokonaista HTML-sivua"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Pas encore de page HTML complète"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Még nincs teljes HTML-oldal"
           }
         },
         "id" : {
@@ -1205,16 +2585,64 @@
             "value" : "아직 완전한 HTML 페이지가 없습니다"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ingen komplett HTML-side ennå"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nog geen volledige HTML-pagina"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie ma jeszcze pełnej strony HTML"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ainda não há uma página HTML completa"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Încă nu există o pagină HTML completă"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Полной HTML-страницы пока нет"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zatiaľ žiadna úplná HTML stránka"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ingen komplett HTML-sida än"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Henüz eksiksiz bir HTML sayfası yok"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Повної HTML-сторінки ще немає"
           }
         },
         "zh-Hans" : {
@@ -1229,10 +2657,34 @@
       "comment" : "Confirms the paste sheet and opens the pasted page. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obre"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otevřít"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Åbn"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Öffnen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Άνοιγμα"
           }
         },
         "en" : {
@@ -1247,10 +2699,22 @@
             "value" : "Abrir"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Avaa"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ouvrir"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Megnyitás"
           }
         },
         "id" : {
@@ -1277,16 +2741,64 @@
             "value" : "열기"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Åpne"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Open"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otwórz"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Abrir"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Deschideți"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Открыть"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otvoriť"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Öppna"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Aç"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Відкрити"
           }
         },
         "zh-Hans" : {
@@ -1301,10 +2813,34 @@
       "comment" : "Explanation at the top of the paste sheet.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Enganxa la pàgina que t’ha donat la teva IA. El text d’abans i de després del codi s’elimina automàticament."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vložte stránku, kterou vám vytvořila AI. Text před kódem a za ním se odstraní automaticky."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Indsæt den side, du fik af din AI. Tekst før og efter koden fjernes automatisk."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Setze die Seite ein, die du von deiner KI bekommen hast. Text vor und nach dem Code wird automatisch entfernt."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Επικολλήστε τη σελίδα που σας έδωσε το AI. Το κείμενο πριν και μετά τον κώδικα αφαιρείται αυτόματα."
           }
         },
         "en" : {
@@ -1319,10 +2855,22 @@
             "value" : "Pega la página que te dio tu IA. El texto que haya antes o después del código se elimina automáticamente."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sijoita tekoälyltä saamasi sivu. Koodia edeltävä ja seuraava teksti poistetaan automaattisesti."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Collez la page fournie par votre IA. Le texte situé avant ou après le code est supprimé automatiquement."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Illessze be az MI-től kapott oldalt. A kód előtti és utáni szöveget az app automatikusan eltávolítja."
           }
         },
         "id" : {
@@ -1349,16 +2897,64 @@
             "value" : "AI에게서 받은 페이지를 붙여넣으세요. 코드 앞뒤의 텍스트는 자동으로 제거됩니다."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lim inn siden du fikk fra KI-en din. Tekst før og etter koden fjernes automatisk."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Plak de pagina die je van je AI hebt gekregen. Tekst voor of na de code wordt automatisch verwijderd."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wklej stronę otrzymaną od swojej AI. Tekst przed kodem i po nim zostanie usunięty automatycznie."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Cole a página que sua IA gerou. Qualquer texto antes ou depois do código é removido automaticamente."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lipiți pagina primită de la AI. Textul dinainte și de după cod este eliminat automat."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вставьте страницу, полученную от ИИ. Текст до и после кода удаляется автоматически."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vložte stránku, ktorú vám vytvorila AI. Text pred kódom a za ním sa odstráni automaticky."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Klistra in sidan du fick av din AI. Text före och efter koden tas bort automatiskt."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Yapay zekândan aldığın sayfayı yapıştır. Kodun başındaki ve sonundaki metinler kendiliğinden temizlenir."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вставте сторінку, яку отримали від ШІ. Текст до та після коду буде вилучено автоматично."
           }
         },
         "zh-Hans" : {
@@ -1373,10 +2969,34 @@
       "comment" : "Placeholder inside the empty text editor of the paste sheet.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Enganxa l’HTML aquí"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sem vložte HTML"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Indsæt HTML her"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "HTML hier einsetzen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Επικολλήστε τον κώδικα HTML εδώ"
           }
         },
         "en" : {
@@ -1391,10 +3011,22 @@
             "value" : "Pega el HTML aquí"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sijoita HTML tähän"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Collez le HTML ici"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ide illessze be a HTML-t"
           }
         },
         "id" : {
@@ -1421,16 +3053,64 @@
             "value" : "여기에 HTML을 붙여넣으세요"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lim inn HTML her"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Plak de HTML hier"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wklej tutaj HTML"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Cole o HTML aqui"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lipiți HTML aici"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вставьте HTML сюда"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sem vložte HTML"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Klistra in HTML här"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "HTML’i buraya yapıştır"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вставте HTML сюди"
           }
         },
         "zh-Hans" : {
@@ -1445,10 +3125,34 @@
       "comment" : "Title of the screen where the user pastes a page's code copied from an AI chat; also the text editor's accessibility label. Must match Library.pasteHTML.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Enganxa el codi de la pàgina"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vložit kód stránky"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Indsæt sidekode"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Seitencode einsetzen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Επικόλληση κώδικα σελίδας"
           }
         },
         "en" : {
@@ -1463,10 +3167,22 @@
             "value" : "Pegar código de página"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sijoita sivun koodi"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Coller le code de la page"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Oldalkód beillesztése"
           }
         },
         "id" : {
@@ -1493,16 +3209,64 @@
             "value" : "페이지 코드 붙여넣기"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lim inn sidekode"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Plak paginacode"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wklej kod strony"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Colar código da página"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lipiți codul paginii"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вставить код страницы"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vložiť kód stránky"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Klistra in sidkod"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Sayfa Kodunu Yapıştır"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вставити код сторінки"
           }
         },
         "zh-Hans" : {

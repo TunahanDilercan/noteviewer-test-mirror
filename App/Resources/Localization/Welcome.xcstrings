@@ -5,10 +5,34 @@
       "comment" : "Returns to the previous first-launch question. Short button.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Enrere"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zpět"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tilbage"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Zurück"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Πίσω"
           }
         },
         "en" : {
@@ -23,10 +47,22 @@
             "value" : "Atrás"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Takaisin"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Retour"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vissza"
           }
         },
         "id" : {
@@ -53,16 +89,64 @@
             "value" : "뒤로"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tilbake"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vorige"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wróć"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Voltar"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Înapoi"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Назад"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Späť"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tillbaka"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Geri"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Назад"
           }
         },
         "zh-Hans" : {
@@ -77,10 +161,34 @@
       "comment" : "Answer: notes are for classes. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Classes"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Výuka a přednášky"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Undervisning og forelæsninger"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Unterricht und Vorlesungen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Μαθήματα και διαλέξεις"
           }
         },
         "en" : {
@@ -95,10 +203,22 @@
             "value" : "Clases y cursos"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Oppitunnit ja luennot"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Cours et leçons"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Órák és előadások"
           }
         },
         "id" : {
@@ -125,16 +245,64 @@
             "value" : "수업과 강의"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Timer og forelesninger"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lessen en colleges"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lekcje i wykłady"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Aulas e cursos"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ore și cursuri"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Уроки и лекции"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vyučovanie a prednášky"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lektioner och föreläsningar"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Dersler ve konu anlatımı"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Уроки та лекції"
           }
         },
         "zh-Hans" : {
@@ -149,10 +317,34 @@
       "comment" : "What the classes answer changes in the AI prompt.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Explicacions i diagrames clars"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Srozumitelná vysvětlení a schémata"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Klare forklaringer og diagrammer"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Klare Erklärungen und Schaubilder"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Σαφείς εξηγήσεις και διαγράμματα"
           }
         },
         "en" : {
@@ -167,10 +359,22 @@
             "value" : "Explicaciones claras y diagramas"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Selkeitä selityksiä ja kaavioita"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Explications claires et schémas"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Világos magyarázatok és ábrák"
           }
         },
         "id" : {
@@ -197,16 +401,64 @@
             "value" : "이해하기 쉬운 설명과 그림"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tydelige forklaringer og diagrammer"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Duidelijke uitleg en schema’s"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jasne wyjaśnienia i schematy"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Explicações claras e diagramas"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Explicații și diagrame clare"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Понятные объяснения и схемы"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zrozumiteľné vysvetlenia a schémy"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tydliga förklaringar och diagram"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Anlaşılır anlatım ve şemalar"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Зрозумілі пояснення та схеми"
           }
         },
         "zh-Hans" : {
@@ -221,10 +473,34 @@
       "comment" : "Answer: notes are for exams. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Exàmens i tests"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zkoušky a testy"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Eksamener og prøver"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prüfungen und Tests"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Εξετάσεις και τεστ"
           }
         },
         "en" : {
@@ -239,10 +515,22 @@
             "value" : "Exámenes y pruebas"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kokeet ja tentit"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Examens et contrôles"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vizsgák és dolgozatok"
           }
         },
         "id" : {
@@ -269,16 +557,64 @@
             "value" : "시험과 퀴즈"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Eksamener og prøver"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Examens en toetsen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Egzaminy i sprawdziany"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Provas e testes"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Examene și teste"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Экзамены и тесты"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Skúšky a testy"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prov och tentor"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Sınavlar ve testler"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Іспити й тести"
           }
         },
         "zh-Hans" : {
@@ -293,10 +629,34 @@
       "comment" : "What the exams answer changes in the AI prompt.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Més preguntes per practicar, totes amb explicació"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Více cvičných otázek, všechny s vysvětlením"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Flere øvespørgsmål, alle med forklaring"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Mehr Übungsfragen, jede erklärt"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Περισσότερες ερωτήσεις εξάσκησης, όλες με εξήγηση"
           }
         },
         "en" : {
@@ -311,10 +671,22 @@
             "value" : "Más preguntas de práctica, todas explicadas"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Enemmän harjoituskysymyksiä, kaikki selityksineen"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Plus de questions d’entraînement, toutes expliquées"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Több gyakorlókérdés, mind magyarázattal"
           }
         },
         "id" : {
@@ -341,16 +713,64 @@
             "value" : "해설이 있는 연습 문제를 더 많이"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Flere øvingsspørsmål, alle med forklaring"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Meer oefenvragen, allemaal met uitleg"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Więcej pytań do ćwiczeń, każde z wyjaśnieniem"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Mais questões de treino, todas explicadas"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mai multe întrebări de exersat, toate explicate"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Больше вопросов для тренировки, все с объяснением"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Viac cvičných otázok, všetky s vysvetlením"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fler övningsfrågor, alla med förklaring"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Daha çok soru, hepsi açıklamalı"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Більше запитань для тренування, усі з поясненнями"
           }
         },
         "zh-Hans" : {
@@ -365,10 +785,34 @@
       "comment" : "Under the first question: what the answer changes.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Triarem un prompt d’IA adequat. El pots canviar quan vulguis."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vybereme vhodný prompt pro AI. Můžete ho kdykoli změnit."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vi vælger en AI-prompt, der passer. Du kan altid ændre den."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Passend dazu wird ein KI-Prompt ausgewählt. Du kannst ihn jederzeit ändern."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Θα επιλέξουμε ένα κατάλληλο prompt AI. Μπορείτε να το αλλάξετε όποτε θέλετε."
           }
         },
         "en" : {
@@ -383,10 +827,22 @@
             "value" : "Elegiremos un prompt de IA adecuado. Puedes cambiarlo cuando quieras."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Valitsemme sopivan tekoälykehotteen. Voit vaihtaa sen milloin vain."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Nous choisirons un prompt IA adapté. Vous pourrez le changer à tout moment."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kiválasztunk egy megfelelő MI-promptot. Bármikor módosíthatja."
           }
         },
         "id" : {
@@ -413,16 +869,64 @@
             "value" : "답변에 맞는 AI 프롬프트를 골라 드립니다. 언제든지 바꿀 수 있습니다."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vi velger en KI-ledetekst som passer. Du kan endre den når som helst."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "We kiezen een AI-prompt die erbij past. Je kunt die altijd wijzigen."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dobierzemy odpowiedni prompt AI. Możesz go zmienić w każdej chwili."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Vamos escolher um prompt de IA adequado. Você pode mudar quando quiser."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Alegem un prompt AI potrivit. Îl puteți schimba oricând."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Мы подберём подходящий промпт для ИИ. Его можно изменить в любой момент."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vyberieme vhodný prompt pre AI. Môžete ho kedykoľvek zmeniť."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vi väljer en AI-prompt som passar. Du kan ändra den när du vill."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Cevabına uygun bir yapay zekâ istemi seçilir. İstediğin zaman değiştirebilirsin."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ми підберемо відповідний промпт для ШІ. Його можна змінити будь-коли."
           }
         },
         "zh-Hans" : {
@@ -437,10 +941,34 @@
       "comment" : "First question on first launch, also the heading above the choice in Make a Note with AI.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Per a què vols les notes?"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "K čemu vám poznámky slouží?"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hvad skal du bruge dine noter til?"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Wofür brauchst du deine Notizen?"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Για ποιον σκοπό θέλετε τις σημειώσεις σας;"
           }
         },
         "en" : {
@@ -455,10 +983,22 @@
             "value" : "¿Para qué son tus notas?"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mihin käytät muistiinpanojasi?"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "À quoi servent vos notes ?"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mire használja a jegyzeteit?"
           }
         },
         "id" : {
@@ -485,16 +1025,64 @@
             "value" : "노트를 어디에 쓰나요?"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hva skal du bruke notatene til?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Waar zijn je notities voor?"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Do czego służą Twoje notatki?"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Para que são suas notas?"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "La ce folosiți notițele?"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Для чего вам заметки?"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Na čo vám poznámky slúžia?"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vad ska du ha anteckningarna till?"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Notlarını ne için kullanacaksın?"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Для чого вам нотатки?"
           }
         },
         "zh-Hans" : {
@@ -509,10 +1097,34 @@
       "comment" : "Answer: notes are for work. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Feina i projectes"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Práce a projekty"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Arbejde og projekter"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Arbeit und Projekte"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Εργασία και έργα"
           }
         },
         "en" : {
@@ -527,10 +1139,22 @@
             "value" : "Trabajo y proyectos"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Työ ja projektit"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Travail et projets"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Munka és projektek"
           }
         },
         "id" : {
@@ -557,16 +1181,64 @@
             "value" : "업무와 프로젝트"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Arbeid og prosjekter"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Werk en projecten"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Praca i projekty"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Trabalho e projetos"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Muncă și proiecte"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Работа и проекты"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Práca a projekty"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Arbete och projekt"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "İş ve projeler"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Робота та проєкти"
           }
         },
         "zh-Hans" : {
@@ -581,10 +1253,34 @@
       "comment" : "What the work answer changes in the AI prompt.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Punts clau, decisions i passos següents"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hlavní body, rozhodnutí a další kroky"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hovedpunkter, beslutninger og næste trin"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kernpunkte, Entscheidungen und nächste Schritte"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Βασικά σημεία, αποφάσεις και επόμενα βήματα"
           }
         },
         "en" : {
@@ -599,10 +1295,22 @@
             "value" : "Puntos clave, decisiones y próximos pasos"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pääkohdat, päätökset ja seuraavat vaiheet"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Points clés, décisions et prochaines étapes"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fő pontok, döntések és következő lépések"
           }
         },
         "id" : {
@@ -629,16 +1337,64 @@
             "value" : "핵심, 결정 사항, 다음 할 일"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hovedpunkter, beslutninger og neste trinn"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hoofdpunten, besluiten en volgende stappen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kluczowe punkty, decyzje i kolejne kroki"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Pontos-chave, decisões e próximos passos"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Idei principale, decizii și pașii următori"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Главное, решения и следующие шаги"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hlavné body, rozhodnutia a ďalšie kroky"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Huvudpunkter, beslut och nästa steg"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Önemli noktalar, kararlar ve sıradaki adımlar"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Головне, рішення та наступні кроки"
           }
         },
         "zh-Hans" : {
@@ -653,10 +1409,34 @@
       "comment" : "Answer: the note is in an AI chat. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "En un xat amb una IA"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "V chatu s AI"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I en AI-chat"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "In einem KI-Chat"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Σε μια συνομιλία με AI"
           }
         },
         "en" : {
@@ -671,10 +1451,22 @@
             "value" : "En un chat de IA"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tekoälykeskustelussa"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Dans une discussion avec une IA"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Egy MI-csevegésben"
           }
         },
         "id" : {
@@ -701,16 +1493,64 @@
             "value" : "AI 채팅에"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I en KI-chat"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "In een AI-chat"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "W czacie z AI"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Em um chat de IA"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Într-un chat cu AI"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "В чате с ИИ"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "V čete s AI"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I en AI-chatt"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Bir yapay zekâ sohbetinde"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "У чаті зі ШІ"
           }
         },
         "zh-Hans" : {
@@ -725,10 +1565,34 @@
       "comment" : "What happens after choosing In an AI chat.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fes servir un prompt ja preparat i enganxa la resposta"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Použijte hotový prompt a vložte odpověď"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Brug en færdig prompt, og indsæt svaret"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Fertigen Prompt nutzen, dann Antwort einsetzen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Πάρτε ένα έτοιμο prompt και επικολλήστε την απάντηση"
           }
         },
         "en" : {
@@ -743,10 +1607,22 @@
             "value" : "Usa un prompt listo y pega la respuesta"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ota valmis kehote ja sijoita vastaus"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Utiliser un prompt prêt à l’emploi, puis coller la réponse"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Használjon kész promptot, majd illessze be a választ"
           }
         },
         "id" : {
@@ -773,16 +1649,64 @@
             "value" : "준비된 프롬프트를 쓰고 답변 붙여넣기"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bruk en ferdig ledetekst og lim inn svaret"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gebruik een kant-en-klare prompt en plak het antwoord"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Użyj gotowego promptu i wklej odpowiedź"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Use um prompt pronto e cole a resposta"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Folosiți un prompt gata făcut și lipiți răspunsul"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Возьмите готовый промпт и вставьте ответ"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Použite hotový prompt a vložte odpoveď"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ta en färdig prompt och klistra in svaret"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Hazır istemi kopyala, sonra yanıtı yapıştır"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Візьміть готовий промпт і вставте відповідь"
           }
         },
         "zh-Hans" : {
@@ -797,10 +1721,34 @@
       "comment" : "Answer: the note is a file on this device. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "A Arxius"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "V Souborech"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I Arkiver"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "In „Dateien“"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Στα Αρχεία"
           }
         },
         "en" : {
@@ -815,10 +1763,22 @@
             "value" : "En Archivos"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tiedostoissa"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Dans Fichiers"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "A Fájlokban"
           }
         },
         "id" : {
@@ -845,16 +1805,64 @@
             "value" : "파일 앱에"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I Filer"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "In Bestanden"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "W Plikach"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "No Arquivos"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "În Fișiere"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "В Файлах"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "V Súboroch"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I Filer"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Dosyalar’da"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "У Файлах"
           }
         },
         "zh-Hans" : {
@@ -869,10 +1877,34 @@
       "comment" : "What happens after choosing In Files.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tria un arxiu .html"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vyberte soubor .html"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vælg et .html-arkiv"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Eine .html-Datei auswählen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Επιλέξτε ένα αρχείο .html"
           }
         },
         "en" : {
@@ -887,10 +1919,22 @@
             "value" : "Elige un archivo .html"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Valitse .html-tiedosto"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Choisir un fichier .html"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Válasszon egy .html-fájlt"
           }
         },
         "id" : {
@@ -917,16 +1961,64 @@
             "value" : ".html 파일 선택"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Velg en .html-fil"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kies een .html-bestand"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wybierz plik .html"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Escolha um arquivo .html"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Alegeți un fișier .html"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Выберите файл .html"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vyberte súbor .html"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Välj en .html-fil"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Bir .html dosyası seç"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Виберіть файл .html"
           }
         },
         "zh-Hans" : {
@@ -941,10 +2033,34 @@
       "comment" : "Answer: no note yet. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Encara no en tinc cap"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zatím žádnou nemám"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jeg har ingen endnu"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ich habe noch keine"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Δεν έχω ακόμη καμία"
           }
         },
         "en" : {
@@ -959,10 +2075,22 @@
             "value" : "Aún no tengo ninguna"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Minulla ei ole vielä yhtään"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Je n’en ai pas encore"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Még nincs jegyzetem"
           }
         },
         "id" : {
@@ -989,16 +2117,64 @@
             "value" : "아직 없음"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jeg har ingen ennå"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ik heb er nog geen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jeszcze żadnej nie mam"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ainda não tenho"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Încă nu am niciuna"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Пока ни одной нет"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zatiaľ žiadnu nemám"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jag har ingen än"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Henüz notum yok"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ще не маю жодної"
           }
         },
         "zh-Hans" : {
@@ -1013,10 +2189,34 @@
       "comment" : "What happens after choosing I don’t have one yet.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prova d’escriure en una nota d’exemple"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vyzkoušejte si psaní do ukázkové poznámky"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prøv at skrive på en eksempelnote"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Probiere das Schreiben auf einer Beispielnotiz aus"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Δοκιμάστε να γράψετε σε ένα δείγμα σημείωσης"
           }
         },
         "en" : {
@@ -1031,10 +2231,22 @@
             "value" : "Prueba a escribir en una nota de ejemplo"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kokeile kirjoittaa esimerkkimuistiinpanoon"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Essayer d’écrire sur une note d’exemple"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Próbálja ki az írást egy mintajegyzeten"
           }
         },
         "id" : {
@@ -1061,16 +2273,64 @@
             "value" : "샘플 노트에 써 보기"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prøv å skrive på et eksempelnotat"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Probeer te schrijven op een voorbeeldnotitie"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wypróbuj pisanie na przykładowej notatce"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Experimente escrever em uma nota de exemplo"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Încercați să scrieți pe o notiță demonstrativă"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Попробуйте сделать пометки в примере заметки"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vyskúšajte si písanie do ukážkovej poznámky"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prova att skriva på en exempelanteckning"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Örnek bir notun üzerine yazmayı dene"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Спробуйте писати на зразку нотатки"
           }
         },
         "zh-Hans" : {
@@ -1085,10 +2345,34 @@
       "comment" : "Under the answers: how to bring a note from WhatsApp or another app.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "És a WhatsApp o en una altra app? Obre l’arxiu allà, toca “Comparteix” i tria aquesta app."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Je ve WhatsAppu nebo jiné aplikaci? Otevřete tam soubor, klepněte na „Sdílet“ a vyberte tuto aplikaci."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I WhatsApp eller en anden app? Åbn arkivet der, tryk på “Del”, og vælg denne app."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "In WhatsApp oder einer anderen App? Öffne die Datei dort, tippe auf „Teilen“ und wähle diese App."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Στο WhatsApp ή σε άλλη εφαρμογή; Ανοίξτε εκεί το αρχείο, αγγίξτε «Κοινή χρήση» και επιλέξτε αυτήν την εφαρμογή."
           }
         },
         "en" : {
@@ -1103,10 +2387,22 @@
             "value" : "¿Está en WhatsApp u otra app? Abre el archivo allí, toca «Compartir» y elige esta app."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "WhatsAppissa tai muussa äpissä? Avaa tiedosto siellä, napauta ”Jaa” ja valitse tämä appi."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Dans WhatsApp ou une autre app ? Ouvrez-y le fichier, touchez « Partager » et choisissez cette app."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "A WhatsAppban vagy egy másik appban van? Nyissa meg ott a fájlt, koppintson a „Megosztás” gombra, és válassza ezt az appot."
           }
         },
         "id" : {
@@ -1133,16 +2429,64 @@
             "value" : "WhatsApp이나 다른 앱에 있나요? 그 앱에서 파일을 열고 ‘공유’를 탭한 뒤 이 앱을 선택하세요."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I WhatsApp eller en annen app? Åpne filen der, trykk på «Del» og velg denne appen."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "In WhatsApp of een andere app? Open het bestand daar, tik op ‘Deel’ en kies deze app."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jest w WhatsApp lub innej aplikacji? Otwórz tam plik, stuknij w „Udostępnij” i wybierz tę aplikację."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Está no WhatsApp ou em outro app? Abra o arquivo lá, toque em “Compartilhar” e escolha este app."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Este în WhatsApp sau în altă aplicație? Deschideți fișierul acolo, apăsați „Partajați” și alegeți această aplicație."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "В WhatsApp или другом приложении? Откройте файл там, коснитесь «Поделиться» и выберите это приложение."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Je vo WhatsAppe alebo inej aplikácii? Otvorte tam súbor, klepnite na „Zdieľať“ a vyberte túto aplikáciu."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I WhatsApp eller en annan app? Öppna filen där, tryck på ”Dela” och välj den här appen."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "WhatsApp’ta veya başka bir uygulamada mı? Dosyayı orada aç, “Paylaş”a dokun ve bu uygulamayı seç."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "У WhatsApp чи іншій програмі? Відкрийте файл там, торкніть «Поширити» й виберіть цю програму."
           }
         },
         "zh-Hans" : {
@@ -1157,10 +2501,34 @@
       "comment" : "Second question on first launch.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "On és la teva primera nota?"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kde je vaše první poznámka?"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hvor er din første note?"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Wo ist deine erste Notiz?"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Πού βρίσκεται η πρώτη σας σημείωση;"
           }
         },
         "en" : {
@@ -1175,10 +2543,22 @@
             "value" : "¿Dónde está tu primera nota?"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Missä ensimmäinen muistiinpanosi on?"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Où se trouve votre première note ?"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hol van az első jegyzete?"
           }
         },
         "id" : {
@@ -1205,16 +2585,64 @@
             "value" : "첫 노트는 어디에 있나요?"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hvor er det første notatet ditt?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Waar staat je eerste notitie?"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gdzie jest Twoja pierwsza notatka?"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Onde está sua primeira nota?"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Unde este prima dvs. notiță?"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Где ваша первая заметка?"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kde je vaša prvá poznámka?"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Var finns din första anteckning?"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "İlk notun nerede?"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Де ваша перша нотатка?"
           }
         },
         "zh-Hans" : {
@@ -1229,10 +2657,34 @@
       "comment" : "Which question this is. First number: current question, second: how many there are.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld de %2$lld"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld z %2$lld"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld af %2$lld"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "%1$lld von %2$lld"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld από %2$lld"
           }
         },
         "en" : {
@@ -1247,10 +2699,22 @@
             "value" : "%1$lld de %2$lld"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld/%2$lld"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "%1$lld sur %2$lld"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld/%2$lld"
           }
         },
         "id" : {
@@ -1277,16 +2741,64 @@
             "value" : "%1$lld/%2$lld"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld av %2$lld"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld van %2$lld"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld z %2$lld"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "%1$lld de %2$lld"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld din %2$lld"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld из %2$lld"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld z %2$lld"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld av %2$lld"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "%1$lld / %2$lld"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld з %2$lld"
           }
         },
         "zh-Hans" : {
@@ -1301,10 +2813,34 @@
       "comment" : "Closes the first-launch questions. Short button.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Omet"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Přeskočit"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Spring over"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Überspringen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Παράλειψη"
           }
         },
         "en" : {
@@ -1319,10 +2855,22 @@
             "value" : "Omitir"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ohita"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Passer"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kihagyás"
           }
         },
         "id" : {
@@ -1349,16 +2897,64 @@
             "value" : "건너뛰기"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hopp over"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sla over"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pomiń"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Pular"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Omiteți"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Пропустить"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Preskočiť"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hoppa över"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Atla"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Пропустити"
           }
         },
         "zh-Hans" : {

@@ -5,10 +5,34 @@
       "comment" : "Toolbar menu button that offers ways to add a note. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Afegeix"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Přidat"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tilføj"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Hinzufügen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Προσθήκη"
           }
         },
         "en" : {
@@ -23,10 +47,22 @@
             "value" : "Añadir"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lisää"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ajouter"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hozzáadás"
           }
         },
         "id" : {
@@ -53,16 +89,64 @@
             "value" : "추가"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Legg til"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Voeg toe"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dodaj"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Adicionar"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Adăugați"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Добавить"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pridať"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lägg till"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ekle"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Додати"
           }
         },
         "zh-Hans" : {
@@ -77,10 +161,34 @@
       "comment" : "Filter option: show every note.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Totes les notes"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Všechny poznámky"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Alle noter"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Alle Notizen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Όλες οι σημειώσεις"
           }
         },
         "en" : {
@@ -95,10 +203,22 @@
             "value" : "Todas las notas"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kaikki muistiinpanot"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Toutes les notes"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Minden jegyzet"
           }
         },
         "id" : {
@@ -125,16 +245,64 @@
             "value" : "모든 노트"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Alle notater"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Alle notities"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wszystkie notatki"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Todas as notas"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Toate notițele"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Все заметки"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Všetky poznámky"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Alla anteckningar"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Tüm Notlar"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Усі нотатки"
           }
         },
         "zh-Hans" : {
@@ -149,10 +317,34 @@
       "comment" : "iPad start screen: heading over the note opened last. Tapping it opens the note.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Continua on ho vas deixar"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pokračovat tam, kde jste skončili"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fortsæt, hvor du slap"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Weiter, wo du aufgehört hast"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Συνεχίστε από εκεί που μείνατε"
           }
         },
         "en" : {
@@ -167,10 +359,22 @@
             "value" : "Sigue donde lo dejaste"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jatka siitä, mihin jäit"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Reprenez là où vous en étiez"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Folytatás onnan, ahol abbahagyta"
           }
         },
         "id" : {
@@ -197,16 +401,64 @@
             "value" : "이어서 보기"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fortsett der du slapp"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ga verder waar je was gebleven"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wróć do ostatniej notatki"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Continue de onde parou"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Continuați de unde ați rămas"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Продолжить с того же места"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pokračovať tam, kde ste skončili"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fortsätt där du slutade"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kaldığın Yerden Devam Et"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Продовжити з того самого місця"
           }
         },
         "zh-Hans" : {
@@ -221,10 +473,34 @@
       "comment" : "Button: create the folder with the typed name and move the note into it.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Crea i trasllada"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vytvořit a přesunout"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Opret og flyt"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Erstellen und bewegen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Δημιουργία και μετακίνηση"
           }
         },
         "en" : {
@@ -239,10 +515,22 @@
             "value" : "Crear y mover"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Luo ja siirrä"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Créer et déplacer"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Létrehozás és áthelyezés"
           }
         },
         "id" : {
@@ -269,16 +557,64 @@
             "value" : "만들고 이동"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Opprett og flytt"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Maak aan en verplaats"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Utwórz i przenieś"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Criar e mover"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Creați și mutați"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Создать и переместить"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vytvoriť a presunúť"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Skapa och flytta"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Oluştur ve Taşı"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Створити й перемістити"
           }
         },
         "zh-Hans" : {
@@ -293,10 +629,34 @@
       "comment" : "Swipe action / menu item that deletes a note.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Elimina"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Smazat"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Slet"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Löschen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Διαγραφή"
           }
         },
         "en" : {
@@ -311,10 +671,22 @@
             "value" : "Eliminar"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Poista"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Supprimer"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Törlés"
           }
         },
         "id" : {
@@ -341,16 +713,64 @@
             "value" : "삭제"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Slett"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Verwijder"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Usuń"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Apagar"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ștergeți"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Удалить"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vymazať"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Radera"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Sil"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Видалити"
           }
         },
         "zh-Hans" : {
@@ -365,10 +785,34 @@
       "comment" : "Alert message before deleting a note: the handwriting and saved quiz answers go with it, and there is no trash.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "El que hi has escrit a mà i les respostes desades s’eliminen amb la nota. Aquesta acció no es pot desfer."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "S poznámkou se smaže i váš rukopis a uložené odpovědi. Tuto akci nelze odvolat."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Din håndskrift og dine gemte svar slettes sammen med noten. Denne handling kan ikke fortrydes."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Deine Handschrift und gespeicherten Antworten werden mit der Notiz gelöscht. Das kann nicht rückgängig gemacht werden."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Οι χειρόγραφες σημειώσεις και οι αποθηκευμένες απαντήσεις διαγράφονται μαζί με τη σημείωση. Δεν είναι δυνατή η αναίρεση αυτής της ενέργειας."
           }
         },
         "en" : {
@@ -383,10 +827,22 @@
             "value" : "Tu escritura y las respuestas guardadas se eliminan con la nota. Esta acción no se puede deshacer."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Käsinkirjoitus ja tallennetut vastaukset poistetaan muistiinpanon mukana. Toimintoa ei voida perua."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Vos annotations et les réponses enregistrées seront supprimées avec la note. Cette action est irréversible."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "A kézírás és a mentett válaszok is törlődnek a jegyzettel együtt. Ez a művelet nem vonható vissza."
           }
         },
         "id" : {
@@ -413,16 +869,64 @@
             "value" : "손글씨와 저장된 답안도 노트와 함께 삭제됩니다. 이 작업은 되돌릴 수 없습니다."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Håndskriften og de lagrede svarene slettes sammen med notatet. Denne handlingen kan ikke angres."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Je handschrift en bewaarde antwoorden worden samen met de notitie verwijderd. Dit kan niet ongedaan worden gemaakt."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pismo ręczne i zachowane odpowiedzi zostaną usunięte razem z notatką. Tej czynności nie można cofnąć."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Sua escrita e as respostas salvas serão apagadas com a nota. Esta ação não pode ser desfeita."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Scrisul de mână și răspunsurile salvate sunt șterse odată cu notița. Această acțiune este ireversibilă."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Рукописный текст и сохранённые ответы будут удалены вместе с заметкой. Это действие нельзя отменить."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "S poznámkou sa vymaže aj váš rukopis a uložené odpovede. Táto operácia je nevratná."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Din handskrift och dina sparade svar raderas tillsammans med anteckningen. Åtgärden kan inte ångras."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "El yazın ve kayıtlı cevapların da notla birlikte silinir. Bu işlem geri alınamaz."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Рукописний текст і збережені відповіді буде видалено разом із нотаткою. Цю дію не можна відмінити."
           }
         },
         "zh-Hans" : {
@@ -437,10 +941,34 @@
       "comment" : "Alert title before deleting a note. %@ is the note’s title.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vols eliminar “%@”?"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Smazat „%@“?"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Slet “%@”?"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "„%@“ löschen?"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Διαγραφή του «%@»;"
           }
         },
         "en" : {
@@ -455,10 +983,22 @@
             "value" : "¿Eliminar «%@»?"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Poistetaanko ”%@”?"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Supprimer « %@ » ?"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Törli a következőt: „%@”?"
           }
         },
         "id" : {
@@ -485,16 +1025,64 @@
             "value" : "‘%@’을(를) 삭제할까요?"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Slette «%@»?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "‘%@’ verwijderen?"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Usunąć „%@”?"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Apagar “%@”?"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ștergeți „%@”?"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Удалить «%@»?"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vymazať „%@“?"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Radera ”%@”?"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "“%@” silinsin mi?"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Видалити «%@»?"
           }
         },
         "zh-Hans" : {
@@ -509,10 +1097,34 @@
       "comment" : "Empty library description under 'No notes yet'. Explains where notes come from without technical words. 'Files' is the iOS Files app.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obre una nota de la teva app d’IA o d’un amic, o comparteix-ne una amb aquesta app des de WhatsApp o Arxius."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otevřete poznámku ze své aplikace AI nebo od přátel, případně ji do této aplikace nasdílejte z WhatsAppu nebo Souborů."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Åbn en note fra din AI-app eller en ven, eller del en note med denne app fra WhatsApp eller Arkiver."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Öffne eine Notiz aus deiner KI-App oder von Freunden, oder teile eine aus WhatsApp oder „Dateien“ mit dieser App."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ανοίξτε μια σημείωση από την εφαρμογή AI ή από έναν φίλο ή στείλτε μία σε αυτήν την εφαρμογή από το WhatsApp ή τα Αρχεία."
           }
         },
         "en" : {
@@ -527,10 +1139,22 @@
             "value" : "Abre una nota de tu app de IA o de un amigo, o compártela aquí desde WhatsApp o Archivos."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Avaa tekoälyäpistä tai kaverilta saamasi muistiinpano tai jaa sellainen tähän äppiin WhatsAppista tai Tiedostoista."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ouvrez une note de votre app d’IA ou d’un ami, ou partagez-la ici depuis WhatsApp ou Fichiers."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nyisson meg egy MI-appból vagy ismerőstől kapott jegyzetet, vagy osszon meg egyet ezzel az appal a WhatsAppból vagy a Fájlokból."
           }
         },
         "id" : {
@@ -557,16 +1181,64 @@
             "value" : "AI 앱이나 친구에게서 받은 노트를 열거나 WhatsApp 또는 파일 앱에서 여기로 공유하세요."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Åpne et notat fra KI-appen din eller en venn, eller del et notat med denne appen fra WhatsApp eller Filer."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Open een notitie uit je AI-app of van een vriend, of deel er een met deze app vanuit WhatsApp of Bestanden."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otwórz notatkę z aplikacji AI lub od znajomej osoby albo udostępnij ją tutaj z WhatsApp lub Plików."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Abra uma nota do seu app de IA ou de um amigo, ou compartilhe-a aqui pelo WhatsApp ou Arquivos."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Deschideți o notiță din aplicația AI sau de la un prieten ori partajați una cu această aplicație din WhatsApp sau Fișiere."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Откройте заметку из приложения с ИИ или от друга либо поделитесь ею с этим приложением из WhatsApp или Файлов."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otvorte poznámku zo svojej aplikácie AI alebo od priateľov, prípadne ju s touto aplikáciou zdieľajte z WhatsAppu alebo Súborov."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Öppna en anteckning från din AI-app eller en vän, eller dela en anteckning från WhatsApp eller Filer med den här appen."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Yapay zekâ uygulamandan veya bir arkadaşından gelen notu aç ya da WhatsApp’tan veya Dosyalar’dan buraya paylaş."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Відкрийте нотатку з програми зі ШІ чи від друга або надішліть її в цю програму з WhatsApp чи Файлів."
           }
         },
         "zh-Hans" : {
@@ -581,10 +1253,34 @@
       "comment" : "Empty library title. Short, max ~30 characters.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Encara no hi ha notes"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zatím žádné poznámky"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ingen noter endnu"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Noch keine Notizen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Δεν υπάρχουν ακόμη σημειώσεις"
           }
         },
         "en" : {
@@ -599,10 +1295,22 @@
             "value" : "Aún no hay notas"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ei vielä muistiinpanoja"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Aucune note pour l’instant"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Még nincsenek jegyzetek"
           }
         },
         "id" : {
@@ -629,16 +1337,64 @@
             "value" : "아직 노트가 없습니다"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ingen notater ennå"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nog geen notities"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie ma jeszcze notatek"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Nenhuma nota ainda"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nicio notiță încă"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Заметок пока нет"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zatiaľ žiadne poznámky"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Inga anteckningar än"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Henüz not yok"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Нотаток ще немає"
           }
         },
         "zh-Hans" : {
@@ -653,10 +1409,34 @@
       "comment" : "Swipe action / menu item (verb): marks a note as favorite.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Afegeix als favorits"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Přidat do oblíbených"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Føj til favoritter"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Als Favoriten sichern"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Προσθήκη στα Αγαπημένα"
           }
         },
         "en" : {
@@ -671,10 +1451,22 @@
             "value" : "Añadir a favoritos"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lisää suosikkeihin"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ajouter aux favoris"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hozzáadás a Kedvencekhez"
           }
         },
         "id" : {
@@ -701,16 +1493,64 @@
             "value" : "즐겨찾기에 추가"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Legg til i favoritter"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zet in favorieten"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dodaj do ulubionych"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Adicionar aos favoritos"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Adăugați la Favorite"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Добавить в Избранное"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pridať k obľúbeným"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lägg till i favoriter"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Favorilere Ekle"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Додати до Улюблених"
           }
         },
         "zh-Hans" : {
@@ -725,10 +1565,34 @@
       "comment" : "Filter option: show only favorite notes (plural noun).",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favorits"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Oblíbené"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favoritter"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Favoriten"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Αγαπημένα"
           }
         },
         "en" : {
@@ -743,10 +1607,22 @@
             "value" : "Favoritos"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Suosikit"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Favoris"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kedvencek"
           }
         },
         "id" : {
@@ -773,16 +1649,64 @@
             "value" : "즐겨찾기"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favoritter"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favorieten"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ulubione"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Favoritos"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favorite"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Избранное"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obľúbené"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favoriter"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Favoriler"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Улюблені"
           }
         },
         "zh-Hans" : {
@@ -797,10 +1721,34 @@
       "comment" : "VoiceOver label of the toolbar menu that filters the library (all, favorites, folders).",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Filtre"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Filtr"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Filter"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Filtern"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Φίλτρο"
           }
         },
         "en" : {
@@ -815,10 +1763,22 @@
             "value" : "Filtrar"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Suodatin"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Filtrer"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Szűrő"
           }
         },
         "id" : {
@@ -845,16 +1805,64 @@
             "value" : "필터"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Filter"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Filter"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Filtruj"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Filtrar"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Filtru"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Фильтр"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Filter"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Filter"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Filtrele"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Фільтр"
           }
         },
         "zh-Hans" : {
@@ -869,10 +1877,34 @@
       "comment" : "Placeholder of the new folder name field, e.g. 'Biology'.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nom de la carpeta, p. ex. Biologia"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Název složky, např. Biologie"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mappenavn, f.eks. Biologi"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ordnername, z. B. Biologie"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Όνομα φακέλου, π.χ. Βιολογία"
           }
         },
         "en" : {
@@ -887,10 +1919,22 @@
             "value" : "Nombre, p. ej., Biología"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kansion nimi, esim. Biologia"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Nom, par ex. Biologie"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mappa neve, pl. Biológia"
           }
         },
         "id" : {
@@ -917,16 +1961,64 @@
             "value" : "폴더 이름(예: 생물)"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mappenavn, f.eks. Biologi"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mapnaam, bijv. Biologie"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nazwa folderu, np. Biologia"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Nome, ex.: Biologia"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nume dosar, de ex. Biologie"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Имя папки, например Биология"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Názov priečinka, napr. Biológia"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mappnamn, t.ex. Biologi"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Klasör adı, ör. Biyoloji"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Назва папки, наприклад Біологія"
           }
         },
         "zh-Hans" : {
@@ -941,10 +2033,34 @@
       "comment" : "Section header listing the user's folders (subjects such as Biology, History).",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Carpetes"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Složky"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mapper"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ordner"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Φάκελοι"
           }
         },
         "en" : {
@@ -959,10 +2075,22 @@
             "value" : "Carpetas"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kansiot"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Dossiers"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mappák"
           }
         },
         "id" : {
@@ -989,16 +2117,64 @@
             "value" : "폴더"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mapper"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mappen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Foldery"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Pastas"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dosare"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Папки"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Priečinky"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mappar"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Klasörler"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Папки"
           }
         },
         "zh-Hans" : {
@@ -1013,10 +2189,34 @@
       "comment" : "VoiceOver label of the small pencil icon on notes the user has written on by hand (Apple Pencil or finger). Short description of the note, not an action.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Amb escriptura a mà"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "S rukopisem"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Med håndskrift"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Mit Handschrift"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Με χειρόγραφες σημειώσεις"
           }
         },
         "en" : {
@@ -1031,10 +2231,22 @@
             "value" : "Con escritura a mano"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sisältää käsinkirjoitusta"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Avec écriture manuscrite"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kézírással"
           }
         },
         "id" : {
@@ -1061,16 +2273,64 @@
             "value" : "손글씨 있음"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Med håndskrift"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Met handschrift"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Z pismem ręcznym"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Com escrita à mão"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Cu scris de mână"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "С рукописным текстом"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "S rukopisom"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Med handskrift"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "El yazısı var"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "З рукописним текстом"
           }
         },
         "zh-Hans" : {
@@ -1085,10 +2345,34 @@
       "comment" : "VoiceOver text of the bell on a note, also spoken when a reminder was set.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Recordatori definit"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Připomínka nastavená"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Påmindelse indstillet"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Erinnerung festgelegt"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ορίστηκε υπενθύμιση"
           }
         },
         "en" : {
@@ -1103,10 +2387,22 @@
             "value" : "Recordatorio activado"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Muistutus asetettu"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Rappel défini"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Emlékeztető beállítva"
           }
         },
         "id" : {
@@ -1133,16 +2429,64 @@
             "value" : "알림 설정됨"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Påminnelse stilt inn"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Herinnering ingesteld"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ustawiono przypomnienie"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Lembrete definido"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Memento setat"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Напоминание установлено"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pripomienka nastavená"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Med påminnelse"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Hatırlatma kuruldu"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Нагадування встановлено"
           }
         },
         "zh-Hans" : {
@@ -1157,10 +2501,34 @@
       "comment" : "VoiceOver label of the star on a favorite note. States a fact about the note; not an action.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favorita"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Oblíbená"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favorit"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Favorit"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Αγαπημένο"
           }
         },
         "en" : {
@@ -1175,10 +2543,22 @@
             "value" : "Favorita"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Suosikki"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Favori"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kedvenc"
           }
         },
         "id" : {
@@ -1205,16 +2585,64 @@
             "value" : "즐겨찾기"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favoritt"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favoriet"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ulubiona"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Favorita"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favorită"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "В Избранном"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obľúbená"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favorit"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Favori"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "В Улюблених"
           }
         },
         "zh-Hans" : {
@@ -1229,10 +2657,34 @@
       "comment" : "Help button (empty library and Add menu) and title of the help alert it opens: which files the app opens and what to do with only a web link. Short question.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Quins arxius es poden obrir?"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Které soubory lze otevřít?"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hvilke arkiver kan jeg åbne?"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Welche Dateien kann ich öffnen?"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ποια αρχεία ανοίγουν;"
           }
         },
         "en" : {
@@ -1247,10 +2699,22 @@
             "value" : "¿Qué archivos puedo abrir?"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mitä tiedostoja voin avata?"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Quels fichiers puis-je ouvrir ?"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Milyen fájlok nyithatók meg?"
           }
         },
         "id" : {
@@ -1277,16 +2741,64 @@
             "value" : "어떤 파일을 열 수 있나요?"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hvilke filer kan jeg åpne?"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Welke bestanden kan ik openen?"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jakie pliki mogę otworzyć?"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Quais arquivos posso abrir?"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ce fișiere se pot deschide?"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Какие файлы можно открыть?"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ktoré súbory sa dajú otvoriť?"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vilka filer kan jag öppna?"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Hangi Dosyalar Açılır?"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Які файли можна відкрити?"
           }
         },
         "zh-Hans" : {
@@ -1301,10 +2813,34 @@
       "comment" : "Message of the 'Which Files Open?' alert. This is where the technical term HTML is shown. Must not suggest the app can download a website. The action names must match openFile and pasteHTML exactly.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tria l’arxiu .html que has descarregat de la teva IA o que t’ha enviat un amic. Només tens un enllaç? Aquesta app no descarrega llocs web. A l’app d’IA, desa la pàgina com un sol arxiu HTML i obre’l amb “Obre una nota”, o copia el codi de la pàgina i fes servir “Enganxa el codi de la pàgina”. El contingut en línia està bloquejat, de manera que les imatges i els altres recursos han de ser dins de l’arxiu."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vyberte soubor .html, který jste si stáhli ze své AI nebo dostali od přátel. Máte jen odkaz? Tato aplikace nestahuje weby. V aplikaci AI uložte stránku jako jeden soubor HTML a otevřete ho pomocí „Otevřít poznámku“, nebo zkopírujte kód stránky a použijte „Vložit kód stránky“. Online obsah se blokuje, takže obrázky a další součásti musí být přímo v souboru."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vælg det .html-arkiv, du har hentet fra din AI eller fået af en ven. Har du kun et link? Denne app henter ikke websteder. Gem siden som ét HTML-arkiv i din AI-app, og åbn det med “Åbn note”, eller kopier sidekoden, og brug “Indsæt sidekode”. Onlineindhold blokeres, så billeder og andre ressourcer skal ligge i arkivet."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Wähle die .html-Datei, die du von deiner KI heruntergeladen oder von Freunden bekommen hast. Du hast nur einen Link? Diese App lädt keine Websites herunter. Sichere die Seite in deiner KI-App als einzelne HTML-Datei und öffne sie mit „Notiz öffnen“, oder kopiere den Seitencode und nutze „Seitencode einsetzen“. Online-Inhalte werden blockiert. Bilder und andere Ressourcen müssen daher in der Datei enthalten sein."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Επιλέξτε το αρχείο .html που κατεβάσατε από το AI ή που σας έστειλε ένας φίλος. Έχετε μόνο σύνδεσμο; Αυτή η εφαρμογή δεν κατεβάζει ιστότοπους. Στην εφαρμογή AI, αποθηκεύστε τη σελίδα ως ένα αρχείο HTML και ανοίξτε το με το «Άνοιγμα σημείωσης» ή αντιγράψτε τον κώδικα της σελίδας και χρησιμοποιήστε την «Επικόλληση κώδικα σελίδας». Το διαδικτυακό περιεχόμενο αποκλείεται, οπότε οι εικόνες και τα υπόλοιπα στοιχεία πρέπει να βρίσκονται μέσα στο αρχείο."
           }
         },
         "en" : {
@@ -1319,10 +2855,22 @@
             "value" : "Elige el archivo .html que descargaste de tu IA o que te envió un amigo. ¿Solo tienes un enlace? Esta app no descarga sitios web. En tu app de IA, guarda la página como un único archivo HTML y ábrelo con «Abrir nota», o copia el código de la página y usa «Pegar código de página». El contenido en línea se bloquea, así que las imágenes y otros recursos deben estar dentro del archivo."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Valitse .html-tiedosto, jonka latasit tekoälyltä tai sait kaverilta. Onko sinulla vain linkki? Tämä appi ei lataa verkkosivustoja. Tallenna sivu tekoälyäpissä yhdeksi HTML-tiedostoksi ja avaa se valitsemalla ”Avaa muistiinpano”, tai kopioi sivun koodi ja valitse ”Sijoita sivun koodi”. Verkkosisältö estetään, joten kuvien ja muiden resurssien on oltava tiedoston sisällä."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Choisissez le fichier .html téléchargé depuis votre IA ou reçu d’un ami. Vous n’avez qu’un lien ? Cette app ne télécharge pas de sites web. Dans votre app d’IA, enregistrez la page en un seul fichier HTML et ouvrez-le avec « Ouvrir une note », ou copiez le code de la page et utilisez « Coller le code de la page ». Le contenu en ligne est bloqué : les images et autres ressources doivent donc se trouver dans le fichier."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Válassza ki az MI-től letöltött vagy ismerőstől kapott .html-fájlt. Csak hivatkozása van? Ez az app nem tölt le webhelyeket. Az MI-appban mentse az oldalt egyetlen HTML-fájlként, és nyissa meg a „Jegyzet megnyitása” paranccsal, vagy másolja ki az oldal kódját, és használja az „Oldalkód beillesztése” lehetőséget. Az online tartalom le van tiltva, ezért a képeknek és az egyéb elemeknek a fájlban kell lenniük."
           }
         },
         "id" : {
@@ -1349,16 +2897,64 @@
             "value" : "AI에서 다운로드했거나 친구에게 받은 .html 파일을 선택하세요. 링크만 있나요? 이 앱은 웹사이트를 다운로드하지 않습니다. AI 앱에서 페이지를 하나의 HTML 파일로 저장해 ‘노트 열기’로 열거나, 페이지 코드를 복사해 ‘페이지 코드 붙여넣기’를 사용하세요. 온라인 콘텐츠는 차단되므로 이미지와 기타 리소스는 파일 안에 있어야 합니다."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Velg .html-filen du lastet ned fra KI-en din eller fikk av en venn. Har du bare en lenke? Denne appen laster ikke ned nettsteder. Lagre siden som én HTML-fil i KI-appen, og åpne den med «Åpne notat», eller kopier sidekoden og bruk «Lim inn sidekode». Nettbasert innhold blokkeres, så bilder og andre ressurser må ligge i filen."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kies het .html-bestand dat je van je AI hebt gedownload of van een vriend hebt gekregen. Heb je alleen een link? Deze app downloadt geen websites. Bewaar de pagina in je AI-app als één HTML-bestand en open het met ‘Open notitie’, of kopieer de paginacode en gebruik ‘Plak paginacode’. Online inhoud wordt geblokkeerd, dus afbeeldingen en andere onderdelen moeten in het bestand zitten."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wybierz plik .html pobrany ze swojej AI lub otrzymany od znajomej osoby. Masz tylko link? Ta aplikacja nie pobiera witryn. W aplikacji AI zachowaj stronę jako jeden plik HTML i otwórz go przez „Otwórz notatkę” albo skopiuj kod strony i użyj „Wklej kod strony”. Treści online są blokowane, więc obrazy i inne zasoby muszą znajdować się w pliku."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Escolha o arquivo .html que você baixou da sua IA ou recebeu de um amigo. Só tem um link? Este app não baixa sites. No seu app de IA, salve a página como um único arquivo HTML e abra-o em “Abrir nota”, ou copie o código da página e use “Colar código da página”. O conteúdo online é bloqueado, então imagens e outros recursos precisam estar dentro do arquivo."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Alegeți fișierul .html descărcat de la AI sau primit de la un prieten. Aveți doar un link? Această aplicație nu descarcă site-uri web. În aplicația AI, salvați pagina ca un singur fișier HTML și deschideți-l cu „Deschideți o notiță” sau copiați codul paginii și folosiți „Lipiți codul paginii”. Conținutul online este blocat, așa că imaginile și celelalte resurse trebuie să fie în fișier."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Выберите файл .html, который вы загрузили из ИИ или получили от друга. Есть только ссылка? Это приложение не загружает сайты. В приложении с ИИ сохраните страницу как один HTML-файл и откройте его кнопкой «Открыть заметку» или скопируйте код страницы и используйте «Вставить код страницы». Онлайн-контент блокируется, поэтому изображения и другие ресурсы должны находиться внутри файла."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vyberte súbor .html, ktorý ste si stiahli zo svojej AI alebo dostali od priateľov. Máte len odkaz? Táto aplikácia nesťahuje weby. V aplikácii AI uložte stránku ako jeden súbor HTML a otvorte ho cez „Otvoriť poznámku“, alebo skopírujte kód stránky a použite „Vložiť kód stránky“. Online obsah sa blokuje, takže obrázky a ďalšie súčasti musia byť priamo v súbore."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Välj .html-filen som du hämtade från din AI eller fick av en vän. Har du bara en länk? Den här appen hämtar inte webbplatser. Spara sidan som en enda HTML-fil i AI-appen och öppna den med ”Öppna anteckning”, eller kopiera sidkoden och använd ”Klistra in sidkod”. Onlineinnehåll blockeras, så bilder och andra resurser måste finnas i filen."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Yapay zekândan indirdiğin veya arkadaşının gönderdiği .html dosyasını seç. Elinde yalnızca bağlantı mı var? Bu uygulama web sitesi indirmez. Yapay zekâ uygulamanda sayfayı tek bir HTML dosyası olarak kaydedip “Not Aç” ile aç ya da sayfanın kodunu kopyalayıp “Sayfa Kodunu Yapıştır”ı kullan. İnternetten içerik yüklenmez; görseller ve diğer kaynaklar dosyanın içinde olmalı."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Виберіть файл .html, який ви викачали зі ШІ або отримали від друга. Маєте лише посилання? Ця програма не викачує вебсайти. У програмі зі ШІ збережіть сторінку як один HTML-файл і відкрийте його кнопкою «Відкрити нотатку» або скопіюйте код сторінки й скористайтеся «Вставити код сторінки». Онлайн-вміст блокується, тому зображення та інші ресурси мають бути у файлі."
           }
         },
         "zh-Hans" : {
@@ -1373,10 +2969,34 @@
       "comment" : "Library toolbar menu with help and Pro.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Més"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Více"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mere"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Mehr"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Περισσότερα"
           }
         },
         "en" : {
@@ -1391,10 +3011,22 @@
             "value" : "Más"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lisää"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Plus"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Továbbiak"
           }
         },
         "id" : {
@@ -1421,16 +3053,64 @@
             "value" : "더 보기"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mer"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Meer"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Więcej"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Mais"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mai multe"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ещё"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Viac"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mer"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Diğer"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ще"
           }
         },
         "zh-Hans" : {
@@ -1445,10 +3125,34 @@
       "comment" : "Menu item and sheet title: put a note into a folder. The ellipsis means a sheet follows.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Trasllada a una carpeta…"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Přesunout do složky…"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Flyt til mappe…"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "In Ordner bewegen …"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Μετακίνηση σε φάκελο…"
           }
         },
         "en" : {
@@ -1463,10 +3167,22 @@
             "value" : "Mover a carpeta…"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Siirrä kansioon…"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Déplacer vers un dossier…"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Áthelyezés mappába…"
           }
         },
         "id" : {
@@ -1493,16 +3209,64 @@
             "value" : "폴더로 이동…"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Flytt til mappe…"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Verplaats naar map…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Przenieś do folderu…"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Mover para pasta…"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mutați în dosar…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Переместить в папку…"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Presunúť do priečinka…"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Flytta till mapp…"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Klasöre Taşı…"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Перемістити до папки…"
           }
         },
         "zh-Hans" : {
@@ -1517,10 +3281,34 @@
       "comment" : "VoiceOver label of the small Wi-Fi icon shown on notes that load libraries or images from the internet.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fa servir contingut en línia"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Používá online obsah"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bruger onlineindhold"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Nutzt Online-Inhalte"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Χρησιμοποιεί διαδικτυακό περιεχόμενο"
           }
         },
         "en" : {
@@ -1535,10 +3323,22 @@
             "value" : "Usa contenido en línea"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Käyttää verkkosisältöä"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Utilise du contenu en ligne"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Online tartalmat használ"
           }
         },
         "id" : {
@@ -1565,16 +3365,64 @@
             "value" : "온라인 콘텐츠 사용"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bruker nettbasert innhold"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gebruikt online inhoud"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Używa treści online"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Usa conteúdo online"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Folosește conținut online"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Использует онлайн-контент"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Používa online obsah"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Använder onlineinnehåll"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "İnternetten içerik kullanıyor"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Використовує онлайн-вміст"
           }
         },
         "zh-Hans" : {
@@ -1589,10 +3437,34 @@
       "comment" : "Section header for creating a new folder.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nova carpeta"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nová složka"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ny mappe"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Neuer Ordner"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Νέος φάκελος"
           }
         },
         "en" : {
@@ -1607,10 +3479,22 @@
             "value" : "Nueva carpeta"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Uusi kansio"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Nouveau dossier"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Új mappa"
           }
         },
         "id" : {
@@ -1637,16 +3521,64 @@
             "value" : "새로운 폴더"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ny mappe"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nieuwe map"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nowy folder"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Nova pasta"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dosar nou"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Новая папка"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nový priečinok"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ny mapp"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Yeni Klasör"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Нова папка"
           }
         },
         "zh-Hans" : {
@@ -1661,10 +3593,34 @@
       "comment" : "Option in the folder picker: keep the note outside any folder.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sense carpeta"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bez složky"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ingen mappe"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kein Ordner"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Χωρίς φάκελο"
           }
         },
         "en" : {
@@ -1679,10 +3635,22 @@
             "value" : "Sin carpeta"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ei kansiota"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Aucun dossier"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nincs mappa"
           }
         },
         "id" : {
@@ -1709,16 +3677,64 @@
             "value" : "폴더 없음"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ingen mappe"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Geen map"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bez folderu"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Sem pasta"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fără dosar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Без папки"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bez priečinka"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ingen mapp"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Klasör Yok"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Без папки"
           }
         },
         "zh-Hans" : {
@@ -1733,10 +3749,34 @@
       "comment" : "Shown when a library search has no matches. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "No s’ha trobat cap nota"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Žádné odpovídající poznámky"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ingen noter fundet"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Keine passenden Notizen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Δεν βρέθηκαν σημειώσεις"
           }
         },
         "en" : {
@@ -1751,10 +3791,22 @@
             "value" : "No hay notas que coincidan"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ei vastaavia muistiinpanoja"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Aucune note correspondante"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nincs találat a jegyzetek között"
           }
         },
         "id" : {
@@ -1781,16 +3833,64 @@
             "value" : "일치하는 노트가 없습니다"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ingen notater funnet"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Geen notities gevonden"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Brak pasujących notatek"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Nenhuma nota encontrada"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nicio notiță găsită"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Подходящих заметок нет"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Žiadne zodpovedajúce poznámky"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Inga matchande anteckningar"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Eşleşen not yok"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Відповідних нотаток немає"
           }
         },
         "zh-Hans" : {
@@ -1805,10 +3905,34 @@
       "comment" : "Main action of the library: choose a note file (a saved HTML page) to open. Also in the Add menu. Short; avoid technical words.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obre una nota"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otevřít poznámku"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Åbn note"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Notiz öffnen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Άνοιγμα σημείωσης"
           }
         },
         "en" : {
@@ -1823,10 +3947,22 @@
             "value" : "Abrir nota"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Avaa muistiinpano"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ouvrir une note"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jegyzet megnyitása"
           }
         },
         "id" : {
@@ -1853,16 +3989,64 @@
             "value" : "노트 열기"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Åpne notat"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Open notitie"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otwórz notatkę"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Abrir nota"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Deschideți o notiță"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Открыть заметку"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otvoriť poznámku"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Öppna anteckning"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Not Aç"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Відкрити нотатку"
           }
         },
         "zh-Hans" : {
@@ -1877,10 +4061,34 @@
       "comment" : "iPad: opens the note in a second window.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obre en una finestra nova"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otevřít v novém okně"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Åbn i nyt vindue"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "In neuem Fenster öffnen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Άνοιγμα σε νέο παράθυρο"
           }
         },
         "en" : {
@@ -1895,10 +4103,22 @@
             "value" : "Abrir en ventana nueva"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Avaa uudessa ikkunassa"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ouvrir dans une nouvelle fenêtre"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Megnyitás új ablakban"
           }
         },
         "id" : {
@@ -1925,16 +4145,64 @@
             "value" : "새로운 윈도우에서 열기"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Åpne i nytt vindu"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Open in nieuw venster"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otwórz w nowym oknie"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Abrir em nova janela"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Deschideți într-o fereastră nouă"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Открыть в новом окне"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otvoriť v novom okne"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Öppna i nytt fönster"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Yeni Pencerede Aç"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Відкрити в новому вікні"
           }
         },
         "zh-Hans" : {
@@ -1949,10 +4217,34 @@
       "comment" : "Secondary action for people who copied a page's code from an AI chat; opens the paste screen. Short. Must match Import.pasteTitle.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Enganxa el codi de la pàgina"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vložit kód stránky"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Indsæt sidekode"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Seitencode einsetzen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Επικόλληση κώδικα σελίδας"
           }
         },
         "en" : {
@@ -1967,10 +4259,22 @@
             "value" : "Pegar código de página"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sijoita sivun koodi"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Coller le code de la page"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Oldalkód beillesztése"
           }
         },
         "id" : {
@@ -1997,16 +4301,64 @@
             "value" : "페이지 코드 붙여넣기"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lim inn sidekode"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Plak paginacode"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wklej kod strony"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Colar código da página"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lipiți codul paginii"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вставить код страницы"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vložiť kód stránky"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Klistra in sidkod"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Sayfa Kodunu Yapıştır"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вставити код сторінки"
           }
         },
         "zh-Hans" : {
@@ -2021,10 +4373,34 @@
       "comment" : "Placeholder in the library search field.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Cerca a les notes"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hledat v poznámkách"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Søg i noter"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Notizen durchsuchen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Αναζήτηση σημειώσεων"
           }
         },
         "en" : {
@@ -2039,10 +4415,22 @@
             "value" : "Buscar notas"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Etsi muistiinpanoista"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Rechercher des notes"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Keresés a jegyzetekben"
           }
         },
         "id" : {
@@ -2069,16 +4457,64 @@
             "value" : "노트 검색"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Søk i notater"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zoek in notities"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Szukaj notatek"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Buscar notas"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Căutați în notițe"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Поиск заметок"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hľadať v poznámkach"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sök bland anteckningar"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Notlarda ara"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Пошук нотаток"
           }
         },
         "zh-Hans" : {
@@ -2093,10 +4529,34 @@
       "comment" : "Heading over notes opened more than seven days ago.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Abans"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Starší"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tidligere"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Früher"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Παλαιότερες"
           }
         },
         "en" : {
@@ -2111,10 +4571,22 @@
             "value" : "Anteriores"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aiemmin"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Plus anciennes"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Korábbi"
           }
         },
         "id" : {
@@ -2141,16 +4613,64 @@
             "value" : "이전"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tidligere"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Eerder"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wcześniejsze"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Anteriores"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mai vechi"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ранее"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Staršie"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tidigare"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Daha Eski"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Раніше"
           }
         },
         "zh-Hans" : {
@@ -2165,10 +4685,34 @@
       "comment" : "Heading over notes opened today.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Avui"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dnes"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I dag"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Heute"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Σήμερα"
           }
         },
         "en" : {
@@ -2183,10 +4727,22 @@
             "value" : "Hoy"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tänään"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Aujourd’hui"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ma"
           }
         },
         "id" : {
@@ -2213,16 +4769,64 @@
             "value" : "오늘"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I dag"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vandaag"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dziś"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Hoje"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Astăzi"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сегодня"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dnes"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Idag"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Bugün"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сьогодні"
           }
         },
         "zh-Hans" : {
@@ -2237,10 +4841,34 @@
       "comment" : "Heading over notes opened in the last seven days, not today.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Darrers 7 dies"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Předchozích 7 dnů"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sidste 7 dage"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Letzte 7 Tage"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Προηγούμενες 7 ημέρες"
           }
         },
         "en" : {
@@ -2255,10 +4883,22 @@
             "value" : "Últimos 7 días"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Edelliset 7 päivää"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "7 jours précédents"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Előző 7 nap"
           }
         },
         "id" : {
@@ -2285,16 +4925,64 @@
             "value" : "지난 7일"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Siste 7 dager"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Afgelopen 7 dagen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ostatnie 7 dni"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Últimos 7 dias"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ultimele 7 zile"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Предыдущие 7 дней"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Predošlých 7 dní"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Senaste sju dagarna"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Önceki 7 Gün"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Останні 7 днів"
           }
         },
         "zh-Hans" : {
@@ -2309,10 +4997,34 @@
       "comment" : "iPad start screen: heading over the ways to add a note.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Afegeix una nota"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Přidat poznámku"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tilføj en note"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Notiz hinzufügen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Προσθήκη σημείωσης"
           }
         },
         "en" : {
@@ -2327,10 +5039,22 @@
             "value" : "Añadir una nota"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lisää muistiinpano"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ajouter une note"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jegyzet hozzáadása"
           }
         },
         "id" : {
@@ -2357,16 +5081,64 @@
             "value" : "노트 추가"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Legg til et notat"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Voeg een notitie toe"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dodaj notatkę"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Adicionar uma nota"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Adăugați o notiță"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Добавить заметку"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pridať poznámku"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lägg till en anteckning"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Not Ekle"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Додати нотатку"
           }
         },
         "zh-Hans" : {
@@ -2381,10 +5153,34 @@
       "comment" : "Shown briefly at launch while the note library is being opened. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "S’estan obrint les teves notes…"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otevírání poznámek…"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Åbner dine noter…"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Notizen werden geöffnet …"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Άνοιγμα των σημειώσεών σας…"
           }
         },
         "en" : {
@@ -2399,10 +5195,22 @@
             "value" : "Abriendo tus notas…"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Avataan muistiinpanoja…"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ouverture de vos notes…"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jegyzetek megnyitása…"
           }
         },
         "id" : {
@@ -2429,16 +5237,64 @@
             "value" : "노트를 여는 중…"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Åpner notatene dine…"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Je notities worden geopend…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otwieranie notatek…"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Abrindo suas notas…"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Se deschid notițele…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Открываем заметки…"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otváranie poznámok…"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Öppnar dina anteckningar…"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Notların Açılıyor…"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Відкриваємо нотатки…"
           }
         },
         "zh-Hans" : {
@@ -2453,10 +5309,34 @@
       "comment" : "Button on the 'notes can't be opened' screen: tries to open the note library again. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Torna-ho a provar"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zkusit znovu"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prøv igen"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Erneut versuchen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Νέα δοκιμή"
           }
         },
         "en" : {
@@ -2471,10 +5351,22 @@
             "value" : "Reintentar"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Yritä uudelleen"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Réessayer"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Újrapróbálkozás"
           }
         },
         "id" : {
@@ -2501,16 +5393,64 @@
             "value" : "다시 시도"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prøv igjen"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Probeer opnieuw"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Spróbuj ponownie"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Tentar novamente"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Reîncercați"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Повторить"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Skúsiť znova"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Försök igen"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Yeniden Dene"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Спробувати ще раз"
           }
         },
         "zh-Hans" : {
@@ -2525,10 +5465,34 @@
       "comment" : "Message under storageUnavailableTitle. Reassures that saved notes are not deleted, says nothing new is saved until the library opens, and that files opened now are added afterwards. The button name must match storageTryAgain.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Les notes desades no s’han eliminat. No es pot afegir res de nou fins que s’obrin les notes. Els arxius que obris ara s’afegiran després. Toca “Torna-ho a provar”. Si continua passant, allibera espai i reinicia el dispositiu."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Uložené poznámky nejsou smazané. Dokud se neotevřou, nelze přidat nic nového. Soubory, které otevřete teď, se přidají později. Klepněte na „Zkusit znovu“. Pokud potíže trvají, uvolněte místo a restartujte zařízení."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dine gemte noter er ikke slettet. Der kan ikke tilføjes noget nyt, før dine noter kan åbnes. Arkiver, du åbner nu, tilføjes bagefter. Tryk på “Prøv igen”. Hvis det bliver ved, kan du frigøre plads og genstarte enheden."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Deine gespeicherten Notizen wurden nicht gelöscht. Solange sie sich nicht öffnen lassen, kann nichts Neues hinzugefügt werden. Dateien, die du jetzt öffnest, werden danach hinzugefügt. Tippe auf „Erneut versuchen“. Wenn es weiter passiert, gib etwas Speicherplatz frei und starte das Gerät neu."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Οι αποθηκευμένες σημειώσεις σας δεν έχουν διαγραφεί. Δεν μπορείτε να προσθέσετε κάτι νέο μέχρι να ανοίξουν. Τα αρχεία που ανοίγετε τώρα θα προστεθούν αργότερα. Αγγίξτε «Νέα δοκιμή». Αν το πρόβλημα συνεχίζεται, ελευθερώστε χώρο και επανεκκινήστε τη συσκευή."
           }
         },
         "en" : {
@@ -2543,10 +5507,22 @@
             "value" : "Tus notas guardadas no se han eliminado. No se puede añadir nada nuevo hasta que se abran. Los archivos que abras ahora se añadirán después. Toca «Reintentar». Si sigue pasando, libera espacio y reinicia el dispositivo."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tallennettuja muistiinpanojasi ei ole poistettu. Mitään uutta ei voi lisätä, ennen kuin muistiinpanot avautuvat. Nyt avaamasi tiedostot lisätään myöhemmin. Napauta ”Yritä uudelleen”. Jos ongelma toistuu, vapauta tilaa ja käynnistä laite uudelleen."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Vos notes enregistrées n’ont pas été supprimées. Rien de nouveau ne peut être ajouté tant qu’elles ne s’ouvrent pas. Les fichiers que vous ouvrez maintenant seront ajoutés ensuite. Touchez « Réessayer ». Si le problème persiste, libérez de l’espace et redémarrez l’appareil."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "A mentett jegyzetei nem törlődtek. Amíg a jegyzetek nem nyílnak meg, nem adható hozzá új. A most megnyitott fájlokat az app később adja hozzá. Koppintson az „Újrapróbálkozás” gombra. Ha a hiba továbbra is fennáll, szabadítson fel helyet, és indítsa újra az eszközt."
           }
         },
         "id" : {
@@ -2573,16 +5549,64 @@
             "value" : "저장된 노트는 삭제되지 않았습니다. 노트가 열릴 때까지 새 항목을 추가할 수 없습니다. 지금 여는 파일은 나중에 추가됩니다. ‘다시 시도’를 탭하세요. 문제가 계속되면 저장 공간을 확보하고 기기를 재시동하세요."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "De lagrede notatene dine er ikke slettet. Ingenting nytt kan legges til før notatene kan åpnes. Filer du åpner nå, legges til etterpå. Trykk på «Prøv igjen». Hvis det fortsetter, kan du frigjøre plass og starte enheten på nytt."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Je bewaarde notities zijn niet verwijderd. Er kan niets nieuws worden toegevoegd totdat je notities weer openen. Bestanden die je nu opent, worden daarna toegevoegd. Tik op ‘Probeer opnieuw’. Blijft dit gebeuren, maak dan ruimte vrij en start het apparaat opnieuw op."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zachowane notatki nie zostały usunięte. Dopóki nie da się ich otworzyć, nie można dodać niczego nowego. Pliki otwarte teraz zostaną dodane później. Stuknij w „Spróbuj ponownie”. Jeśli problem się powtarza, zwolnij miejsce i uruchom urządzenie ponownie."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Suas notas salvas não foram apagadas. Nada novo pode ser adicionado até elas abrirem. Os arquivos que você abrir agora serão adicionados depois. Toque em “Tentar novamente”. Se continuar acontecendo, libere espaço e reinicie o dispositivo."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notițele salvate nu sunt șterse. Nu se poate adăuga nimic nou până când notițele nu se deschid. Fișierele pe care le deschideți acum vor fi adăugate ulterior. Apăsați „Reîncercați”. Dacă problema persistă, eliberați spațiu și reporniți dispozitivul."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сохранённые заметки не удалены. Пока заметки не откроются, добавить новые нельзя. Файлы, которые вы откроете сейчас, будут добавлены позже. Коснитесь «Повторить». Если проблема не исчезнет, освободите место и перезагрузите устройство."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Uložené poznámky nie sú vymazané. Kým sa neotvoria, nedá sa pridať nič nové. Súbory, ktoré otvoríte teraz, sa pridajú neskôr. Klepnite na „Skúsiť znova“. Ak problém pretrváva, uvoľnite miesto a reštartujte zariadenie."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dina sparade anteckningar har inte raderats. Inget nytt kan läggas till förrän anteckningarna kan öppnas. Filer som du öppnar nu läggs till efteråt. Tryck på ”Försök igen”. Om det fortsätter kan du frigöra utrymme och starta om enheten."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kayıtlı notların silinmedi. Notların açılana kadar yeni bir şey eklenemez; şimdi açtığın dosyalar sonra eklenir. “Yeniden Dene”ye dokun. Sorun sürerse biraz yer açıp cihazı yeniden başlat."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Збережені нотатки не видалено. Доки нотатки не відкриються, додати нові не можна. Файли, які ви відкриєте зараз, буде додано пізніше. Торкніть «Спробувати ще раз». Якщо проблема не зникає, звільніть місце й перезавантажте пристрій."
           }
         },
         "zh-Hans" : {
@@ -2597,10 +5621,34 @@
       "comment" : "Title of the screen shown when the note library cannot be opened (storage problem). Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ara mateix no es poden obrir les teves notes"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Poznámky teď nelze otevřít"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dine noter kan ikke åbnes lige nu"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Deine Notizen können gerade nicht geöffnet werden"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Δεν είναι δυνατό το άνοιγμα των σημειώσεών σας αυτήν τη στιγμή"
           }
         },
         "en" : {
@@ -2615,10 +5663,22 @@
             "value" : "No se pueden abrir tus notas ahora"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Muistiinpanoja ei voida avata juuri nyt"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Impossible d’ouvrir vos notes pour le moment"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "A jegyzetek most nem nyithatók meg"
           }
         },
         "id" : {
@@ -2645,16 +5705,64 @@
             "value" : "지금은 노트를 열 수 없습니다"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notatene dine kan ikke åpnes akkurat nå"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Je notities kunnen nu niet worden geopend"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie można teraz otworzyć notatek"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Não é possível abrir suas notas agora"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notițele nu pot fi deschise acum"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сейчас не удаётся открыть заметки"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Poznámky sa teraz nedajú otvoriť"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dina anteckningar kan inte öppnas just nu"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Notların Şu Anda Açılamıyor"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Зараз не вдається відкрити нотатки"
           }
         },
         "zh-Hans" : {
@@ -2669,10 +5777,34 @@
       "comment" : "Navigation title of the library (list of saved notes). One word if possible.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notes"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Poznámky"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Noter"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Notizen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Σημειώσεις"
           }
         },
         "en" : {
@@ -2687,10 +5819,22 @@
             "value" : "Notas"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Muistiinpanot"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Notes"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jegyzetek"
           }
         },
         "id" : {
@@ -2717,16 +5861,64 @@
             "value" : "노트"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notater"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notities"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notatki"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Notas"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notițe"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Заметки"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Poznámky"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Anteckningar"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Notlar"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Нотатки"
           }
         },
         "zh-Hans" : {
@@ -2741,10 +5933,34 @@
       "comment" : "Second main action next to Open Note: opens a bundled sample study note so the user can see what the app does. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Explora una nota d’exemple"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prohlédnout ukázkovou poznámku"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Udforsk en eksempelnote"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Beispielnotiz ansehen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Εξερεύνηση δείγματος σημείωσης"
           }
         },
         "en" : {
@@ -2759,10 +5975,22 @@
             "value" : "Ver nota de ejemplo"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tutustu esimerkkimuistiinpanoon"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Découvrir une note d’exemple"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mintajegyzet megtekintése"
           }
         },
         "id" : {
@@ -2789,16 +6017,64 @@
             "value" : "샘플 노트 살펴보기"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Utforsk et eksempelnotat"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bekijk voorbeeldnotitie"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zobacz przykładową notatkę"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ver nota de exemplo"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Explorați o notiță demonstrativă"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Посмотреть пример заметки"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pozrieť si ukážkovú poznámku"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Utforska en exempelanteckning"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Örnek Notu İncele"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Переглянути зразок нотатки"
           }
         },
         "zh-Hans" : {
@@ -2813,10 +6089,34 @@
       "comment" : "Swipe action / menu item that removes a note from favorites.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Elimina dels favorits"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Odstranit z oblíbených"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fjern fra favoritter"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Aus Favoriten entfernen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Αφαίρεση από τα Αγαπημένα"
           }
         },
         "en" : {
@@ -2831,10 +6131,22 @@
             "value" : "Quitar de favoritos"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Poista suosikeista"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Retirer des favoris"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Eltávolítás a Kedvencekből"
           }
         },
         "id" : {
@@ -2861,16 +6173,64 @@
             "value" : "즐겨찾기 해제"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fjern fra favoritter"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Verwijder uit favorieten"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Usuń z ulubionych"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Remover dos favoritos"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Eliminați din Favorite"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Удалить из Избранного"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Odstrániť z obľúbených"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ta bort från favoriter"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Favorilerden Kaldır"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вилучити з Улюблених"
           }
         },
         "zh-Hans" : {
@@ -2885,10 +6245,34 @@
       "comment" : "Title for a note whose HTML has no title and whose file name is unusable.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nota sense nom"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Poznámka bez názvu"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Note uden navn"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Notiz ohne Titel"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Σημείωση χωρίς τίτλο"
           }
         },
         "en" : {
@@ -2903,10 +6287,22 @@
             "value" : "Nota sin título"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nimetön muistiinpano"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Note sans titre"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Névtelen jegyzet"
           }
         },
         "id" : {
@@ -2933,16 +6329,64 @@
             "value" : "제목 없는 노트"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notat uten navn"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Naamloze notitie"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notatka bez tytułu"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Nota sem título"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notiță fără titlu"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Заметка без названия"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Poznámka bez názvu"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Namnlös anteckning"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Başlıksız not"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Нотатка без назви"
           }
         },
         "zh-Hans" : {
@@ -2957,10 +6401,34 @@
       "comment" : "Message under waitingSharesTitle: the shared note is kept safely on the device and can be tried again with the button below (which says Try Again).",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Es conserva en aquest dispositiu. Torna-ho a provar ara o l’app ho provarà la pròxima vegada que l’obris."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Je uložená na tomto zařízení. Zkuste to znovu hned, nebo to aplikace zkusí při příštím otevření."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Den opbevares på enheden. Prøv igen nu, ellers prøver appen, næste gang du åbner den."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Sie bleibt auf diesem Gerät gespeichert. Versuche es jetzt noch einmal, sonst versucht es die App beim nächsten Öffnen."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Η σημείωση φυλάσσεται σε αυτήν τη συσκευή. Δοκιμάστε ξανά τώρα, αλλιώς η εφαρμογή θα προσπαθήσει ξανά την επόμενη φορά που θα την ανοίξετε."
           }
         },
         "en" : {
@@ -2975,10 +6443,22 @@
             "value" : "Se conserva en este dispositivo. Vuelve a intentarlo ahora o la app lo intentará la próxima vez que la abras."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Se on tallessa tällä laitteella. Yritä nyt uudelleen, tai appi yrittää, kun avaat sen seuraavan kerran."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Elle est conservée sur cet appareil. Réessayez maintenant, sinon l’app réessaiera à la prochaine ouverture."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Az eszköz megőrzi. Próbálja újra most, vagy az app a következő megnyitáskor újra megpróbálja."
           }
         },
         "id" : {
@@ -3005,16 +6485,64 @@
             "value" : "이 기기에 보관되어 있습니다. 지금 다시 시도할 수 있으며, 그러지 않으면 다음에 앱을 열 때 자동으로 시도합니다."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Det oppbevares på denne enheten. Prøv igjen nå, ellers prøver appen neste gang du åpner den."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "De notitie wordt op dit apparaat bewaard. Probeer het nu opnieuw, anders probeert de app het de volgende keer dat je die opent."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notatka jest przechowywana na tym urządzeniu. Spróbuj ponownie teraz lub poczekaj, aż aplikacja ponowi próbę przy następnym uruchomieniu."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ela fica guardada neste dispositivo. Tente agora, ou o app tentará de novo na próxima vez que você o abrir."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Este păstrată pe acest dispozitiv. Reîncercați acum sau aplicația va încerca la următoarea deschidere."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Она хранится на этом устройстве. Повторите попытку сейчас, иначе приложение попробует снова при следующем открытии."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Je uložená na tomto zariadení. Skúste to znova hneď, inak to aplikácia skúsi pri ďalšom otvorení."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Den finns kvar på enheten. Försök igen nu, annars försöker appen nästa gång du öppnar den."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Not bu cihazda saklanıyor. Şimdi tekrar deneyebilirsin. Denemezsen uygulama bir sonraki açılışında kendisi dener."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вона зберігається на цьому пристрої. Спробуйте ще раз зараз, інакше програма спробує, коли ви відкриєте її наступного разу."
           }
         },
         "zh-Hans" : {
@@ -3029,10 +6557,34 @@
       "comment" : "Title of a notice at the bottom of the library: a note the user shared to the app (from another app's Share menu) has not been added to the library yet. It is kept and can be tried again.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hi ha una nota compartida que encara no és a les teves notes"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sdílená poznámka zatím není mezi vašimi poznámkami"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "En delt note er ikke blandt dine noter endnu"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Eine geteilte Notiz ist noch nicht bei deinen Notizen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Μια κοινόχρηστη σημείωση δεν έχει προστεθεί ακόμη στις σημειώσεις σας"
           }
         },
         "en" : {
@@ -3047,10 +6599,22 @@
             "value" : "Una nota compartida aún no está entre tus notas"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jaettu muistiinpano ei ole vielä muistiinpanoissasi"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Une note partagée n’est pas encore dans vos notes"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Egy megosztott jegyzet még nincs a jegyzetei között"
           }
         },
         "id" : {
@@ -3077,16 +6641,64 @@
             "value" : "공유한 노트가 아직 추가되지 않았습니다"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Et delt notat er ikke blant notatene dine ennå"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Een gedeelde notitie staat nog niet bij je notities"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Udostępnionej notatki nie ma jeszcze wśród Twoich notatek"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Uma nota compartilhada ainda não está nas suas notas"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "O notiță partajată nu este încă printre notițele dvs."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Полученная заметка ещё не добавлена к вашим заметкам"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zdieľaná poznámka ešte nie je medzi vašimi poznámkami"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "En delad anteckning finns inte bland dina anteckningar än"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Paylaşılan bir not henüz notlarına eklenmedi"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Поширеної нотатки ще немає серед ваших нотаток"
           }
         },
         "zh-Hans" : {

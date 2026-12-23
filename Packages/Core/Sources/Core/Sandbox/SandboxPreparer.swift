@@ -20,12 +20,14 @@ public enum SandboxPreparer {
   /// own print rules (classes, ids) win.
   ///
   /// In Turkish and Azerbaijani the system font draws "i" with a glyph of its own that a
-  /// PDF does not name: "bir" came out as "b!r" when searched or copied (CI run
-  /// 51393837765). It looks the same as the plain "i", so the PDF uses that one.
+  /// PDF does not name: "bir" came out as "b!r" when searched or copied. Without a
+  /// locale the font uses the plain "i", which looks the same. `lang` still counts for
+  /// capitals: "istanbul" becomes "İSTANBUL", where `-webkit-locale:"en"` on a page
+  /// without `lang` gives "ISTANBUL". Turning the font's `locl` feature off does nothing
+  /// (22 variants measured in the simulator, run 51417845150).
   public static let printRule =
     "<style media=\"print\">svg,img,canvas,video,figure,table,pre,blockquote"
-    + "{break-inside:avoid}html:lang(tr),html:lang(az){font-feature-settings:\"locl\" 0}"
-    + "</style>"
+    + "{break-inside:avoid}:lang(tr),:lang(az){-webkit-locale:auto}</style>"
 
   /// Whether a render copy was made by this version. `head` is the start of the file;
   /// the prefix sits within the first few hundred bytes.

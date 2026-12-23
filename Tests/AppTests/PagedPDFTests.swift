@@ -57,10 +57,11 @@ struct PagedPDFTests {
 
   /// The pages a student writes on: a heading alone at the bottom of one, or a question
   /// apart from its answers, would be hard to work with. The text is read back from the
-  /// PDF letter by letter, so this also shows that it can be searched and copied.
+  /// PDF letter by letter, so this also shows that it can be searched and copied, in
+  /// every language of the app.
   @Test(
     "The sample keeps headings with their text and questions with their answers",
-    arguments: ["en", "de", "ja", "tr"])
+    arguments: Self.sampleLanguages)
   func sampleBreaksBetweenSections(language: String) async throws {
     struct Question: Decodable {
       let q: String
@@ -89,7 +90,38 @@ struct PagedPDFTests {
     }
   }
 
+  @Test("The samples of all languages are in the app, so the test above runs for each")
+  func samplesAreBundled() {
+    #expect(Set(["en", "de", "tr"]).isSubset(of: Self.sampleLanguages))
+  }
+
+  /// The system font has letters of its own for some languages, and a PDF must still name
+  /// them (`SandboxPreparer.printRule`).
+  @Test(
+    "Turkish letters in a PDF can be searched and copied",
+    arguments: [
+      (#"<html lang="tr"><body>"#, "</body>"),
+      (#"<html lang="en"><body><div lang="tr">"#, "</div></body>"),
+    ])
+  func turkishLetters(start: String, end: String) async throws {
+    let html = """
+      <!DOCTYPE html>\(start)<p>bir iki <b>bilgi</b> \u{131}\u{15F}\u{131}k \u{130}zmir</p>
+      <p style="text-transform:uppercase">istanbul \u{131}rmak</p>\(end)</html>
+      """
+    let pdf = try await pagedPDF(SandboxPreparer.prepare(html))
+    let page = plain(PDFDocument(data: pdf)?.page(at: 0)?.string ?? "")
+    #expect(page.contains(plain("bir iki bilgi \u{131}\u{15F}\u{131}k \u{130}zmir")), "\(page)")
+    #expect(page.contains(plain("\u{130}STANBUL IRMAK")), "\(page)")
+  }
+
   // MARK: - Helpers
+
+  private nonisolated static let sampleLanguages: [String] =
+    (Bundle.main.urls(forResourcesWithExtension: "html", subdirectory: nil) ?? [])
+    .map { $0.deletingPathExtension().lastPathComponent }
+    .filter { $0.hasPrefix("sample-note-") }
+    .map { String($0.dropFirst("sample-note-".count)) }
+    .sorted()
 
   /// Text without spaces, line breaks and HTML escapes, to compare a page with its source.
   private func plain(_ text: String) -> String {

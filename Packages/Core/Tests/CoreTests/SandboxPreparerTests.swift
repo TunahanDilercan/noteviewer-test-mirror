@@ -89,8 +89,8 @@ struct SandboxPreparerTests {
   @Test("Turkish letters stay letters in a PDF; the page on screen is left alone")
   func turkishTextInPDF() throws {
     let out = SandboxPreparer.prepare(Fixtures.quizSite)
-    let rule = "html:lang(tr),html:lang(az){font-feature-settings:\"locl\" 0}"
+    let rule = ":lang(tr),:lang(az){-webkit-locale:auto}"
     #expect(SandboxPreparer.printRule.contains(rule))
-    #expect(out.components(separatedBy: "locl").count == 2, "only in the print rule")
+    #expect(out.components(separatedBy: "-webkit-locale").count == 2, "only in the print rule")
   }
 }

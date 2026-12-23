@@ -5,6 +5,36 @@
       "comment" : "Status after verified purchase.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro està actiu"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro je aktivní"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro er aktiv"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro ist aktiv"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Το Pro είναι ενεργό"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -17,22 +47,28 @@
             "value" : "Pro está activo"
           }
         },
-        "pt-BR" : {
+        "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Pro está ativo"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Pro ist aktiv"
+            "value" : "Pro on käytössä"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Pro est actif"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "A Pro aktív"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro aktif"
           }
         },
         "it" : {
@@ -53,10 +89,52 @@
             "value" : "Pro가 활성화되었습니다"
           }
         },
-        "zh-Hans" : {
+        "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Pro 已激活"
+            "value" : "Pro er aktivt"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro is actief"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro jest aktywne"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro está ativo"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro este activ"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro активна"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro je aktívne"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro är aktivt"
           }
         },
         "tr" : {
@@ -65,10 +143,16 @@
             "value" : "Pro etkin"
           }
         },
-        "id" : {
+        "uk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Pro aktif"
+            "value" : "Pro активовано"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro 已激活"
           }
         }
       }
@@ -77,10 +161,34 @@
       "comment" : "Purchase button. %@ = localized price from the App Store, e.g. '$4.99' or '149,99 TL'.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Compra per %@"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Koupit za %@"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Køb for %@"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Für %@ kaufen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Αγορά με %@"
           }
         },
         "en" : {
@@ -95,10 +203,22 @@
             "value" : "Comprar por %@"
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Osta hintaan %@"
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Acheter pour %@"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vásárlás: %@"
           }
         },
         "id" : {
@@ -125,16 +245,64 @@
             "value" : "%@에 구입"
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kjøp for %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Koop voor %@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kup za %@"
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Comprar por %@"
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Cumpărați cu %@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Купить за %@"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kúpiť za %@"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Köp för %@"
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "%@ karşılığında satın al"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Придбати за %@"
           }
         },
         "zh-Hans" : {
@@ -149,6 +317,36 @@
       "comment" : "Dismisses the Pro sheet.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tanca"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zavřít"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Luk"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Schließen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Κλείσιμο"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -161,22 +359,28 @@
             "value" : "Cerrar"
           }
         },
-        "pt-BR" : {
+        "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Fechar"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Schließen"
+            "value" : "Sulje"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Fermer"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bezárás"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tutup"
           }
         },
         "it" : {
@@ -197,10 +401,52 @@
             "value" : "닫기"
           }
         },
-        "zh-Hans" : {
+        "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "关闭"
+            "value" : "Lukk"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sluit"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zamknij"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fechar"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Închideți"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Закрыть"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zatvoriť"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Stäng"
           }
         },
         "tr" : {
@@ -209,10 +455,16 @@
             "value" : "Kapat"
           }
         },
-        "id" : {
+        "uk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tutup"
+            "value" : "Закрити"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "关闭"
           }
         }
       }
@@ -221,6 +473,36 @@
       "comment" : "A benefit listed on the upgrade screen.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Carpetes il·limitades"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Neomezený počet složek"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ubegrænset antal mapper"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Unbegrenzt viele Ordner"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Απεριόριστοι φάκελοι"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -233,22 +515,28 @@
             "value" : "Carpetas ilimitadas"
           }
         },
-        "pt-BR" : {
+        "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Pastas ilimitadas"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Unbegrenzt viele Ordner"
+            "value" : "Rajoittamaton määrä kansioita"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Dossiers illimités"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Korlátlan számú mappa"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Folder tanpa batas"
           }
         },
         "it" : {
@@ -269,10 +557,52 @@
             "value" : "폴더 무제한"
           }
         },
-        "zh-Hans" : {
+        "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "无限文件夹"
+            "value" : "Ubegrenset antall mapper"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Onbeperkt aantal mappen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Foldery bez ograniczeń"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pastas ilimitadas"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Număr nelimitat de dosare"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Папки без ограничений"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Neobmedzený počet priečinkov"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obegränsat antal mappar"
           }
         },
         "tr" : {
@@ -281,10 +611,16 @@
             "value" : "Sınırsız klasör"
           }
         },
-        "id" : {
+        "uk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Folder tanpa batas"
+            "value" : "Необмежена кількість папок"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "无限文件夹"
           }
         }
       }
@@ -293,6 +629,36 @@
       "comment" : "Shown after restoring with no active entitlement.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "No s’ha trobat cap compra de Pro."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nebyl nalezen žádný nákup Pro."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Der blev ikke fundet noget Pro-køb."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kein Pro-Kauf gefunden."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Δεν βρέθηκε αγορά Pro."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -305,22 +671,28 @@
             "value" : "No se encontró ninguna compra de Pro."
           }
         },
-        "pt-BR" : {
+        "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Nenhuma compra do Pro foi encontrada."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Kein Pro-Kauf gefunden."
+            "value" : "Pro-ostoa ei löytynyt."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Aucun achat Pro trouvé."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nem található Pro-vásárlás."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pembelian Pro tidak ditemukan."
           }
         },
         "it" : {
@@ -341,10 +713,52 @@
             "value" : "Pro 구매 내역을 찾을 수 없습니다."
           }
         },
-        "zh-Hans" : {
+        "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "未找到 Pro 购买记录。"
+            "value" : "Fant ingen Pro-kjøp."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Geen Pro-aankoop gevonden."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie znaleziono zakupu Pro."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nenhuma compra do Pro foi encontrada."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nu a fost găsită nicio achiziție Pro."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Покупка Pro не найдена."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nenašiel sa žiadny nákup Pro."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Inget Pro-köp hittades."
           }
         },
         "tr" : {
@@ -353,10 +767,16 @@
             "value" : "Pro satın alması bulunamadı."
           }
         },
-        "id" : {
+        "uk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Pembelian Pro tidak ditemukan."
+            "value" : "Покупку Pro не знайдено."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "未找到 Pro 购买记录。"
           }
         }
       }
@@ -365,6 +785,36 @@
       "comment" : "Explains the non-consumable purchase.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pagament únic"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jednorázový nákup"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Engangskøb"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Einmalkauf"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Εφάπαξ αγορά"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -377,22 +827,28 @@
             "value" : "Compra única"
           }
         },
-        "pt-BR" : {
+        "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Compra única"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Einmalkauf"
+            "value" : "Kertaosto"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Achat unique"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Egyszeri vásárlás"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pembelian satu kali"
           }
         },
         "it" : {
@@ -413,10 +869,52 @@
             "value" : "1회 구매"
           }
         },
-        "zh-Hans" : {
+        "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "一次性购买"
+            "value" : "Engangskjøp"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Eenmalige aankoop"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zakup jednorazowy"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Compra única"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Achiziție unică"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Разовая покупка"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jednorazový nákup"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Engångsköp"
           }
         },
         "tr" : {
@@ -425,10 +923,16 @@
             "value" : "Tek seferlik satın alma"
           }
         },
-        "id" : {
+        "uk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Pembelian satu kali"
+            "value" : "Одноразова покупка"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "一次性购买"
           }
         }
       }
@@ -437,6 +941,36 @@
       "comment" : "A benefit listed on the upgrade screen.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Exporta les notes com a PDF"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Export poznámek do PDF"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Eksporter noter som PDF"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notizen als PDF exportieren"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Εξαγωγή σημειώσεων ως PDF"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -449,22 +983,28 @@
             "value" : "Exportar notas en PDF"
           }
         },
-        "pt-BR" : {
+        "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Exportar notas em PDF"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Notizen als PDF exportieren"
+            "value" : "Muistiinpanojen vienti PDF:nä"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Exporter les notes en PDF"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jegyzetek exportálása PDF-ként"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ekspor catatan sebagai PDF"
           }
         },
         "it" : {
@@ -485,10 +1025,52 @@
             "value" : "노트를 PDF로 내보내기"
           }
         },
-        "zh-Hans" : {
+        "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "将笔记导出为 PDF"
+            "value" : "Eksporter notater som PDF"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Exporteer notities als PDF"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Eksport notatek do PDF"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Exportar notas em PDF"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Exportați notițele ca PDF"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Экспорт заметок в PDF"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Export poznámok do PDF"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Exportera anteckningar som PDF"
           }
         },
         "tr" : {
@@ -497,10 +1079,16 @@
             "value" : "Notları PDF olarak dışa aktar"
           }
         },
-        "id" : {
+        "uk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ekspor catatan sebagai PDF"
+            "value" : "Експорт нотаток у PDF"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "将笔记导出为 PDF"
           }
         }
       }
@@ -509,6 +1097,36 @@
       "comment" : "Shown when StoreKit is waiting for purchase approval.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "La compra està pendent d’aprovació."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nákup čeká na schválení."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Købet afventer godkendelse."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Der Kauf wartet auf Genehmigung."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Η αγορά αναμένει έγκριση."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -521,22 +1139,28 @@
             "value" : "La compra está pendiente de aprobación."
           }
         },
-        "pt-BR" : {
+        "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Compra aguardando aprovação."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Der Kauf wartet auf Genehmigung."
+            "value" : "Osto odottaa hyväksyntää."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "L’achat est en attente d’approbation."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "A vásárlás jóváhagyásra vár."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pembelian menunggu persetujuan."
           }
         },
         "it" : {
@@ -557,10 +1181,52 @@
             "value" : "구매 승인을 기다리는 중입니다."
           }
         },
-        "zh-Hans" : {
+        "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "购买正在等待批准。"
+            "value" : "Kjøpet venter på godkjenning."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aankoop wacht op goedkeuring."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zakup czeka na zatwierdzenie."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Compra aguardando aprovação."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Achiziția așteaptă aprobarea."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Покупка ожидает одобрения."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nákup čaká na schválenie."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Köpet väntar på godkännande."
           }
         },
         "tr" : {
@@ -569,10 +1235,16 @@
             "value" : "Satın alma, onay bekliyor."
           }
         },
-        "id" : {
+        "uk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Pembelian menunggu persetujuan."
+            "value" : "Покупка очікує схвалення."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "购买正在等待批准。"
           }
         }
       }
@@ -581,6 +1253,36 @@
       "comment" : "Brand and navigation entry for the one-time upgrade.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -593,19 +1295,25 @@
             "value" : "Pro"
           }
         },
-        "pt-BR" : {
+        "fi" : {
           "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Pro"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "needs_review",
+            "state" : "translated",
             "value" : "Pro"
           }
         },
         "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro"
+          }
+        },
+        "id" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Pro"
@@ -629,9 +1337,51 @@
             "value" : "Pro"
           }
         },
-        "zh-Hans" : {
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro"
+          }
+        },
+        "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
+            "value" : "Pro"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
             "value" : "Pro"
           }
         },
@@ -641,7 +1391,13 @@
             "value" : "Pro"
           }
         },
-        "id" : {
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pro"
+          }
+        },
+        "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Pro"
@@ -653,6 +1409,36 @@
       "comment" : "Button to restore purchases through the App Store.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Restaura les compres"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obnovit nákupy"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gendan køb"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Käufe wiederherstellen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Επαναφορά αγορών"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -665,22 +1451,28 @@
             "value" : "Restaurar compras"
           }
         },
-        "pt-BR" : {
+        "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Restaurar compras"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Käufe wiederherstellen"
+            "value" : "Palauta ostot"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Restaurer les achats"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vásárlások visszaállítása"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pulihkan pembelian"
           }
         },
         "it" : {
@@ -701,10 +1493,52 @@
             "value" : "구매 복원"
           }
         },
-        "zh-Hans" : {
+        "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "恢复购买"
+            "value" : "Gjenopprett kjøp"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Herstel aankopen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Przywróć zakupy"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Restaurar compras"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Restaurați achizițiile"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Восстановить покупки"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obnoviť nákupy"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Återskapa köp"
           }
         },
         "tr" : {
@@ -713,10 +1547,16 @@
             "value" : "Satın almaları geri yükle"
           }
         },
-        "id" : {
+        "uk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Pulihkan pembelian"
+            "value" : "Відновити покупки"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "恢复购买"
           }
         }
       }
@@ -725,10 +1565,34 @@
       "comment" : "Pro screen, under the benefits: what never costs money.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obrir notes, escriure-hi i compartir el que hi escrius continua sent gratuït."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otevírání poznámek, psaní do nich a sdílení toho, co napíšete, zůstávají zdarma."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Det er fortsat gratis at åbne noter, skrive på dem og dele det, du har skrevet."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Notizen öffnen, darauf schreiben und Geschriebenes teilen bleibt kostenlos."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Το άνοιγμα σημειώσεων, η γραφή πάνω τους και η κοινή χρήση όσων γράφετε παραμένουν δωρεάν."
           }
         },
         "en" : {
@@ -743,10 +1607,22 @@
             "value" : "Abrir notas, escribir en ellas y compartir lo que escribes sigue siendo gratis."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Muistiinpanojen avaaminen, niihin kirjoittaminen ja kirjoittamasi jakaminen pysyvät ilmaisina."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ouvrir des notes, écrire dessus et partager ce que vous écrivez reste gratuit."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Továbbra is ingyenesen nyithat meg jegyzeteket, írhat rájuk, és oszthatja meg a kézírását."
           }
         },
         "id" : {
@@ -773,16 +1649,64 @@
             "value" : "노트 열기, 노트에 쓰기, 쓴 내용 공유는 계속 무료입니다."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Det er fortsatt gratis å åpne notater, skrive på dem og dele det du har skrevet."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notities openen, erop schrijven en delen wat je schrijft blijft gratis."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otwieranie notatek, pisanie na nich i udostępnianie zapisków pozostaje bezpłatne."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Abrir notas, escrever nelas e compartilhar o que você escreveu continua grátis."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Deschiderea notițelor, scrisul pe ele și partajarea a ceea ce scrieți rămân gratuite."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Открывать заметки, писать на них и делиться написанным можно бесплатно."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otváranie poznámok, písanie do nich a zdieľanie toho, čo napíšete, zostávajú zadarmo."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Det är fortsatt gratis att öppna anteckningar, skriva på dem och dela det du har skrivit."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Not açmak, üzerine yazmak ve yazdıklarını paylaşmak hep ücretsiz."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Відкривати нотатки, писати на них і поширювати написане можна безкоштовно."
           }
         },
         "zh-Hans" : {
@@ -797,6 +1721,36 @@
       "comment" : "Shown when a purchase or a restore fails.",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "L’App Store no ha pogut completar aquesta acció. Torna-ho a provar."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "App Store tuto akci nemohl dokončit. Zkuste to znovu."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "App Store kunne ikke fuldføre handlingen. Prøv igen."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Der App Store konnte diese Aktion nicht abschließen. Versuche es erneut."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Το App Store δεν μπόρεσε να ολοκληρώσει την ενέργεια. Δοκιμάστε ξανά."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
@@ -809,22 +1763,28 @@
             "value" : "App Store no pudo completar esta acción. Inténtalo de nuevo."
           }
         },
-        "pt-BR" : {
+        "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "A App Store não conseguiu concluir esta ação. Tente novamente."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Der App Store konnte diese Aktion nicht abschließen. Versuche es erneut."
+            "value" : "App Store ei voinut suorittaa toimintoa. Yritä uudelleen."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "L’App Store n’a pas pu terminer cette action. Réessayez."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Az App Store nem tudta végrehajtani a műveletet. Próbálja újra."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "App Store tidak dapat menyelesaikan tindakan ini. Coba lagi."
           }
         },
         "it" : {
@@ -845,10 +1805,52 @@
             "value" : "App Store에서 작업을 완료하지 못했습니다. 다시 시도하세요."
           }
         },
-        "zh-Hans" : {
+        "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "App Store 无法完成此操作。请重试。"
+            "value" : "App Store kunne ikke fullføre handlingen. Prøv igjen."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "De App Store kon dit niet voltooien. Probeer het opnieuw."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "App Store nie może dokończyć tej czynności. Spróbuj ponownie."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "A App Store não conseguiu concluir esta ação. Tente novamente."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "App Store nu a putut finaliza această acțiune. Reîncercați."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "App Store не удалось выполнить это действие. Повторите попытку."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "App Store nemohol túto akciu dokončiť. Skúste to znova."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "App Store kunde inte slutföra åtgärden. Försök igen."
           }
         },
         "tr" : {
@@ -857,10 +1859,16 @@
             "value" : "App Store bu işlemi tamamlayamadı. Tekrar dene."
           }
         },
-        "id" : {
+        "uk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "App Store tidak dapat menyelesaikan tindakan ini. Coba lagi."
+            "value" : "App Store не вдалося виконати цю дію. Спробуйте ще раз."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "App Store 无法完成此操作。请重试。"
           }
         }
       }
@@ -869,10 +1877,34 @@
       "comment" : "Shown when the App Store product could not be loaded (offline, region, not configured).",
       "extractionState" : "manual",
       "localizations" : {
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro no està disponible ara mateix. Comprova la connexió i torna-ho a provar més tard."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro teď není k dispozici. Zkontrolujte připojení a zkuste to později."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro er ikke tilgængelig lige nu. Kontroller forbindelsen, og prøv igen senere."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Pro ist gerade nicht verfügbar. Prüfe deine Verbindung und versuche es später erneut."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Το Pro δεν είναι διαθέσιμο αυτήν τη στιγμή. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά αργότερα."
           }
         },
         "en" : {
@@ -887,10 +1919,22 @@
             "value" : "Pro no está disponible ahora. Revisa tu conexión y vuelve a intentarlo más tarde."
           }
         },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro ei ole nyt saatavilla. Tarkista yhteys ja yritä myöhemmin uudelleen."
+          }
+        },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Pro n’est pas disponible pour le moment. Vérifiez votre connexion et réessayez plus tard."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "A Pro most nem érhető el. Ellenőrizze a kapcsolatot, és próbálja újra később."
           }
         },
         "id" : {
@@ -917,16 +1961,64 @@
             "value" : "지금은 Pro를 사용할 수 없습니다. 연결을 확인한 후 나중에 다시 시도하세요."
           }
         },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro er ikke tilgjengelig akkurat nå. Kontroller tilkoblingen og prøv igjen senere."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro is nu niet beschikbaar. Controleer je verbinding en probeer het later opnieuw."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro nie jest teraz dostępne. Sprawdź połączenie i spróbuj ponownie później."
+          }
+        },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "O Pro não está disponível agora. Verifique sua conexão e tente mais tarde."
           }
         },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro nu este disponibil acum. Verificați conexiunea și reîncercați mai târziu."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Версия Pro сейчас недоступна. Проверьте подключение и повторите попытку позже."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro teraz nie je k dispozícii. Skontrolujte pripojenie a skúste to neskôr."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro är inte tillgängligt just nu. Kontrollera anslutningen och försök igen senare."
+          }
+        },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Pro şu anda kullanılamıyor. Bağlantını kontrol edip daha sonra tekrar dene."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pro зараз недоступна. Перевірте з’єднання та спробуйте пізніше."
           }
         },
         "zh-Hans" : {

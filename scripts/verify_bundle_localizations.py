@@ -22,6 +22,7 @@ CHECKS = [
     (".", "Import"),
     (".", "Reader"),
     (".", "Store"),
+    (".", "Welcome"),
     (".", "InfoPlist"),
     ("PlugIns/ShareExtension.appex", "ShareExtension"),
     ("PlugIns/ShareExtension.appex", "InfoPlist"),
