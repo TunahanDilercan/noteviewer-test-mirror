@@ -13,7 +13,6 @@ struct WelcomeSheet: View {
   }
 
   @Environment(\.dismiss) private var dismiss
-  @Environment(\.accessibilityReduceMotion) private var reducesMotion
   @AppStorage(StudyGoal.storageKey) private var goal = StudyGoal.classes
   @State private var step = Step.goal
   @AccessibilityFocusState private var isTitleFocused: Bool
@@ -110,7 +109,6 @@ struct WelcomeSheet: View {
           .accessibilityHidden(true)
       }
       .font(.footnote)
-      .foregroundStyle(.secondary)
       .padding(.top, Spacing.xs)
     }
   }
@@ -129,7 +127,6 @@ struct WelcomeSheet: View {
         .accessibilityIdentifier("welcome.title")
       if let message {
         Text(message)
-          .foregroundStyle(.secondary)
           .fixedSize(horizontal: false, vertical: true)
       }
       VStack(alignment: .leading, spacing: Spacing.s) { answers() }
@@ -141,7 +138,7 @@ struct WelcomeSheet: View {
   }
 
   private func show(_ next: Step) {
-    withAnimation(reducesMotion ? nil : .easeInOut(duration: 0.2)) { step = next }
+    withAnimation(Motion.fade) { step = next }
   }
 }
 

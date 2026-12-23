@@ -94,7 +94,6 @@ private struct DetectionStatus: View {
       } icon: {
         Image(systemName: "exclamationmark.circle").foregroundStyle(.orange)
       }
-      .foregroundStyle(.secondary)
     }
   }
 }

@@ -88,7 +88,6 @@ struct ProScreen: View {
       }
       Text(.Store.staysFree)
         .font(.footnote)
-        .foregroundStyle(.secondary)
         .fixedSize(horizontal: false, vertical: true)
         .accessibilityIdentifier("pro.staysFree")
     }
@@ -124,7 +123,6 @@ struct ProScreen: View {
       if let notice, !store.ownsPro {
         Text(message(for: notice))
           .font(.footnote)
-          .foregroundStyle(.secondary)
           .fixedSize(horizontal: false, vertical: true)
           .accessibilityIdentifier("pro.notice")
       }
@@ -162,7 +160,6 @@ struct ProScreen: View {
     } else if hasLoaded {
       Text(.Store.unavailable)
         .font(.subheadline)
-        .foregroundStyle(.secondary)
         .fixedSize(horizontal: false, vertical: true)
         .accessibilityIdentifier("pro.unavailable")
     } else {

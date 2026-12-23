@@ -50,6 +50,22 @@ struct ReadingPlaceTests {
     }
   }
 
+  @Test(
+    "Still the same page after the scroll view rounded the offset to its pixels",
+    arguments: [2.0, 3])
+  func roundTripThroughPixels(scale: Double) throws {
+    for contentHeight in stride(from: 9000.0, to: 9400, by: 1 / scale) {
+      for page in 0..<20 {
+        let place = try #require(ReadingPlace(page: page, pageCount: 23))
+        let offset = place.offset(viewportHeight: 300, contentHeight: contentHeight)
+        let rounded = (offset * scale).rounded(.down) / scale
+        let back = try #require(
+          ReadingPlace(offset: rounded, viewportHeight: 300, contentHeight: contentHeight))
+        #expect(back.page(of: 23) == page, "\(contentHeight)")
+      }
+    }
+  }
+
   @Test("The offset never scrolls past the end")
   func offsetIsReachable() throws {
     let place = try #require(ReadingPlace(page: 9, pageCount: 10))

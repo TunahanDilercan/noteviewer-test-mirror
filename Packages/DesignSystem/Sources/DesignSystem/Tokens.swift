@@ -1,4 +1,4 @@
-import CoreGraphics
+import SwiftUI
 
 /// Spacing scale in points. Scale custom spacing with `@ScaledMetric` at the call site
 /// so it follows Dynamic Type (docs/13 §3.1 rule 6).
@@ -30,4 +30,11 @@ public enum Radius {
   public static let box: CGFloat = 12
   /// A card or a row that stands on its own.
   public static let card: CGFloat = 16
+}
+
+/// The only motion of our own; everything else is the system's (docs/21).
+public enum Motion {
+  /// Something appears or leaves in place. A fade moves nothing, so it also stays when
+  /// Reduce Motion is on.
+  public static let fade = Animation.easeInOut(duration: 0.2)
 }

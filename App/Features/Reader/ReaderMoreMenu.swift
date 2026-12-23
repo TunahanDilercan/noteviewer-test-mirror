@@ -20,6 +20,7 @@ struct ReaderMoreMenu: View {
   let find: () -> Void
   let exportPDF: () -> Void
   let resetAnswers: () -> Void
+  @State private var isConfirmingReset = false
 
   var body: some View {
     Menu {
@@ -42,6 +43,17 @@ struct ReaderMoreMenu: View {
       }
     }
     .accessibilityIdentifier("reader.more")
+    // On the button, not on the page: the question then opens from where it was asked.
+    .confirmationDialog(
+      Text(.Reader.resetConfirmTitle), isPresented: $isConfirmingReset,
+      titleVisibility: .visible
+    ) {
+      Button(role: .destructive, action: resetAnswers) {
+        Text(.Reader.resetAction)
+      }
+    } message: {
+      Text(.Reader.resetConfirmMessage)
+    }
   }
 
   @ViewBuilder
@@ -72,7 +84,7 @@ struct ReaderMoreMenu: View {
       .accessibilityIdentifier("reader.exportPDF")
     }
     Button(role: .destructive) {
-      resetAnswers()
+      isConfirmingReset = true
     } label: {
       Label {
         Text(.Reader.resetAnswers)
@@ -80,6 +92,7 @@ struct ReaderMoreMenu: View {
         Image(systemName: "arrow.counterclockwise")
       }
     }
+    .accessibilityIdentifier("reader.reset")
   }
 
   @ViewBuilder

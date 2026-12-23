@@ -33,9 +33,10 @@ public struct ReadingPlace: Equatable, Sendable {
   }
 
   /// The scroll offset that puts this place at the top of the screen, as far as the page
-  /// can scroll.
+  /// can scroll. A whole point, rounded up: a scroll view rounds to its pixels, and a
+  /// page's start rounded down would be read back as the end of the page before.
   public func offset(viewportHeight: Double, contentHeight: Double) -> Double {
-    min(fraction * contentHeight, max(0, contentHeight - viewportHeight))
+    min((fraction * contentHeight - 1e-6).rounded(.up), max(0, contentHeight - viewportHeight))
   }
 }
 

@@ -76,15 +76,15 @@ struct PagedPDFTests {
     let document = try #require(PDFDocument(data: pdf))
     let pages = (0..<document.pageCount).map { plain(document.page(at: $0)?.string ?? "") }
     func together(_ texts: [String]) -> Bool {
-      pages.contains { page in texts.allSatisfy { page.contains(plain($0)) } }
+      pages.contains { page in texts.allSatisfy { isText($0, on: page) } }
     }
 
     for match in html.matches(of: /<h2>(.+?)<\/h2>\s*<p>(.+?)<\/p>/) {
-      #expect(together([String(match.1), String(match.2)]), "\(match.1)")
+      #expect(together([String(match.1), String(match.2)]), "\(match.1): \(pages)")
     }
     #expect(together([String(quiz), questions[0].q]), "the quiz heading and its first question")
     for question in questions {
-      #expect(together([question.q] + question.options), "\(question.q)")
+      #expect(together([question.q] + question.options), "\(question.q): \(pages)")
     }
   }
 
@@ -96,6 +96,14 @@ struct PagedPDFTests {
       "&amp;", with: "&"
     )
     .precomposedStringWithCompatibilityMapping.filter { !$0.isWhitespace }
+  }
+
+  /// PDFKit does not always give a dotless i back as one (CI run 51388076729), and this
+  /// test is about where the text is: any letter may stand in its place.
+  private func isText(_ text: String, on page: String) -> Bool {
+    let pattern = NSRegularExpression.escapedPattern(for: plain(text))
+      .replacing("ı", with: ".{0,2}")
+    return page.range(of: pattern, options: .regularExpression) != nil
   }
 
   private nonisolated static let redSquareSVG =

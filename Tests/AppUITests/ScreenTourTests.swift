@@ -54,19 +54,44 @@ final class ScreenTourTests: XCTestCase {
     XCTAssertTrue(text.label.contains("at least 15 questions"), "the prompt fits the goal")
   }
 
+  /// Resetting a quiz asks first, beside the button it was asked from; the page comes back.
+  @MainActor
+  func testResetAnswersAsksFirst() throws {
+    let app = launch([], language: "en", locale: "en_US")
+    XCTAssertTrue(app.buttons["library.add"].waitForExistence(timeout: 30))
+    app.buttons["library.add"].tap()
+    let sample = app.buttons["library.menuSample"]
+    XCTAssertTrue(sample.waitForExistence(timeout: 30))
+    sample.tap()
+    let heading = app.webViews.staticTexts["The Water Cycle"]
+    XCTAssertTrue(heading.waitForExistence(timeout: 60))
+    app.buttons["reader.more"].firstMatch.tap()
+    let reset = app.buttons["reader.reset"]
+    XCTAssertTrue(reset.waitForExistence(timeout: 30))
+    reset.tap()
+    let confirm = app.buttons["Reset"]
+    XCTAssertTrue(confirm.waitForExistence(timeout: 30))
+    picture(of: app, "reset-question")
+    confirm.tap()
+    XCTAssertTrue(confirm.waitForNonExistence(timeout: 30))
+    XCTAssertTrue(heading.waitForExistence(timeout: 60), "the page is back")
+    XCTAssertFalse(app.alerts.firstMatch.exists, "nothing went wrong")
+  }
+
   /// The icon as the system draws it. A build without one shows an empty grid here.
   @MainActor
   func testHomeScreenIcon() throws {
     launch([], language: "en", locale: "en_US").terminate()
     let home = XCUIApplication(bundleIdentifier: "com.apple.springboard")
     XCUIDevice.shared.press(.home)
-    let icon = home.icons["AI Viewer"]
-    XCTAssertTrue(icon.waitForExistence(timeout: 30))
+    // An iPad also shows it in the Dock or the App Library, so there can be several.
+    let icons = home.icons.matching(identifier: "AI Viewer")
+    XCTAssertTrue(icons.firstMatch.waitForExistence(timeout: 30))
     // New apps land on the last page. Each page gets time to come to rest: a look during the
     // animation misses the icon and ends in the App Library.
-    for _ in 0..<4 where !isShown(icon) { home.swipeLeft() }
+    for _ in 0..<4 where shownIcon(in: icons) == nil { home.swipeLeft() }
     picture(of: home, "home-screen")
-    XCTAssertTrue(isShown(icon), "the icon is on a page of the home screen")
+    let icon = try XCTUnwrap(shownIcon(in: icons), "the icon is on a page of the home screen")
     let close = XCTAttachment(screenshot: icon.screenshot())
     close.name = "home-screen-icon"
     close.lifetime = .keepAlways
@@ -74,10 +99,13 @@ final class ScreenTourTests: XCTestCase {
   }
 
   @MainActor
-  private func isShown(_ icon: XCUIElement) -> Bool {
-    let shown = XCTNSPredicateExpectation(
-      predicate: NSPredicate(format: "isHittable == true"), object: icon)
-    return XCTWaiter.wait(for: [shown], timeout: 5) == .completed
+  private func shownIcon(in icons: XCUIElementQuery) -> XCUIElement? {
+    let deadline = Date.now.addingTimeInterval(5)
+    repeat {
+      if let icon = icons.allElementsBoundByIndex.first(where: \.isHittable) { return icon }
+      RunLoop.current.run(until: .now.addingTimeInterval(0.5))
+    } while Date.now < deadline
+    return nil
   }
 
   @MainActor

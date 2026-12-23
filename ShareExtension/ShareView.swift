@@ -127,7 +127,6 @@ struct ShareView: View {
         }
         Text(.ShareExtension.savedMessage)
           .font(.subheadline)
-          .foregroundStyle(.secondary)
       }
       .accessibilityElement(children: .combine)
     case .failed(let error):

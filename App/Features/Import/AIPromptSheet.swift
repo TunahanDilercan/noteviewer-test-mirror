@@ -64,7 +64,6 @@ struct AIPromptSheet: View {
       step(.Import.aiPromptStep3, symbol: "3.circle")
       Text(.Import.aiPromptPrivacy)
         .font(.footnote)
-        .foregroundStyle(.secondary)
         .fixedSize(horizontal: false, vertical: true)
     }
   }

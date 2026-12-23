@@ -29,9 +29,9 @@ public struct InlineMessage<Actions: View>: View {
           .foregroundStyle(.tint)
           .accessibilityHidden(true)
       }
+      // Not secondary: it says what went wrong, and gray text this small is too faint.
       message
         .font(.subheadline)
-        .foregroundStyle(.secondary)
         .fixedSize(horizontal: false, vertical: true)
       AdaptiveStack {
         actions

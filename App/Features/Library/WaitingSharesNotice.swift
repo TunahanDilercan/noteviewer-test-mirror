@@ -18,7 +18,6 @@ struct WaitingSharesNotice: View {
       }
       Text(.Library.waitingSharesMessage)
         .font(.subheadline)
-        .foregroundStyle(.secondary)
       Button(action: retry) {
         Text(.Library.storageTryAgain)
       }

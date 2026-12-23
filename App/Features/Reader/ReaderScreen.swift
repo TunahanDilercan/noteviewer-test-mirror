@@ -31,7 +31,6 @@ struct ReaderScreen: View {
   @State private var isRepairing = false
   @State private var pdfError: PresentedError?
   @State private var externalLink: URL?
-  @State private var isConfirmingReset = false
   @State private var exportedPDF: ExportedFile?
   @State private var isProSheetPresented = false
   /// Phase 1P: writing on the note's fixed-layout working copy instead of the live page.
@@ -83,18 +82,6 @@ struct ReaderScreen: View {
         ProScreen(store: dependencies.pro, wanted: .pdfExport)
       }
       .externalLinkDialog($externalLink)
-      .confirmationDialog(
-        Text(.Reader.resetConfirmTitle), isPresented: $isConfirmingReset,
-        titleVisibility: .visible
-      ) {
-        Button(role: .destructive) {
-          Task { await resetAnswers() }
-        } label: {
-          Text(.Reader.resetAction)
-        }
-      } message: {
-        Text(.Reader.resetConfirmMessage)
-      }
   }
 
   // MARK: - Content
@@ -203,7 +190,7 @@ struct ReaderScreen: View {
         reminders: dependencies.reminders, noteID: note.id, title: name,
         onFailure: actions.reminderFailed),
       find: { controller.showFind() }, exportPDF: { exportPDF() },
-      resetAnswers: { isConfirmingReset = true })
+      resetAnswers: { Task { await resetAnswers() } })
   }
 
   private var originalShareLink: some View {

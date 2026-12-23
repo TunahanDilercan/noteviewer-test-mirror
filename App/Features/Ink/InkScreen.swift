@@ -28,7 +28,7 @@ struct InkScreen: View {
     .overlay(alignment: .bottom) {
       if isUntouched, session.writtenPages.isEmpty { InkHintLabel(controller: controller) }
     }
-    .onChange(of: session.changeCount) { withAnimation { isUntouched = false } }
+    .onChange(of: session.changeCount) { withAnimation(Motion.fade) { isUntouched = false } }
     .overlay {
       if UITestSupport.isInMemory { strokeProbe }
     }
