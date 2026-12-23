@@ -55,6 +55,18 @@ extension WKWebView {
   /// held by an alert or a loop, and one such wait stops the whole test run.
   func answer(to script: String, within limit: Duration = .seconds(15)) async throws -> String {
     let reply = Reply()
+    ask(script, reply)
+    let deadline = ContinuousClock.now + limit
+    while ContinuousClock.now < deadline {
+      if let result = reply.result { return try result.get() }
+      try await Task.sleep(for: .milliseconds(50))
+    }
+    throw NoAnswer(script: String(script.prefix(80)))
+  }
+
+  /// Not async on purpose: inside an async function the compiler asks for the variant that
+  /// waits, which is the one that can hang.
+  private func ask(_ script: String, _ reply: Reply) {
     evaluateJavaScript(script) { value, error in
       if let error {
         reply.result = .failure(error)
@@ -62,12 +74,6 @@ extension WKWebView {
         reply.result = .success(value.map { "\($0)" } ?? "")
       }
     }
-    let deadline = ContinuousClock.now + limit
-    while ContinuousClock.now < deadline {
-      if let result = reply.result { return try result.get() }
-      try await Task.sleep(for: .milliseconds(50))
-    }
-    throw NoAnswer(script: String(script.prefix(80)))
   }
 
   @MainActor
