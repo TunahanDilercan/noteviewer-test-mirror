@@ -1,0 +1,27 @@
+{
+  "identifier": "620BDFB2",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "4.99",
+      "familyShareable": true,
+      "internalID": "2F874A21",
+      "localizations": [
+        {
+          "description": "Export notes as PDF and create unlimited folders.",
+          "displayName": "HTML AI&Viewer Pro",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.example.noteviewer.pro",
+      "referenceName": "HTML AI&Viewer Pro",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {},
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

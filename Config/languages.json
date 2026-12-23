@@ -1,0 +1,5 @@
+{
+  "_comment": "Single source for supported languages. Used by scripts/l10n_check.py, scripts/patch_known_regions.py and the CI bundle check. Keep in sync with CFBundleLocalizations in App/Info.plist and ShareExtension/Info.plist.",
+  "development": "en",
+  "languages": ["en", "es", "pt-BR", "de", "fr", "it", "ja", "ko", "zh-Hans", "tr", "id"]
+}

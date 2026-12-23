@@ -1,0 +1,119 @@
+# Builds the app and runs its simulator tests. Every job builds for itself, so they can
+# run side by side and one stuck job never hides the others.
+name: macos
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: macos-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: ${{ matrix.name }}
+    runs-on: macos-26
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: packages
+            packages: true
+          - name: iphone-app
+            only: HTMLAIViewerTests
+          - name: iphone-ui-1
+            only: >-
+              HTMLAIViewerUITests/LaunchTests HTMLAIViewerUITests/InkTests
+              HTMLAIViewerUITests/DeleteNoteTests HTMLAIViewerUITests/LibraryUnavailableTests
+          - name: iphone-ui-2
+            only: >-
+              HTMLAIViewerUITests/ReaderTests HTMLAIViewerUITests/ReadAndShareTests
+              HTMLAIViewerUITests/SecurityTests HTMLAIViewerUITests/ProTests
+              HTMLAIViewerUITests/AIPromptTests HTMLAIViewerUITests/ExternalLinkTests
+          - name: ipad-ui
+            only: none
+            ipad: true
+    defaults:
+      run:
+        shell: bash
+    env:
+      ONLY_TESTING: ${{ matrix.only }}
+      # This machine is slower than the one the default limits were measured on.
+      APP_LIMIT: 45
+      UI_LIMIT: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select newest stable Xcode
+        run: |
+          XCODE="$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -n 1)"
+          sudo xcode-select -s "$XCODE"
+          xcodebuild -version
+      - name: Install tools
+        run: |
+          HOMEBREW_NO_AUTO_UPDATE=1 brew install xcodegen swiftlint
+          chmod +x scripts/ci/*.sh
+          scripts/ci/record_versions.sh
+      - name: Generate Xcode project
+        run: |
+          xcodegen generate
+          python3 scripts/patch_known_regions.py HTMLAIViewer.xcodeproj/project.pbxproj
+      - name: Package tests
+        if: matrix.packages
+        run: scripts/ci/timed.sh "Package tests" scripts/ci/test_packages.sh 2>&1 | tee build/packages.log
+      - name: Lint and identifiers
+        if: ${{ matrix.packages && !cancelled() }}
+        run: |
+          xcrun swift-format lint --strict --recursive App ShareExtension Packages Tests
+          swiftlint lint --strict
+          python3 scripts/l10n_check.py
+          scripts/ci/verify_identifiers.sh
+      - name: Build and test (iPhone)
+        if: ${{ !matrix.packages }}
+        run: scripts/ci/test_iphone.sh
+      - name: UI tests (iPad)
+        if: matrix.ipad
+        run: scripts/ci/test_ipad.sh
+      - name: Export screenshots and failure notes
+        if: ${{ !cancelled() }}
+        run: |
+          for bundle in AppTests UITests iPadTests; do
+            [ -d "build/$bundle.xcresult" ] || continue
+            mkdir -p "build/attachments/$bundle"
+            xcrun xcresulttool export attachments --path "build/$bundle.xcresult" \
+              --output-path "build/attachments/$bundle" || true
+            xcrun xcresulttool get test-results summary --path "build/$bundle.xcresult" \
+              > "build/$bundle.summary.json" || true
+          done
+      - name: Summary
+        if: always()
+        run: scripts/ci/summarize_run.sh
+      # Small: what is read first after every run.
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: report-${{ matrix.name }}
+          retention-days: 14
+          if-no-files-found: ignore
+          path: |
+            build/*.md
+            build/*.txt
+            build/*.log
+            build/*.summary.json
+            build/attachments/**/*.png
+            build/attachments/**/*.txt
+            build/attachments/**/*.ips
+            build/attachments/**/manifest.json
+      # Large: videos and full records, only when something failed.
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: xcresult-${{ matrix.name }}
+          retention-days: 7
+          if-no-files-found: ignore
+          path: build/*.xcresult

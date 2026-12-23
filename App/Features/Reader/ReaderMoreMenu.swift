@@ -1,0 +1,92 @@
+import SwiftUI
+
+/// The reader's More menu: page zoom, find, PDF export and resetting quiz answers.
+struct ReaderMoreMenu: View {
+  private static let zoomRange = 0.5...3.0
+  private static let zoomStep = 0.1
+
+  @Binding var pageZoom: Double
+  /// Pro unlocked: PDF export runs; otherwise the menu shows a lock and opens Pro.
+  let canExportPDF: Bool
+  let find: () -> Void
+  let exportPDF: () -> Void
+  let resetAnswers: () -> Void
+
+  var body: some View {
+    Menu {
+      zoomButtons
+      Button {
+        find()
+      } label: {
+        Label {
+          Text(.Reader.find)
+        } icon: {
+          Image(systemName: "magnifyingglass")
+        }
+      }
+      .keyboardShortcut("f", modifiers: .command)
+      Button {
+        exportPDF()
+      } label: {
+        Label {
+          Text(.Reader.exportPDF)
+        } icon: {
+          Image(systemName: canExportPDF ? "doc.richtext" : "lock")
+        }
+      }
+      .keyboardShortcut("p", modifiers: .command)
+      .accessibilityIdentifier("reader.exportPDF")
+      Divider()
+      Button(role: .destructive) {
+        resetAnswers()
+      } label: {
+        Label {
+          Text(.Reader.resetAnswers)
+        } icon: {
+          Image(systemName: "arrow.counterclockwise")
+        }
+      }
+    } label: {
+      Label {
+        Text(.Reader.more)
+      } icon: {
+        Image(systemName: "ellipsis.circle")
+      }
+    }
+    .accessibilityIdentifier("reader.more")
+  }
+
+  @ViewBuilder
+  private var zoomButtons: some View {
+    Button {
+      pageZoom = min(pageZoom + Self.zoomStep, Self.zoomRange.upperBound)
+    } label: {
+      Label {
+        Text(.Reader.zoomIn)
+      } icon: {
+        Image(systemName: "plus.magnifyingglass")
+      }
+    }
+    .keyboardShortcut("+", modifiers: .command)
+    Button {
+      pageZoom = max(pageZoom - Self.zoomStep, Self.zoomRange.lowerBound)
+    } label: {
+      Label {
+        Text(.Reader.zoomOut)
+      } icon: {
+        Image(systemName: "minus.magnifyingglass")
+      }
+    }
+    .keyboardShortcut("-", modifiers: .command)
+    Button {
+      pageZoom = 1
+    } label: {
+      Label {
+        Text(.Reader.actualSize)
+      } icon: {
+        Image(systemName: "1.magnifyingglass")
+      }
+    }
+    .keyboardShortcut("0", modifiers: .command)
+  }
+}

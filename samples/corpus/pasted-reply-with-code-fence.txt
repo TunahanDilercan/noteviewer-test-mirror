@@ -1,0 +1,14 @@
+Sure! Here is a single-file HTML page for your revision:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Cell Organelles</title></head>
+<body>
+<h1>Cell Organelles</h1>
+<ul><li>Nucleus: holds the DNA</li><li>Ribosome: makes proteins</li></ul>
+</body>
+</html>
+```
+
+Save it as a .html file and open it in your browser. Good luck with the exam!

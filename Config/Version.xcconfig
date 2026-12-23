@@ -1,0 +1,5 @@
+// Marketing version (SemVer). The build number comes from CI via
+// Config/BuildNumber.xcconfig (generated, git-ignored); 1 is the local default.
+
+MARKETING_VERSION = 0.1.0
+CURRENT_PROJECT_VERSION = 1

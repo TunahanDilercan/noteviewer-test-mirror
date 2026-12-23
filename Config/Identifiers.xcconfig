@@ -1,0 +1,6 @@
+// Single source of truth for identifiers.
+// Lock BUNDLE_ID_PREFIX before the first TestFlight upload (docs/13 §12).
+
+BUNDLE_ID_PREFIX = com.example.noteviewer
+APP_GROUP_ID = group.com.example.noteviewer
+DEVELOPMENT_TEAM = 

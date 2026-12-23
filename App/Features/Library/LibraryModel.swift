@@ -1,0 +1,265 @@
+import Core
+import Foundation
+import Observation
+import Persistence
+import ReaderKit
+import os
+
+/// Which notes the library shows.
+enum LibraryFilter: Hashable {
+  case all
+  case favorites
+  case folder(String)
+}
+
+/// State and actions of the library: list, filter, search, import, organize, delete.
+@Observable
+@MainActor
+final class LibraryModel {
+  private(set) var notes: [NoteSummary] = []
+  private(set) var hasLoaded = false
+  /// Shared notes are waiting in the inbox (damaged hand-off, unreadable content, a save
+  /// that failed, an inbox that cannot be read). The library offers Try Again; the last
+  /// pass decides, so a successful one clears it.
+  private(set) var hasWaitingShares = false
+  /// A Try Again is running; another tap starts nothing.
+  private(set) var isRetryingShares = false
+  var searchText = ""
+  var filter: LibraryFilter = .all
+
+  private let dependencies: AppDependencies
+  private let router: AppRouter
+
+  init(dependencies: AppDependencies, router: AppRouter) {
+    self.dependencies = dependencies
+    self.router = router
+  }
+
+  /// Folder names in use, sorted the way people expect in their language.
+  var folders: [String] {
+    Set(notes.compactMap(\.folder)).sorted { $0.localizedStandardCompare($1) == .orderedAscending }
+  }
+
+  var visibleNotes: [NoteSummary] {
+    let filtered: [NoteSummary]
+    switch filter {
+    case .all: filtered = notes
+    case .favorites: filtered = notes.filter(\.isFavorite)
+    case .folder(let name): filtered = notes.filter { $0.folder == name }
+    }
+    let query = searchText.trimmingCharacters(in: .whitespacesAndNewlines)
+    guard !query.isEmpty else { return filtered }
+    return filtered.filter { $0.title.localizedStandardContains(query) }
+  }
+
+  var isSearchingWithoutResults: Bool {
+    !searchText.isEmpty && visibleNotes.isEmpty
+  }
+
+  /// A filter is active but matches nothing (and the user is not searching).
+  var isFilteredEmpty: Bool {
+    filter != .all && searchText.isEmpty && visibleNotes.isEmpty
+  }
+
+  func note(id: UUID?) -> NoteSummary? {
+    id.flatMap { id in notes.first { $0.id == id } }
+  }
+
+  // MARK: - Lifecycle
+
+  /// First launch work: repair storage, pick up share-extension deliveries, load.
+  func start() async {
+    if let report = await dependencies.reconcileOnce(), report != ReconcileReport() {
+      Logger.app.notice("Reconciled storage: \(String(describing: report), privacy: .public)")
+    }
+    await refresh()
+    await dependencies.loadInkMarks(for: notes.map(\.id))
+  }
+
+  /// The note has handwriting on it (the pencil mark in its row).
+  func hasHandwriting(_ note: NoteSummary) -> Bool {
+    dependencies.inkMarks.noteIDs.contains(note.id)
+  }
+
+  /// Imports pending share-extension deliveries, then reloads the list.
+  func refresh() async {
+    await processInbox()
+    await reload()
+  }
+
+  func reload() async {
+    do {
+      notes = try await dependencies.repository.allNotes()
+    } catch {
+      Logger.app.error("Loading notes failed: \(error.localizedDescription, privacy: .public)")
+    }
+    hasLoaded = true
+  }
+
+  // MARK: - Import
+
+  /// Imports a file and shows any error. The outcome tells the opened-files queue
+  /// whether the file is done (saved, or never importable) or should be tried again.
+  /// Once it is done, the copy "Open in" left in `Documents/Inbox` is removed; a file
+  /// that will be tried again keeps it.
+  @discardableResult
+  func importFile(at url: URL, source: SourceKind) async -> OpenedFileOutcome {
+    let outcome = await loadAndSave(url, source: source)
+    if outcome != .retryLater, source == .openIn {
+      await FileLoader.removeInboxCopy(url)
+    }
+    return outcome
+  }
+
+  private func loadAndSave(_ url: URL, source: SourceKind) async -> OpenedFileOutcome {
+    let file: FileLoader.LoadedFile
+    do {
+      file = try await FileLoader.load(url, maxBytes: DocumentDecoder.defaultMaxBytes)
+    } catch let error as CoreError {
+      router.present(UserFacingError(error))
+      return .rejected
+    } catch {
+      // A file that is gone stays gone; one that exists but could not be read now is
+      // tried again, so a missing file never blocks the queue.
+      guard FileManager.default.fileExists(atPath: url.path(percentEncoded: false)) else {
+        router.present(UserFacingError(CoreError.undecodable))
+        return .rejected
+      }
+      router.present(.storageFailure)
+      return .retryLater
+    }
+    return await save(
+      ImportRequest(
+        payload: .file(file.data, filename: file.name), source: source,
+        fallbackEncodings: dependencies.fallbackEncodings))
+  }
+
+  /// Opens the bundled sample note in the app’s language (English fallback), adding it
+  /// to the library the first time.
+  func importSample() async {
+    let language = Bundle.main.preferredLocalizations.first ?? "en"
+    guard
+      let url = Bundle.main.url(forResource: "sample-note-\(language)", withExtension: "html")
+        ?? Bundle.main.url(forResource: "sample-note-en", withExtension: "html"),
+      let file = try? await FileLoader.load(url, maxBytes: DocumentDecoder.defaultMaxBytes)
+    else {
+      router.present(.storageFailure)
+      return
+    }
+    // A fixed delivery id: the importer maps it to one note, so tapping again (or twice
+    // quickly) opens the existing sample instead of adding copies. Deleted, it can
+    // be added again.
+    _ = await finishImport(
+      ImportRequest(
+        payload: .file(file.data, filename: nil), source: .sample,
+        deliveryID: Self.sampleDeliveryID))
+  }
+
+  /// Stable id of the bundled sample note (any language: one sample per library).
+  static let sampleDeliveryID = UUID(
+    uuid: (
+      0x5A, 0x3D, 0x1E, 0x00, 0x7C, 0x0B, 0x4F, 0x5E,
+      0x9A, 0x11, 0x5A, 0x3B, 0x1E, 0x00, 0x00, 0x01
+    ))
+
+  /// Returns whether the paste became a note (the sheet closes only then).
+  func importPasted(_ text: String) async -> Bool {
+    await finishImport(ImportRequest(payload: .text(text), source: .paste))
+  }
+
+  private func finishImport(_ request: ImportRequest) async -> Bool {
+    await save(request) == .saved
+  }
+
+  /// Content errors are permanent (shown, never retried); storage errors are temporary.
+  private func save(_ request: ImportRequest) async -> OpenedFileOutcome {
+    do {
+      let note = try await dependencies.importer.importNote(request)
+      await reload()
+      router.selectedNoteID = note.id
+      return .saved
+    } catch {
+      switch error {
+      case .content(let reason):
+        router.present(UserFacingError(reason))
+        return .rejected
+      case .storage:
+        router.present(.storageFailure)
+        return .retryLater
+      }
+    }
+  }
+
+  private func processInbox() async {
+    guard let processor = dependencies.inboxProcessor else { return }
+    let result = await processor.process(fallbackEncodings: dependencies.fallbackEncodings)
+    hasWaitingShares = result.hasWaitingDeliveries
+    if result.hasWaitingDeliveries {
+      let retry = result.retryLater
+      let unreadable = result.unreadable
+      Logger.app.error(
+        "Shares waiting: \(retry, privacy: .public) retry, \(unreadable, privacy: .public) unreadable"
+      )
+      if result.inboxUnreadable { Logger.app.error("Share inbox cannot be listed") }
+    }
+    // The extension already said the note was sent; a permanent rejection must not vanish.
+    if let reason = result.rejected.first {
+      router.present(UserFacingError(reason))
+    }
+  }
+
+  /// Try Again for waiting shared notes: one more `refresh()`. A second tap while it runs
+  /// does nothing.
+  func retryWaitingShares() async {
+    guard !isRetryingShares else { return }
+    isRetryingShares = true
+    defer { isRetryingShares = false }
+    await refresh()
+  }
+
+  // MARK: - Editing
+
+  /// Puts a note into a folder (trimmed name) or out of all folders (`nil`/empty).
+  func move(_ note: NoteSummary, to folder: String?) async throws {
+    let name = folder?.trimmingCharacters(in: .whitespacesAndNewlines)
+    let target = (name?.isEmpty ?? true) ? nil : name
+    let limit = dependencies.pro.canUseProFeatures ? nil : 3
+    try await dependencies.repository.update(id: note.id, .folder(target, limit: limit))
+    await reload()
+    if case .folder(let current) = filter, !folders.contains(current) { filter = .all }
+  }
+
+  func toggleFavorite(_ note: NoteSummary) async {
+    try? await dependencies.repository.update(id: note.id, .favorite(!note.isFavorite))
+    await reload()
+  }
+
+  /// A note was deleted, maybe in another window: close it here too.
+  func noteWasDeleted(_ id: UUID) async {
+    if router.selectedNoteID == id { router.selectedNoteID = nil }
+    await reload()
+  }
+
+  /// Deletes the note with its handwriting and answers, for good. The screen asks first.
+  func delete(_ id: UUID) async {
+    // Close the reader first: its web data store cannot be removed while in use.
+    if router.selectedNoteID == id { router.selectedNoteID = nil }
+    do {
+      try await dependencies.delete(id)
+    } catch {
+      // Still in the library, so its quiz answers stay too.
+      Logger.app.error("Delete failed: \(error.localizedDescription, privacy: .public)")
+      await reload()
+      router.present(.deleteFailure)
+      return
+    }
+    await reload()
+    try? await Task.sleep(for: .milliseconds(300))
+    do {
+      try await NoteWebData.remove(for: id)
+    } catch {
+      // The next launch tries again (`AppDependencies.removeLeftoverAnswers`).
+      Logger.app.error("Answers stay for now: \(error.logCode, privacy: .public)")
+    }
+  }
+}

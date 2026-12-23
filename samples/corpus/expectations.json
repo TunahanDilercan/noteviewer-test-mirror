@@ -1,0 +1,68 @@
+{
+  "note": "Each sample says where it came from. origin is \"hand-written look-alike\" or \"real export\"; a real export must name the AI tool, the language of the note, how it was exported and when (source). Opening and the user's task on a device are recorded in docs/reports/uyumluluk-defteri.md, not here. Checked by Core's CorpusTests.",
+  "samples": [
+    {
+      "file": "en-quiz-inline.html",
+      "title": "Photosynthesis Quiz",
+      "language": "en",
+      "requiresNetwork": false,
+      "addsViewport": false,
+      "pasted": false,
+      "legacyEncoding": false,
+      "origin": "hand-written look-alike"
+    },
+    {
+      "file": "ja-table-no-viewport.html",
+      "title": "光合成のまとめ",
+      "language": "ja",
+      "requiresNetwork": false,
+      "addsViewport": true,
+      "pasted": false,
+      "legacyEncoding": false,
+      "origin": "hand-written look-alike"
+    },
+    {
+      "file": "de-formulas-katex-cdn.html",
+      "title": "Quadratische Gleichungen",
+      "language": "de",
+      "requiresNetwork": false,
+      "addsViewport": false,
+      "pasted": false,
+      "legacyEncoding": false,
+      "origin": "hand-written look-alike"
+    },
+    {
+      "file": "en-chart-chartjs-cdn.html",
+      "title": "Population Growth",
+      "language": "en",
+      "requiresNetwork": true,
+      "addsViewport": false,
+      "pasted": false,
+      "legacyEncoding": false,
+      "origin": "hand-written look-alike"
+    },
+    {
+      "file": "tr-windows-1254-no-charset.html",
+      "title": "Hücre Bölünmesi",
+      "language": "tr",
+      "requiresNetwork": false,
+      "addsViewport": true,
+      "fallbackLanguage": "tr",
+      "contains": "özdeş",
+      "pasted": false,
+      "legacyEncoding": true,
+      "origin": "hand-written look-alike"
+    },
+    {
+      "file": "pasted-reply-with-code-fence.txt",
+      "pasted": true,
+      "title": "Cell Organelles",
+      "language": "en",
+      "requiresNetwork": false,
+      "addsViewport": true,
+      "notContains": "Good luck",
+      "legacyEncoding": false,
+      "origin": "hand-written look-alike"
+    }
+  ]
+}

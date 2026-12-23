@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photosynthesis Quiz</title>
+<!-- Hand-written look-alike of a Claude artifact quiz (not a real export). -->
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+  .question { border: 1px solid #ccc; border-radius: 12px; padding: 1rem; margin: 1rem 0; }
+  button { display: block; width: 100%; margin: .4rem 0; padding: .6rem; border-radius: 8px; }
+  .score { font-weight: bold; }
+</style>
+</head>
+<body>
+<h1>Photosynthesis Quiz</h1>
+<div class="question" data-answer="b">
+  <p>1. Which gas do plants take in?</p>
+  <button data-choice="a">Oxygen</button>
+  <button data-choice="b">Carbon dioxide</button>
+  <button data-choice="c">Nitrogen</button>
+</div>
+<div class="question" data-answer="a">
+  <p>2. Where does photosynthesis happen?</p>
+  <button data-choice="a">Chloroplasts</button>
+  <button data-choice="b">Mitochondria</button>
+</div>
+<p class="score">Score: <span id="score">0</span> / 2</p>
+<script>
+  let score = Number(localStorage.getItem("score") || 0);
+  document.getElementById("score").textContent = score;
+  document.querySelectorAll(".question").forEach((question) => {
+    question.querySelectorAll("button").forEach((button) => {
+      button.addEventListener("click", () => {
+        const correct = button.dataset.choice === question.dataset.answer;
+        alert(correct ? "Correct!" : "Not quite. Try again.");
+        if (correct) {
+          score += 1;
+          localStorage.setItem("score", score);
+          document.getElementById("score").textContent = score;
+        }
+      });
+    });
+  });
+</script>
+</body>
+</html>

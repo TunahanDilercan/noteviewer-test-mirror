@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population Growth</title>
+<!-- Hand-written look-alike of a Gemini canvas with Chart.js from a CDN (not a real
+     export). Offline, the chart stays empty; the text still reads. -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<h1>Population Growth</h1>
+<canvas id="chart" width="400" height="240"></canvas>
+<p>The population doubled between 1960 and 2000.</p>
+<script>
+  if (window.Chart) {
+    new Chart(document.getElementById("chart"), {
+      type: "line",
+      data: { labels: ["1960", "1980", "2000"], datasets: [{ label: "Billions", data: [3, 4.4, 6.1] }] },
+    });
+  }
+</script>
+</body>
+</html>

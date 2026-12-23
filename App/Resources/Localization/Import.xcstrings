@@ -1,0 +1,1302 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "aiPrompt" : {
+      "comment" : "Prompt the user copies into their AI tool (ChatGPT, Claude, Gemini…). Keep 'HTML', 'CSS', 'JavaScript', 'SVG' and 'prefers-color-scheme' untranslated. Plain imperative voice addressed to the AI.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mach aus meinen Lernnotizen eine einzige, eigenständige HTML-Datei. Schreibe das gesamte CSS und JavaScript in die Datei und lade nichts aus dem Internet (keine CDNs, Webfonts oder Bildlinks; zeichne Abbildungen als eingebettetes SVG). Gestalte sie zuerst für das Smartphone, sodass sie bei 360 Pixeln Breite funktioniert, und unterstütze hellen und dunklen Modus mit prefers-color-scheme. Aufbau: Titel, kurzes Inhaltsverzeichnis, Abschnitte, Zusammenfassung und am Ende ein Quiz mit sofortigem Feedback und einer Erklärung zu jeder Antwort. Antworte nur mit dem HTML-Code."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn my study notes into one self-contained HTML file. Put all CSS and JavaScript inside the file and load nothing from the internet (no CDNs, web fonts or image links; draw figures with inline SVG). Make it mobile-first so it works on a 360-pixel-wide phone, and support light and dark mode with prefers-color-scheme. Structure: title, short table of contents, sections, a summary, then a quiz with instant feedback and an explanation for every answer. Reply with only the HTML code."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Convierte mis apuntes en un único archivo HTML autónomo. Incluye todo el CSS y el JavaScript dentro del archivo y no cargues nada de internet (sin CDN, fuentes web ni enlaces a imágenes; dibuja las figuras con SVG integrado). Diséñalo primero para móvil, para que funcione en una pantalla de 360 píxeles de ancho, y admite modo claro y oscuro con prefers-color-scheme. Estructura: título, índice breve, secciones, resumen y, al final, un cuestionario con respuesta inmediata y una explicación para cada respuesta. Responde solo con el código HTML."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Transforme mes notes de cours en un seul fichier HTML autonome. Mets tout le CSS et le JavaScript dans le fichier et ne charge rien depuis Internet (pas de CDN, de polices web ni de liens d’images ; dessine les figures en SVG intégré). Conçois-le d’abord pour mobile afin qu’il fonctionne sur un écran de 360 pixels de large, et prends en charge les modes clair et sombre avec prefers-color-scheme. Structure : titre, courte table des matières, sections, résumé, puis un quiz avec un retour immédiat et une explication pour chaque réponse. Réponds uniquement avec le code HTML."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ubah catatan belajarku menjadi satu file HTML yang berdiri sendiri. Masukkan semua CSS dan JavaScript ke dalam file dan jangan memuat apa pun dari internet (tanpa CDN, font web, atau tautan gambar; gambar ilustrasi dengan SVG sebaris). Buat dengan pendekatan mobile-first agar berfungsi di ponsel selebar 360 piksel, dan dukung mode terang dan gelap dengan prefers-color-scheme. Struktur: judul, daftar isi singkat, bagian-bagian, ringkasan, lalu kuis dengan umpan balik langsung dan penjelasan untuk setiap jawaban. Balas hanya dengan kode HTML."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Trasforma i miei appunti di studio in un unico file HTML autonomo. Inserisci tutto il CSS e il JavaScript nel file e non caricare nulla da internet (niente CDN, font web o link a immagini; disegna le figure con SVG incorporato). Progettalo prima per il telefono, in modo che funzioni su uno schermo largo 360 pixel, e supporta le modalità chiara e scura con prefers-color-scheme. Struttura: titolo, breve indice, sezioni, un riepilogo e infine un quiz con feedback immediato e una spiegazione per ogni risposta. Rispondi solo con il codice HTML."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "私の学習ノートを、1つで完結するHTMLファイルにしてください。CSSとJavaScriptはすべてファイル内に書き、インターネットからは何も読み込まないでください（CDN、Webフォント、画像リンクは使わず、図はインラインSVGで描いてください）。幅360ピクセルのスマートフォンで使えるモバイルファーストのデザインにし、prefers-color-schemeでライトモードとダークモードに対応してください。構成：タイトル、短い目次、各セクション、まとめ、最後にすぐ正誤がわかり、すべての答えに解説が付いたクイズ。HTMLコードだけを返してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "내 공부 노트를 하나로 완결된 HTML 파일로 만들어 주세요. 모든 CSS와 JavaScript를 파일 안에 넣고 인터넷에서는 아무것도 불러오지 마세요(CDN, 웹 폰트, 이미지 링크 없이, 그림은 인라인 SVG로 그려 주세요). 너비 360픽셀 휴대폰에서도 잘 보이도록 모바일 우선으로 만들고, prefers-color-scheme으로 라이트 모드와 다크 모드를 지원해 주세요. 구성: 제목, 짧은 목차, 섹션, 요약, 마지막으로 즉시 피드백과 모든 답에 대한 해설이 있는 퀴즈. HTML 코드만 답해 주세요."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Transforme minhas anotações de estudo em um único arquivo HTML independente. Coloque todo o CSS e o JavaScript dentro do arquivo e não carregue nada da internet (sem CDN, fontes da web ou links de imagens; desenhe as figuras com SVG embutido). Faça pensando primeiro no celular, para funcionar em uma tela de 360 pixels de largura, e suporte modo claro e escuro com prefers-color-scheme. Estrutura: título, sumário curto, seções, um resumo e, por fim, um quiz com feedback imediato e uma explicação para cada resposta. Responda apenas com o código HTML."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ders notlarımı kendi içinde eksiksiz, tek bir HTML dosyasına dönüştür. Tüm CSS ve JavaScript'i dosyanın içine yaz ve internetten hiçbir şey yükleme (CDN, web fontu ya da görsel bağlantısı kullanma; şekilleri satır içi SVG ile çiz). Önce mobil için tasarla, 360 piksel genişliğinde bir telefonda çalışsın; prefers-color-scheme ile açık ve koyu modu destekle. Yapı: başlık, kısa içindekiler, bölümler, özet ve en sonda anında geri bildirim veren, her cevap için açıklaması olan bir test. Yanıt olarak yalnızca HTML kodunu ver."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "把我的学习笔记做成一个完全独立的 HTML 文件。所有 CSS 和 JavaScript 都写在文件内，不要从网络加载任何内容（不用 CDN、网络字体或图片链接；图形用内嵌 SVG 绘制）。采用移动优先设计，确保在宽 360 像素的手机上正常显示，并通过 prefers-color-scheme 支持浅色和深色模式。结构：标题、简短目录、各章节、总结，最后是一个即时反馈且每个答案都有解析的测验。只回复 HTML 代码。"
+          }
+        }
+      }
+    },
+    "aiPromptCopied" : {
+      "comment" : "Replaces the Copy Prompt button title after copying; also spoken by VoiceOver. Short.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt kopiert"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prompt Copied"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Instrucción copiada"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt copié"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt Disalin"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt copiato"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "プロンプトをコピーしました"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "프롬프트를 복사했습니다"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt copiado"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "İstem Kopyalandı"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "已复制提示词"
+          }
+        }
+      }
+    },
+    "aiPromptCopy" : {
+      "comment" : "Button that copies the AI prompt to the clipboard. Short.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt kopieren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy Prompt"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copiar instrucción"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copier le prompt"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Salin Prompt"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copia prompt"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "プロンプトをコピー"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "프롬프트 복사"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copiar prompt"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "İstemi Kopyala"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "复制提示词"
+          }
+        }
+      }
+    },
+    "aiPromptHeading" : {
+      "comment" : "Section header above the prompt text on the Make a Note with AI screen. One word.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prompt"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Instrucción"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "プロンプト"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "프롬프트"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "İstem"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "提示词"
+          }
+        }
+      }
+    },
+    "aiPromptPasteReply" : {
+      "comment" : "Button that closes the Make a Note with AI screen and opens the Paste HTML screen for the AI's reply. Short; step 3 quotes it.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "KI-Antwort einsetzen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste AI Reply"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pegar respuesta de la IA"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Coller la réponse de l’IA"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tempel Balasan AI"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Incolla risposta dell’IA"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI の返答をペースト"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI 답변 붙여넣기"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Colar resposta da IA"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI Yanıtını Yapıştır"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "粘贴 AI 回复"
+          }
+        }
+      }
+    },
+    "aiPromptPrivacy" : {
+      "comment" : "Footer under the steps on the Make a Note with AI screen. Reassures that the app itself sends nothing.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Deine Notizen gehen nur an die KI-App, die du wählst. Diese App stellt keine KI-Anfragen und sendet nichts."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your notes go only to the AI app you choose. This app makes no AI requests and sends nothing."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tus apuntes solo van a la app de IA que elijas. Esta app no hace solicitudes de IA ni envía nada."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vos notes vont uniquement à l’app d’IA de votre choix. Cette app ne fait aucune requête d’IA et n’envoie rien."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Catatanmu hanya dikirim ke aplikasi AI yang kamu pilih. Aplikasi ini tidak membuat permintaan AI dan tidak mengirim apa pun."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I tuoi appunti vanno solo all’app di IA che scegli. Questa app non fa richieste di IA e non invia nulla."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ノートは選んだ AI アプリにだけ送られます。このアプリは AI へのリクエストも送信も行いません。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "노트는 선택한 AI 앱으로만 전달됩니다. 이 앱은 AI 요청을 하지 않으며 아무것도 보내지 않습니다."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Suas anotações vão apenas para o app de IA que você escolher. Este app não faz pedidos de IA nem envia nada."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notların yalnızca seçtiğin AI uygulamasına gider. Bu uygulama AI isteği yapmaz ve hiçbir şey göndermez."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "你的笔记只会发送到你选择的 AI 应用。本应用不发出任何 AI 请求，也不发送任何内容。"
+          }
+        }
+      }
+    },
+    "aiPromptShare" : {
+      "comment" : "Button that opens the share sheet with the AI prompt text. Short.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt teilen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share Prompt"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Compartir instrucción"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Partager le prompt"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bagikan Prompt"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Condividi prompt"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "プロンプトを共有"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "프롬프트 공유"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Compartilhar prompt"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "İstemi Paylaş"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "分享提示词"
+          }
+        }
+      }
+    },
+    "aiPromptStep1" : {
+      "comment" : "Step 1 of 3 on the Make a Note with AI screen. The prompt is shown below this list.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopiere oder teile den Prompt unten."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy or share the prompt below."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copia o comparte la instrucción de abajo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copiez ou partagez le prompt ci-dessous."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Salin atau bagikan prompt di bawah."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copia o condividi il prompt qui sotto."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "下のプロンプトをコピーまたは共有します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "아래 프롬프트를 복사하거나 공유하세요."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copie ou compartilhe o prompt abaixo."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aşağıdaki istemi kopyala veya paylaş."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "复制或分享下面的提示词。"
+          }
+        }
+      }
+    },
+    "aiPromptStep2" : {
+      "comment" : "Step 2 of 3 on the Make a Note with AI screen. Keep the product names ChatGPT, Claude and Gemini untranslated.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Öffne ChatGPT, Claude, Gemini oder eine andere KI-App, setze den Prompt mit deinen Notizen ein und sende ihn ab."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open ChatGPT, Claude, Gemini or another AI app, paste the prompt with your notes and send it."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Abre ChatGPT, Claude, Gemini u otra app de IA, pega la instrucción junto con tus apuntes y envíala."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ouvrez ChatGPT, Claude, Gemini ou une autre app d’IA, collez le prompt avec vos notes et envoyez-le."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Buka ChatGPT, Claude, Gemini, atau aplikasi AI lain, tempel prompt bersama catatanmu, lalu kirim."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Apri ChatGPT, Claude, Gemini o un’altra app di IA, incolla il prompt insieme ai tuoi appunti e invialo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ChatGPT、Claude、Gemini などの AI アプリを開き、プロンプトとノートをペーストして送信します。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ChatGPT, Claude, Gemini 등 AI 앱을 열고 프롬프트와 노트를 붙여 넣은 다음 보내세요."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Abra o ChatGPT, Claude, Gemini ou outro app de IA, cole o prompt com suas anotações e envie."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ChatGPT, Claude, Gemini veya başka bir AI uygulamasını aç, istemi notlarınla birlikte yapıştır ve gönder."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "打开 ChatGPT、Claude、Gemini 或其他 AI 应用，粘贴提示词和你的笔记并发送。"
+          }
+        }
+      }
+    },
+    "aiPromptStep3" : {
+      "comment" : "Step 3 of 3 on the Make a Note with AI screen. The quoted button name must match the translation of aiPromptPasteReply exactly.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopiere die ganze Antwort der KI, komm zurück und tippe auf „KI-Antwort einsetzen“."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copy the AI’s whole reply, come back and tap Paste AI Reply."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copia la respuesta completa de la IA, vuelve y toca Pegar respuesta de la IA."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copiez toute la réponse de l’IA, revenez et touchez Coller la réponse de l’IA."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Salin seluruh balasan AI, kembali ke sini, lalu ketuk Tempel Balasan AI."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copia l’intera risposta dell’IA, torna qui e tocca Incolla risposta dell’IA."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI の返答全体をコピーして戻り、「AI の返答をペースト」をタップします。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI의 답변 전체를 복사한 다음 돌아와서 ‘AI 답변 붙여넣기’를 탭하세요."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copie a resposta inteira da IA, volte e toque em Colar resposta da IA."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI’ın yanıtının tamamını kopyala, geri dön ve AI Yanıtını Yapıştır’a dokun."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "复制 AI 的完整回复，回到这里并轻点“粘贴 AI 回复”。"
+          }
+        }
+      }
+    },
+    "aiPromptTitle" : {
+      "comment" : "Title of the free screen that shows a prompt to use in an AI app (ChatGPT, Claude, Gemini) to turn notes into an HTML page; also a Library menu item and button. Short.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notiz mit KI erstellen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Make a Note with AI"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Crear nota con IA"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Créer une note avec l’IA"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Buat Catatan dengan AI"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Crea una nota con l’IA"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AIでノートを作成"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI로 노트 만들기"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Criar nota com IA"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI’dan Not Al"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "用 AI 制作笔记"
+          }
+        }
+      }
+    },
+    "cancelAction" : {
+      "comment" : "Closes the paste sheet without importing.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Abbrechen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Cancelar"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Annuler"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Batal"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Annulla"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "キャンセル"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "취소"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Cancelar"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vazgeç"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "取消"
+          }
+        }
+      }
+    },
+    "foundPage" : {
+      "comment" : "Status under the paste editor: a complete HTML page was detected.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML-Seite gefunden"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML page found"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Página HTML encontrada"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Page HTML trouvée"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Halaman HTML ditemukan"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pagina HTML trovata"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTMLページが見つかりました"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML 페이지를 찾았습니다"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Página HTML encontrada"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML sayfası bulundu"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "已找到 HTML 网页"
+          }
+        }
+      }
+    },
+    "noPageYet" : {
+      "comment" : "Status under the paste editor: no complete HTML page detected yet.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Noch keine vollständige HTML-Seite"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No complete HTML page yet"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aún no hay una página HTML completa"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pas encore de page HTML complète"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Belum ada halaman HTML lengkap"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ancora nessuna pagina HTML completa"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "まだ完全なHTMLページがありません"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "아직 완전한 HTML 페이지가 없습니다"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ainda não há uma página HTML completa"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Henüz eksiksiz bir HTML sayfası yok"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "尚未找到完整的 HTML 网页"
+          }
+        }
+      }
+    },
+    "openAction" : {
+      "comment" : "Confirms the paste sheet and opens the pasted page. Short.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Öffnen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Abrir"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ouvrir"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Buka"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Apri"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "開く"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "열기"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Abrir"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aç"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "打开"
+          }
+        }
+      }
+    },
+    "pasteHint" : {
+      "comment" : "Explanation at the top of the paste sheet.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Füge die Seite ein, die du von deiner KI bekommen hast. Text um den Code herum wird automatisch entfernt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste the page you got from your AI. Any text around the code is removed automatically."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pega la página que te dio tu IA. El texto que rodea al código se elimina automáticamente."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Collez la page fournie par votre IA. Le texte autour du code est supprimé automatiquement."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tempel halaman yang Anda dapat dari AI. Teks di sekitar kode akan dihapus otomatis."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Incolla la pagina che ti ha dato la tua IA. Il testo intorno al codice viene rimosso automaticamente."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AIから受け取ったページをペーストしてください。コードの前後の文章は自動的に取り除かれます。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI에게서 받은 페이지를 붙여넣으세요. 코드 주변의 텍스트는 자동으로 제거됩니다."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Cole a página que sua IA gerou. O texto em volta do código é removido automaticamente."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Yapay zekândan aldığın sayfayı yapıştır. Kodun etrafındaki metin otomatik olarak temizlenir."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "粘贴 AI 生成的网页。代码前后的文字会被自动移除。"
+          }
+        }
+      }
+    },
+    "pastePlaceholder" : {
+      "comment" : "Placeholder inside the empty text editor of the paste sheet.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML hier einsetzen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste HTML here"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pega el HTML aquí"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Collez le HTML ici"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tempel HTML di sini"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Incolla qui l’HTML"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ここにHTMLをペースト"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "여기에 HTML을 붙여넣으세요"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Cole o HTML aqui"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML'i buraya yapıştır"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "在此粘贴 HTML"
+          }
+        }
+      }
+    },
+    "pasteTitle" : {
+      "comment" : "Title of the screen where the user pastes a page's code copied from an AI chat; also the text editor's accessibility label. Must match Library.pasteHTML.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Seitencode einsetzen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paste Page Code"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pegar código de página"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Coller le code de la page"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tempel Kode Halaman"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Incolla codice pagina"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ページのコードをペースト"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "페이지 코드 붙여넣기"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Colar código da página"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sayfa Kodunu Yapıştır"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "粘贴页面代码"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

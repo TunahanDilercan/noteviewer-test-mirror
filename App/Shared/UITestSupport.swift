@@ -1,0 +1,91 @@
+import Foundation
+import Persistence
+
+/// Launch arguments used only by UI tests (always together with `-UITestInMemory`).
+enum UITestSupport {
+  private static var arguments: [String] { ProcessInfo.processInfo.arguments }
+
+  static var isInMemory: Bool { arguments.contains("-UITestInMemory") }
+
+  /// `-UITestImportHTML <base64>`: a document to import on launch, so reader tests do
+  /// not have to type HTML into the paste sheet.
+  static var importHTML: String? {
+    guard isInMemory,
+      let index = arguments.firstIndex(of: "-UITestImportHTML"),
+      arguments.indices.contains(index + 1),
+      let data = Data(base64Encoded: arguments[index + 1])
+    else { return nil }
+    return String(decoding: data, as: UTF8.self)
+  }
+
+  /// `-UITestSeedFolders`: three notes in folders A, B, C plus one unfiled note, so the
+  /// free folder limit can be reached from the UI.
+  static var seededNotes: [NoteSummary] {
+    guard isInMemory, arguments.contains("-UITestSeedFolders") else { return [] }
+    return [
+      NoteSummary(title: "Folder A Note", source: .paste, byteSize: 1, folder: "A"),
+      NoteSummary(title: "Folder B Note", source: .paste, byteSize: 1, folder: "B"),
+      NoteSummary(title: "Folder C Note", source: .paste, byteSize: 1, folder: "C"),
+      NoteSummary(title: "Unfiled Note", source: .paste, byteSize: 1),
+    ]
+  }
+
+  /// `-UITestBreakRender`: deletes the imported note's render copy, so the reader's load
+  /// failure and its Reload repair can be tested.
+  static var breaksRender: Bool { isInMemory && arguments.contains("-UITestBreakRender") }
+
+  /// `-UITestRecordOpenedLinks`: confirmed outside links are recorded, not opened
+  /// (`ExternalLinkOpener`), so a test can check the system is asked exactly once.
+  static var recordsOpenedLinks: Bool {
+    isInMemory && arguments.contains("-UITestRecordOpenedLinks")
+  }
+
+  /// `-UITestSeedRecoveredInk`: when writing starts, page 1 of the working copy gets a
+  /// recovered drawing (three strokes), as a conflict would leave it
+  /// (`UITestInkSeed`), so "Recover Drawing" can be tested on one simulator.
+  static var seedsRecoveredInk: Bool {
+    isInMemory && arguments.contains("-UITestSeedRecoveredInk")
+  }
+
+  /// `-UITestStoreFailsOnce`: the first attempt to open the library fails, as a full or
+  /// damaged store would; Try Again opens it.
+  @MainActor private static var storeFailuresLeft =
+    isInMemory && arguments.contains("-UITestStoreFailsOnce") ? 1 : 0
+
+  /// True (once) when this attempt to open the library must fail.
+  @MainActor static func takeStoreFailure() -> Bool {
+    guard storeFailuresLeft > 0 else { return false }
+    storeFailuresLeft -= 1
+    return true
+  }
+
+  @MainActor private static var hasOpenedFile = false
+
+  /// `-UITestOpenFile <base64 HTML>`: a real HTML file, written to a temporary folder at
+  /// launch and handed to the library (once) the way "Open in" hands one over, so a
+  /// test can open a file while the library is unavailable.
+  @MainActor static func takeOpenedFile() -> URL? {
+    guard isInMemory, !hasOpenedFile,
+      let index = arguments.firstIndex(of: "-UITestOpenFile"),
+      arguments.indices.contains(index + 1),
+      let data = Data(base64Encoded: arguments[index + 1])
+    else { return nil }
+    hasOpenedFile = true
+    let folder = FileManager.default.temporaryDirectory
+      .appending(path: "UITestOpen-\(UUID().uuidString)", directoryHint: .isDirectory)
+    let url = folder.appending(path: "Opened Lesson.html")
+    do {
+      try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+      try data.write(to: url)
+    } catch {
+      return nil
+    }
+    return url
+  }
+
+  /// `-UITestSlowRestore`: the reader waits 3 s before scrolling back to the saved
+  /// place, so a test can leave before the restore finished.
+  static var restoreDelay: Duration? {
+    isInMemory && arguments.contains("-UITestSlowRestore") ? .seconds(3) : nil
+  }
+}

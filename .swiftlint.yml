@@ -1,0 +1,60 @@
+# SwiftLint covers semantic rules only; formatting belongs to swift-format (docs/13 §9).
+included:
+  - App
+  - ShareExtension
+  - Packages
+  - Tests
+excluded:
+  - Packages/Core/.build
+  - Packages/Persistence/.build
+  - Packages/ReaderKit/.build
+  - Packages/DesignSystem/.build
+
+only_rules:
+  - force_cast
+  - force_try
+  - force_unwrapping
+  - implicitly_unwrapped_optional
+  - weak_delegate
+  - unused_closure_parameter
+  - implicit_optional_initialization
+  - empty_count
+  - first_where
+  - contains_over_first_not_nil
+  - discouraged_optional_boolean
+  - fatal_error_message
+  - file_length
+  - function_body_length
+  - type_name
+  - custom_rules
+
+file_length:
+  warning: 400
+  error: 500
+  ignore_comment_only_lines: true
+
+function_body_length:
+  warning: 40
+  error: 60
+
+custom_rules:
+  no_print:
+    name: "No print"
+    regex: '\b(print|debugPrint|NSLog)\('
+    message: "Use os.Logger with privacy annotations (docs/13 §7)."
+    severity: error
+  no_hardcoded_ui_text:
+    name: "No hard-coded UI text"
+    regex: '\b(Text|Button|Label|Toggle|Section|navigationTitle|LabeledContent)\(\s*"'
+    message: "Use generated String Catalog symbols, e.g. Text(.Library.emptyTitle) (docs/13 §5). Use Text(verbatim:) only for user data."
+    severity: error
+  no_js_bridge:
+    name: "No JavaScript bridge"
+    regex: '(WKScriptMessageHandler|addScriptMessageHandler|addScriptMessageHandlerWithReply)'
+    message: "Red line: the reader never exposes a JS bridge (docs/13 §8)."
+    severity: error
+  no_left_right_layout:
+    name: "Leading/trailing only"
+    regex: '\.(padding|frame|alignment)\([^)]*\.(left|right)\b'
+    message: "Use .leading/.trailing so RTL works (docs/13 §5.2 rule 7)."
+    severity: error

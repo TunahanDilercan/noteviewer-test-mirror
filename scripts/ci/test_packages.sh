@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# Runs every local package's tests. A failing (or crashing) package does not stop
+# the others, so one red result never hides the rest; the exit code is non-zero if
+# any package failed.
+set -uo pipefail
+
+failed=()
+run() {
+  local name="$1"
+  shift
+  echo "== $name"
+  if ! "$@"; then failed+=("$name"); fi
+}
+
+run Core swift test --package-path Packages/Core
+run Persistence swift test --package-path Packages/Persistence
+DEST="$(scripts/ci/sim_destination.sh)"
+run ReaderKit scripts/ci/test_ios_package.sh ReaderKit "$DEST"
+run DesignSystem scripts/ci/test_ios_package.sh DesignSystem "$DEST"
+
+if ((${#failed[@]})); then
+  echo "error: package tests failed: ${failed[*]}" >&2
+  exit 1
+fi

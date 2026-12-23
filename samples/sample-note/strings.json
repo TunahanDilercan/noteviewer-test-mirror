@@ -1,0 +1,178 @@
+{
+  "en": {
+    "title": "The Water Cycle", "subtitle": "A sample note — try the quiz at the end.",
+    "diagramLabel": "Diagram of the water cycle: the sun heats the sea, vapor rises into clouds, rain falls back.",
+    "sun": "Sun", "clouds": "Clouds", "rain": "Rain", "sea": "Sea",
+    "evaporationHeading": "Evaporation", "evaporationText": "The sun heats water in oceans, lakes and rivers. It turns into water vapor and rises into the air.",
+    "condensationHeading": "Condensation", "condensationText": "High up, the vapor cools and forms tiny droplets. Together they make clouds.",
+    "precipitationHeading": "Precipitation", "precipitationText": "When the droplets grow heavy, they fall as rain, snow or hail and flow back to the sea.",
+    "quizHeading": "Quick quiz",
+    "questions": [
+      {"q": "What turns liquid water into vapor?", "options": ["The sun’s heat", "Cold wind", "The moon"], "answer": 0, "why": "Heat from the sun gives water the energy to evaporate."},
+      {"q": "What are clouds made of?", "options": ["Smoke", "Tiny water droplets", "Only dust"], "answer": 1, "why": "Clouds form when cooled vapor condenses into droplets."},
+      {"q": "Which of these is precipitation?", "options": ["Fog on a window", "Snow", "Steam from tea"], "answer": 1, "why": "Rain, snow and hail fall from clouds — that is precipitation."}
+    ],
+    "correct": "Correct!", "wrong": "Not quite.", "score": "Score", "retry": "Try again",
+    "footer": "A sample note from AI Viewer. Notes you get from ChatGPT, Claude or Gemini open the same way."
+  },
+  "es": {
+    "title": "El ciclo del agua", "subtitle": "Una nota de ejemplo: prueba el cuestionario del final.",
+    "diagramLabel": "Diagrama del ciclo del agua: el sol calienta el mar, el vapor sube a las nubes y la lluvia vuelve a caer.",
+    "sun": "Sol", "clouds": "Nubes", "rain": "Lluvia", "sea": "Mar",
+    "evaporationHeading": "Evaporación", "evaporationText": "El sol calienta el agua de océanos, lagos y ríos. Se convierte en vapor de agua y sube al aire.",
+    "condensationHeading": "Condensación", "condensationText": "En lo alto, el vapor se enfría y forma gotitas. Juntas forman las nubes.",
+    "precipitationHeading": "Precipitación", "precipitationText": "Cuando las gotas pesan demasiado, caen como lluvia, nieve o granizo y vuelven al mar.",
+    "quizHeading": "Cuestionario rápido",
+    "questions": [
+      {"q": "¿Qué convierte el agua líquida en vapor?", "options": ["El calor del sol", "El viento frío", "La luna"], "answer": 0, "why": "El calor del sol da al agua la energía para evaporarse."},
+      {"q": "¿De qué están hechas las nubes?", "options": ["De humo", "De gotitas de agua", "Solo de polvo"], "answer": 1, "why": "Las nubes se forman cuando el vapor frío se condensa en gotitas."},
+      {"q": "¿Cuál de estas es una precipitación?", "options": ["Vaho en una ventana", "La nieve", "El vapor del té"], "answer": 1, "why": "La lluvia, la nieve y el granizo caen de las nubes: eso es precipitación."}
+    ],
+    "correct": "¡Correcto!", "wrong": "No exactamente.", "score": "Puntuación", "retry": "Volver a intentarlo",
+    "footer": "Una nota de ejemplo de AI Viewer. Las notas que recibes de ChatGPT, Claude o Gemini se abren igual."
+  },
+  "pt-BR": {
+    "title": "O ciclo da água", "subtitle": "Uma nota de exemplo — faça o quiz no final.",
+    "diagramLabel": "Diagrama do ciclo da água: o sol aquece o mar, o vapor sobe às nuvens e a chuva volta a cair.",
+    "sun": "Sol", "clouds": "Nuvens", "rain": "Chuva", "sea": "Mar",
+    "evaporationHeading": "Evaporação", "evaporationText": "O sol aquece a água dos oceanos, lagos e rios. Ela vira vapor de água e sobe para o ar.",
+    "condensationHeading": "Condensação", "condensationText": "Lá no alto, o vapor esfria e forma gotículas. Juntas, elas formam as nuvens.",
+    "precipitationHeading": "Precipitação", "precipitationText": "Quando as gotas ficam pesadas, caem como chuva, neve ou granizo e voltam para o mar.",
+    "quizHeading": "Quiz rápido",
+    "questions": [
+      {"q": "O que transforma a água líquida em vapor?", "options": ["O calor do sol", "O vento frio", "A lua"], "answer": 0, "why": "O calor do sol dá à água a energia para evaporar."},
+      {"q": "Do que as nuvens são feitas?", "options": ["De fumaça", "De gotículas de água", "Só de poeira"], "answer": 1, "why": "As nuvens se formam quando o vapor resfriado se condensa em gotículas."},
+      {"q": "Qual destes é uma precipitação?", "options": ["Embaçado na janela", "Neve", "Vapor do chá"], "answer": 1, "why": "Chuva, neve e granizo caem das nuvens — isso é precipitação."}
+    ],
+    "correct": "Correto!", "wrong": "Não é bem isso.", "score": "Pontuação", "retry": "Tentar de novo",
+    "footer": "Uma nota de exemplo do AI Viewer. Notas que você recebe do ChatGPT, Claude ou Gemini abrem do mesmo jeito."
+  },
+  "de": {
+    "title": "Der Wasserkreislauf", "subtitle": "Eine Beispielnotiz – probiere das Quiz am Ende.",
+    "diagramLabel": "Schema des Wasserkreislaufs: Die Sonne erwärmt das Meer, Dampf steigt zu Wolken auf, Regen fällt zurück.",
+    "sun": "Sonne", "clouds": "Wolken", "rain": "Regen", "sea": "Meer",
+    "evaporationHeading": "Verdunstung", "evaporationText": "Die Sonne erwärmt das Wasser in Meeren, Seen und Flüssen. Es wird zu Wasserdampf und steigt in die Luft.",
+    "condensationHeading": "Kondensation", "condensationText": "Weit oben kühlt der Dampf ab und bildet winzige Tröpfchen. Zusammen ergeben sie Wolken.",
+    "precipitationHeading": "Niederschlag", "precipitationText": "Werden die Tropfen schwer, fallen sie als Regen, Schnee oder Hagel und fließen zurück ins Meer.",
+    "quizHeading": "Kurzes Quiz",
+    "questions": [
+      {"q": "Was verwandelt flüssiges Wasser in Dampf?", "options": ["Die Wärme der Sonne", "Kalter Wind", "Der Mond"], "answer": 0, "why": "Die Wärme der Sonne gibt dem Wasser die Energie zum Verdunsten."},
+      {"q": "Woraus bestehen Wolken?", "options": ["Aus Rauch", "Aus winzigen Wassertröpfchen", "Nur aus Staub"], "answer": 1, "why": "Wolken entstehen, wenn abgekühlter Dampf zu Tröpfchen kondensiert."},
+      {"q": "Was davon ist Niederschlag?", "options": ["Beschlag am Fenster", "Schnee", "Dampf vom Tee"], "answer": 1, "why": "Regen, Schnee und Hagel fallen aus Wolken – das ist Niederschlag."}
+    ],
+    "correct": "Richtig!", "wrong": "Nicht ganz.", "score": "Punkte", "retry": "Noch einmal",
+    "footer": "Eine Beispielnotiz von AI Viewer. Notizen aus ChatGPT, Claude oder Gemini öffnen sich genauso."
+  },
+  "fr": {
+    "title": "Le cycle de l’eau", "subtitle": "Une note d’exemple — essayez le quiz à la fin.",
+    "diagramLabel": "Schéma du cycle de l’eau : le soleil chauffe la mer, la vapeur monte dans les nuages, la pluie retombe.",
+    "sun": "Soleil", "clouds": "Nuages", "rain": "Pluie", "sea": "Mer",
+    "evaporationHeading": "Évaporation", "evaporationText": "Le soleil chauffe l’eau des océans, des lacs et des rivières. Elle se transforme en vapeur et monte dans l’air.",
+    "condensationHeading": "Condensation", "condensationText": "En altitude, la vapeur se refroidit et forme de minuscules gouttelettes. Ensemble, elles forment les nuages.",
+    "precipitationHeading": "Précipitations", "precipitationText": "Quand les gouttes deviennent lourdes, elles tombent en pluie, neige ou grêle et retournent à la mer.",
+    "quizHeading": "Petit quiz",
+    "questions": [
+      {"q": "Qu’est-ce qui transforme l’eau liquide en vapeur ?", "options": ["La chaleur du soleil", "Le vent froid", "La lune"], "answer": 0, "why": "La chaleur du soleil donne à l’eau l’énergie de s’évaporer."},
+      {"q": "De quoi sont faits les nuages ?", "options": ["De fumée", "De minuscules gouttelettes d’eau", "Seulement de poussière"], "answer": 1, "why": "Les nuages se forment quand la vapeur refroidie se condense en gouttelettes."},
+      {"q": "Lequel de ces exemples est une précipitation ?", "options": ["La buée sur une vitre", "La neige", "La vapeur du thé"], "answer": 1, "why": "La pluie, la neige et la grêle tombent des nuages : ce sont des précipitations."}
+    ],
+    "correct": "Bonne réponse !", "wrong": "Pas tout à fait.", "score": "Score", "retry": "Réessayer",
+    "footer": "Une note d’exemple d’AI Viewer. Les notes reçues de ChatGPT, Claude ou Gemini s’ouvrent de la même façon."
+  },
+  "it": {
+    "title": "Il ciclo dell’acqua", "subtitle": "Una nota di esempio: prova il quiz alla fine.",
+    "diagramLabel": "Schema del ciclo dell’acqua: il sole scalda il mare, il vapore sale nelle nuvole, la pioggia ricade.",
+    "sun": "Sole", "clouds": "Nuvole", "rain": "Pioggia", "sea": "Mare",
+    "evaporationHeading": "Evaporazione", "evaporationText": "Il sole scalda l’acqua di oceani, laghi e fiumi. Diventa vapore acqueo e sale nell’aria.",
+    "condensationHeading": "Condensazione", "condensationText": "In alto il vapore si raffredda e forma minuscole goccioline. Insieme formano le nuvole.",
+    "precipitationHeading": "Precipitazioni", "precipitationText": "Quando le gocce diventano pesanti, cadono come pioggia, neve o grandine e tornano al mare.",
+    "quizHeading": "Quiz veloce",
+    "questions": [
+      {"q": "Che cosa trasforma l’acqua liquida in vapore?", "options": ["Il calore del sole", "Il vento freddo", "La luna"], "answer": 0, "why": "Il calore del sole dà all’acqua l’energia per evaporare."},
+      {"q": "Di che cosa sono fatte le nuvole?", "options": ["Di fumo", "Di minuscole goccioline d’acqua", "Solo di polvere"], "answer": 1, "why": "Le nuvole si formano quando il vapore raffreddato si condensa in goccioline."},
+      {"q": "Quale di questi è una precipitazione?", "options": ["La condensa su un vetro", "La neve", "Il vapore del tè"], "answer": 1, "why": "Pioggia, neve e grandine cadono dalle nuvole: sono precipitazioni."}
+    ],
+    "correct": "Giusto!", "wrong": "Non proprio.", "score": "Punteggio", "retry": "Riprova",
+    "footer": "Una nota di esempio di AI Viewer. Le note che ricevi da ChatGPT, Claude o Gemini si aprono allo stesso modo."
+  },
+  "ja": {
+    "title": "水の循環", "subtitle": "サンプルノートです。最後のクイズを試してみましょう。",
+    "diagramLabel": "水の循環の図：太陽が海を温め、水蒸気が雲になり、雨が降って戻ります。",
+    "sun": "太陽", "clouds": "雲", "rain": "雨", "sea": "海",
+    "evaporationHeading": "蒸発", "evaporationText": "太陽が海や湖、川の水を温めます。水は水蒸気になって空気中へ上がっていきます。",
+    "condensationHeading": "凝結", "condensationText": "上空で水蒸気が冷えると、小さな水滴になります。その水滴が集まって雲になります。",
+    "precipitationHeading": "降水", "precipitationText": "水滴が重くなると、雨や雪、ひょうとなって降り、海へ戻っていきます。",
+    "quizHeading": "ミニクイズ",
+    "questions": [
+      {"q": "液体の水を水蒸気に変えるものは？", "options": ["太陽の熱", "冷たい風", "月"], "answer": 0, "why": "太陽の熱が、水が蒸発するためのエネルギーになります。"},
+      {"q": "雲は何でできている？", "options": ["煙", "小さな水滴", "ほこりだけ"], "answer": 1, "why": "冷えた水蒸気が凝結して水滴になり、雲ができます。"},
+      {"q": "降水にあたるのはどれ？", "options": ["窓のくもり", "雪", "お茶の湯気"], "answer": 1, "why": "雨・雪・ひょうは雲から降ってくるので、降水です。"}
+    ],
+    "correct": "正解！", "wrong": "おしい！", "score": "スコア", "retry": "もう一度",
+    "footer": "AI Viewerのサンプルノートです。ChatGPT、Claude、Geminiから届いたノートも同じように開けます。"
+  },
+  "ko": {
+    "title": "물의 순환", "subtitle": "예시 노트입니다. 마지막 퀴즈를 풀어 보세요.",
+    "diagramLabel": "물의 순환 그림: 태양이 바다를 데우고, 수증기가 구름이 되며, 비가 다시 내립니다.",
+    "sun": "태양", "clouds": "구름", "rain": "비", "sea": "바다",
+    "evaporationHeading": "증발", "evaporationText": "태양이 바다, 호수, 강의 물을 데웁니다. 물은 수증기가 되어 공기 중으로 올라갑니다.",
+    "condensationHeading": "응결", "condensationText": "높은 곳에서 수증기가 식으면 작은 물방울이 됩니다. 물방울이 모여 구름이 됩니다.",
+    "precipitationHeading": "강수", "precipitationText": "물방울이 무거워지면 비, 눈, 우박이 되어 내리고 다시 바다로 흘러갑니다.",
+    "quizHeading": "간단 퀴즈",
+    "questions": [
+      {"q": "액체 상태의 물을 수증기로 바꾸는 것은?", "options": ["태양의 열", "차가운 바람", "달"], "answer": 0, "why": "태양의 열이 물이 증발할 에너지를 줍니다."},
+      {"q": "구름은 무엇으로 이루어져 있을까요?", "options": ["연기", "작은 물방울", "먼지만"], "answer": 1, "why": "식은 수증기가 물방울로 응결하면 구름이 생깁니다."},
+      {"q": "다음 중 강수는?", "options": ["창문의 김 서림", "눈", "차에서 나는 김"], "answer": 1, "why": "비, 눈, 우박은 구름에서 내리므로 강수입니다."}
+    ],
+    "correct": "정답!", "wrong": "아쉬워요.", "score": "점수", "retry": "다시 풀기",
+    "footer": "AI Viewer 예시 노트입니다. ChatGPT, Claude, Gemini에서 받은 노트도 똑같이 열립니다."
+  },
+  "zh-Hans": {
+    "title": "水循环", "subtitle": "这是一份示例笔记，试试最后的小测验吧。",
+    "diagramLabel": "水循环示意图：太阳加热海水，水蒸气上升形成云，雨水落回地面。",
+    "sun": "太阳", "clouds": "云", "rain": "雨", "sea": "海洋",
+    "evaporationHeading": "蒸发", "evaporationText": "太阳加热海洋、湖泊和河流中的水，水变成水蒸气升入空中。",
+    "condensationHeading": "凝结", "condensationText": "在高空，水蒸气冷却后形成细小的水滴，许多水滴聚在一起就成了云。",
+    "precipitationHeading": "降水", "precipitationText": "水滴变重后，会以雨、雪或冰雹的形式落下，再流回大海。",
+    "quizHeading": "小测验",
+    "questions": [
+      {"q": "是什么让液态水变成水蒸气？", "options": ["太阳的热量", "冷风", "月亮"], "answer": 0, "why": "太阳的热量为水的蒸发提供了能量。"},
+      {"q": "云是由什么组成的？", "options": ["烟", "细小的水滴", "只有灰尘"], "answer": 1, "why": "冷却的水蒸气凝结成水滴，就形成了云。"},
+      {"q": "下面哪一项属于降水？", "options": ["窗户上的雾气", "雪", "茶冒出的热气"], "answer": 1, "why": "雨、雪和冰雹都从云中落下，这就是降水。"}
+    ],
+    "correct": "回答正确！", "wrong": "差一点。", "score": "得分", "retry": "再试一次",
+    "footer": "这是 AI Viewer 的示例笔记。来自 ChatGPT、Claude 或 Gemini 的笔记也会这样打开。"
+  },
+  "tr": {
+    "title": "Su Döngüsü", "subtitle": "Örnek bir not — sondaki testi dene.",
+    "diagramLabel": "Su döngüsü şeması: Güneş denizi ısıtır, buhar yükselip bulut olur, yağmur geri yağar.",
+    "sun": "Güneş", "clouds": "Bulutlar", "rain": "Yağmur", "sea": "Deniz",
+    "evaporationHeading": "Buharlaşma", "evaporationText": "Güneş okyanus, göl ve nehirlerdeki suyu ısıtır. Su, su buharına dönüşür ve havaya yükselir.",
+    "condensationHeading": "Yoğuşma", "condensationText": "Yukarıda buhar soğur ve minik damlacıklar oluşturur. Bu damlacıklar bir araya gelip bulutları oluşturur.",
+    "precipitationHeading": "Yağış", "precipitationText": "Damlalar ağırlaşınca yağmur, kar ya da dolu olarak düşer ve denize geri akar.",
+    "quizHeading": "Kısa test",
+    "questions": [
+      {"q": "Sıvı suyu buhara ne dönüştürür?", "options": ["Güneşin ısısı", "Soğuk rüzgâr", "Ay"], "answer": 0, "why": "Güneşin ısısı, suya buharlaşması için gereken enerjiyi verir."},
+      {"q": "Bulutlar neden oluşur?", "options": ["Dumandan", "Minik su damlacıklarından", "Yalnızca tozdan"], "answer": 1, "why": "Soğuyan buhar damlacıklara yoğuşunca bulutlar oluşur."},
+      {"q": "Hangisi bir yağış türüdür?", "options": ["Camdaki buğu", "Kar", "Çaydan çıkan buhar"], "answer": 1, "why": "Yağmur, kar ve dolu buluttan düşer; buna yağış denir."}
+    ],
+    "correct": "Doğru!", "wrong": "Tam değil.", "score": "Puan", "retry": "Tekrar dene",
+    "footer": "AI Viewer'dan örnek bir not. ChatGPT, Claude ya da Gemini'den gelen notlar da aynı şekilde açılır."
+  },
+  "id": {
+    "title": "Siklus Air", "subtitle": "Contoh catatan — coba kuis di bagian akhir.",
+    "diagramLabel": "Diagram siklus air: matahari memanaskan laut, uap naik menjadi awan, hujan turun kembali.",
+    "sun": "Matahari", "clouds": "Awan", "rain": "Hujan", "sea": "Laut",
+    "evaporationHeading": "Penguapan", "evaporationText": "Matahari memanaskan air di laut, danau, dan sungai. Air berubah menjadi uap dan naik ke udara.",
+    "condensationHeading": "Kondensasi", "condensationText": "Di ketinggian, uap mendingin dan membentuk butiran kecil. Butiran itu berkumpul menjadi awan.",
+    "precipitationHeading": "Presipitasi", "precipitationText": "Saat butiran menjadi berat, air jatuh sebagai hujan, salju, atau es lalu mengalir kembali ke laut.",
+    "quizHeading": "Kuis singkat",
+    "questions": [
+      {"q": "Apa yang mengubah air cair menjadi uap?", "options": ["Panas matahari", "Angin dingin", "Bulan"], "answer": 0, "why": "Panas matahari memberi air energi untuk menguap."},
+      {"q": "Awan terbuat dari apa?", "options": ["Asap", "Butiran air kecil", "Hanya debu"], "answer": 1, "why": "Awan terbentuk saat uap yang dingin mengembun menjadi butiran."},
+      {"q": "Manakah yang termasuk presipitasi?", "options": ["Embun di jendela", "Salju", "Uap dari teh"], "answer": 1, "why": "Hujan, salju, dan es jatuh dari awan — itulah presipitasi."}
+    ],
+    "correct": "Benar!", "wrong": "Belum tepat.", "score": "Skor", "retry": "Coba lagi",
+    "footer": "Contoh catatan dari AI Viewer. Catatan dari ChatGPT, Claude, atau Gemini terbuka dengan cara yang sama."
+  }
+}

@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# UI tests on the newest iPad simulator, with the build `test_iphone.sh` made.
+set -uo pipefail
+
+if ! scripts/ci/ipad_ready.sh; then
+  echo "| UI tests (iPad): no test products | 0 | 1 |" >>build/timings.md
+  exit 1
+fi
+DEST="$(scripts/ci/sim_destination.sh iPad 2>>build/destinations.txt)"
+scripts/ci/timed.sh "UI tests (iPad)" scripts/ci/limit.sh "${UI_LIMIT:-40}" xcodebuild test-without-building \
+  -project "${PROJECT:-HTMLAIViewer.xcodeproj}" -scheme "${SCHEME:-HTMLAIViewer}" \
+  -destination "$DEST" -derivedDataPath build/DerivedData \
+  -only-testing:HTMLAIViewerUITests \
+  -resultBundlePath build/iPadTests.xcresult CODE_SIGNING_ALLOWED=NO

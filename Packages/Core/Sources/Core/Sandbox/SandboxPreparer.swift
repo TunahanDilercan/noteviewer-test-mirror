@@ -1,0 +1,50 @@
+/// Produces the render copy of a note: the original document with a security prefix, and
+/// with libraries the app carries read from the app instead of a CDN.
+///
+/// The prefix goes right after the DOCTYPE, before anything the document contains, so
+/// the policy is in force before the first script runs. A second CSP from the document
+/// can only restrict further, never relax ours. Port of webapp `prepareSiteForSandbox`
+/// without the CDN allow-list and the storage shim (each note gets a real origin).
+public enum SandboxPreparer {
+  /// Bump when the prefix changes, so stored render copies are regenerated
+  /// (`isCurrent`). 2: print rule for diagrams and the version marker. 3: bundled
+  /// libraries (`OfflineLibrary`).
+  public static let version = 3
+
+  /// Names the prefix version inside the render copy.
+  public static var marker: String { "<meta name=\"note-sandbox\" content=\"\(version)\">" }
+
+  /// Only for printing and the paged PDF (the working copy for writing, PDF export):
+  /// a diagram, picture, table or code block that would straddle a page break starts
+  /// on the next page instead of being cut in two. Element selectors only, so a note's
+  /// own print rules (classes, ids) win.
+  public static let printRule =
+    "<style media=\"print\">svg,img,canvas,video,figure,table,pre,blockquote"
+    + "{break-inside:avoid}</style>"
+
+  /// Whether a render copy was made by this version. `head` is the start of the file;
+  /// the prefix sits within the first few hundred bytes.
+  public static func isCurrent(head: String) -> Bool {
+    head.contains(marker)
+  }
+
+  public static func prepare(_ html: String, policy: SandboxPolicy = .offline) -> String {
+    let source = OfflineLibrary.localize(html.withoutByteOrderMark)
+
+    var prefix = "<meta charset=\"utf-8\">" + marker
+    prefix += "<meta http-equiv=\"Content-Security-Policy\" "
+    prefix += "content=\"\(policy.contentSecurityPolicy)\">"
+    prefix += "<meta name=\"referrer\" content=\"no-referrer\">"
+    if !DocumentInspector.hasViewport(source) {
+      prefix += "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
+    }
+    prefix += printRule
+
+    guard let doctype = source.firstMatch(of: /^\s*<!doctype[^>]*>/.ignoresCase()) else {
+      // Without a DOCTYPE the page is in quirks mode anyway; the prefix goes first.
+      return prefix + source
+    }
+    let split = doctype.range.upperBound
+    return String(source[..<split]) + prefix + String(source[split...])
+  }
+}
