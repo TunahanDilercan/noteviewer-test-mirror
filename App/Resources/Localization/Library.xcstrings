@@ -1376,7 +1376,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "In Ordner bewegen …"
+            "value" : "In Ordner bewegen …"
           }
         },
         "en" : {
@@ -2312,7 +2312,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Notizen werden geöffnet …"
+            "value" : "Notizen werden geöffnet …"
           }
         },
         "en" : {

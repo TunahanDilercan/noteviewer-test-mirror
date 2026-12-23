@@ -22,29 +22,26 @@ struct WelcomeSheet: View {
   let onChoosePlace: (FirstNotePlace) -> Void
 
   var body: some View {
-    NavigationStack {
-      ScrollView {
-        Group {
-          switch step {
-          case .goal: goalQuestion
-          case .place: placeQuestion
-          }
+    ScrollView {
+      Group {
+        switch step {
+        case .goal: goalQuestion
+        case .place: placeQuestion
         }
-        .padding(Spacing.l)
-        .readableContentWidth()
-        .transition(.opacity)
       }
-      .scrollBounceBehavior(.basedOnSize)
-      .navigationBarTitleDisplayMode(.inline)
-      .toolbar { toolbarContent }
+      .padding(Spacing.l)
+      .readableContentWidth()
+      .transition(.opacity)
     }
+    .scrollBounceBehavior(.basedOnSize)
     .onChange(of: step) { isTitleFocused = true }
   }
 
-  @ToolbarContentBuilder
-  private var toolbarContent: some ToolbarContent {
-    if step == .place {
-      ToolbarItem(placement: .topBarLeading) {
+  /// In the page, not in a bar: it grows with Dynamic Type, and the question stays in the
+  /// same place when Back appears.
+  private var progressRow: some View {
+    HStack(spacing: Spacing.xs) {
+      if step == .place {
         Button {
           show(.goal)
         } label: {
@@ -54,10 +51,16 @@ struct WelcomeSheet: View {
             Image(systemName: "chevron.backward")
           }
           .labelStyle(.iconOnly)
+          .frame(minWidth: Metrics.minTapTarget, minHeight: Metrics.minTapTarget)
+          .contentShape(.rect)
         }
         .accessibilityIdentifier("welcome.back")
       }
+      // Not secondary: at this size it is too faint on the gray sheet of an iPad.
+      Text(.Welcome.progress(step.rawValue + 1, Step.allCases.count))
+        .font(.subheadline)
     }
+    .frame(minHeight: Metrics.minTapTarget)
   }
 
   private var skipButton: some View {
@@ -114,10 +117,7 @@ struct WelcomeSheet: View {
     @ViewBuilder answers: () -> some View
   ) -> some View {
     VStack(alignment: .leading, spacing: Spacing.s) {
-      // In the page, not in the bar: there neither text would grow with Dynamic Type.
-      Text(.Welcome.progress(step.rawValue + 1, Step.allCases.count))
-        .font(.subheadline)
-        .foregroundStyle(.secondary)
+      progressRow
       Text(title)
         .font(.largeTitle.bold())
         .fixedSize(horizontal: false, vertical: true)

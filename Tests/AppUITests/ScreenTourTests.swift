@@ -21,15 +21,20 @@ final class ScreenTourTests: XCTestCase {
     XCTAssertTrue(exams.waitForExistence(timeout: 30))
     picture(of: app, "welcome-1")
     try AccessibilityAudit.run(on: app, overSheet: true)
+    let firstTitle = app.staticTexts["welcome.title"].frame.minY
     exams.tap()
     let sample = app.buttons["welcome.place.nowhereYet"]
     XCTAssertTrue(sample.waitForExistence(timeout: 30))
     picture(of: app, "welcome-2")
+    XCTAssertEqual(
+      app.staticTexts["welcome.title"].frame.minY, firstTitle, accuracy: 1,
+      "the question stays in its place")
     try AccessibilityAudit.run(on: app, overSheet: true)
     sample.tap()
     XCTAssertTrue(app.webViews.staticTexts["The Water Cycle"].waitForExistence(timeout: 60))
-    _ = app.staticTexts["Write on This Note"].waitForExistence(timeout: 10)
+    let hasTip = app.staticTexts["Write on This Note"].waitForExistence(timeout: 15)
     picture(of: app, "welcome-3-sample-with-tip")
+    XCTAssertTrue(hasTip, "the tip points at Write")
   }
 
   /// Skipping leaves an ordinary empty library, and the answer changes the AI prompt.

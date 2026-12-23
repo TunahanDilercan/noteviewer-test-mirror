@@ -43,6 +43,11 @@ jobs:
           chmod +x scripts/ci/*.sh
           xcodegen generate
           python3 scripts/patch_known_regions.py HTMLAIViewer.xcodeproj/project.pbxproj
+      # A test that waits long says nothing about who was busy: the app or the machine.
+      - name: Watch the load
+        run: |
+          nohup bash -c 'while true; do date -u; top -l 2 -s 1 -o cpu -n 8 -stats pid,command,cpu,mem \
+            | tail -n 9; uptime; sleep 8; done' > "$RUNNER_TEMP/load.log" 2>&1 &
       - name: Build and test (iPhone)
         run: scripts/ci/test_iphone.sh
       - name: UI tests (iPad)
@@ -59,6 +64,9 @@ jobs:
             xcrun xcresulttool get test-results summary --path "build/$bundle.xcresult" \
               > "build/$bundle.summary.json" || true
           done
+      - name: Keep the load
+        if: always()
+        run: mkdir -p build && cp "$RUNNER_TEMP/load.log" build/load.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:

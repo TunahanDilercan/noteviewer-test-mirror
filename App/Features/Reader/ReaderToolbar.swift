@@ -76,7 +76,10 @@ private struct ReaderModeSwitch: View {
   let isCompact: Bool
   let start: () -> Void
   let stop: () -> Void
+  /// A tip asked for while the reader is still sliding in is never shown.
+  @State private var hasSettled = false
   private let tip = WriteTip()
+  private var shownTip: (any Tip)? { hasSettled ? tip : nil }
 
   var body: some View {
     Picker(selection: selection) {
@@ -89,7 +92,11 @@ private struct ReaderModeSwitch: View {
     .fixedSize()
     .disabled(isPreparing)
     .accessibilityIdentifier("reader.mode")
-    .popoverTip(tip)
+    .popoverTip(shownTip)
+    .task {
+      try? await Task.sleep(for: .seconds(1))
+      hasSettled = true
+    }
     .onChange(of: isWriting, initial: true) { _, isWriting in
       if isWriting { tip.invalidate(reason: .actionPerformed) }
     }
