@@ -5,6 +5,18 @@
       "comment" : "Product name shown as the navigation title. Brand name: keep identical in every language.",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
@@ -47,6 +59,12 @@
             "value" : "HTML AI&Viewer"
           }
         },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
@@ -54,6 +72,30 @@
           }
         },
         "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "hr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTML AI&Viewer"
@@ -89,6 +131,18 @@
             "value" : "HTML AI&Viewer"
           }
         },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
@@ -113,6 +167,12 @@
             "value" : "HTML AI&Viewer"
           }
         },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
@@ -131,7 +191,31 @@
             "value" : "HTML AI&Viewer"
           }
         },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
         "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "th" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTML AI&Viewer"
@@ -149,7 +233,19 @@
             "value" : "HTML AI&Viewer"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTML AI&Viewer"

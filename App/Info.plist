@@ -53,6 +53,22 @@
 		<string>ro</string>
 		<string>el</string>
 		<string>ca</string>
+		<string>hr</string>
+		<string>sl</string>
+		<string>es-419</string>
+		<string>pt-PT</string>
+		<string>fr-CA</string>
+		<string>zh-Hant</string>
+		<string>vi</string>
+		<string>th</string>
+		<string>ms</string>
+		<string>hi</string>
+		<string>ar</string>
+		<string>he</string>
+		<string>bn</string>
+		<string>mr</string>
+		<string>ta</string>
+		<string>te</string>
 	</array>
 	<!-- "Open in" for .html files. Alternate: we never try to become the default
 	     HTML handler. The system copies the file into our container (no in-place

@@ -4,6 +4,18 @@
     "CFBundleDisplayName" : {
       "comment" : "Home Screen name. Max ~12 characters or iOS truncates it. Brand: keep identical.",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
@@ -46,6 +58,12 @@
             "value" : "AI Viewer"
           }
         },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
@@ -53,6 +71,30 @@
           }
         },
         "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "hr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"
@@ -88,6 +130,18 @@
             "value" : "AI Viewer"
           }
         },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
@@ -112,6 +166,12 @@
             "value" : "AI Viewer"
           }
         },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
@@ -130,7 +190,31 @@
             "value" : "AI Viewer"
           }
         },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "th" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"
@@ -148,7 +232,19 @@
             "value" : "AI Viewer"
           }
         },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"

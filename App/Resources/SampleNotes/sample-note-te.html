@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="te" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>నీటి చక్రం</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff; --fg: #1c1c1e; --muted: #6c6c70; --card: #f2f2f7;
+    --accent: #b83a0e; --good: #248a3d; --bad: #c4321f; --line: #d1d1d6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000; --fg: #f2f2f7; --muted: #aeaeb2; --card: #1c1c1e;
+      --accent: #cc4a12; --good: #30d158; --bad: #ff6961; --line: #38383a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: -apple-system-body; font-family: system-ui, -apple-system, sans-serif;
+    line-height: 1.5; -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 42rem; margin: 0 auto; padding: 1.25rem 1rem 3rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0.5rem 0 0.25rem; }
+  h2 { font-size: 1.25rem; margin: 1.75rem 0 0.5rem; }
+  .subtitle { color: var(--muted); margin: 0 0 1rem; }
+  figure { margin: 1rem 0; }
+  svg { width: 100%; height: auto; display: block; }
+  svg text { fill: var(--fg); font: 600 15px system-ui, sans-serif; }
+  .question { background: var(--card); border-radius: 14px; padding: 1rem; margin: 1rem 0; }
+  .question p { margin: 0 0 0.75rem; font-weight: 600; }
+  .question button {
+    display: block; width: 100%; min-height: 44px; margin: 0.4rem 0; padding: 0.6rem 0.9rem;
+    text-align: start; font: inherit; color: var(--fg); background: var(--bg);
+    border: 1.5px solid var(--line); border-radius: 10px;
+  }
+  .question button:focus-visible { outline: 3px solid var(--fg); outline-offset: 2px; }
+  .question button.good { border-color: var(--good); }
+  .question button.bad { border-color: var(--bad); }
+  .feedback { margin: 0.5rem 0 0; min-height: 1.5em; }
+  .feedback.good { color: var(--good); }
+  .feedback.bad { color: var(--bad); }
+  .score { font-weight: 700; font-size: 1.1rem; }
+  .retry {
+    min-height: 44px; padding: 0.6rem 1.2rem; font: inherit; font-weight: 600;
+    color: #fff; background: var(--accent); border: 0; border-radius: 10px;
+  }
+  footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.9rem; }
+  /* On paper pages: a heading stays with its text, a question with its answers. */
+  @media print { section { break-inside: avoid; } .retry { display: none; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>నీటి చక్రం</h1>
+  <p class="subtitle">ఇది ఒక నమూనా నోట్. చివర్లో ఉన్న క్విజ్‌ను ప్రయత్నించండి.</p>
+
+  <figure aria-label="నీటి చక్రం రేఖాచిత్రం: సూర్యుడు సముద్రాన్ని వేడి చేస్తాడు, ఆవిరి పైకి లేచి మేఘాలుగా మారుతుంది, నీరు వర్షంగా తిరిగి వస్తుంది.">
+    <svg viewBox="0 0 360 200" role="img" aria-label="నీటి చక్రం రేఖాచిత్రం: సూర్యుడు సముద్రాన్ని వేడి చేస్తాడు, ఆవిరి పైకి లేచి మేఘాలుగా మారుతుంది, నీరు వర్షంగా తిరిగి వస్తుంది.">
+      <circle cx="52" cy="46" r="24" fill="#ffcc00"/>
+      <text x="52" y="92" text-anchor="middle">సూర్యుడు</text>
+      <ellipse cx="230" cy="46" rx="58" ry="24" fill="#aeaeb2"/>
+      <text x="230" y="92" text-anchor="middle">మేఘాలు</text>
+      <path d="M210 104 l-6 16 M232 104 l-6 16 M254 104 l-6 16" stroke="#0a84ff" stroke-width="4" stroke-linecap="round"/>
+      <text x="300" y="124" text-anchor="middle">వర్షం</text>
+      <rect x="0" y="160" width="360" height="40" fill="#0a84ff" opacity="0.6"/>
+      <text x="180" y="186" text-anchor="middle">సముద్రం</text>
+      <path d="M90 150 C110 110 140 80 170 60" fill="none" stroke="#ff9500" stroke-width="3" stroke-dasharray="6 6"/>
+    </svg>
+  </figure>
+
+  <section>
+    <h2>బాష్పీభవనం</h2>
+    <p>సూర్యుడు మహాసముద్రాలు, సరస్సులు, నదుల్లోని నీటిని వేడి చేస్తాడు. ఆ నీరు ఆవిరిగా మారి గాలిలోకి లేస్తుంది.</p>
+  </section>
+  <section>
+    <h2>సాంద్రీకరణ</h2>
+    <p>ఎత్తులో ఆవిరి చల్లబడి చాలా చిన్న నీటి బిందువులుగా మారుతుంది. అవన్నీ కలిసి మేఘాలను ఏర్పరుస్తాయి.</p>
+  </section>
+  <section>
+    <h2>అవపాతం</h2>
+    <p>నీటి బిందువులు బరువెక్కినప్పుడు వర్షం, మంచు లేదా వడగళ్లుగా కురిసి, ప్రవహిస్తూ తిరిగి సముద్రంలో కలుస్తాయి.</p>
+  </section>
+
+  <section>
+    <h2 id="quiz">చిన్న క్విజ్</h2>
+    <div id="first-question"></div>
+  </section>
+  <div id="questions"></div>
+  <p class="score" id="score" aria-live="polite"></p>
+  <button class="retry" id="retry" type="button">మళ్ళీ ప్రయత్నించండి</button>
+
+  <footer>AI Viewer నుండి ఒక నమూనా నోట్. ChatGPT, Claude లేదా Gemini నుండి వచ్చే నోట్స్ కూడా ఇలాగే తెరుచుకుంటాయి.</footer>
+</main>
+<script>
+  var QUESTIONS = [{"q": "ద్రవ స్థితిలో ఉన్న నీటిని ఆవిరిగా మార్చేది ఏది?", "options": ["సూర్యుడి వేడి", "చల్లని గాలి", "చంద్రుడు"], "answer": 0, "why": "నీరు ఆవిరి కావడానికి కావలసిన శక్తిని సూర్యుడి వేడి ఇస్తుంది."}, {"q": "మేఘాలు దేనితో ఏర్పడతాయి?", "options": ["పొగతో", "చాలా చిన్న నీటి బిందువులతో", "కేవలం ధూళితో"], "answer": 1, "why": "చల్లబడిన ఆవిరి నీటి బిందువులుగా మారినప్పుడు మేఘాలు ఏర్పడతాయి."}, {"q": "వీటిలో అవపాతం ఏది?", "options": ["కిటికీ అద్దంపై చేరిన తేమ", "మంచు కురవడం", "టీ నుండి వచ్చే ఆవిరి"], "answer": 1, "why": "వర్షం, మంచు, వడగళ్లు మేఘాల నుండి కురుస్తాయి. ఇదే అవపాతం."}];
+  var TEXT = { correct: "సరైన సమాధానం!", wrong: "పూర్తిగా సరికాదు.", score: "స్కోర్" };
+  var KEY = "sample-note-answers";
+
+  function load() {
+    try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { return {}; }
+  }
+  function save(answers) {
+    try { localStorage.setItem(KEY, JSON.stringify(answers)); } catch (e) {}
+  }
+  function render() {
+    var answers = load();
+    var root = document.getElementById("questions");
+    var first = document.getElementById("first-question");
+    root.innerHTML = "";
+    first.innerHTML = "";
+    var correct = 0;
+    QUESTIONS.forEach(function (q, qi) {
+      var box = document.createElement("section");
+      box.className = "question";
+      var prompt = document.createElement("p");
+      prompt.textContent = (qi + 1) + ". " + q.q;
+      box.appendChild(prompt);
+      var feedback = document.createElement("p");
+      feedback.className = "feedback";
+      feedback.setAttribute("aria-live", "polite");
+      q.options.forEach(function (option, oi) {
+        var button = document.createElement("button");
+        button.type = "button";
+        button.textContent = option;
+        if (answers[qi] !== undefined) {
+          if (oi === q.answer) button.classList.add("good");
+          if (oi === answers[qi] && oi !== q.answer) button.classList.add("bad");
+        }
+        button.addEventListener("click", function () {
+          var next = load();
+          next[qi] = oi;
+          save(next);
+          render();
+        });
+        box.appendChild(button);
+      });
+      if (answers[qi] !== undefined) {
+        var ok = answers[qi] === q.answer;
+        if (ok) correct += 1;
+        feedback.className = "feedback " + (ok ? "good" : "bad");
+        feedback.textContent = (ok ? "✓ " + TEXT.correct : "✗ " + TEXT.wrong) + " " + q.why;
+      }
+      box.appendChild(feedback);
+      (qi === 0 ? first : root).appendChild(box);
+    });
+    var answered = Object.keys(answers).length;
+    document.getElementById("score").textContent =
+      answered ? TEXT.score + ": " + correct + " / " + QUESTIONS.length : "";
+  }
+  document.getElementById("retry").addEventListener("click", function () {
+    save({});
+    render();
+  });
+  render();
+</script>
+</body>
+</html>

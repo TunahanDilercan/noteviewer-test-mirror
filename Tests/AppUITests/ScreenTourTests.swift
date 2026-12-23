@@ -11,6 +11,10 @@ final class ScreenTourTests: XCTestCase {
     try tour("dark-de", language: "de", locale: "de_DE", extra: ["-UITestDark"])
   }
 
+  /// The whole interface is mirrored: bars, the grid, menus, the page and the writing tools.
+  @MainActor
+  func testTourArabic() throws { try tour("rtl-ar", language: "ar", locale: "ar_SA") }
+
   /// First launch: two questions, then the sample note to write on.
   @MainActor
   func testWelcomeLeadsToTheSampleNote() throws {

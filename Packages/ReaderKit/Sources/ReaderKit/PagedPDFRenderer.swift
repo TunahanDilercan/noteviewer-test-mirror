@@ -37,9 +37,11 @@ enum PagedPDFRenderer {
 
     var drawnPages = 0
     let data = UIGraphicsPDFRenderer(bounds: paperRect).pdfData { context in
-      let pages = renderer.numberOfPages
+      var pages = renderer.numberOfPages
       guard (1...maxPages).contains(pages) else { return }
       renderer.prepare(forDrawingPages: NSRange(location: 0, length: pages))
+      // The space below the last line can spill over to a sheet with nothing on it.
+      while pages > 1, isBlank(page: pages - 1, of: renderer) { pages -= 1 }
       for page in 0..<pages {
         context.beginPage()
         renderer.drawPage(at: page, in: context.pdfContextBounds)
@@ -47,6 +49,26 @@ enum PagedPDFRenderer {
       }
     }
     return accept(data, pageCount: drawnPages)
+  }
+
+  /// Whether every pixel of a page has the same colour.
+  private static func isBlank(page: Int, of renderer: UIPrintPageRenderer) -> Bool {
+    let width = Int(renderer.paperRect.width)
+    let height = Int(renderer.paperRect.height)
+    var pixels = [UInt32](repeating: 0, count: width * height)
+    let drawn = pixels.withUnsafeMutableBytes { buffer in
+      guard
+        let context = CGContext(
+          data: buffer.baseAddress, width: width, height: height, bitsPerComponent: 8,
+          bytesPerRow: width * 4, space: CGColorSpaceCreateDeviceRGB(),
+          bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)
+      else { return false }
+      UIGraphicsPushContext(context)
+      renderer.drawPage(at: page, in: renderer.paperRect)
+      UIGraphicsPopContext()
+      return true
+    }
+    return drawn && pixels.allSatisfy { $0 == pixels[0] }
   }
 
   /// The export result for a rendered PDF: nil (the reader's PDF error) when no page
