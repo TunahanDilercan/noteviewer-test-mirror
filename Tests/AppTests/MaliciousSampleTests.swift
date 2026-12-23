@@ -24,6 +24,10 @@ struct MaliciousSampleTests {
       .deletingLastPathComponent().appending(path: "samples/malicious")
   }
 
+  /// On a busy test machine WebKit's own processes can need this long to start. How long a
+  /// page took to load is not what these tests are about.
+  private static let loadLimit = 90.0
+
   @Test("Every malicious sample is tested")
   func everySampleIsCovered() throws {
     let files = try FileManager.default.contentsOfDirectory(atPath: Self.directory.path())
@@ -53,7 +57,7 @@ struct MaliciousSampleTests {
 
     let reader = try await HostedReader(html: html)
     defer { reader.close() }
-    try await waitUntil(timeout: 20) { reader.events.contains(.loaded) }
+    try await waitUntil(timeout: Self.loadLimit) { reader.events.contains(.loaded) }
     try #require(reader.events.contains(.loaded), "\(name) never loaded, so it proves nothing")
     // Scripts in the samples act within ~1.5 s; give them time to try everything.
     try await Task.sleep(for: .seconds(4))
@@ -221,7 +225,7 @@ struct MaliciousSampleTests {
         <!DOCTYPE html><html><body><p>Before</p><script>window.stop();</script></body></html>
         """)
     defer { reader.close() }
-    try await waitUntil(timeout: 20) { reader.events.contains(.loaded) }
+    try await waitUntil(timeout: Self.loadLimit) { reader.events.contains(.loaded) }
     #expect(reader.events.contains(.loaded))
     #expect(!reader.events.contains(.failed))
   }
@@ -242,7 +246,7 @@ struct MaliciousSampleTests {
   private func openBlankNote() async throws -> HostedReader {
     let reader = try await HostedReader(
       html: "<!DOCTYPE html><html><body><p>Probe</p></body></html>")
-    try await waitUntil(timeout: 20) { reader.events.contains(.loaded) }
+    try await waitUntil(timeout: Self.loadLimit) { reader.events.contains(.loaded) }
     try #require(reader.events.contains(.loaded))
     return reader
   }

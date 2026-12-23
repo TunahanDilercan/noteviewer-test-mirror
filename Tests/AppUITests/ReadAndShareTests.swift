@@ -79,6 +79,25 @@ final class ReadAndShareTests: XCTestCase {
     expectVisible(left, in: web, timeout: 15)
   }
 
+  /// A look at the writing view and back does not lose the place on the page.
+  @MainActor
+  func testWritingAndBackKeepsThePlace() throws {
+    let app = launch(importing: Self.longPage)
+    let web = app.webViews.firstMatch
+    XCTAssertTrue(web.staticTexts["Section 1"].waitForExistence(timeout: 30))
+    for _ in 0..<6 { web.swipeUp() }
+    let left = try XCTUnwrap(visibleSection(in: web), "a section is on screen")
+    app.writeMode.tap()
+    XCTAssertTrue(app.writeMode.waitUntilSelected(), "the writing screen opens")
+    let screenshot = XCTAttachment(screenshot: app.screenshot())
+    screenshot.name = "write-where-you-read-\(left)"
+    screenshot.lifetime = .keepAlways
+    add(screenshot)
+    app.pageMode.tap()
+    XCTAssertTrue(app.pageMode.waitUntilSelected())
+    expectVisible(left, in: web)
+  }
+
   /// The first "Section N" heading that is on screen.
   @MainActor
   private func visibleSection(in web: XCUIElement) -> String? {

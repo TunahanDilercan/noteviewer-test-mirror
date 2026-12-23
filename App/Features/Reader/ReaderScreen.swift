@@ -1,6 +1,5 @@
 import Core
 import DesignSystem
-import PDFKit
 import Persistence
 import ReaderKit
 import SwiftUI
@@ -43,6 +42,7 @@ struct ReaderScreen: View {
   @State private var isPageLoaded = false
   @State private var isInkLoadFailed = false
   @State private var inkController = InkController()
+  @State private var places = WritingPlaceKeeper()
 
   init(note: NoteSummary, dependencies: AppDependencies, actions: ReaderNoteActions) {
     self.note = note
@@ -269,6 +269,7 @@ struct ReaderScreen: View {
     if session.loadState == .failed {
       isInkLoadFailed = true
     } else if session.lastWrittenPage != nil {
+      places.open(inkController, session: session, reading: nil)
       isWriting = true
     }
     hasOpenedWriting = true
@@ -285,7 +286,11 @@ struct ReaderScreen: View {
       hasLoadFailed = false
       isPageLoaded = true
       // A page that reloaded itself (a quiz starting over) keeps the place it chose.
-      if !position.isApplied { restoreReadingPosition() }
+      let needsRestore = !position.isApplied
+      Task {
+        if needsRestore { await restoreReadingPosition() }
+        await followWriting()
+      }
     case .failed:
       hasLoadFailed = true
       isPageLoaded = false
@@ -340,6 +345,7 @@ struct ReaderScreen: View {
     guard !isPreparingInk else { return }
     isPreparingInk = true
     defer { isPreparingInk = false }
+    let reading = readingPlace
     let session = inkSession
     await session.load()
     // Stored ink that cannot be read is never replaced by a new, empty copy.
@@ -347,36 +353,46 @@ struct ReaderScreen: View {
       isInkLoadFailed = true
       return
     }
-    if session.workingCopy == nil {
-      guard isPageLoaded, !controller.isLoading, let pdf = await controller.pagedPDF(),
-        let document = PDFDocument(data: pdf), let first = document.page(at: 0)
-      else {
-        pdfError = PresentedError(error: .inkPrepareFailure)
-        return
-      }
-      let size = first.bounds(for: .mediaBox).size
-      do {
-        try await session.createWorkingCopy(
-          document: pdf, pageCount: document.pageCount,
-          pageSize: InkSize(width: size.width, height: size.height))
-      } catch {
-        Logger.app.error("Working copy failed: \(error.logCode, privacy: .public)")
-        pdfError = PresentedError(error: .inkPrepareFailure)
-        return
-      }
+    guard await session.prepareWorkingCopy(from: controller, isPageLoaded: isPageLoaded) else {
+      pdfError = PresentedError(error: .inkPrepareFailure)
+      return
     }
+    places.open(inkController, session: session, reading: reading)
     isWriting = true
+  }
+
+  /// Where the student is on the live page; nil while it is not ready. Until the saved
+  /// place is back on screen, that one counts.
+  private var readingPlace: ReadingPlace? {
+    guard isPageLoaded, let offset = position.offsetToSave(current: controller.scrollOffset)
+    else { return nil }
+    return controller.place(atOffset: offset)
   }
 
   /// Back to the live, interactive page; ink still being saved is finished first.
   private func stopWriting() {
+    if places.close(inkController, reader: controller, reading: readingPlace) {
+      position.userTookOver()
+    }
     inkController.stop()
     isWriting = false
     InkBackgroundSave.flush(inkSession)
   }
 
+  /// The writing view was left while the page was still loading: now the page can go to
+  /// the place the student wrote on.
+  private func followWriting() async {
+    for _ in 0..<20 where places.isWaitingForPage {
+      switch places.pageIsReady(controller, reading: readingPlace) {
+      case .notReady?: try? await Task.sleep(for: .milliseconds(150))
+      case nil: return
+      default: return position.userTookOver()
+      }
+    }
+  }
+
   /// Restores the saved position once the page had a moment to lay out.
-  private func restoreReadingPosition() {
+  private func restoreReadingPosition() async {
     let target = position.saved
     guard target > 0 else {
       position.markApplied()
@@ -385,18 +401,16 @@ struct ReaderScreen: View {
     let controller = self.controller
     let restorer =
       UITestSupport.restoreDelay.map { ScrollRestorer(interval: $0) } ?? ScrollRestorer()
-    Task {
-      let outcome = await restorer.run(
-        target: target,
-        currentOffset: { controller.scrollOffset },
-        scroll: { controller.restoreScroll(to: $0) },
-        wait: { try? await Task.sleep(for: $0) })
-      switch outcome {
-      case .reached: position.markApplied()
-      case .userMoved: position.userTookOver()
-      // Not reached: the saved place stays the one that is stored on leaving.
-      case .gaveUp: break
-      }
+    let outcome = await restorer.run(
+      target: target,
+      currentOffset: { controller.scrollOffset },
+      scroll: { controller.restoreScroll(to: $0) },
+      wait: { try? await Task.sleep(for: $0) })
+    switch outcome {
+    case .reached: position.markApplied()
+    case .userMoved: position.userTookOver()
+    // Not reached: the saved place stays the one that is stored on leaving.
+    case .gaveUp: break
     }
   }
 
@@ -411,14 +425,17 @@ struct ReaderScreen: View {
     }
     let base = (note.shareFilename as NSString).deletingPathExtension
     let filename = String(localized: .Reader.inkMarkedFilename(base)) + ".pdf"
-    Task {
-      do {
-        exportedPDF = ExportedFile(url: try await PDFExportLocation.write(data, filename: filename))
-      } catch {
-        // The description would name the file, which is the note's title.
-        Logger.app.error("Marked PDF failed: \(error.logCode, privacy: .public)")
-        pdfError = PresentedError(error: .pdfFailure)
-      }
+    Task { await offer(data, filename: filename) }
+  }
+
+  /// Writes a PDF to a temporary file and opens the share sheet with it.
+  private func offer(_ pdf: Data, filename: String) async {
+    do {
+      exportedPDF = ExportedFile(url: try await PDFExportLocation.write(pdf, filename: filename))
+    } catch {
+      // The description would name the file, which is the note's title.
+      Logger.app.error("PDF export failed: \(error.logCode, privacy: .public)")
+      pdfError = PresentedError(error: .pdfFailure)
     }
   }
 
@@ -433,12 +450,7 @@ struct ReaderScreen: View {
         pdfError = PresentedError(error: .pdfFailure)
         return
       }
-      do {
-        exportedPDF = ExportedFile(url: try await PDFExportLocation.write(data, filename: filename))
-      } catch {
-        Logger.app.error("PDF export failed: \(error.logCode, privacy: .public)")
-        pdfError = PresentedError(error: .pdfFailure)
-      }
+      await offer(data, filename: filename)
     }
   }
 

@@ -15,6 +15,7 @@ final class InkTests: XCTestCase {
 
     // A finger draws here, so the hint says so (not "Apple Pencil"), until the first stroke.
     let document = startWriting(in: app)
+    XCTAssertFalse(app.buttons["ink.undo"].isEnabled, "nothing to undo yet")
     let hint = app.staticTexts["ink.hint"]
     XCTAssertTrue(hint.waitForExistence(timeout: 30), "how to write and scroll")
     XCTAssertEqual(hint.label, "Write with your finger. Scroll with two fingers.")
@@ -47,9 +48,14 @@ final class InkTests: XCTestCase {
     // brings it back. No save failure is shown.
     drawStroke(on: reopened, offset: 0.2)
     expectStrokes("2", in: app)
-    app.buttons["ink.undo"].tap()
+    let undo = app.buttons["ink.undo"]
+    let redo = app.buttons["ink.redo"]
+    XCTAssertTrue(undo.waitUntilEnabled(), "the new stroke can be undone")
+    XCTAssertFalse(redo.isEnabled, "nothing to redo yet")
+    undo.tap()
     expectStrokes("1", in: app, "the earlier stroke stays")
-    app.buttons["ink.redo"].tap()
+    XCTAssertTrue(redo.waitUntilEnabled())
+    redo.tap()
     expectStrokes("2", in: app)
     XCTAssertFalse(app.otherElements["ink.saveFailed"].exists)
   }

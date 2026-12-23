@@ -96,6 +96,32 @@ public final class ReaderController {
     scrollView.setContentOffset(CGPoint(x: scrollView.contentOffset.x, y: y), animated: false)
     return Double(y) >= offset - 1 ? .reached : .stoppedShort(at: Double(y))
   }
+
+  /// The share of the note above the reader's eyes at a scroll offset (`scrollOffset` or a
+  /// saved one). Nil while the page has no layout to measure.
+  public func place(atOffset offset: Double) -> ReadingPlace? {
+    guard let layout else { return nil }
+    return ReadingPlace(
+      offset: offset + layout.top, viewportHeight: layout.viewport, contentHeight: layout.content)
+  }
+
+  /// Puts a place at the top of the screen, as far as the page can scroll.
+  public func scroll(to place: ReadingPlace) -> ScrollAttempt {
+    guard let scrollView = webView?.scrollView, let layout else { return .notReady }
+    let y = place.offset(viewportHeight: layout.viewport, contentHeight: layout.content)
+    scrollView.setContentOffset(
+      CGPoint(x: scrollView.contentOffset.x, y: y - layout.top), animated: false)
+    return .reached
+  }
+
+  /// The part of the page not covered by the bars: an offset of `-top` shows its start.
+  private var layout: (top: Double, viewport: Double, content: Double)? {
+    guard let scrollView = webView?.scrollView else { return nil }
+    let insets = scrollView.adjustedContentInset
+    let viewport = scrollView.bounds.height - insets.top - insets.bottom
+    guard viewport > 0, scrollView.contentSize.height > 0 else { return nil }
+    return (Double(insets.top), Double(viewport), Double(scrollView.contentSize.height))
+  }
 }
 
 /// The sandboxed reader for one note (docs/13 §8):

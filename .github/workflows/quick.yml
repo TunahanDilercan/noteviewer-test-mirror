@@ -25,7 +25,10 @@ jobs:
           - name: tour-iphone
             only: HTMLAIViewerUITests/ScreenTourTests
           - name: pages
-            only: HTMLAIViewerTests/FormulaNoteTests HTMLAIViewerTests/LibraryModelTests
+            only: >-
+              HTMLAIViewerTests/FormulaNoteTests HTMLAIViewerTests/WritingPlaceTests
+              HTMLAIViewerUITests/InkTests/testInkOnSampleSurvivesReopenAndStaysEditable
+              HTMLAIViewerUITests/ReadAndShareTests/testWritingAndBackKeepsThePlace
           - name: tour-ipad
             only: none
             ipad: true

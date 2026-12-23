@@ -14,6 +14,13 @@ extension XCUIApplication {
 
 extension XCUIElement {
   @MainActor
+  func waitUntilEnabled(timeout: TimeInterval = 30) -> Bool {
+    let enabled = NSPredicate(format: "exists == true AND isEnabled == true")
+    let expectation = XCTNSPredicateExpectation(predicate: enabled, object: self)
+    return XCTWaiter.wait(for: [expectation], timeout: timeout) == .completed
+  }
+
+  @MainActor
   func waitUntilSelected(timeout: TimeInterval = 30) -> Bool {
     let selected = NSPredicate(format: "exists == true AND isSelected == true")
     let expectation = XCTNSPredicateExpectation(predicate: selected, object: self)

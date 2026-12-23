@@ -16,6 +16,21 @@ final class InkController {
   /// How much of the pages' lower edge the tool picker covers (0 when it floats).
   var toolPickerHeight: CGFloat { coordinator?.toolPickerHeight(in: pdfView) ?? 0 }
 
+  /// The page (0-based) the working copy opens on; nil: the one written on last.
+  var openingPage: Int?
+
+  /// The pages on screen; nil when the writing view is not.
+  var shownPages: (current: Int?, visible: Set<Int>, count: Int)? {
+    guard let pdfView, let document = pdfView.document else { return nil }
+    return (
+      pdfView.currentPage.map(document.index(for:)),
+      Set(pdfView.visiblePages.map(document.index(for:))), document.pageCount
+    )
+  }
+
+  var canUndo: Bool { pdfView?.undoManager?.canUndo ?? false }
+  var canRedo: Bool { pdfView?.undoManager?.canRedo ?? false }
+
   func undo() { pdfView?.undoManager?.undo() }
   func redo() { pdfView?.undoManager?.redo() }
 
@@ -39,6 +54,17 @@ final class InkPDFView: PDFView {
 
   /// Only the canvases take the focus (`InkCanvasView`).
   override var canBecomeFirstResponder: Bool { false }
+
+  private var hasEnteredWindow = false
+
+  /// The undo history belongs to the window: what is left there is from pages that are
+  /// gone, and undoing it would change nothing the user can see.
+  override func didMoveToWindow() {
+    super.didMoveToWindow()
+    guard window != nil, !hasEnteredWindow else { return }
+    hasEnteredWindow = true
+    undoManager?.removeAllActions()
+  }
 
   override func layoutSubviews() {
     super.layoutSubviews()
@@ -86,7 +112,7 @@ struct InkDocumentView: UIViewRepresentable {
     // Overlays receive touches only in markup mode.
     view.isInMarkupMode = true
     view.document = PDFDocument(url: documentURL)
-    view.initialPage = session.lastWrittenPage
+    view.initialPage = controller.openingPage ?? session.lastWrittenPage
     view.accessibilityIdentifier = "ink.document"
     controller.pdfView = view
     controller.coordinator = context.coordinator
