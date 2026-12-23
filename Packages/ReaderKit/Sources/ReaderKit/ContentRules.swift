@@ -67,7 +67,9 @@ public enum NoteWebData {
   /// reader's own needs a moment to go away. Throws when they are still there after that,
   /// e.g. because the note is open in another window.
   public static func remove(for noteID: UUID) async throws {
-    startWebKit()
+    // A note that was never opened has none, and asking WebKit to remove nothing can still
+    // take minutes on a busy device.
+    guard await storedIDs().contains(noteID) else { return }
     for _ in 1..<removalAttempts {
       do {
         return try await WKWebsiteDataStore.remove(forIdentifier: noteID)

@@ -54,7 +54,8 @@ final class ProTests: XCTestCase {
     ]
     app.launch()
 
-    let row = app.staticTexts["Unfiled Note"]
+    // In the list: an iPad also names the last note beside it.
+    let row = app.cells.staticTexts["Unfiled Note"]
     XCTAssertTrue(row.waitForExistence(timeout: 30))
     row.press(forDuration: 1.2)
     let move = app.buttons["Move to Folder…"]

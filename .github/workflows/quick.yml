@@ -24,6 +24,8 @@ jobs:
         include:
           - name: tour-iphone
             only: HTMLAIViewerUITests/ScreenTourTests
+          - name: pages
+            only: HTMLAIViewerTests/FormulaNoteTests HTMLAIViewerTests/LibraryModelTests
           - name: tour-ipad
             only: none
             ipad: true

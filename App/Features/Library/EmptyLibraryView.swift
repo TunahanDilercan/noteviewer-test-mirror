@@ -91,6 +91,8 @@ private struct TextActionButton: View {
   var body: some View {
     Button(action: action) {
       Text(title)
+        .multilineTextAlignment(.center)
+        .fixedSize(horizontal: false, vertical: true)
         .frame(minHeight: Metrics.minTapTarget)
         .contentShape(.rect)
     }

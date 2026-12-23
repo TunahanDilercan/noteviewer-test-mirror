@@ -123,9 +123,16 @@ final class ReadAndShareTests: XCTestCase {
       app.otherElements["ActivityListView"].waitForExistence(timeout: 10)
         || app.sheets.firstMatch.waitForExistence(timeout: 5),
       "system share sheet")
-    app.swipeDown()
-
-    app.buttons["reader.more"].tap()
+    if UIDevice.current.userInterfaceIdiom == .pad {
+      // A popover there: a tap beside it closes it, a swipe does not.
+      app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.95)).tap()
+    } else {
+      app.swipeDown()
+    }
+    let more = app.buttons["reader.more"]
+    expectation(for: NSPredicate(format: "isHittable == true"), evaluatedWith: more)
+    waitForExpectations(timeout: 30)
+    more.tap()
     XCTAssertTrue(app.buttons["reader.exportPDF"].waitForExistence(timeout: 30))
   }
 

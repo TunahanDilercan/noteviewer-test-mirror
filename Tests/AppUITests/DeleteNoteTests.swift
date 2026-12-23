@@ -9,7 +9,8 @@ final class DeleteNoteTests: XCTestCase {
       "-UITestInMemory", "-UITestSeedFolders", "-AppleLanguages", "(en)", "-AppleLocale", "en_US",
     ]
     app.launch()
-    let row = app.staticTexts["Unfiled Note"]
+    // In the list: an iPad also names the last note beside it.
+    let row = app.cells.staticTexts["Unfiled Note"]
     XCTAssertTrue(row.waitForExistence(timeout: 30))
 
     // Swipe action, then Cancel: the row is still there.
@@ -31,6 +32,6 @@ final class DeleteNoteTests: XCTestCase {
     XCTAssertTrue(alert.waitForExistence(timeout: 30))
     alert.buttons["Delete"].tap()
     XCTAssertTrue(row.waitForNonExistence(timeout: 30))
-    XCTAssertTrue(app.staticTexts["Folder A Note"].exists)
+    XCTAssertTrue(app.cells.staticTexts["Folder A Note"].exists)
   }
 }
