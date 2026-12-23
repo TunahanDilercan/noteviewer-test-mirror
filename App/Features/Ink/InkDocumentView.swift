@@ -37,6 +37,9 @@ final class InkController {
 final class InkPDFView: PDFView {
   var initialPage: Int?
 
+  /// Only the canvases take the focus (`InkCanvasView`).
+  override var canBecomeFirstResponder: Bool { false }
+
   override func layoutSubviews() {
     super.layoutSubviews()
     guard let index = initialPage, bounds.width > 0, bounds.height > 0 else { return }

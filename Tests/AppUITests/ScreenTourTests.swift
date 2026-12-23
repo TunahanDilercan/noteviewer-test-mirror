@@ -84,6 +84,7 @@ final class ScreenTourTests: XCTestCase {
     filled.buttons["reader.more"].firstMatch.tap()
     XCTAssertTrue(filled.buttons["reader.delete"].waitForExistence(timeout: 30))
     picture(of: filled, "\(name)-8-write-more")
+    XCTAssertFalse(filled.keyboards.firstMatch.exists, "no keyboard over the page")
     XCTAssertFalse(
       filled.buttons["reader.exportPDF"].exists, "page actions are not offered while writing")
   }

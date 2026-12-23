@@ -29,6 +29,11 @@ enum InkInput: Equatable {
 final class InkCanvasView: PKCanvasView {
   var currentHint: (() -> String)?
 
+  /// The canvas has the focus for the tool picker, not for typing: without this the
+  /// keyboard came up when a menu opened over the page.
+  private let noKeyboard = UIView()
+  override var inputView: UIView? { noKeyboard }
+
   override var accessibilityHint: String? {
     get { currentHint?() ?? super.accessibilityHint }
     set { super.accessibilityHint = newValue }

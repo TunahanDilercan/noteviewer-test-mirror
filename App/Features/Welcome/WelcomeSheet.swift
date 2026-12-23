@@ -58,17 +58,6 @@ struct WelcomeSheet: View {
         .accessibilityIdentifier("welcome.back")
       }
     }
-    ToolbarItem(placement: .principal) {
-      Text(.Welcome.progress(step.rawValue + 1, Step.allCases.count))
-        .font(.subheadline)
-        .foregroundStyle(.secondary)
-    }
-    ToolbarItem(placement: .cancellationAction) {
-      if step == .goal { skipButton }
-    }
-    ToolbarItem(placement: .primaryAction) {
-      if step == .place { skipButton }
-    }
   }
 
   private var skipButton: some View {
@@ -76,6 +65,8 @@ struct WelcomeSheet: View {
       dismiss()
     } label: {
       Text(.Welcome.skip)
+        .frame(maxWidth: .infinity, minHeight: Metrics.minTapTarget)
+        .contentShape(.rect)
     }
     .accessibilityIdentifier("welcome.skip")
   }
@@ -123,6 +114,10 @@ struct WelcomeSheet: View {
     @ViewBuilder answers: () -> some View
   ) -> some View {
     VStack(alignment: .leading, spacing: Spacing.s) {
+      // In the page, not in the bar: there neither text would grow with Dynamic Type.
+      Text(.Welcome.progress(step.rawValue + 1, Step.allCases.count))
+        .font(.subheadline)
+        .foregroundStyle(.secondary)
       Text(title)
         .font(.largeTitle.bold())
         .fixedSize(horizontal: false, vertical: true)
@@ -136,6 +131,8 @@ struct WelcomeSheet: View {
       }
       VStack(alignment: .leading, spacing: Spacing.s) { answers() }
         .padding(.top, Spacing.m)
+      skipButton
+        .padding(.top, Spacing.s)
     }
     .frame(maxWidth: .infinity, alignment: .leading)
   }

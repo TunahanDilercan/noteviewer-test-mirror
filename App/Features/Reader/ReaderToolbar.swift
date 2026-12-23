@@ -14,7 +14,6 @@ struct ReaderNoteActions {
 /// always says which one is shown and that the other is one tap away: handwriting is not
 /// lost when the interactive page is back.
 struct ReaderToolbar<Share: View, More: View>: ToolbarContent {
-  let title: Text
   let isCompact: Bool
   let isWriting: Bool
   let isPreparing: Bool
@@ -27,20 +26,9 @@ struct ReaderToolbar<Share: View, More: View>: ToolbarContent {
   @ViewBuilder let more: More
 
   var body: some ToolbarContent {
-    // The switch takes the title's place. Wide windows still name the note, because two
-    // can be side by side; on iPhone the More menu does.
-    if !isCompact {
-      ToolbarItem(placement: .topBarLeading) {
-        title
-          .font(.headline)
-          .lineLimit(1)
-          .accessibilityAddTraits(.isHeader)
-          .accessibilityIdentifier("reader.title")
-      }
-      .sharedBackgroundVisibility(.hidden)
-    }
-    // Beside Back on iPhone: in the middle it moved aside for undo and redo.
-    ToolbarItem(placement: isCompact ? .topBarLeading : .principal) {
+    // Beside Back, so undo and redo never push it aside and the note's name keeps its
+    // own place in the middle.
+    ToolbarItem(placement: .topBarLeading) {
       ReaderModeSwitch(
         isWriting: isWriting, isPreparing: isPreparing, isCompact: isCompact,
         start: start, stop: stop)

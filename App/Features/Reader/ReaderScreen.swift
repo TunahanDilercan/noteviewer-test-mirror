@@ -198,7 +198,7 @@ struct ReaderScreen: View {
 
   private var toolbarContent: some ToolbarContent {
     ReaderToolbar(
-      title: title, isCompact: isCompact, isWriting: isWriting, isPreparing: isPreparingInk,
+      isCompact: isCompact, isWriting: isWriting, isPreparing: isPreparingInk,
       controller: inkController, start: { Task { await startWriting() } }, stop: stopWriting,
       shareMarked: shareMarkedPDF
     ) {
