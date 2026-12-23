@@ -32,7 +32,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Batal"
+            "value" : "Batalkan"
           }
         },
         "it" : {
@@ -176,13 +176,13 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tidak dapat menjangkau catatan Anda. Buka AI Viewer sekali, lalu coba lagi."
+            "value" : "Catatanmu tidak dapat diakses. Buka AI Viewer sekali, lalu coba lagi."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Impossibile raggiungere le tue note. Apri AI Viewer una volta e riprova."
+            "value" : "Impossibile accedere alle tue note. Apri AI Viewer una volta e riprova."
           }
         },
         "ja" : {
@@ -206,7 +206,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Notlarına ulaşılamıyor. AI Viewer'ı bir kez açıp tekrar dene."
+            "value" : "Notlarına ulaşılamıyor. AI Viewer’ı bir kez açıp tekrar dene."
           }
         },
         "zh-Hans" : {
@@ -278,13 +278,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Bu öğede kaydedilecek bir HTML sayfası ya da metin yok."
+            "value" : "Burada kaydedilecek bir HTML sayfası ya da metin yok."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "此项目中没有可存储的 HTML 网页或文本。"
+            "value" : "此项目中没有可保存的 HTML 网页或文本。"
           }
         }
       }
@@ -464,7 +464,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ini hanya sebagian halaman. Minta AI Anda file HTML lengkap."
+            "value" : "Ini hanya sebagian halaman. Minta file HTML lengkap dari AI-mu."
           }
         },
         "it" : {
@@ -494,7 +494,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Bu, sayfanın yalnızca bir parçası. Yapay zekândan HTML dosyasının tamamını iste."
+            "value" : "Bu, bir sayfanın yalnızca bir parçası. Yapay zekândan HTML dosyasının tamamını iste."
           }
         },
         "zh-Hans" : {
@@ -536,7 +536,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ini kode React, bukan halaman. Minta AI Anda satu file HTML dengan JavaScript tersemat."
+            "value" : "Ini kode React, bukan halaman. Minta satu file HTML dengan JavaScript di dalamnya dari AI-mu."
           }
         },
         "it" : {
@@ -566,7 +566,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Bu bir sayfa değil, React kodu. Yapay zekândan JavaScript'i içinde olan tek bir HTML dosyası iste."
+            "value" : "Bu bir sayfa değil, React kodu. Yapay zekândan, JavaScript kodunu da içeren tek bir HTML dosyası iste."
           }
         },
         "zh-Hans" : {
@@ -608,7 +608,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ini teks Markdown. Minta AI Anda mengubahnya menjadi satu file HTML."
+            "value" : "Ini teks Markdown. Minta AI-mu mengubahnya menjadi satu file HTML."
           }
         },
         "it" : {
@@ -680,7 +680,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Teks ini tidak berisi halaman HTML. Bagikan file HTML, atau salin halaman lengkap dari AI Anda."
+            "value" : "Teks ini tidak berisi halaman HTML. Bagikan file HTML, atau salin halaman lengkap dari AI-mu."
           }
         },
         "it" : {
@@ -716,7 +716,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "此文本中没有 HTML 网页。请分享 HTML 文件，或从 AI 复制完整网页。"
+            "value" : "此文本中没有 HTML 网页。请共享 HTML 文件，或从 AI 拷贝完整网页。"
           }
         }
       }
@@ -800,67 +800,67 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Öffne AI Viewer, dann wird die Notiz deiner Mediathek hinzugefügt."
+            "value" : "Öffne AI Viewer, um sie zu deinen Notizen hinzuzufügen."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open AI Viewer and the note will be added to your library."
+            "value" : "Open AI Viewer to add it to your notes."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Abre AI Viewer y la nota se añadirá a tu biblioteca."
+            "value" : "Abre AI Viewer para añadirla a tus notas."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ouvrez AI Viewer et la note sera ajoutée à votre bibliothèque."
+            "value" : "Ouvrez AI Viewer pour l’ajouter à vos notes."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Buka AI Viewer dan catatan akan ditambahkan ke perpustakaan Anda."
+            "value" : "Buka AI Viewer untuk menambahkannya ke catatanmu."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Apri AI Viewer e la nota verrà aggiunta alla tua libreria."
+            "value" : "Apri AI Viewer per aggiungerla alle tue note."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewerを開くと、ノートがライブラリに追加されます。"
+            "value" : "AI Viewerを開くと、ノートに追加されます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer를 열면 노트가 라이브러리에 추가됩니다."
+            "value" : "AI Viewer를 열면 내 노트에 추가됩니다."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Abra o AI Viewer e a nota será adicionada à sua biblioteca."
+            "value" : "Abra o AI Viewer para adicioná-la às suas notas."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer'ı açınca not kütüphanene eklenir."
+            "value" : "AI Viewer’ı açınca notlarına eklenir."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "打开 AI Viewer 后，笔记会添加到你的资料库。"
+            "value" : "打开 AI Viewer 即可添加到你的笔记。"
           }
         }
       }
@@ -926,7 +926,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer'a gönderildi"
+            "value" : "AI Viewer’a gönderildi"
           }
         },
         "zh-Hans" : {
@@ -1004,7 +1004,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "正在存储…"
+            "value" : "正在保存…"
           }
         }
       }
@@ -1148,7 +1148,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "此文件过大，无法存储。"
+            "value" : "此文件过大，无法保存。"
           }
         }
       }
@@ -1214,7 +1214,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tekrar Dene"
+            "value" : "Yeniden Dene"
           }
         },
         "zh-Hans" : {
@@ -1292,7 +1292,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "存储失败。请确保设备有可用空间。"
+            "value" : "保存失败。请确保设备有可用空间。"
           }
         }
       }

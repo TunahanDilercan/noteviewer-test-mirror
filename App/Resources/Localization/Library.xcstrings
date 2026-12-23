@@ -152,7 +152,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Mach da weiter, wo du warst"
+            "value" : "Weiter, wo du aufgehört hast"
           }
         },
         "en" : {
@@ -386,7 +386,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Votre écriture et les réponses enregistrées seront supprimées avec la note. Cette action est irréversible."
+            "value" : "Vos annotations et les réponses enregistrées seront supprimées avec la note. Cette action est irréversible."
           }
         },
         "id" : {
@@ -458,7 +458,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Supprimer « %@ » ?"
+            "value" : "Supprimer « %@ » ?"
           }
         },
         "id" : {
@@ -512,7 +512,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Öffne eine Notiz aus deiner KI-App oder von Freunden oder teile sie aus WhatsApp oder Dateien hierher."
+            "value" : "Öffne eine Notiz aus deiner KI-App oder von Freunden, oder teile eine aus WhatsApp oder „Dateien“ mit dieser App."
           }
         },
         "en" : {
@@ -542,13 +542,13 @@
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Apri una nota dalla tua app di IA o da un amico, oppure condividila qui da WhatsApp o File."
+            "value" : "Apri una nota creata con la tua app di IA o ricevuta da un amico, oppure condividila qui da WhatsApp o File."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI アプリや友だちから届いたノートを開くか、WhatsApp や“ファイル”からこのアプリに共有します。"
+            "value" : "AIアプリや友だちから届いたノートを開くか、WhatsAppや「ファイル」からこのアプリに共有します。"
           }
         },
         "ko" : {
@@ -566,13 +566,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI uygulamandan veya bir arkadaşından gelen notu aç ya da WhatsApp’tan veya Dosyalar’dan buraya paylaş."
+            "value" : "Yapay zekâ uygulamandan veya bir arkadaşından gelen notu aç ya da WhatsApp’tan veya Dosyalar’dan buraya paylaş."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "打开来自 AI 应用或朋友的笔记，或从 WhatsApp 或“文件”共享到这里。"
+            "value" : "打开来自 AI App 或朋友的笔记，或从 WhatsApp 或“文件”共享到这里。"
           }
         }
       }
@@ -650,13 +650,13 @@
       }
     },
     "favorite" : {
-      "comment" : "Swipe action / menu item that marks a note as favorite; also the VoiceOver label of the star badge.",
+      "comment" : "Swipe action / menu item (verb): marks a note as favorite.",
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Favorit"
+            "value" : "Als Favoriten sichern"
           }
         },
         "en" : {
@@ -668,43 +668,43 @@
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Favorito"
+            "value" : "Añadir a favoritos"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Favori"
+            "value" : "Ajouter aux favoris"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Favoritkan"
+            "value" : "Tambahkan ke Favorit"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Preferito"
+            "value" : "Aggiungi ai preferiti"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "お気に入り"
+            "value" : "お気に入りに追加"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "즐겨찾기"
+            "value" : "즐겨찾기에 추가"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Favoritar"
+            "value" : "Adicionar aos favoritos"
           }
         },
         "tr" : {
@@ -860,7 +860,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "过滤"
+            "value" : "筛选"
           }
         }
       }
@@ -872,7 +872,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Name, z. B. Biologie"
+            "value" : "Ordnername, z. B. Biologie"
           }
         },
         "en" : {
@@ -1088,7 +1088,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Erinnerung eingestellt"
+            "value" : "Erinnerung festgelegt"
           }
         },
         "en" : {
@@ -1153,6 +1153,78 @@
         }
       }
     },
+    "isFavorite" : {
+      "comment" : "VoiceOver label of the star on a favorite note. States a fact about the note; not an action.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favorit"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Favorite"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favorita"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favori"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favorit"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Preferita"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "お気に入り"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "즐겨찾기"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favorita"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Favori"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "已收藏"
+          }
+        }
+      }
+    },
     "linkHelp" : {
       "comment" : "Help button (empty library and Add menu) and title of the help alert it opens: which files the app opens and what to do with only a web link. Short question.",
       "extractionState" : "manual",
@@ -1160,7 +1232,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Welche Dateien gehen?"
+            "value" : "Welche Dateien kann ich öffnen?"
           }
         },
         "en" : {
@@ -1172,13 +1244,13 @@
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "¿Qué archivos se abren?"
+            "value" : "¿Qué archivos puedo abrir?"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Quels fichiers s’ouvrent ?"
+            "value" : "Quels fichiers puis-je ouvrir ?"
           }
         },
         "id" : {
@@ -1190,25 +1262,25 @@
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Quali file si aprono?"
+            "value" : "Quali file posso aprire?"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "開けるファイルは？"
+            "value" : "どのファイルを開けますか？"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "어떤 파일이 열리나요?"
+            "value" : "어떤 파일을 열 수 있나요?"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Quais arquivos abrem?"
+            "value" : "Quais arquivos posso abrir?"
           }
         },
         "tr" : {
@@ -1220,7 +1292,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "能打开哪些文件？"
+            "value" : "我可以打开哪些文件？"
           }
         }
       }
@@ -1232,67 +1304,67 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Wähle die .html-Datei, die du von deiner KI geladen oder von Freunden bekommen hast. Nur einen Link? Diese App lädt keine Websites herunter. Speichere die Seite in deiner KI-App als einzelne HTML-Datei und öffne sie mit „Notiz öffnen“, oder kopiere den Seitencode und nutze „Seitencode einsetzen“. Bilder und andere Ressourcen funktionieren offline nur, wenn sie in der Datei enthalten sind."
+            "value" : "Wähle die .html-Datei, die du von deiner KI heruntergeladen oder von Freunden bekommen hast. Du hast nur einen Link? Diese App lädt keine Websites herunter. Sichere die Seite in deiner KI-App als einzelne HTML-Datei und öffne sie mit „Notiz öffnen“, oder kopiere den Seitencode und nutze „Seitencode einsetzen“. Online-Inhalte werden blockiert. Bilder und andere Ressourcen müssen daher in der Datei enthalten sein."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choose the .html file you downloaded from your AI or got from a friend. Only have a link? This app doesn’t download websites. In your AI app, save the page as a single HTML file and open it with Open Note, or copy the page code and use Paste Page Code. Images and other resources work offline only when they are inside the file."
+            "value" : "Choose the .html file you downloaded from your AI or got from a friend. Only have a link? This app doesn’t download websites. In your AI app, save the page as a single HTML file and open it with “Open Note,” or copy the page code and use “Paste Page Code.” Online content is blocked, so images and other resources must be inside the file."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Elige el archivo .html que descargaste de tu IA o que te envió un amigo. ¿Solo tienes un enlace? Esta app no descarga sitios web. En tu app de IA, guarda la página como un único archivo HTML y ábrelo con Abrir nota, o copia el código de la página y usa Pegar código de página. Las imágenes y otros recursos funcionan sin conexión solo si están dentro del archivo."
+            "value" : "Elige el archivo .html que descargaste de tu IA o que te envió un amigo. ¿Solo tienes un enlace? Esta app no descarga sitios web. En tu app de IA, guarda la página como un único archivo HTML y ábrelo con «Abrir nota», o copia el código de la página y usa «Pegar código de página». El contenido en línea se bloquea, así que las imágenes y otros recursos deben estar dentro del archivo."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Choisissez le fichier .html téléchargé depuis votre IA ou reçu d’un ami. Vous n’avez qu’un lien ? Cette app ne télécharge pas de sites web. Dans votre app d’IA, enregistrez la page en un seul fichier HTML et ouvrez-le avec Ouvrir une note, ou copiez le code de la page et utilisez Coller le code de la page. Les images et autres ressources ne fonctionnent hors ligne que si elles sont dans le fichier."
+            "value" : "Choisissez le fichier .html téléchargé depuis votre IA ou reçu d’un ami. Vous n’avez qu’un lien ? Cette app ne télécharge pas de sites web. Dans votre app d’IA, enregistrez la page en un seul fichier HTML et ouvrez-le avec « Ouvrir une note », ou copiez le code de la page et utilisez « Coller le code de la page ». Le contenu en ligne est bloqué : les images et autres ressources doivent donc se trouver dans le fichier."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Pilih file .html yang kamu unduh dari AI atau terima dari teman. Hanya punya tautan? Aplikasi ini tidak mengunduh situs web. Di aplikasi AI, simpan halaman sebagai satu file HTML lalu buka dengan Buka Catatan, atau salin kode halaman dan gunakan Tempel Kode Halaman. Gambar dan sumber lain hanya berfungsi offline jika ada di dalam file."
+            "value" : "Pilih file .html yang kamu unduh dari AI atau terima dari teman. Hanya punya tautan? Aplikasi ini tidak mengunduh situs web. Di aplikasi AI, simpan halaman sebagai satu file HTML lalu buka dengan “Buka Catatan”, atau salin kode halaman dan gunakan “Tempel Kode Halaman”. Konten online diblokir, jadi gambar dan sumber daya lainnya harus ada di dalam file."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Scegli il file .html che hai scaricato dalla tua IA o ricevuto da un amico. Hai solo un link? Questa app non scarica siti web. Nella tua app di IA, salva la pagina come singolo file HTML e aprilo con Apri nota, oppure copia il codice della pagina e usa Incolla codice pagina. Immagini e altre risorse funzionano offline solo se sono dentro il file."
+            "value" : "Scegli il file .html che hai scaricato dalla tua IA o ricevuto da un amico. Hai solo un link? Questa app non scarica siti web. Nella tua app di IA, salva la pagina come singolo file HTML e aprilo con “Apri nota”, oppure copia il codice della pagina e usa “Incolla codice pagina”. I contenuti online vengono bloccati, quindi immagini e altre risorse devono essere dentro il file."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI からダウンロードした、または友だちから届いた .html ファイルを選んでください。リンクしかない場合：このアプリは Web サイトをダウンロードしません。AI アプリでページを 1 つの HTML ファイルとして保存して「ノートを開く」で開くか、ページのコードをコピーして「ページのコードをペースト」を使います。画像などのリソースは、ファイル内に含まれている場合のみオフラインで表示されます。"
+            "value" : "AIからダウンロードした、または友だちから届いた.htmlファイルを選んでください。リンクしかない場合：このアプリはWebサイトをダウンロードしません。AIアプリでページを1つのHTMLファイルとして保存して「ノートを開く」で開くか、ページのコードをコピーして「ページのコードをペースト」を使います。オンラインのコンテンツはブロックされるため、画像などのリソースはファイルに含まれている必要があります。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI에서 다운로드했거나 친구에게 받은 .html 파일을 선택하세요. 링크만 있나요? 이 앱은 웹사이트를 다운로드하지 않습니다. AI 앱에서 페이지를 하나의 HTML 파일로 저장해 ‘노트 열기’로 열거나, 페이지 코드를 복사해 ‘페이지 코드 붙여넣기’를 사용하세요. 이미지와 기타 리소스는 파일 안에 포함된 경우에만 오프라인에서 작동합니다."
+            "value" : "AI에서 다운로드했거나 친구에게 받은 .html 파일을 선택하세요. 링크만 있나요? 이 앱은 웹사이트를 다운로드하지 않습니다. AI 앱에서 페이지를 하나의 HTML 파일로 저장해 ‘노트 열기’로 열거나, 페이지 코드를 복사해 ‘페이지 코드 붙여넣기’를 사용하세요. 온라인 콘텐츠는 차단되므로 이미지와 기타 리소스는 파일 안에 있어야 합니다."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Escolha o arquivo .html que você baixou da sua IA ou recebeu de um amigo. Só tem um link? Este app não baixa sites. No seu app de IA, salve a página como um único arquivo HTML e abra-o em Abrir nota, ou copie o código da página e use Colar código da página. Imagens e outros recursos funcionam offline só quando estão dentro do arquivo."
+            "value" : "Escolha o arquivo .html que você baixou da sua IA ou recebeu de um amigo. Só tem um link? Este app não baixa sites. No seu app de IA, salve a página como um único arquivo HTML e abra-o em “Abrir nota”, ou copie o código da página e use “Colar código da página”. O conteúdo online é bloqueado, então imagens e outros recursos precisam estar dentro do arquivo."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI’dan indirdiğin veya arkadaşının gönderdiği .html dosyasını seç. Elinde yalnızca bağlantı mı var? Bu uygulama web sitesi indirmez. AI uygulamanda sayfayı tek bir HTML dosyası olarak kaydedip Not Aç ile aç ya da sayfa kodunu kopyalayıp Sayfa Kodunu Yapıştır’ı kullan. Görseller ve diğer kaynaklar yalnızca dosyanın içindeyse çevrimdışı çalışır."
+            "value" : "Yapay zekândan indirdiğin veya arkadaşının gönderdiği .html dosyasını seç. Elinde yalnızca bağlantı mı var? Bu uygulama web sitesi indirmez. Yapay zekâ uygulamanda sayfayı tek bir HTML dosyası olarak kaydedip “Not Aç” ile aç ya da sayfanın kodunu kopyalayıp “Sayfa Kodunu Yapıştır”ı kullan. İnternetten içerik yüklenmez; görseller ve diğer kaynaklar dosyanın içinde olmalı."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "选择你从 AI 下载或朋友发来的 .html 文件。只有链接？本应用不会下载网站。请在你的 AI 应用中将页面保存为单个 HTML 文件，然后用“打开笔记”打开；或者复制页面代码并使用“粘贴页面代码”。图片和其他资源只有包含在文件内时才能离线使用。"
+            "value" : "选择你从 AI 下载或朋友发来的 .html 文件。只有链接？本 App 不会下载网站。请在你的 AI App 中将页面保存为单个 HTML 文件，然后用“打开笔记”打开；或者拷贝页面代码并使用“粘贴页面代码”。在线内容会被阻止，因此图片和其他资源必须包含在文件中。"
           }
         }
       }
@@ -1502,7 +1574,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Çevrimiçi içerik kullanıyor"
+            "value" : "İnternetten içerik kullanıyor"
           }
         },
         "zh-Hans" : {
@@ -1562,7 +1634,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "새 폴더"
+            "value" : "새로운 폴더"
           }
         },
         "pt-BR" : {
@@ -2042,7 +2114,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Plus ancien"
+            "value" : "Plus anciennes"
           }
         },
         "id" : {
@@ -2216,7 +2288,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "7 dias anteriores"
+            "value" : "Últimos 7 dias"
           }
         },
         "tr" : {
@@ -2336,7 +2408,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Membuka Catatan Anda…"
+            "value" : "Membuka catatanmu…"
           }
         },
         "it" : {
@@ -2432,13 +2504,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tentar Novamente"
+            "value" : "Tentar novamente"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tekrar Dene"
+            "value" : "Yeniden Dene"
           }
         },
         "zh-Hans" : {
@@ -2456,67 +2528,67 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Deine gespeicherten Notizen wurden nicht gelöscht. Bis sie sich öffnen, kann nichts Neues hinzugefügt werden. Dateien, die du jetzt öffnest, werden danach hinzugefügt. Tippe auf „Erneut versuchen“ oder gib Speicherplatz frei und starte das Gerät neu, falls es weiter passiert."
+            "value" : "Deine gespeicherten Notizen wurden nicht gelöscht. Solange sie sich nicht öffnen lassen, kann nichts Neues hinzugefügt werden. Dateien, die du jetzt öffnest, werden danach hinzugefügt. Tippe auf „Erneut versuchen“. Wenn es weiter passiert, gib etwas Speicherplatz frei und starte das Gerät neu."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Your saved notes are not deleted. Nothing new can be added until your notes open. Files you open now are added afterwards. Tap Try Again, or free up some storage and restart the device if this keeps happening."
+            "value" : "Your saved notes are not deleted. Nothing new can be added until your notes open. Files you open now are added afterwards. Tap “Try Again,” or free up some storage and restart the device if this keeps happening."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tus notas guardadas no se han eliminado. No se puede añadir nada nuevo hasta que se abran. Los archivos que abras ahora se añadirán después. Toca Reintentar o libera espacio y reinicia el dispositivo si sigue pasando."
+            "value" : "Tus notas guardadas no se han eliminado. No se puede añadir nada nuevo hasta que se abran. Los archivos que abras ahora se añadirán después. Toca «Reintentar». Si sigue pasando, libera espacio y reinicia el dispositivo."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Vos notes enregistrées ne sont pas supprimées. Rien de nouveau ne peut être ajouté tant qu’elles ne s’ouvrent pas. Les fichiers que vous ouvrez maintenant seront ajoutés ensuite. Touchez Réessayer, ou libérez de l’espace et redémarrez l’appareil si le problème persiste."
+            "value" : "Vos notes enregistrées n’ont pas été supprimées. Rien de nouveau ne peut être ajouté tant qu’elles ne s’ouvrent pas. Les fichiers que vous ouvrez maintenant seront ajoutés ensuite. Touchez « Réessayer ». Si le problème persiste, libérez de l’espace et redémarrez l’appareil."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Catatan tersimpan Anda tidak dihapus. Tidak ada yang bisa ditambahkan sampai catatan terbuka. File yang Anda buka sekarang akan ditambahkan setelahnya. Ketuk Coba Lagi, atau kosongkan ruang penyimpanan dan mulai ulang perangkat jika ini terus terjadi."
+            "value" : "Catatan tersimpanmu tidak dihapus. Tidak ada yang bisa ditambahkan sampai catatan dapat dibuka. File yang kamu buka sekarang akan ditambahkan setelahnya. Ketuk “Coba Lagi”. Jika terus terjadi, kosongkan ruang penyimpanan dan mulai ulang perangkat."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Le note salvate non sono state eliminate. Non è possibile aggiungere nulla finché non si aprono. I file che apri ora verranno aggiunti dopo. Tocca Riprova oppure libera spazio e riavvia il dispositivo se il problema persiste."
+            "value" : "Le note salvate non sono state eliminate. Non è possibile aggiungere nulla finché non si aprono. I file che apri ora verranno aggiunti dopo. Tocca “Riprova”. Se il problema persiste, libera spazio e riavvia il dispositivo."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "保存したノートは削除されていません。ノートが開くまで新しいものは追加できません。今開いたファイルは後で追加されます。「再試行」をタップするか、問題が続く場合は空き容量を増やしてデバイスを再起動してください。"
+            "value" : "保存したノートは削除されていません。ノートが開けるようになるまで、新しいものは追加できません。今開いたファイルは後で追加されます。「再試行」をタップしてください。問題が続く場合は、空き容量を増やしてデバイスを再起動してください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "저장된 노트는 삭제되지 않았습니다. 노트가 열릴 때까지 새 항목을 추가할 수 없습니다. 지금 연 파일은 나중에 추가됩니다. 다시 시도를 탭하거나, 문제가 계속되면 저장 공간을 확보하고 기기를 재시동하세요."
+            "value" : "저장된 노트는 삭제되지 않았습니다. 노트가 열릴 때까지 새 항목을 추가할 수 없습니다. 지금 여는 파일은 나중에 추가됩니다. ‘다시 시도’를 탭하세요. 문제가 계속되면 저장 공간을 확보하고 기기를 재시동하세요."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Suas notas salvas não foram apagadas. Nada novo pode ser adicionado até elas abrirem. Arquivos que você abrir agora serão adicionados depois. Toque em Tentar Novamente ou libere espaço e reinicie o dispositivo se isso continuar."
+            "value" : "Suas notas salvas não foram apagadas. Nada novo pode ser adicionado até elas abrirem. Os arquivos que você abrir agora serão adicionados depois. Toque em “Tentar novamente”. Se continuar acontecendo, libere espaço e reinicie o dispositivo."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Kayıtlı notların silinmedi. Notların açılana kadar yeni bir şey eklenemez. Şimdi açtığın dosyalar sonra eklenir. Tekrar Dene'ye dokun; sorun sürerse biraz yer açıp cihazı yeniden başlat."
+            "value" : "Kayıtlı notların silinmedi. Notların açılana kadar yeni bir şey eklenemez; şimdi açtığın dosyalar sonra eklenir. “Yeniden Dene”ye dokun. Sorun sürerse biraz yer açıp cihazı yeniden başlat."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "你保存的笔记没有被删除。笔记打开之前无法添加新内容。现在打开的文件会在之后添加。轻点“重试”，如果问题持续，请释放存储空间并重启设备。"
+            "value" : "你保存的笔记没有被删除。在笔记可以正常打开之前，无法添加新内容。现在打开的文件会在笔记恢复正常后自动添加。请轻点“重试”。如果问题持续，请释放一些存储空间并重新启动设备。"
           }
         }
       }
@@ -2552,7 +2624,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Catatan Anda Tidak Dapat Dibuka Sekarang"
+            "value" : "Catatanmu Tidak Dapat Dibuka Sekarang"
           }
         },
         "it" : {
@@ -2570,7 +2642,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "지금은 노트를 열 수 없음"
+            "value" : "지금은 노트를 열 수 없습니다"
           }
         },
         "pt-BR" : {
@@ -2582,7 +2654,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Notların Şu An Açılamıyor"
+            "value" : "Notların Şu Anda Açılamıyor"
           }
         },
         "zh-Hans" : {
@@ -2702,7 +2774,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Esplora nota di esempio"
+            "value" : "Esplora una nota di esempio"
           }
         },
         "ja" : {
@@ -2768,7 +2840,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Hapus dari favorit"
+            "value" : "Hapus dari Favorit"
           }
         },
         "it" : {
@@ -2798,7 +2870,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Favorilerden Çıkar"
+            "value" : "Favorilerden Kaldır"
           }
         },
         "zh-Hans" : {
@@ -2888,67 +2960,67 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Sie bleibt auf diesem Gerät gespeichert. Versuche es jetzt erneut, sonst wird es beim nächsten Öffnen der App wiederholt."
+            "value" : "Sie bleibt auf diesem Gerät gespeichert. Versuche es jetzt noch einmal, sonst versucht es die App beim nächsten Öffnen."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "It’s kept on this device. Try again now, or it’s tried again the next time you open the app."
+            "value" : "It’s kept on this device. Try again now, or the app will try the next time you open it."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Se guarda en este dispositivo. Inténtalo ahora o se volverá a intentar la próxima vez que abras la app."
+            "value" : "Se conserva en este dispositivo. Vuelve a intentarlo ahora o la app lo intentará la próxima vez que la abras."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Elle est conservée sur cet appareil. Réessayez maintenant, ou ce sera retenté à la prochaine ouverture de l’app."
+            "value" : "Elle est conservée sur cet appareil. Réessayez maintenant, sinon l’app réessaiera à la prochaine ouverture."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Catatan disimpan di perangkat ini. Coba lagi sekarang, atau akan dicoba lagi saat Anda membuka app berikutnya."
+            "value" : "Catatan disimpan di perangkat ini. Coba lagi sekarang, atau aplikasi akan mencobanya saat dibuka berikutnya."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "È conservata su questo dispositivo. Riprova ora, oppure verrà ritentato alla prossima apertura dell’app."
+            "value" : "È conservata su questo dispositivo. Riprova ora, oppure l’app riproverà la prossima volta che la apri."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "このデバイスに保管されています。今すぐ再試行するか、次にアプリを開いたときに自動で再試行されます。"
+            "value" : "このデバイスに保管されています。今すぐ再試行できます。再試行しない場合は、次にアプリを開いたときに自動で追加を試みます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "이 기기에 보관되어 있습니다. 지금 다시 시도하거나, 다음에 앱을 열 때 다시 시도됩니다."
+            "value" : "이 기기에 보관되어 있습니다. 지금 다시 시도할 수 있으며, 그러지 않으면 다음에 앱을 열 때 자동으로 시도합니다."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ela fica guardada neste dispositivo. Tente agora ou o app tentará de novo na próxima vez que você abri-lo."
+            "value" : "Ela fica guardada neste dispositivo. Tente agora, ou o app tentará de novo na próxima vez que você o abrir."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Bu cihazda saklanıyor. Şimdi tekrar dene ya da uygulamayı bir sonraki açışında yeniden denenir."
+            "value" : "Not bu cihazda saklanıyor. Şimdi tekrar deneyebilirsin. Denemezsen uygulama bir sonraki açılışında kendisi dener."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "它已保存在此设备上。现在重试，或在下次打开 App 时自动重试。"
+            "value" : "它已保留在此设备上。你可以现在重试，否则 App 会在下次打开时自动重试。"
           }
         }
       }
@@ -2960,67 +3032,67 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Eine geteilte Notiz ist noch nicht in deiner Mediathek"
+            "value" : "Eine geteilte Notiz ist noch nicht bei deinen Notizen"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "A shared note isn’t in your library yet"
+            "value" : "A shared note isn’t in your notes yet"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Una nota compartida aún no está en tu biblioteca"
+            "value" : "Una nota compartida aún no está entre tus notas"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Une note partagée n’est pas encore dans votre bibliothèque"
+            "value" : "Une note partagée n’est pas encore dans vos notes"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Catatan yang dibagikan belum ada di perpustakaan Anda"
+            "value" : "Catatan yang dibagikan belum ditambahkan"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Una nota condivisa non è ancora nella tua libreria"
+            "value" : "Una nota condivisa non è ancora tra le tue note"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "共有したノートがまだライブラリにありません"
+            "value" : "共有したノートがまだ追加されていません"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "공유한 노트가 아직 라이브러리에 없습니다"
+            "value" : "공유한 노트가 아직 추가되지 않았습니다"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Uma nota compartilhada ainda não está na sua biblioteca"
+            "value" : "Uma nota compartilhada ainda não está nas suas notas"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Paylaşılan bir not henüz kütüphanende değil"
+            "value" : "Paylaşılan bir not henüz notlarına eklenmedi"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "共享的笔记尚未加入资料库"
+            "value" : "有一份共享的笔记尚未添加"
           }
         }
       }

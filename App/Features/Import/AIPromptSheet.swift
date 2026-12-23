@@ -14,9 +14,10 @@ struct AIPromptSheet: View {
   /// Called when the user wants to paste the AI's reply; the sheet then closes.
   let onPasteReply: () -> Void
 
-  /// The shared prompt, then one sentence that fits what the notes are for.
+  /// The shared prompt, then one sentence that fits what the notes are for. A new
+  /// paragraph, not a space: not every language puts a space between sentences.
   private var prompt: String {
-    String(localized: .Import.aiPrompt) + " " + String(localized: goal.promptFocus)
+    String(localized: .Import.aiPrompt) + "\n\n" + String(localized: goal.promptFocus)
   }
 
   private var copyTitle: LocalizedStringResource {

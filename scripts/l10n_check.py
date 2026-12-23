@@ -6,6 +6,9 @@ Checks, per key:
   * every language in Config/languages.json has a non-empty value
   * format placeholders (%@, %lld, %1$@ ...) match the development language
   * no "stale" entries
+  * a text that names a button uses that button's own translation (QUOTES)
+  * product names and code words are kept as they are (KEEP)
+And once: both Info.plist files list exactly the languages of Config/languages.json.
 "needs_review" values are reported as warnings; pass --require-reviewed to fail on them
 (use that in the release workflow).
 
@@ -16,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import plistlib
 import re
 import sys
 from pathlib import Path
@@ -26,6 +30,21 @@ SKIP_PARTS = {".build", "DerivedData", "build"}
 PLACEHOLDER = re.compile(
     r"%(?:\d+\$)?[-+ #0]*\d*(?:\.\d+)?(?:hh|h|ll|l|q|z|t|j)?[@dDiuUxXoOfFeEgGcCsSpaA]"
 )
+
+# Text -> the buttons it names. A wrong name sends the reader looking for a missing button.
+QUOTES = {
+    "Import.aiPromptStep3": ["Import.aiPromptPasteReply"],
+    "Import.pasteTitle": ["Library.pasteHTML"],
+    "Library.linkHelpMessage": ["Library.openFile", "Library.pasteHTML"],
+    "Library.storageUnavailableMessage": ["Library.storageTryAgain"],
+    "Reader.inkPrepareFailedMessage": ["Reader.modeWrite"],
+    "Reader.writeTipMessage": ["Reader.modeWrite"],
+}
+KEEP = re.compile(
+    r"HTML AI&Viewer|AI Viewer|ChatGPT|Claude|Gemini|WhatsApp|Apple Pencil|App Store|Markdown|React"
+    r"|JavaScript|\.html|HTML|CSS|SVG|prefers-color-scheme|break-inside: avoid|\bPDF\b|\bPro\b|\b360\b"
+)
+PLISTS = ["App/Info.plist", "ShareExtension/Info.plist"]
 
 
 def load_languages() -> tuple[str, list[str]]:
@@ -120,6 +139,33 @@ def check_catalog(path: Path, dev: str, languages: list[str], strict: bool) -> t
     return errors, warnings
 
 
+def check_words(files: list[Path], dev: str, languages: list[str]) -> list[str]:
+    """Button names quoted in other texts, and the words no translation may change."""
+    texts: dict[str, dict[str, str]] = {}
+    for path in files:
+        strings = json.loads(path.read_text(encoding="utf-8")).get("strings", {})
+        for key, entry in strings.items():
+            texts[f"{path.stem}.{key}"] = {
+                lang: " ".join(unit.get("value", "") for _, unit in string_units(value))
+                for lang, value in entry.get("localizations", {}).items()
+            }
+    problems = []
+    for name, values in sorted(texts.items()):
+        kept = set(KEEP.findall(values.get(dev, "")))
+        for lang in languages:
+            value = values.get(lang, "")
+            for word in sorted(word for word in kept if word not in value):
+                problems.append(f"{name} [{lang}] lost '{word}'")
+            for button in QUOTES.get(name, []):
+                if texts[button].get(lang, "") not in value:
+                    problems.append(f"{name} [{lang}] does not name '{texts[button].get(lang)}'")
+    for plist in PLISTS:
+        listed = plistlib.loads((ROOT / plist).read_bytes()).get("CFBundleLocalizations", [])
+        if sorted(listed) != sorted(languages):
+            problems.append(f"{plist}: CFBundleLocalizations differs from Config/languages.json")
+    return problems
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--require-reviewed", action="store_true")
@@ -136,6 +182,9 @@ def main() -> int:
         errs, warns = check_catalog(path, dev, languages, args.require_reviewed)
         total_errors += errs
         total_warnings += warns
+    for problem in check_words(files, dev, languages):
+        print(f"error: {problem}")
+        total_errors += 1
 
     print(
         f"l10n_check: {len(files)} catalogs, {len(languages)} languages, "

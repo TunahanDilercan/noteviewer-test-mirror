@@ -4,7 +4,7 @@ import PencilKit
 import os
 
 /// UI tests only (`-UITestSeedRecoveredInk`): keeps a drawing of three strokes as a
-/// recovered copy of page 1, the way a conflict leaves one, so "Recover Drawing" can be
+/// recovered copy of page 1, the way a conflict leaves one, so "Recover Writing" can be
 /// opened, restored and edited on a single simulator. Does nothing in normal use.
 @MainActor
 enum UITestInkSeed {

@@ -242,7 +242,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Unbegrenzte Ordner"
+            "value" : "Unbegrenzt viele Ordner"
           }
         },
         "fr" : {
@@ -350,7 +350,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Pro satın alımı bulunamadı."
+            "value" : "Pro satın alması bulunamadı."
           }
         },
         "id" : {
@@ -566,7 +566,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Satın alma onay bekliyor."
+            "value" : "Satın alma, onay bekliyor."
           }
         },
         "id" : {
@@ -710,7 +710,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Satın alımları geri yükle"
+            "value" : "Satın almaları geri yükle"
           }
         },
         "id" : {
@@ -746,7 +746,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ouvrir des notes, écrire dessus et partager vos écrits reste gratuit."
+            "value" : "Ouvrir des notes, écrire dessus et partager ce que vous écrivez reste gratuit."
           }
         },
         "id" : {
@@ -764,13 +764,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ノートを開くこと、書き込むこと、書き込みを共有することはこれからも無料です。"
+            "value" : "ノートを開くこと、書き込むこと、書いた内容を共有することは、これからも無料です。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "노트 열기, 쓰기, 쓴 내용 공유는 계속 무료예요."
+            "value" : "노트 열기, 노트에 쓰기, 쓴 내용 공유는 계속 무료입니다."
           }
         },
         "pt-BR" : {
@@ -782,13 +782,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Not açmak, üzerine yazmak ve yazdıklarını paylaşmak ücretsiz kalır."
+            "value" : "Not açmak, üzerine yazmak ve yazdıklarını paylaşmak hep ücretsiz."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "打开笔记、在上面书写和分享书写内容始终免费。"
+            "value" : "打开笔记、在上面书写和共享书写内容始终免费。"
           }
         }
       }
@@ -824,7 +824,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "L’App Store n’a pas pu terminer cette action. Réessaie."
+            "value" : "L’App Store n’a pas pu terminer cette action. Réessayez."
           }
         },
         "it" : {
@@ -896,7 +896,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Pro tidak tersedia saat ini. Periksa koneksi Anda dan coba lagi nanti."
+            "value" : "Pro tidak tersedia saat ini. Periksa koneksimu dan coba lagi nanti."
           }
         },
         "it" : {

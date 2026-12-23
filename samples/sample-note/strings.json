@@ -145,7 +145,7 @@
   },
   "tr": {
     "title": "Su Döngüsü", "subtitle": "Örnek bir not — sondaki testi dene.",
-    "diagramLabel": "Su döngüsü şeması: Güneş denizi ısıtır, buhar yükselip bulut olur, yağmur geri yağar.",
+    "diagramLabel": "Su döngüsü şeması: Güneş denizi ısıtır, buhar yükselip bulutları oluşturur, su yağmur olarak geri döner.",
     "sun": "Güneş", "clouds": "Bulutlar", "rain": "Yağmur", "sea": "Deniz",
     "evaporationHeading": "Buharlaşma", "evaporationText": "Güneş okyanus, göl ve nehirlerdeki suyu ısıtır. Su, su buharına dönüşür ve havaya yükselir.",
     "condensationHeading": "Yoğuşma", "condensationText": "Yukarıda buhar soğur ve minik damlacıklar oluşturur. Bu damlacıklar bir araya gelip bulutları oluşturur.",
@@ -156,8 +156,8 @@
       {"q": "Bulutlar neden oluşur?", "options": ["Dumandan", "Minik su damlacıklarından", "Yalnızca tozdan"], "answer": 1, "why": "Soğuyan buhar damlacıklara yoğuşunca bulutlar oluşur."},
       {"q": "Hangisi bir yağış türüdür?", "options": ["Camdaki buğu", "Kar", "Çaydan çıkan buhar"], "answer": 1, "why": "Yağmur, kar ve dolu buluttan düşer; buna yağış denir."}
     ],
-    "correct": "Doğru!", "wrong": "Tam değil.", "score": "Puan", "retry": "Tekrar dene",
-    "footer": "AI Viewer'dan örnek bir not. ChatGPT, Claude ya da Gemini'den gelen notlar da aynı şekilde açılır."
+    "correct": "Doğru!", "wrong": "Doğru değil.", "score": "Puan", "retry": "Tekrar dene",
+    "footer": "AI Viewer’dan örnek bir not. ChatGPT, Claude ya da Gemini’den gelen notlar da aynı şekilde açılır."
   },
   "id": {
     "title": "Siklus Air", "subtitle": "Contoh catatan — coba kuis di bagian akhir.",

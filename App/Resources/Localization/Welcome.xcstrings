@@ -92,7 +92,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Clases y apuntes"
+            "value" : "Clases y cursos"
           }
         },
         "fr" : {
@@ -128,13 +128,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Aulas e matérias"
+            "value" : "Aulas e cursos"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Dersler ve konular"
+            "value" : "Dersler ve konu anlatımı"
           }
         },
         "zh-Hans" : {
@@ -176,7 +176,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Penjelasan jelas dan diagram"
+            "value" : "Penjelasan yang jelas dan diagram"
           }
         },
         "it" : {
@@ -350,7 +350,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Her biri açıklamalı daha çok soru"
+            "value" : "Daha çok soru, hepsi açıklamalı"
           }
         },
         "zh-Hans" : {
@@ -368,37 +368,37 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Deine Antwort wählt einen passenden KI-Prompt. Du kannst sie jederzeit ändern."
+            "value" : "Passend dazu wird ein KI-Prompt ausgewählt. Du kannst ihn jederzeit ändern."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Your answer picks a matching AI prompt. You can change it any time."
+            "value" : "We’ll pick an AI prompt to match. You can change it any time."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tu respuesta elige un prompt de IA adecuado. Puedes cambiarlo cuando quieras."
+            "value" : "Elegiremos un prompt de IA adecuado. Puedes cambiarlo cuando quieras."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Votre réponse choisit une consigne d’IA adaptée. Vous pouvez la changer à tout moment."
+            "value" : "Nous choisirons un prompt IA adapté. Vous pourrez le changer à tout moment."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Jawabanmu memilih prompt AI yang cocok. Bisa diubah kapan saja."
+            "value" : "Kami akan memilihkan prompt AI yang cocok. Bisa diubah kapan saja."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "La risposta sceglie un prompt IA adatto. Puoi cambiarla quando vuoi."
+            "value" : "Sceglieremo un prompt IA adatto. Puoi cambiarlo quando vuoi."
           }
         },
         "ja" : {
@@ -410,19 +410,19 @@
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "답변에 맞는 AI 프롬프트를 골라 드려요. 언제든 바꿀 수 있어요."
+            "value" : "답변에 맞는 AI 프롬프트를 골라 드립니다. 언제든지 바꿀 수 있습니다."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Sua resposta escolhe um prompt de IA adequado. Você pode mudar quando quiser."
+            "value" : "Vamos escolher um prompt de IA adequado. Você pode mudar quando quiser."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Cevabın sana uygun AI istemini seçer. İstediğin zaman değiştirebilirsin."
+            "value" : "Cevabına uygun bir yapay zekâ istemi seçilir. İstediğin zaman değiştirebilirsin."
           }
         },
         "zh-Hans" : {
@@ -440,7 +440,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Wofür sind deine Notizen?"
+            "value" : "Wofür brauchst du deine Notizen?"
           }
         },
         "en" : {
@@ -458,7 +458,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "À quoi servent vos notes ?"
+            "value" : "À quoi servent vos notes ?"
           }
         },
         "id" : {
@@ -494,7 +494,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Notların ne için?"
+            "value" : "Notlarını ne için kullanacaksın?"
           }
         },
         "zh-Hans" : {
@@ -638,7 +638,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ana noktalar, kararlar ve sıradaki adımlar"
+            "value" : "Önemli noktalar, kararlar ve sıradaki adımlar"
           }
         },
         "zh-Hans" : {
@@ -710,7 +710,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Bir AI sohbetinde"
+            "value" : "Bir yapay zekâ sohbetinde"
           }
         },
         "zh-Hans" : {
@@ -728,7 +728,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Fertigen Prompt nutzen, dann Antwort einfügen"
+            "value" : "Fertigen Prompt nutzen, dann Antwort einsetzen"
           }
         },
         "en" : {
@@ -746,13 +746,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Utiliser une consigne prête, puis coller la réponse"
+            "value" : "Utiliser un prompt prêt à l’emploi, puis coller la réponse"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Pakai prompt siap pakai, lalu tempel balasannya"
+            "value" : "Gunakan prompt siap pakai, lalu tempel balasannya"
           }
         },
         "it" : {
@@ -764,13 +764,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "用意されたプロンプトを使い、返信を貼り付けます"
+            "value" : "用意されたプロンプトを使い、返答をペーストします"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "준비된 프롬프트를 쓰고 답변을 붙여넣어요"
+            "value" : "준비된 프롬프트를 쓰고 답변 붙여넣기"
           }
         },
         "pt-BR" : {
@@ -782,7 +782,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Hazır istemi al, sonra yanıtı yapıştır"
+            "value" : "Hazır istemi kopyala, sonra yanıtı yapıştır"
           }
         },
         "zh-Hans" : {
@@ -914,7 +914,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : ".html 파일을 선택해요"
+            "value" : ".html 파일 선택"
           }
         },
         "pt-BR" : {
@@ -986,7 +986,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "아직 없어요"
+            "value" : "아직 없음"
           }
         },
         "pt-BR" : {
@@ -1016,7 +1016,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Schreib probeweise auf eine Beispielnotiz"
+            "value" : "Probiere das Schreiben auf einer Beispielnotiz aus"
           }
         },
         "en" : {
@@ -1058,7 +1058,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "샘플 노트에 써 보세요"
+            "value" : "샘플 노트에 써 보기"
           }
         },
         "pt-BR" : {
@@ -1094,31 +1094,31 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In WhatsApp or another app? Open the file there, tap Share and choose this app."
+            "value" : "In WhatsApp or another app? Open the file there, tap “Share” and choose this app."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "¿Está en WhatsApp u otra app? Abre el archivo allí, toca Compartir y elige esta app."
+            "value" : "¿Está en WhatsApp u otra app? Abre el archivo allí, toca «Compartir» y elige esta app."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Dans WhatsApp ou une autre app ? Ouvrez-y le fichier, touchez Partager et choisissez cette app."
+            "value" : "Dans WhatsApp ou une autre app ? Ouvrez-y le fichier, touchez « Partager » et choisissez cette app."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Di WhatsApp atau app lain? Buka filenya di sana, ketuk Bagikan, lalu pilih app ini."
+            "value" : "Di WhatsApp atau aplikasi lain? Buka filenya di sana, ketuk “Bagikan”, lalu pilih aplikasi ini."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "È in WhatsApp o in un’altra app? Apri lì il file, tocca Condividi e scegli questa app."
+            "value" : "È in WhatsApp o in un’altra app? Apri lì il file, tocca “Condividi” e scegli questa app."
           }
         },
         "ja" : {
@@ -1130,19 +1130,19 @@
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "WhatsApp이나 다른 앱에 있나요? 그 앱에서 파일을 열고 공유를 탭한 뒤 이 앱을 선택하세요."
+            "value" : "WhatsApp이나 다른 앱에 있나요? 그 앱에서 파일을 열고 ‘공유’를 탭한 뒤 이 앱을 선택하세요."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Está no WhatsApp ou em outro app? Abra o arquivo lá, toque em Compartilhar e escolha este app."
+            "value" : "Está no WhatsApp ou em outro app? Abra o arquivo lá, toque em “Compartilhar” e escolha este app."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "WhatsApp’ta veya başka bir uygulamada mı? Dosyayı orada aç, Paylaş’a dokun ve bu uygulamayı seç."
+            "value" : "WhatsApp’ta veya başka bir uygulamada mı? Dosyayı orada aç, “Paylaş”a dokun ve bu uygulamayı seç."
           }
         },
         "zh-Hans" : {
@@ -1178,7 +1178,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Où se trouve votre première note ?"
+            "value" : "Où se trouve votre première note ?"
           }
         },
         "id" : {
@@ -1358,7 +1358,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Geç"
+            "value" : "Atla"
           }
         },
         "zh-Hans" : {

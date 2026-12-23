@@ -26,7 +26,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Transforme mes notes de cours en un seul fichier HTML autonome. Mets tout le CSS et le JavaScript dans le fichier et ne charge rien depuis Internet (pas de CDN, de polices web ni de liens d’images ; dessine les figures en SVG intégré). Conçois-le d’abord pour mobile afin qu’il fonctionne sur un écran de 360 pixels de large, et prends en charge les modes clair et sombre avec prefers-color-scheme. Structure : titre, courte table des matières, sections, résumé, puis un quiz avec un retour immédiat et une explication pour chaque réponse. Pour l’impression, garde chaque titre avec le texte qui le suit et chaque question avec ses réponses sur la même page (break-inside: avoid). Réponds uniquement avec le code HTML."
+            "value" : "Transforme mes notes de cours en un seul fichier HTML autonome. Mets tout le CSS et le JavaScript dans le fichier et ne charge rien depuis Internet (pas de CDN, de polices web ni de liens d’images ; dessine les figures en SVG intégré). Conçois-le d’abord pour mobile afin qu’il fonctionne sur un écran de 360 pixels de large, et prends en charge les modes clair et sombre avec prefers-color-scheme. Structure : titre, courte table des matières, sections, résumé, puis un quiz avec un retour immédiat et une explication pour chaque réponse. Pour l’impression, garde chaque titre avec le texte qui le suit et chaque question avec ses réponses sur la même page (break-inside: avoid). Réponds uniquement avec le code HTML."
           }
         },
         "id" : {
@@ -62,7 +62,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ders notlarımı kendi içinde eksiksiz, tek bir HTML dosyasına dönüştür. Tüm CSS ve JavaScript'i dosyanın içine yaz ve internetten hiçbir şey yükleme (CDN, web fontu ya da görsel bağlantısı kullanma; şekilleri satır içi SVG ile çiz). Önce mobil için tasarla, 360 piksel genişliğinde bir telefonda çalışsın; prefers-color-scheme ile açık ve koyu modu destekle. Yapı: başlık, kısa içindekiler, bölümler, özet ve en sonda anında geri bildirim veren, her cevap için açıklaması olan bir test. Yazdırırken her başlığı altındaki metinle, her soruyu şıklarıyla aynı sayfada tut (break-inside: avoid). Yanıt olarak yalnızca HTML kodunu ver."
+            "value" : "Ders notlarımı kendi içinde eksiksiz, tek bir HTML dosyasına dönüştür. Tüm CSS ve JavaScript’i dosyanın içine yaz ve internetten hiçbir şey yükleme (CDN, web fontu ya da görsel bağlantısı kullanma; şekilleri satır içi SVG ile çiz). Önce telefon için tasarla, 360 piksel genişliğindeki bir ekranda sorunsuz çalışsın; prefers-color-scheme ile açık ve koyu modu destekle. Yapı: başlık, kısa içindekiler, bölümler, özet ve en sonda anında geri bildirim veren, her cevabı açıklayan bir test. Yazdırırken her başlığı altındaki metinle, her soruyu şıklarıyla aynı sayfada tut (break-inside: avoid). Yanıt olarak yalnızca HTML kodunu ver."
           }
         },
         "zh-Hans" : {
@@ -92,7 +92,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Instrucción copiada"
+            "value" : "Prompt copiado"
           }
         },
         "fr" : {
@@ -140,7 +140,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "已复制提示词"
+            "value" : "已拷贝提示词"
           }
         }
       }
@@ -164,7 +164,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Copiar instrucción"
+            "value" : "Copiar prompt"
           }
         },
         "fr" : {
@@ -212,7 +212,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "复制提示词"
+            "value" : "拷贝提示词"
           }
         }
       }
@@ -242,7 +242,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Concentre-toi sur la compréhension : explique chaque sujet avec des mots simples, définis tous les termes clés et ajoute un schéma légendé quand c’est utile."
+            "value" : "Concentre-toi sur la compréhension : explique chaque sujet avec des mots simples, définis tous les termes clés et ajoute un schéma légendé quand c’est utile."
           }
         },
         "id" : {
@@ -266,19 +266,19 @@
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "이해하기 쉽게 만드는 데 집중해 주세요. 각 주제를 쉬운 말로 설명하고, 핵심 용어를 모두 정의하고, 도움이 되는 곳에는 이름표가 있는 그림을 넣어 주세요."
+            "value" : "이해하기 쉽게 설명하는 데 집중해 주세요. 각 주제를 쉬운 말로 설명하고, 핵심 용어를 모두 정의하고, 도움이 되는 경우 각 부분의 명칭을 표시한 도해를 넣어 주세요."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Foque na compreensão: explique cada tópico com palavras simples, defina todos os termos-chave e adicione um diagrama com legendas onde ajudar."
+            "value" : "Foque na compreensão: explique cada tópico com palavras simples, defina todos os termos-chave e adicione um diagrama com legendas sempre que isso facilitar a compreensão."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Anlamaya odaklan: her konuyu basit sözlerle anlat, bütün önemli terimleri tanımla ve işe yaradığı yere etiketli bir şema ekle."
+            "value" : "Anlamaya odaklan: her konuyu basit bir dille anlat, bütün önemli terimleri tanımla ve gereken yere etiketli bir şema ekle."
           }
         },
         "zh-Hans" : {
@@ -296,7 +296,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Konzentriere dich auf Prüfungsübung: Schreibe mindestens 15 Fragen unterschiedlicher Schwierigkeit zu allen Themen und erkläre, warum jede falsche Antwort falsch ist."
+            "value" : "Konzentriere dich auf die Prüfungsvorbereitung: Schreibe mindestens 15 Fragen unterschiedlicher Schwierigkeit zu allen Themen und erkläre, warum jede falsche Antwort falsch ist."
           }
         },
         "en" : {
@@ -314,7 +314,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Concentre-toi sur l’entraînement aux examens : écris au moins 15 questions de difficulté variée couvrant tous les sujets et explique pourquoi chaque mauvaise réponse est fausse."
+            "value" : "Concentre-toi sur l’entraînement aux examens : écris au moins 15 questions de difficulté variée couvrant tous les sujets et explique pourquoi chaque mauvaise réponse est fausse."
           }
         },
         "id" : {
@@ -332,7 +332,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "試験対策を重視してください。すべてのトピックを扱う、難易度の異なる問題を15問以上作り、間違いの選択肢がなぜ違うのかも説明してください。"
+            "value" : "試験対策を重視してください。すべてのトピックを網羅する、難易度の異なる問題を15問以上作り、不正解の選択肢についても、それぞれなぜ誤りなのかを説明してください。"
           }
         },
         "ko" : {
@@ -350,7 +350,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Sınav çalışmasına odaklan: her konuyu kapsayan, zorluğu değişen en az 15 soru yaz ve yanlış şıkların neden yanlış olduğunu da açıkla."
+            "value" : "Sınava hazırlığa odaklan: bütün konuları kapsayan, farklı zorlukta en az 15 soru yaz ve yanlış şıkların neden yanlış olduğunu da açıkla."
           }
         },
         "zh-Hans" : {
@@ -374,7 +374,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Focus on work: start with a half-page overview, and instead of the quiz end with a table of decisions, owners and next steps."
+            "value" : "Focus on work: start with a half-page overview, and instead of the quiz end with a table of decisions, the people responsible and the next steps."
           }
         },
         "es" : {
@@ -386,7 +386,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Concentre-toi sur le travail : commence par une synthèse d’une demi-page et, à la place du quiz, termine par un tableau des décisions, des responsables et des prochaines étapes."
+            "value" : "Concentre-toi sur le travail : commence par une synthèse d’une demi-page et, à la place du quiz, termine par un tableau des décisions, des responsables et des prochaines étapes."
           }
         },
         "id" : {
@@ -452,7 +452,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Instrucción"
+            "value" : "Prompt"
           }
         },
         "fr" : {
@@ -548,7 +548,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI の返答をペースト"
+            "value" : "AIの返答をペースト"
           }
         },
         "ko" : {
@@ -566,7 +566,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Yanıtını Yapıştır"
+            "value" : "Yanıtı Yapıştır"
           }
         },
         "zh-Hans" : {
@@ -584,67 +584,67 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Deine Notizen gehen nur an die KI-App, die du wählst. Diese App stellt keine KI-Anfragen und sendet nichts."
+            "value" : "Du entscheidest, welche KI-App deine Notizen bekommt. Diese App stellt keine KI-Anfragen und sendet nichts."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Your notes go only to the AI app you choose. This app makes no AI requests and sends nothing."
+            "value" : "You choose which AI app gets your notes. This app makes no AI requests and sends nothing."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tus apuntes solo van a la app de IA que elijas. Esta app no hace solicitudes de IA ni envía nada."
+            "value" : "Tú eliges qué app de IA recibe tus apuntes. Esta app no hace solicitudes a servicios de IA ni envía nada."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Vos notes vont uniquement à l’app d’IA de votre choix. Cette app ne fait aucune requête d’IA et n’envoie rien."
+            "value" : "C’est vous qui choisissez l’app d’IA qui reçoit vos notes. Cette app n’adresse aucune requête à un service d’IA et n’envoie rien."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Catatanmu hanya dikirim ke aplikasi AI yang kamu pilih. Aplikasi ini tidak membuat permintaan AI dan tidak mengirim apa pun."
+            "value" : "Kamu yang memilih aplikasi AI mana yang menerima catatanmu. Aplikasi ini tidak membuat permintaan AI dan tidak mengirim apa pun."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "I tuoi appunti vanno solo all’app di IA che scegli. Questa app non fa richieste di IA e non invia nulla."
+            "value" : "Scegli tu quale app di IA riceve i tuoi appunti. Questa app non fa richieste a servizi di IA e non invia nulla."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ノートは選んだ AI アプリにだけ送られます。このアプリは AI へのリクエストも送信も行いません。"
+            "value" : "ノートをどのAIアプリに渡すかは自分で選べます。このアプリがAIにリクエストしたり、何かを送信したりすることはありません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "노트는 선택한 AI 앱으로만 전달됩니다. 이 앱은 AI 요청을 하지 않으며 아무것도 보내지 않습니다."
+            "value" : "노트를 어떤 AI 앱에 보낼지는 직접 선택합니다. 이 앱은 AI에 요청하지 않으며 아무것도 보내지 않습니다."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Suas anotações vão apenas para o app de IA que você escolher. Este app não faz pedidos de IA nem envia nada."
+            "value" : "Você escolhe qual app de IA recebe suas anotações. Este app não faz solicitações a serviços de IA nem envia nada."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Notların yalnızca seçtiğin AI uygulamasına gider. Bu uygulama AI isteği yapmaz ve hiçbir şey göndermez."
+            "value" : "Notlarını hangi yapay zekâ uygulamasına göndereceğini sen seçersin. Bu uygulama yapay zekâya bağlanmaz ve hiçbir şey göndermez."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "你的笔记只会发送到你选择的 AI 应用。本应用不发出任何 AI 请求，也不发送任何内容。"
+            "value" : "由你决定把笔记交给哪个 AI App。本 App 不会发出 AI 请求，也不会发送任何内容。"
           }
         }
       }
@@ -668,7 +668,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Compartir instrucción"
+            "value" : "Compartir prompt"
           }
         },
         "fr" : {
@@ -716,7 +716,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "分享提示词"
+            "value" : "共享提示词"
           }
         }
       }
@@ -740,7 +740,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Copia o comparte la instrucción de abajo."
+            "value" : "Copia o comparte el prompt de abajo."
           }
         },
         "fr" : {
@@ -788,7 +788,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "复制或分享下面的提示词。"
+            "value" : "拷贝或共享下面的提示词。"
           }
         }
       }
@@ -800,67 +800,67 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Öffne ChatGPT, Claude, Gemini oder eine andere KI-App, setze den Prompt mit deinen Notizen ein und sende ihn ab."
+            "value" : "Öffne ChatGPT, Claude, Gemini oder eine andere KI-App. Setze den Prompt ein, füge deine Notizen hinzu und sende beides zusammen ab."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open ChatGPT, Claude, Gemini or another AI app, paste the prompt with your notes and send it."
+            "value" : "Open ChatGPT, Claude, Gemini or another AI app. Paste the prompt, add your notes and send both together."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Abre ChatGPT, Claude, Gemini u otra app de IA, pega la instrucción junto con tus apuntes y envíala."
+            "value" : "Abre ChatGPT, Claude, Gemini u otra app de IA. Pega el prompt, añade tus apuntes y envíalo todo junto."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ouvrez ChatGPT, Claude, Gemini ou une autre app d’IA, collez le prompt avec vos notes et envoyez-le."
+            "value" : "Ouvrez ChatGPT, Claude, Gemini ou une autre app d’IA. Collez le prompt, ajoutez vos notes et envoyez le tout ensemble."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Buka ChatGPT, Claude, Gemini, atau aplikasi AI lain, tempel prompt bersama catatanmu, lalu kirim."
+            "value" : "Buka ChatGPT, Claude, Gemini, atau aplikasi AI lain. Tempel prompt, tambahkan catatanmu, lalu kirim keduanya bersamaan."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Apri ChatGPT, Claude, Gemini o un’altra app di IA, incolla il prompt insieme ai tuoi appunti e invialo."
+            "value" : "Apri ChatGPT, Claude, Gemini o un’altra app di IA. Incolla il prompt, aggiungi i tuoi appunti e invia tutto insieme."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ChatGPT、Claude、Gemini などの AI アプリを開き、プロンプトとノートをペーストして送信します。"
+            "value" : "ChatGPT、Claude、GeminiなどのAIアプリを開きます。プロンプトをペーストし、自分のノートを追加して、一緒に送信します。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ChatGPT, Claude, Gemini 등 AI 앱을 열고 프롬프트와 노트를 붙여 넣은 다음 보내세요."
+            "value" : "ChatGPT, Claude, Gemini 등 AI 앱을 여세요. 프롬프트를 붙여넣고 내 노트를 추가한 다음 함께 보내세요."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Abra o ChatGPT, Claude, Gemini ou outro app de IA, cole o prompt com suas anotações e envie."
+            "value" : "Abra o ChatGPT, Claude, Gemini ou outro app de IA. Cole o prompt, adicione suas anotações e envie tudo junto."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ChatGPT, Claude, Gemini veya başka bir AI uygulamasını aç, istemi notlarınla birlikte yapıştır ve gönder."
+            "value" : "ChatGPT, Claude, Gemini veya başka bir yapay zekâ uygulamasını aç. İstemi yapıştır, notlarını ekle ve ikisini birlikte gönder."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "打开 ChatGPT、Claude、Gemini 或其他 AI 应用，粘贴提示词和你的笔记并发送。"
+            "value" : "打开 ChatGPT、Claude、Gemini 或其他 AI App。粘贴提示词，加上你的笔记，然后一起发送。"
           }
         }
       }
@@ -878,61 +878,61 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Copy the AI’s whole reply, come back and tap Paste AI Reply."
+            "value" : "Copy the AI’s whole reply, come back and tap “Paste AI Reply.”"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Copia la respuesta completa de la IA, vuelve y toca Pegar respuesta de la IA."
+            "value" : "Copia la respuesta completa de la IA, vuelve y toca «Pegar respuesta de la IA»."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Copiez toute la réponse de l’IA, revenez et touchez Coller la réponse de l’IA."
+            "value" : "Copiez toute la réponse de l’IA, revenez ici et touchez « Coller la réponse de l’IA »."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Salin seluruh balasan AI, kembali ke sini, lalu ketuk Tempel Balasan AI."
+            "value" : "Salin seluruh balasan AI, kembali ke sini, lalu ketuk “Tempel Balasan AI”."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Copia l’intera risposta dell’IA, torna qui e tocca Incolla risposta dell’IA."
+            "value" : "Copia l’intera risposta dell’IA, torna qui e tocca “Incolla risposta dell’IA”."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI の返答全体をコピーして戻り、「AI の返答をペースト」をタップします。"
+            "value" : "AIの返答全体をコピーしてここに戻り、「AIの返答をペースト」をタップします。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI의 답변 전체를 복사한 다음 돌아와서 ‘AI 답변 붙여넣기’를 탭하세요."
+            "value" : "AI의 답변 전체를 복사한 다음 여기로 돌아와 ‘AI 답변 붙여넣기’를 탭하세요."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Copie a resposta inteira da IA, volte e toque em Colar resposta da IA."
+            "value" : "Copie a resposta inteira da IA, volte e toque em “Colar resposta da IA”."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI’ın yanıtının tamamını kopyala, geri dön ve AI Yanıtını Yapıştır’a dokun."
+            "value" : "Yanıtın tamamını kopyala, buraya dön ve “Yanıtı Yapıştır”a dokun."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "复制 AI 的完整回复，回到这里并轻点“粘贴 AI 回复”。"
+            "value" : "拷贝 AI 的完整回复，回到这里并轻点“粘贴 AI 回复”。"
           }
         }
       }
@@ -998,7 +998,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI’dan Not Al"
+            "value" : "Yapay Zekâyla Not Hazırla"
           }
         },
         "zh-Hans" : {
@@ -1040,7 +1040,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Batal"
+            "value" : "Batalkan"
           }
         },
         "it" : {
@@ -1304,37 +1304,37 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Füge die Seite ein, die du von deiner KI bekommen hast. Text um den Code herum wird automatisch entfernt."
+            "value" : "Setze die Seite ein, die du von deiner KI bekommen hast. Text vor und nach dem Code wird automatisch entfernt."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Paste the page you got from your AI. Any text around the code is removed automatically."
+            "value" : "Paste the page you got from your AI. Any text before or after the code is removed automatically."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Pega la página que te dio tu IA. El texto que rodea al código se elimina automáticamente."
+            "value" : "Pega la página que te dio tu IA. El texto que haya antes o después del código se elimina automáticamente."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Collez la page fournie par votre IA. Le texte autour du code est supprimé automatiquement."
+            "value" : "Collez la page fournie par votre IA. Le texte situé avant ou après le code est supprimé automatiquement."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tempel halaman yang Anda dapat dari AI. Teks di sekitar kode akan dihapus otomatis."
+            "value" : "Tempel halaman yang kamu dapat dari AI. Teks sebelum atau sesudah kode dihapus otomatis."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Incolla la pagina che ti ha dato la tua IA. Il testo intorno al codice viene rimosso automaticamente."
+            "value" : "Incolla la pagina che ti ha dato la tua IA. Il testo prima o dopo il codice viene rimosso automaticamente."
           }
         },
         "ja" : {
@@ -1346,19 +1346,19 @@
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI에게서 받은 페이지를 붙여넣으세요. 코드 주변의 텍스트는 자동으로 제거됩니다."
+            "value" : "AI에게서 받은 페이지를 붙여넣으세요. 코드 앞뒤의 텍스트는 자동으로 제거됩니다."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Cole a página que sua IA gerou. O texto em volta do código é removido automaticamente."
+            "value" : "Cole a página que sua IA gerou. Qualquer texto antes ou depois do código é removido automaticamente."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Yapay zekândan aldığın sayfayı yapıştır. Kodun etrafındaki metin otomatik olarak temizlenir."
+            "value" : "Yapay zekândan aldığın sayfayı yapıştır. Kodun başındaki ve sonundaki metinler kendiliğinden temizlenir."
           }
         },
         "zh-Hans" : {
@@ -1430,7 +1430,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "HTML'i buraya yapıştır"
+            "value" : "HTML’i buraya yapıştır"
           }
         },
         "zh-Hans" : {

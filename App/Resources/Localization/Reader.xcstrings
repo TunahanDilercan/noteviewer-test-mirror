@@ -104,7 +104,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Batal"
+            "value" : "Batalkan"
           }
         },
         "it" : {
@@ -170,7 +170,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "La page a utilisé trop de mémoire ou a planté. Rechargez-la pour continuer."
+            "value" : "La page a utilisé trop de mémoire ou a cessé de fonctionner. Rechargez-la pour continuer."
           }
         },
         "id" : {
@@ -188,7 +188,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ページのメモリ使用量が多すぎたか、クラッシュしました。再読み込みして続けてください。"
+            "value" : "ページがメモリを使いすぎたか、クラッシュしました。再読み込みして続けてください。"
           }
         },
         "ko" : {
@@ -212,7 +212,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "页面占用内存过多或已崩溃。请重新载入以继续。"
+            "value" : "页面占用内存过多或已崩溃。请重新加载以继续。"
           }
         }
       }
@@ -224,67 +224,67 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Diese Notiz wurde beendet"
+            "value" : "Diese Notiz wurde unerwartet beendet"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This note stopped"
+            "value" : "This note stopped working"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Esta nota se detuvo"
+            "value" : "Esta nota dejó de funcionar"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Cette note s’est arrêtée"
+            "value" : "Cette note a cessé de fonctionner"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Catatan ini berhenti"
+            "value" : "Catatan ini berhenti berfungsi"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Questa nota si è interrotta"
+            "value" : "Questa nota ha smesso di funzionare"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "このノートが停止しました"
+            "value" : "このノートは動作を停止しました"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "이 노트가 중단되었습니다"
+            "value" : "이 노트가 작동을 멈췄습니다"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Esta nota parou"
+            "value" : "Esta nota parou de funcionar"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Bu not durdu"
+            "value" : "Bu not yanıt vermiyor"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "此笔记已停止运行"
+            "value" : "此笔记已停止工作"
           }
         }
       }
@@ -392,7 +392,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Cari di Catatan"
+            "value" : "Temukan di Catatan"
           }
         },
         "it" : {
@@ -440,67 +440,67 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Diese Seite wurde auch an anderer Stelle geändert. Beide Versionen bleiben erhalten. Welche möchtest du?"
+            "value" : "Diese Seite wurde auch an anderer Stelle geändert. Beide Versionen bleiben erhalten. Welche möchtest du sehen?"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This page was also changed somewhere else. Both versions are kept. Which one do you want?"
+            "value" : "This page was also changed somewhere else. Both versions are kept. Which one do you want to see?"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Esta página también se cambió en otro lugar. Se conservan ambas versiones. ¿Cuál quieres?"
+            "value" : "Esta página también se cambió en otro lugar. Se conservan ambas versiones. ¿Cuál quieres ver?"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Cette page a aussi été modifiée ailleurs. Les deux versions sont conservées. Laquelle voulez-vous ?"
+            "value" : "Cette page a aussi été modifiée ailleurs. Les deux versions sont conservées. Laquelle voulez-vous voir ?"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Halaman ini juga diubah di tempat lain. Kedua versi tetap disimpan. Mana yang kamu inginkan?"
+            "value" : "Halaman ini juga diubah di tempat lain. Kedua versi tetap disimpan. Mana yang ingin kamu lihat?"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Questa pagina è stata modificata anche altrove. Entrambe le versioni sono conservate. Quale vuoi?"
+            "value" : "Questa pagina è stata modificata anche altrove. Entrambe le versioni sono conservate. Quale vuoi vedere?"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "このページは別の場所でも変更されました。両方のバージョンが保持されています。どちらを使いますか？"
+            "value" : "このページは別の場所でも変更されました。両方のバージョンが残っています。どちらを表示しますか？"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "이 페이지가 다른 곳에서도 변경되었습니다. 두 버전 모두 보존됩니다. 어느 쪽을 사용할까요?"
+            "value" : "이 페이지가 다른 곳에서도 변경되었습니다. 두 버전 모두 보존됩니다. 어느 버전을 볼까요?"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Esta página também foi alterada em outro lugar. As duas versões foram mantidas. Qual você quer?"
+            "value" : "Esta página também foi alterada em outro lugar. As duas versões foram mantidas. Qual você quer ver?"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Bu sayfa başka bir yerde de değiştirildi. İki sürüm de korunuyor. Hangisini istersin?"
+            "value" : "Bu sayfa başka bir yerde de değiştirildi. İki sürüm de saklandı. Hangisini görmek istersin?"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "此页面也在其他地方被更改。两个版本都已保留。你想使用哪一个？"
+            "value" : "此页面在其他地方也有更改。两个版本都已保留。你想查看哪一个？"
           }
         }
       }
@@ -548,7 +548,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Apple Pencil で書き、指 1 本でスクロールします。"
+            "value" : "Apple Pencilで書き、指1本でスクロールします。"
           }
         },
         "ko" : {
@@ -620,7 +620,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "指で書き、指 2 本でスクロールします。"
+            "value" : "指で書き、指2本でスクロールします。"
           }
         },
         "ko" : {
@@ -650,73 +650,73 @@
       }
     },
     "inkKeepMine" : {
-      "comment" : "Button in the conflict bar: keep the version written in this window. Short.",
+      "comment" : "Button in the conflict bar: keep the version of the page that is on screen in this window. Short.",
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Meine behalten"
+            "value" : "Diese Version behalten"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keep Mine"
+            "value" : "Keep This Version"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Conservar la mía"
+            "value" : "Conservar esta versión"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Garder la mienne"
+            "value" : "Garder cette version"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Simpan Punyaku"
+            "value" : "Simpan Versi Ini"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tieni la mia"
+            "value" : "Mantieni questa versione"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "自分の方を使う"
+            "value" : "このバージョンを残す"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "내 버전 유지"
+            "value" : "이 버전 유지"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Manter a minha"
+            "value" : "Manter esta versão"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Benimkini Tut"
+            "value" : "Bu Sürümü Tut"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "保留我的"
+            "value" : "保留此版本"
           }
         }
       }
@@ -728,7 +728,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Deine bisherigen Notizen auf dieser Notiz bleiben erhalten, konnten aber gerade nicht gelesen werden. Versuche es gleich noch einmal."
+            "value" : "Was du bisher auf diese Notiz geschrieben hast, ist noch da, konnte aber gerade nicht gelesen werden. Versuche es gleich noch einmal."
           }
         },
         "en" : {
@@ -746,25 +746,25 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Vos annotations précédentes sur cette note sont conservées, mais n’ont pas pu être lues pour l’instant. Réessayez dans un moment."
+            "value" : "Ce que vous avez déjà écrit sur cette note est conservé, mais n’a pas pu être lu pour l’instant. Réessayez dans un moment."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tulisanmu sebelumnya di catatan ini tetap tersimpan, tetapi saat ini tidak dapat dibaca. Coba lagi sebentar lagi."
+            "value" : "Tulisanmu sebelumnya di catatan ini tetap tersimpan, tetapi saat ini tidak dapat dibaca. Tunggu sebentar, lalu coba lagi."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Le annotazioni precedenti su questa nota sono conservate, ma ora non è stato possibile leggerle. Riprova tra poco."
+            "value" : "Ciò che avevi scritto su questa nota è conservato, ma ora non è stato possibile leggerlo. Riprova tra poco."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "このノートへの以前の書き込みは保持されていますが、今は読み込めませんでした。しばらくしてからもう一度お試しください。"
+            "value" : "このノートに以前書いた内容は残っていますが、今は読み込めませんでした。しばらくしてからもう一度お試しください。"
           }
         },
         "ko" : {
@@ -776,13 +776,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Suas anotações nesta nota foram mantidas, mas não puderam ser lidas agora. Tente novamente em instantes."
+            "value" : "O que você escreveu antes nesta nota foi mantido, mas não pôde ser lido agora. Tente novamente daqui a pouco."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Bu nota daha önce yazdıkların korunuyor ama şu anda okunamadı. Biraz sonra tekrar dene."
+            "value" : "Bu nota daha önce yazdıkların duruyor ama şu anda okunamadı. Biraz sonra tekrar dene."
           }
         },
         "zh-Hans" : {
@@ -800,7 +800,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Notizen konnten nicht geöffnet werden"
+            "value" : "Handschrift konnte nicht geöffnet werden"
           }
         },
         "en" : {
@@ -830,25 +830,25 @@
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Impossibile aprire le annotazioni"
+            "value" : "Impossibile aprire ciò che hai scritto"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "書き込みを開けませんでした"
+            "value" : "手書きを開けませんでした"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "쓴 내용을 열 수 없습니다"
+            "value" : "손글씨를 열 수 없습니다"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Não foi possível abrir suas anotações"
+            "value" : "Não foi possível abrir o que você escreveu"
           }
         },
         "tr" : {
@@ -860,7 +860,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "无法打开你的书写内容"
+            "value" : "无法打开你的手写内容"
           }
         }
       }
@@ -884,19 +884,19 @@
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%@ (con lo escrito)"
+            "value" : "%@ (con escritura)"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%@ (avec écriture)"
+            "value" : "%@ (avec annotations)"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%@ (dengan tulisan)"
+            "value" : "%@ (dengan tulisan tangan)"
           }
         },
         "it" : {
@@ -908,7 +908,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%@（書き込みあり）"
+            "value" : "%@（手書きあり）"
           }
         },
         "ko" : {
@@ -920,13 +920,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%@ (com anotações)"
+            "value" : "%@ (com escrita)"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%@ (yazılı)"
+            "value" : "%@ (el yazısıyla)"
           }
         },
         "zh-Hans" : {
@@ -980,7 +980,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%2$lld ページ中 %1$lld ページ、書き込みエリア"
+            "value" : "%2$lldページ中%1$lldページ、手書きエリア"
           }
         },
         "ko" : {
@@ -1022,31 +1022,31 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wait until the note has fully loaded, then choose Write again."
+            "value" : "Wait until the note has fully loaded, then choose “Write” again."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Espera a que la nota se cargue por completo y vuelve a elegir Escribir."
+            "value" : "Espera a que la nota se cargue por completo y vuelve a elegir «Escribir»."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Attendez que la note soit entièrement chargée, puis choisissez à nouveau Écrire."
+            "value" : "Attendez que la note soit entièrement chargée, puis choisissez à nouveau « Écrire »."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tunggu sampai catatan selesai dimuat, lalu pilih Tulis lagi."
+            "value" : "Tunggu sampai catatan selesai dimuat, lalu pilih “Tulis” lagi."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Attendi che la nota sia caricata del tutto, poi scegli di nuovo Scrivi."
+            "value" : "Attendi che la nota sia caricata del tutto, poi scegli di nuovo “Scrivi”."
           }
         },
         "ja" : {
@@ -1058,19 +1058,19 @@
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "노트가 모두 로드될 때까지 기다린 다음 ‘쓰기’를 다시 선택하세요."
+            "value" : "노트를 다 불러올 때까지 기다린 다음 ‘쓰기’를 다시 선택하세요."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Espere a nota carregar por completo e escolha Escrever novamente."
+            "value" : "Espere a nota carregar por completo e escolha “Escrever” novamente."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Not tamamen yüklenene kadar bekle, sonra yeniden Yaz’ı seç."
+            "value" : "Notun tamamen yüklenmesini bekle, sonra yeniden “Yaz”ı seç."
           }
         },
         "zh-Hans" : {
@@ -1088,7 +1088,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Noch nicht beschreibbar"
+            "value" : "Schreiben ist noch nicht möglich"
           }
         },
         "en" : {
@@ -1226,223 +1226,223 @@
       }
     },
     "inkRecover" : {
-      "comment" : "Toolbar menu while writing on a note: brings back a drawing that was set aside (after choosing between two versions of a page). Short.",
+      "comment" : "Toolbar menu while writing on a note: brings back handwriting that was set aside (after choosing between two versions of a page). Short.",
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Zeichnung wiederherstellen"
+            "value" : "Handschrift wiederherstellen"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Recover Drawing"
+            "value" : "Recover Writing"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Recuperar dibujo"
+            "value" : "Recuperar escritura"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Récupérer le dessin"
+            "value" : "Récupérer les annotations"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Pulihkan Gambar"
+            "value" : "Pulihkan Tulisan"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Recupera disegno"
+            "value" : "Recupera scrittura"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "描画を復元"
+            "value" : "手書きを復元"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "그림 복구"
+            "value" : "손글씨 복구"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Recuperar desenho"
+            "value" : "Recuperar escrita"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Çizimi Kurtar"
+            "value" : "Yazıyı Geri Getir"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "恢复绘图"
+            "value" : "恢复手写内容"
           }
         }
       }
     },
     "inkRecoverFailedMessage" : {
-      "comment" : "Alert message for inkRecoverFailedTitle: the drawing on the page could not be set aside first (storage full), so nothing was changed.",
+      "comment" : "Alert message for inkRecoverFailedTitle: the handwriting on the page could not be set aside first (storage full), so nothing was changed.",
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Deine aktuelle Zeichnung konnte nicht gesichert werden, daher wurde nichts geändert. Gib Speicherplatz frei und versuche es erneut."
+            "value" : "Deine aktuelle Handschrift konnte nicht gesichert werden, daher wurde nichts geändert. Gib etwas Speicherplatz frei und versuche es erneut."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Your current drawing couldn’t be set aside, so nothing was changed. Free up some storage and try again."
+            "value" : "Your current writing couldn’t be set aside, so nothing was changed. Free up some storage and try again."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "No se pudo apartar tu dibujo actual, así que no se cambió nada. Libera espacio e inténtalo de nuevo."
+            "value" : "No se pudo guardar aparte tu escritura actual, así que no se cambió nada. Libera espacio e inténtalo de nuevo."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Votre dessin actuel n’a pas pu être mis de côté, rien n’a donc été modifié. Libérez de l’espace et réessayez."
+            "value" : "Vos annotations actuelles n’ont pas pu être mises de côté, rien n’a donc été modifié. Libérez de l’espace et réessayez."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Gambar Anda saat ini tidak dapat disisihkan, jadi tidak ada yang diubah. Kosongkan ruang penyimpanan, lalu coba lagi."
+            "value" : "Tulisanmu saat ini tidak dapat disimpan secara terpisah, jadi tidak ada yang diubah. Kosongkan ruang penyimpanan, lalu coba lagi."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Non è stato possibile mettere da parte il disegno attuale, quindi non è cambiato nulla. Libera spazio e riprova."
+            "value" : "Non è stato possibile mettere da parte la scrittura attuale, quindi non è cambiato nulla. Libera spazio e riprova."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "現在の描画を保存できなかったため、何も変更されていません。空き容量を増やしてもう一度お試しください。"
+            "value" : "現在の手書きを別に保存できなかったため、何も変更されていません。空き容量を増やしてもう一度お試しください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "현재 그림을 따로 보관할 수 없어 아무것도 변경되지 않았습니다. 저장 공간을 확보한 후 다시 시도하세요."
+            "value" : "현재 손글씨를 따로 보관할 수 없어 아무것도 변경하지 않았습니다. 저장 공간을 확보한 후 다시 시도하세요."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Não foi possível guardar seu desenho atual, então nada foi alterado. Libere espaço e tente novamente."
+            "value" : "Não foi possível guardar uma cópia da sua escrita atual, então nada foi alterado. Libere espaço e tente novamente."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Şu anki çizimin bir kenara kaydedilemediği için hiçbir şey değiştirilmedi. Biraz yer açıp tekrar dene."
+            "value" : "Şu anki yazın yedeklenemediği için hiçbir şey değiştirilmedi. Biraz yer açıp tekrar dene."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "无法先保存你当前的绘图，因此未做任何更改。请释放一些存储空间后重试。"
+            "value" : "无法先另存你当前的手写内容，因此未做任何更改。请释放一些存储空间后重试。"
           }
         }
       }
     },
     "inkRecoverFailedTitle" : {
-      "comment" : "Alert title when a saved drawing could not be brought back.",
+      "comment" : "Alert title when saved handwriting could not be brought back.",
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Zeichnung konnte nicht wiederhergestellt werden"
+            "value" : "Handschrift konnte nicht wiederhergestellt werden"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Couldn’t Recover the Drawing"
+            "value" : "Couldn’t Recover Your Writing"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "No se pudo recuperar el dibujo"
+            "value" : "No se pudo recuperar tu escritura"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Impossible de récupérer le dessin"
+            "value" : "Impossible de récupérer vos annotations"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tidak Dapat Memulihkan Gambar"
+            "value" : "Tidak Dapat Memulihkan Tulisanmu"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Impossibile recuperare il disegno"
+            "value" : "Impossibile recuperare la scrittura"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "描画を復元できませんでした"
+            "value" : "手書きを復元できませんでした"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "그림을 복구할 수 없음"
+            "value" : "손글씨를 복구할 수 없습니다"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Não foi possível recuperar o desenho"
+            "value" : "Não foi possível recuperar sua escrita"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Çizim Kurtarılamadı"
+            "value" : "Yazın Geri Getirilemedi"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "无法恢复绘图"
+            "value" : "无法恢复手写内容"
           }
         }
       }
     },
     "inkRecoverPage" : {
-      "comment" : "Item in the Recover Drawing menu: the page whose saved drawing is brought back. %lld = page number.",
+      "comment" : "Item in the Recover Writing menu: the page whose saved handwriting is brought back. %lld = page number.",
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
@@ -1514,145 +1514,145 @@
       }
     },
     "inkRecoverUnreadableMessage" : {
-      "comment" : "Alert message for inkRecoverFailedTitle: the saved copy is damaged. Reassures that the drawing on the page did not change.",
+      "comment" : "Alert message for inkRecoverFailedTitle: the saved copy is damaged. Reassures that the handwriting on the page did not change.",
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Diese gespeicherte Kopie kann nicht gelesen werden. Deine aktuelle Zeichnung ist unverändert."
+            "value" : "Diese gesicherte Kopie kann nicht gelesen werden. Deine aktuelle Handschrift ist unverändert."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This saved copy can’t be read. Your current drawing hasn’t changed."
+            "value" : "This saved copy can’t be read. Your current writing hasn’t changed."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "No se puede leer esta copia guardada. Tu dibujo actual no ha cambiado."
+            "value" : "No se puede leer esta copia guardada. Tu escritura actual no ha cambiado."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Cette copie enregistrée est illisible. Votre dessin actuel n’a pas changé."
+            "value" : "Cette copie enregistrée est illisible. Vos annotations actuelles n’ont pas changé."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Salinan tersimpan ini tidak dapat dibaca. Gambar Anda saat ini tidak berubah."
+            "value" : "Salinan tersimpan ini tidak dapat dibaca. Tulisanmu saat ini tidak berubah."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Impossibile leggere questa copia salvata. Il disegno attuale non è cambiato."
+            "value" : "Impossibile leggere questa copia salvata. La scrittura attuale non è cambiata."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "この保存されたコピーは読み込めません。現在の描画は変更されていません。"
+            "value" : "保存されたこのコピーは読み込めません。現在の手書きは変更されていません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "저장된 이 사본을 읽을 수 없습니다. 현재 그림은 변경되지 않았습니다."
+            "value" : "저장된 이 사본을 읽을 수 없습니다. 현재 손글씨는 변경되지 않았습니다."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Não é possível ler esta cópia salva. Seu desenho atual não foi alterado."
+            "value" : "Não é possível ler esta cópia salva. Sua escrita atual não foi alterada."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Bu kayıtlı kopya okunamıyor. Şu anki çizimin değişmedi."
+            "value" : "Bu kayıtlı kopya okunamıyor. Şu anki yazın değişmedi."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "无法读取此保存的副本。你当前的绘图没有更改。"
+            "value" : "无法读取这份已保存的副本。你当前的手写内容没有更改。"
           }
         }
       }
     },
     "inkRecoveredAnnouncement" : {
-      "comment" : "VoiceOver announcement after a drawing was recovered. %lld = page number. The drawing that was on the page before is not deleted.",
+      "comment" : "VoiceOver announcement after handwriting was recovered. %lld = page number. What was on the page before is not deleted.",
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Zeichnung auf Seite %lld wiederhergestellt. Die vorherige Zeichnung bleibt erhalten und kann ebenfalls wiederhergestellt werden."
+            "value" : "Handschrift auf Seite %lld wiederhergestellt. Die vorherige Version bleibt erhalten und kann ebenfalls wiederhergestellt werden."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Drawing recovered on page %lld. The previous drawing is kept and can be recovered too."
+            "value" : "Writing recovered on page %lld. What was there before is kept and can be recovered too."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Dibujo recuperado en la página %lld. El dibujo anterior se conserva y también se puede recuperar."
+            "value" : "Escritura recuperada en la página %lld. Lo que había antes se conserva y también se puede recuperar."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Dessin récupéré à la page %lld. Le dessin précédent est conservé et peut aussi être récupéré."
+            "value" : "Annotations récupérées à la page %lld. La version précédente est conservée et peut aussi être récupérée."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Gambar di halaman %lld dipulihkan. Gambar sebelumnya tetap disimpan dan juga bisa dipulihkan."
+            "value" : "Tulisan di halaman %lld dipulihkan. Yang ada sebelumnya tetap disimpan dan juga bisa dipulihkan."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Disegno recuperato a pagina %lld. Il disegno precedente è conservato e può essere recuperato."
+            "value" : "Scrittura recuperata a pagina %lld. Ciò che c’era prima è conservato e può essere recuperato."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%lldページの描画を復元しました。以前の描画も保存されており、復元できます。"
+            "value" : "%lldページの手書きを復元しました。以前の内容も残っており、復元できます。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%lld페이지의 그림을 복구했습니다. 이전 그림도 보관되어 있어 복구할 수 있습니다."
+            "value" : "%lld페이지의 손글씨를 복구했습니다. 이전 내용도 보관되어 있어 복구할 수 있습니다."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Desenho recuperado na página %lld. O desenho anterior foi mantido e também pode ser recuperado."
+            "value" : "Escrita recuperada na página %lld. O que havia antes foi mantido e também pode ser recuperado."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%lld. sayfadaki çizim kurtarıldı. Önceki çizim de saklandı, o da kurtarılabilir."
+            "value" : "%lld. sayfadaki yazın geri getirildi. Önceki hâli de saklandı, onu da geri getirebilirsin."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "已恢复第 %lld 页的绘图。之前的绘图已保留，也可以恢复。"
+            "value" : "已恢复第 %lld 页的手写内容。之前的内容也已保留，同样可以恢复。"
           }
         }
       }
@@ -1772,7 +1772,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "もう一度試す"
+            "value" : "再試行"
           }
         },
         "ko" : {
@@ -1790,7 +1790,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tekrar Dene"
+            "value" : "Yeniden Dene"
           }
         },
         "zh-Hans" : {
@@ -1808,7 +1808,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Deine letzten Notizen sind noch nicht gesichert."
+            "value" : "Was du zuletzt geschrieben hast, ist noch nicht gesichert."
           }
         },
         "en" : {
@@ -1826,7 +1826,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Vos dernières annotations ne sont pas encore enregistrées."
+            "value" : "Ce que vous venez d’écrire n’est pas encore enregistré."
           }
         },
         "id" : {
@@ -1838,7 +1838,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Le ultime annotazioni non sono ancora salvate."
+            "value" : "Ciò che hai scritto per ultimo non è ancora salvato."
           }
         },
         "ja" : {
@@ -1892,31 +1892,31 @@
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Compartir con lo escrito"
+            "value" : "Compartir con anotaciones a mano"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Partager avec l’écriture"
+            "value" : "Partager avec les annotations"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Bagikan dengan Tulisan"
+            "value" : "Bagikan dengan Tulisan Tangan"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Condividi con la scrittura"
+            "value" : "Condividi con le annotazioni a mano"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "書き込みごと共有"
+            "value" : "手書き付きで共有"
           }
         },
         "ko" : {
@@ -1928,13 +1928,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Compartilhar com anotações"
+            "value" : "Compartilhar com anotações à mão"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Yazınla Paylaş"
+            "value" : "El Yazısıyla Paylaş"
           }
         },
         "zh-Hans" : {
@@ -1976,7 +1976,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Urungkan"
+            "value" : "Urung"
           }
         },
         "it" : {
@@ -2024,7 +2024,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Andere Version nutzen"
+            "value" : "Andere Version verwenden"
           }
         },
         "en" : {
@@ -2060,7 +2060,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "もう一方を使う"
+            "value" : "もう一方のバージョンを使う"
           }
         },
         "ko" : {
@@ -2114,13 +2114,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Un problème est survenu lors du chargement de la page. Rechargez pour réessayer : votre note est en sécurité."
+            "value" : "Un problème est survenu lors du chargement de la page. Rechargez pour réessayer : votre note est en sécurité."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Terjadi masalah saat memuat halaman. Muat ulang untuk mencoba lagi — catatan Anda aman."
+            "value" : "Terjadi masalah saat memuat halaman. Muat ulang untuk mencoba lagi. Catatanmu aman."
           }
         },
         "it" : {
@@ -2144,7 +2144,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Algo deu errado ao carregar a página. Recarregue para tentar de novo — sua nota está segura."
+            "value" : "Algo deu errado ao carregar a página. Recarregue para tentar de novo. Sua nota está segura."
           }
         },
         "tr" : {
@@ -2156,7 +2156,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "载入页面时出现问题。请重新载入再试一次，你的笔记不会丢失。"
+            "value" : "加载页面时出现问题。请重新加载再试一次，你的笔记不会丢失。"
           }
         }
       }
@@ -2252,13 +2252,13 @@
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "No se pudo compartir con la escritura"
+            "value" : "No se pudo compartir con las anotaciones a mano"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Impossible de partager avec l’écriture"
+            "value" : "Impossible de partager avec les annotations"
           }
         },
         "id" : {
@@ -2270,7 +2270,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Impossibile condividere con la scrittura"
+            "value" : "Impossibile condividere con le annotazioni a mano"
           }
         },
         "ja" : {
@@ -2282,13 +2282,13 @@
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "필기와 함께 공유할 수 없음"
+            "value" : "손글씨와 함께 공유할 수 없습니다"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Não foi possível compartilhar com a escrita"
+            "value" : "Não foi possível compartilhar com as anotações à mão"
           }
         },
         "tr" : {
@@ -2312,7 +2312,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Die Handschrift auf Seite %lld konnte nicht gelesen werden und würde im PDF fehlen. Es wurde nichts geteilt, und deine Handschrift wurde nicht gelöscht."
+            "value" : "Die Handschrift auf Seite %lld konnte nicht gelesen werden und hätte im PDF gefehlt. Es wurde nichts geteilt, und deine Handschrift wurde nicht gelöscht."
           }
         },
         "en" : {
@@ -2330,13 +2330,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "L’écriture de la page %lld n’a pas pu être lue, elle manquerait donc dans le PDF. Rien n’a été partagé et votre écriture n’est pas supprimée."
+            "value" : "Les annotations de la page %lld n’ont pas pu être lues, elles manqueraient donc dans le PDF. Rien n’a été partagé et vos annotations ne sont pas supprimées."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tulisan tangan di halaman %lld tidak dapat dibaca, jadi akan hilang dari PDF. Tidak ada yang dibagikan, dan tulisan Anda tidak dihapus."
+            "value" : "Tulisan tangan di halaman %lld tidak dapat dibaca, jadi akan hilang dari PDF. Tidak ada yang dibagikan, dan tulisanmu tidak dihapus."
           }
         },
         "it" : {
@@ -2348,13 +2348,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%lldページの手書きを読み込めなかったため、PDFから抜け落ちます。何も共有されておらず、手書きは削除されていません。"
+            "value" : "%lldページの手書きを読み込めず、PDFから抜けてしまうため、何も共有しませんでした。手書きは削除されていません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%lld페이지의 필기를 읽을 수 없어 PDF에서 빠지게 됩니다. 아무것도 공유되지 않았으며 필기는 삭제되지 않았습니다."
+            "value" : "%lld페이지의 손글씨를 읽을 수 없어 PDF에서 빠지게 되므로 아무것도 공유하지 않았습니다. 손글씨는 삭제되지 않았습니다."
           }
         },
         "pt-BR" : {
@@ -2366,13 +2366,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%lld. sayfadaki el yazısı okunamadığı için PDF'te eksik kalırdı. Hiçbir şey paylaşılmadı ve yazdıkların silinmedi."
+            "value" : "%lld. sayfadaki el yazısı okunamadı, PDF’de eksik kalacaktı. Bu yüzden hiçbir şey paylaşılmadı. Yazdıkların silinmedi."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "无法读取第 %lld 页的手写内容，PDF 中将缺少这部分。未共享任何内容，你的手写也没有被删除。"
+            "value" : "无法读取第 %lld 页的手写内容，PDF 会缺少这部分，因此未共享任何内容。你的手写内容没有被删除。"
           }
         }
       }
@@ -2384,7 +2384,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Seite %lld konnte nicht gelesen werden, das PDF wäre also unvollständig. Es wurde nichts geteilt. Schließe die Notiz, öffne sie erneut und versuche es noch einmal."
+            "value" : "Seite %lld konnte nicht gelesen werden, das PDF wäre unvollständig gewesen. Es wurde nichts geteilt. Schließe die Notiz, öffne sie wieder und versuche es noch einmal."
           }
         },
         "en" : {
@@ -2408,7 +2408,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Halaman %lld tidak dapat dibaca, jadi PDF akan tidak lengkap. Tidak ada yang dibagikan. Tutup catatan, buka lagi, lalu coba sekali lagi."
+            "value" : "Halaman %lld tidak dapat dibaca, jadi PDF tidak akan lengkap. Tidak ada yang dibagikan. Tutup catatan, buka kembali, lalu coba lagi."
           }
         },
         "it" : {
@@ -2420,13 +2420,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%lldページを読み込めなかったため、PDFが不完全になります。何も共有されていません。ノートを閉じてもう一度開き、再試行してください。"
+            "value" : "%lldページを読み込めず、PDFが不完全になるため、何も共有しませんでした。ノートを閉じて開き直し、もう一度お試しください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%lld페이지를 읽을 수 없어 PDF가 불완전해집니다. 아무것도 공유되지 않았습니다. 노트를 닫았다가 다시 열고 다시 시도하세요."
+            "value" : "%lld페이지를 읽을 수 없어 PDF가 불완전해지므로 아무것도 공유하지 않았습니다. 노트를 닫았다가 다시 열고 시도하세요."
           }
         },
         "pt-BR" : {
@@ -2438,13 +2438,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%lld. sayfa okunamadığı için PDF eksik olurdu. Hiçbir şey paylaşılmadı. Notu kapatıp yeniden aç ve tekrar dene."
+            "value" : "%lld. sayfa okunamadı, PDF eksik olacaktı. Bu yüzden hiçbir şey paylaşılmadı. Notu kapatıp yeniden aç ve tekrar dene."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "无法读取第 %lld 页，PDF 将不完整。未共享任何内容。请关闭笔记后重新打开，再试一次。"
+            "value" : "无法读取第 %lld 页，PDF 会不完整，因此未共享任何内容。请关闭笔记后重新打开，再试一次。"
           }
         }
       }
@@ -2870,13 +2870,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Bu not çevrimiçi içerik istiyor. Not gizli ve çevrimdışı kalsın diye engelleniyor."
+            "value" : "Bu not internetten içerik istiyor. Notun gizli ve çevrimdışı kalsın diye bu içerik engellendi."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "此笔记请求在线内容。为保护隐私并保持离线，已被阻止。"
+            "value" : "此笔记请求加载在线内容。为保护隐私并让笔记保持离线，已阻止加载这些内容。"
           }
         }
       }
@@ -2984,7 +2984,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%@ akan dibuka di luar app."
+            "value" : "%@ akan dibuka di luar aplikasi."
           }
         },
         "it" : {
@@ -2996,7 +2996,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%@ はアプリの外で開きます。"
+            "value" : "%@はアプリの外で開きます。"
           }
         },
         "ko" : {
@@ -3020,7 +3020,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%@ 将在应用外打开。"
+            "value" : "%@ 将在 App 外打开。"
           }
         }
       }
@@ -3050,7 +3050,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ouvrir ce lien ?"
+            "value" : "Ouvrir ce lien ?"
           }
         },
         "id" : {
@@ -3158,13 +3158,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Notun yüklenmesinin bitmesini bekle, cihazında boş alan olduğundan emin ol ve tekrar dene."
+            "value" : "Notun yüklenmesini bekle, cihazında boş alan olduğundan emin ol ve tekrar dene."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "请等待笔记载入完成，并确保设备有可用空间，然后重试。"
+            "value" : "请等待笔记加载完成，并确保设备有可用空间，然后重试。"
           }
         }
       }
@@ -3308,7 +3308,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "重新载入"
+            "value" : "重新加载"
           }
         }
       }
@@ -3344,7 +3344,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Saatnya melihat catatan ini lagi."
+            "value" : "Saatnya membaca kembali catatan ini."
           }
         },
         "it" : {
@@ -3356,19 +3356,19 @@
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "このノートを見直す時間です。"
+            "value" : "このノートを復習する時間です。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "이 노트를 다시 볼 시간이에요."
+            "value" : "이 노트를 복습할 시간입니다."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Hora de rever esta nota."
+            "value" : "Hora de revisar esta nota."
           }
         },
         "tr" : {
@@ -3392,7 +3392,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Schalte sie in den Einstellungen ein und stelle die Erinnerung erneut."
+            "value" : "Aktiviere sie in den Einstellungen und lege die Erinnerung dann noch einmal fest."
           }
         },
         "en" : {
@@ -3434,7 +3434,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "설정에서 켠 다음 알림을 다시 설정하세요."
+            "value" : "설정에서 알림을 켠 다음 복습 알림을 다시 설정하세요."
           }
         },
         "pt-BR" : {
@@ -3446,7 +3446,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ayarlar’dan aç, sonra hatırlatmayı yeniden kur."
+            "value" : "Bildirimleri Ayarlar’dan aç, sonra hatırlatmayı yeniden kur."
           }
         },
         "zh-Hans" : {
@@ -3506,7 +3506,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "알림이 꺼져 있어요"
+            "value" : "알림이 꺼져 있습니다"
           }
         },
         "pt-BR" : {
@@ -3548,7 +3548,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Recordarme repasar"
+            "value" : "Recordarme que repase"
           }
         },
         "fr" : {
@@ -3560,7 +3560,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ingatkan untuk Mengulang"
+            "value" : "Ingatkan untuk Belajar Lagi"
           }
         },
         "it" : {
@@ -3590,7 +3590,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tekrar Etmemi Hatırlat"
+            "value" : "Tekrar Etmeyi Hatırlat"
           }
         },
         "zh-Hans" : {
@@ -3950,7 +3950,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "1 Hafta Sonra"
+            "value" : "Bir Hafta Sonra"
           }
         },
         "zh-Hans" : {
@@ -4112,7 +4112,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Von dieser Notiz gespeicherte Antworten und Punkte werden gelöscht. Die Notiz selbst bleibt."
+            "value" : "Antworten und Punkte, die diese Notiz gesichert hat, werden gelöscht. Die Notiz selbst bleibt."
           }
         },
         "en" : {
@@ -4160,7 +4160,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "As respostas e pontuações salvas por esta nota serão apagadas. A nota continua."
+            "value" : "As respostas e pontuações salvas por esta nota serão apagadas. A nota será mantida."
           }
         },
         "tr" : {
@@ -4202,7 +4202,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Réinitialiser les réponses de cette note ?"
+            "value" : "Réinitialiser les réponses de cette note ?"
           }
         },
         "id" : {
@@ -4268,25 +4268,25 @@
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Siguen guardadas. Si esta nota está abierta en otra ventana, ciérrala ahí y vuelve a intentarlo."
+            "value" : "Tus respuestas siguen guardadas. Si esta nota está abierta en otra ventana, ciérrala ahí y vuelve a intentarlo."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Elles sont toujours enregistrées. Si cette note est ouverte dans une autre fenêtre, fermez-la et réessayez."
+            "value" : "Vos réponses sont toujours enregistrées. Si cette note est ouverte dans une autre fenêtre, fermez cette fenêtre et réessayez."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Jawaban masih tersimpan. Jika catatan ini terbuka di jendela lain, tutup di sana lalu coba lagi."
+            "value" : "Jawabanmu masih tersimpan. Jika catatan ini terbuka di jendela lain, tutup di sana lalu coba lagi."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Sono ancora salvate. Se questa nota è aperta in un’altra finestra, chiudila lì e riprova."
+            "value" : "Le tue risposte sono ancora salvate. Se questa nota è aperta in un’altra finestra, chiudila lì e riprova."
           }
         },
         "ja" : {
@@ -4304,13 +4304,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Elas ainda estão salvas. Se esta nota estiver aberta em outra janela, feche-a lá e tente novamente."
+            "value" : "Suas respostas ainda estão salvas. Se esta nota estiver aberta em outra janela, feche-a lá e tente novamente."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Hâlâ kayıtlılar. Bu not başka bir pencerede açıksa orada kapatıp tekrar dene."
+            "value" : "Cevapların hâlâ kayıtlı. Bu not başka bir pencerede açıksa orada kapatıp tekrar dene."
           }
         },
         "zh-Hans" : {
@@ -4460,7 +4460,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "分享笔记"
+            "value" : "共享笔记"
           }
         }
       }
@@ -4484,25 +4484,25 @@
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Detener avisos de esta nota"
+            "value" : "Detener los avisos de esta nota"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Arrêter les dialogues de cette note"
+            "value" : "Bloquer les boîtes de dialogue de cette note"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Hentikan Dialog dari Catatan Ini"
+            "value" : "Hentikan Dialog Catatan Ini"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Interrompi i dialoghi di questa nota"
+            "value" : "Blocca le finestre di dialogo di questa nota"
           }
         },
         "ja" : {
@@ -4514,7 +4514,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "이 노트의 대화상자 중지"
+            "value" : "이 노트의 대화 상자 차단"
           }
         },
         "pt-BR" : {
@@ -4526,13 +4526,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Bu Notun Diyaloglarını Durdur"
+            "value" : "Bu Notun İletişim Kutularını Durdur"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "停止此笔记的对话框"
+            "value" : "阻止此笔记弹出对话框"
           }
         }
       }
@@ -4694,31 +4694,31 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Switch to Write and use Apple Pencil or your finger. Your original file never changes."
+            "value" : "Switch to “Write” and use Apple Pencil or your finger. Your original file never changes."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Cambia a Escribir y usa el Apple Pencil o el dedo. Tu archivo original no cambia."
+            "value" : "Cambia a «Escribir» y usa el Apple Pencil o el dedo. Tu archivo original no cambia nunca."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Passez à Écrire et utilisez l’Apple Pencil ou votre doigt. Votre fichier d’origine ne change pas."
+            "value" : "Passez à « Écrire » et utilisez l’Apple Pencil ou votre doigt. Votre fichier d’origine ne change jamais."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Beralih ke Tulis, lalu pakai Apple Pencil atau jari. File aslimu tidak berubah."
+            "value" : "Beralih ke “Tulis”, lalu pakai Apple Pencil atau jari. File aslimu tidak pernah berubah."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Passa a Scrivi e usa Apple Pencil o il dito. Il file originale non cambia."
+            "value" : "Passa a “Scrivi” e usa Apple Pencil o il dito. Il file originale non cambia mai."
           }
         },
         "ja" : {
@@ -4730,25 +4730,25 @@
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "쓰기로 전환한 뒤 Apple Pencil이나 손가락으로 쓰세요. 원본 파일은 바뀌지 않아요."
+            "value" : "‘쓰기’로 전환한 뒤 Apple Pencil이나 손가락으로 쓰세요. 원본 파일은 바뀌지 않습니다."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Mude para Escrever e use o Apple Pencil ou o dedo. Seu arquivo original não muda."
+            "value" : "Mude para “Escrever” e use o Apple Pencil ou o dedo. Seu arquivo original nunca muda."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Yaz’a geç, Apple Pencil’ı veya parmağını kullan. Özgün dosyan değişmez."
+            "value" : "“Yaz”a geç, Apple Pencil’ı veya parmağını kullan. Özgün dosyan değişmez."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "切换到“书写”，用 Apple Pencil 或手指书写。原始文件不会改变。"
+            "value" : "切换到“书写”，用 Apple Pencil 或手指书写。原始文件始终不变。"
           }
         }
       }

@@ -12,8 +12,8 @@ import sys
 from pathlib import Path
 
 ICON = Path(__file__).resolve().parent.parent / "App/Resources/AppIcon.icon"
-LIGHT = {"top": "#7566FF", "bottom": "#3A25CC", "left": "#FFD666", "right": "#FF9F45", "back": "#B9AFFF"}
-DARK = {"top": "#312F58", "bottom": "#141329", "left": "#FFD25F", "right": "#FF9640", "back": "#7468DE"}
+LIGHT = {"top": "#FF9F5C", "bottom": "#F24A2A", "left": "#FFFFFF", "right": "#FFDCC8", "back": "#FFC39B"}
+DARK = {"top": "#3B2219", "bottom": "#170D0A", "left": "#FFB27A", "right": "#F4683A", "back": "#8F4A2E"}
 TINTED = {"left": "#FFFFFF", "right": "#C2C2C7", "back": "#77777C"}
 NAMES = {"left": "page-left", "right": "page-right", "back": "pages-behind"}
 

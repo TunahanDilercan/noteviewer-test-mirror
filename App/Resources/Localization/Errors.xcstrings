@@ -32,7 +32,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Salin prompt AI"
+            "value" : "Salin Prompt AI"
           }
         },
         "it" : {
@@ -62,7 +62,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI komutunu kopyala"
+            "value" : "İstemi Kopyala"
           }
         },
         "zh-Hans" : {
@@ -80,67 +80,67 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Sie ist noch in deiner Mediathek. Versuche es gleich noch einmal."
+            "value" : "Sie ist noch da. Versuche es gleich noch einmal."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "It’s still in your library. Try again in a moment."
+            "value" : "It’s still in your notes. Try again in a moment."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Sigue en tu biblioteca. Vuelve a intentarlo en un momento."
+            "value" : "Sigue entre tus notas. Vuelve a intentarlo en un momento."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Elle est toujours dans votre bibliothèque. Réessayez dans un instant."
+            "value" : "Elle est toujours dans vos notes. Réessayez dans un instant."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Catatan masih ada di perpustakaan Anda. Coba lagi sebentar lagi."
+            "value" : "Catatan ini masih ada. Tunggu sebentar, lalu coba lagi."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "È ancora nella tua libreria. Riprova tra poco."
+            "value" : "È ancora tra le tue note. Riprova tra poco."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ノートはライブラリに残っています。しばらくしてからもう一度お試しください。"
+            "value" : "ノートはまだ残っています。しばらくしてからもう一度お試しください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "노트는 라이브러리에 남아 있습니다. 잠시 후 다시 시도하세요."
+            "value" : "노트가 아직 그대로 있습니다. 잠시 후 다시 시도하세요."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ela ainda está na sua biblioteca. Tente novamente daqui a pouco."
+            "value" : "Ela ainda está nas suas notas. Tente novamente daqui a pouco."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Not hâlâ kütüphanende. Biraz sonra tekrar dene."
+            "value" : "Not hâlâ duruyor. Biraz sonra tekrar dene."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "笔记仍在资料库中。请稍后重试。"
+            "value" : "笔记仍在你的笔记列表中。请稍后重试。"
           }
         }
       }
@@ -224,7 +224,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Hier gibt es nichts anzuzeigen. Bitte die Person, die Datei erneut zu teilen."
+            "value" : "Hier gibt es nichts anzuzeigen. Bitte die Person, von der die Datei kommt, sie noch einmal zu teilen."
           }
         },
         "en" : {
@@ -236,7 +236,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "No hay nada que mostrar. Pide a quien lo envió que lo comparta de nuevo."
+            "value" : "No hay nada que mostrar. Pide a quien envió el archivo que lo comparta de nuevo."
           }
         },
         "fr" : {
@@ -284,7 +284,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "没有可显示的内容。请让发送者重新分享文件。"
+            "value" : "没有可显示的内容。请让发送者重新共享此文件。"
           }
         }
       }
@@ -368,7 +368,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Das ist nur ein Teil einer Seite. Bitte deine KI um eine vollständige HTML-Seite in einer einzigen Datei."
+            "value" : "Das sieht nach einem Teil einer Seite aus. Bitte deine KI um eine vollständige HTML-Seite in einer einzigen Datei."
           }
         },
         "en" : {
@@ -392,7 +392,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ini tampaknya hanya bagian dari halaman. Minta AI Anda membuat halaman HTML lengkap dalam satu file."
+            "value" : "Ini tampaknya hanya bagian dari halaman. Minta AI-mu membuat halaman HTML lengkap dalam satu file."
           }
         },
         "it" : {
@@ -422,13 +422,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Bu, bir sayfanın yalnızca bir parçası gibi görünüyor. Yapay zekândan tek dosyalık, eksiksiz bir HTML sayfası iste."
+            "value" : "Bu, bir sayfanın yalnızca bir parçasına benziyor. Yapay zekândan tek dosyalık, eksiksiz bir HTML sayfası iste."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "这看起来只是网页的一部分。请让 AI 生成完整的单文件 HTML 网页。"
+            "value" : "这看起来只是网页的一部分。请让 AI 生成一个完整的 HTML 网页，并将所有内容放在同一个文件中。"
           }
         }
       }
@@ -464,7 +464,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ini kode React, bukan halaman. Minta AI Anda mengekspornya sebagai satu file HTML dengan JavaScript tersemat."
+            "value" : "Ini kode React, bukan halaman. Minta AI-mu mengekspornya sebagai satu file HTML dengan JavaScript di dalamnya."
           }
         },
         "it" : {
@@ -494,7 +494,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Bu bir sayfa değil, React kodu. Yapay zekândan bunu JavaScript'i içinde olan tek bir HTML dosyası olarak vermesini iste."
+            "value" : "Bu bir sayfa değil, React kodu. Yapay zekândan bunu, JavaScript kodunu da içeren tek bir HTML dosyası olarak vermesini iste."
           }
         },
         "zh-Hans" : {
@@ -536,7 +536,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ini teks Markdown. Minta AI Anda mengubahnya menjadi satu file HTML."
+            "value" : "Ini teks Markdown. Minta AI-mu mengubahnya menjadi satu file HTML."
           }
         },
         "it" : {
@@ -782,7 +782,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Bu metinde HTML sayfası bulunamadı."
+            "value" : "Bu metinde bir HTML sayfası bulunamadı."
           }
         },
         "zh-Hans" : {
@@ -800,7 +800,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Deine Notiz ist sicher. Versuche es noch einmal."
+            "value" : "Deine Notiz ist sicher. Versuche noch einmal, die Erinnerung festzulegen."
           }
         },
         "en" : {
@@ -812,7 +812,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tu nota está a salvo. Vuelve a intentarlo."
+            "value" : "Tu nota está a salvo. Intenta crear el recordatorio de nuevo."
           }
         },
         "fr" : {
@@ -836,13 +836,13 @@
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ノートは無事です。もう一度設定してみてください。"
+            "value" : "ノートに影響はありません。もう一度リマインダーを設定してみてください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "노트는 안전해요. 알림을 다시 설정해 보세요."
+            "value" : "노트는 안전합니다. 알림을 다시 설정해 보세요."
           }
         },
         "pt-BR" : {
@@ -872,7 +872,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Erinnerung nicht eingestellt"
+            "value" : "Erinnerung nicht festgelegt"
           }
         },
         "en" : {
@@ -896,7 +896,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Pengingat Tidak Diatur"
+            "value" : "Pengingat tidak diatur"
           }
         },
         "it" : {
@@ -914,7 +914,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "알림을 설정하지 못했어요"
+            "value" : "알림을 설정하지 못했습니다"
           }
         },
         "pt-BR" : {
@@ -968,7 +968,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Pastikan perangkat Anda memiliki ruang kosong, lalu coba lagi."
+            "value" : "Pastikan perangkatmu memiliki ruang kosong, lalu coba lagi."
           }
         },
         "it" : {
@@ -1286,7 +1286,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tekrar Dene"
+            "value" : "Yeniden Dene"
           }
         },
         "zh-Hans" : {

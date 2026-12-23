@@ -8,8 +8,8 @@
 public enum SandboxPreparer {
   /// Bump when the prefix changes, so stored render copies are regenerated
   /// (`isCurrent`). 2: print rule for diagrams and the version marker. 3: bundled
-  /// libraries (`OfflineLibrary`).
-  public static let version = 3
+  /// libraries (`OfflineLibrary`). 4: Turkish text in a PDF can be searched and copied.
+  public static let version = 4
 
   /// Names the prefix version inside the render copy.
   public static var marker: String { "<meta name=\"note-sandbox\" content=\"\(version)\">" }
@@ -18,9 +18,14 @@ public enum SandboxPreparer {
   /// a diagram, picture, table or code block that would straddle a page break starts
   /// on the next page instead of being cut in two. Element selectors only, so a note's
   /// own print rules (classes, ids) win.
+  ///
+  /// In Turkish and Azerbaijani the system font draws "i" with a glyph of its own that a
+  /// PDF does not name: "bir" came out as "b!r" when searched or copied (CI run
+  /// 51393837765). It looks the same as the plain "i", so the PDF uses that one.
   public static let printRule =
     "<style media=\"print\">svg,img,canvas,video,figure,table,pre,blockquote"
-    + "{break-inside:avoid}</style>"
+    + "{break-inside:avoid}html:lang(tr),html:lang(az){font-feature-settings:\"locl\" 0}"
+    + "</style>"
 
   /// Whether a render copy was made by this version. `head` is the start of the file;
   /// the prefix sits within the first few hundred bytes.

@@ -4,17 +4,72 @@
     "CFBundleDisplayName" : {
       "comment" : "Home Screen name. Max ~12 characters or iOS truncates it. Brand: keep identical.",
       "localizations" : {
-        "de" : { "stringUnit" : { "state" : "translated", "value" : "AI Viewer" } },
-        "en" : { "stringUnit" : { "state" : "translated", "value" : "AI Viewer" } },
-        "es" : { "stringUnit" : { "state" : "translated", "value" : "AI Viewer" } },
-        "fr" : { "stringUnit" : { "state" : "translated", "value" : "AI Viewer" } },
-        "id" : { "stringUnit" : { "state" : "translated", "value" : "AI Viewer" } },
-        "it" : { "stringUnit" : { "state" : "translated", "value" : "AI Viewer" } },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "AI Viewer" } },
-        "ko" : { "stringUnit" : { "state" : "translated", "value" : "AI Viewer" } },
-        "pt-BR" : { "stringUnit" : { "state" : "translated", "value" : "AI Viewer" } },
-        "tr" : { "stringUnit" : { "state" : "translated", "value" : "AI Viewer" } },
-        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "AI Viewer" } }
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        }
       }
     }
   },

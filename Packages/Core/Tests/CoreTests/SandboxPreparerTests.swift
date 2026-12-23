@@ -85,4 +85,12 @@ struct SandboxPreparerTests {
     let noteStyle = try #require(out.range(of: "<style>"))
     #expect(rule.lowerBound < noteStyle.lowerBound)
   }
+
+  @Test("Turkish letters stay letters in a PDF; the page on screen is left alone")
+  func turkishTextInPDF() throws {
+    let out = SandboxPreparer.prepare(Fixtures.quizSite)
+    let rule = "html:lang(tr),html:lang(az){font-feature-settings:\"locl\" 0}"
+    #expect(SandboxPreparer.printRule.contains(rule))
+    #expect(out.components(separatedBy: "locl").count == 2, "only in the print rule")
+  }
 }

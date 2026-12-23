@@ -52,7 +52,7 @@ enum UITestSupport {
 
   /// `-UITestSeedRecoveredInk`: when writing starts, page 1 of the working copy gets a
   /// recovered drawing (three strokes), as a conflict would leave it
-  /// (`UITestInkSeed`), so "Recover Drawing" can be tested on one simulator.
+  /// (`UITestInkSeed`), so "Recover Writing" can be tested on one simulator.
   static var seedsRecoveredInk: Bool {
     isInMemory && arguments.contains("-UITestSeedRecoveredInk")
   }

@@ -48,7 +48,7 @@ struct NoteRow: View {
           if note.isFavorite {
             Image(systemName: "star.fill")
               .foregroundStyle(.yellow)
-              .accessibilityLabel(Text(.Library.favorite))
+              .accessibilityLabel(Text(.Library.isFavorite))
           }
           if note.requiresNetwork {
             Image(systemName: "wifi")

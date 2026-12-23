@@ -102,7 +102,7 @@ final class InkTests: XCTestCase {
   }
 
   /// Phase 1P recovery on iPad: page 1 has a recovered drawing (three strokes, seeded
-  /// with `-UITestSeedRecoveredInk` the way a conflict leaves one). Recover Drawing ›
+  /// with `-UITestSeedRecoveredInk` the way a conflict leaves one). Recover Writing ›
   /// Page 1 brings it back, it can be written on, and it is still there after the note
   /// is closed and opened again. The real conflict between two writers is covered by
   /// Core's `InkRecoveryTests`; real Apple Pencil on a device is a separate check.
@@ -115,7 +115,7 @@ final class InkTests: XCTestCase {
     expectStrokes("0", in: app, "page 1 starts empty")
 
     let recover = app.buttons["ink.recover"]
-    XCTAssertTrue(recover.waitForExistence(timeout: 30), "Recover Drawing is offered")
+    XCTAssertTrue(recover.waitForExistence(timeout: 30), "Recover Writing is offered")
     recover.tap()
     let pageOne = app.buttons["ink.recover.0"]
     XCTAssertTrue(pageOne.waitForExistence(timeout: 30), "page 1 is listed")
