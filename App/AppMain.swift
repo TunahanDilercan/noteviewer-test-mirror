@@ -9,6 +9,7 @@ struct HTMLAIViewerApp: App {
   @State private var opener = LibraryOpener { try AppDependencies.open() }
 
   init() {
+    ReminderTaps.shared.listen()
     // Without a store tips stay hidden, which is right for UI tests that do not ask.
     if UITestSupport.allowsTips { try? Tips.configure() }
   }

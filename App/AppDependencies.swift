@@ -24,15 +24,17 @@ final class AppDependencies {
   private var inkSessions: [UUID: InkSession] = [:]
   let inkMarks = InkMarks()
   let deletedNotes = DeletedNotes()
+  let reminders: ReviewReminders
 
   init(
     repository: any NoteRepository, files: NoteFileStore, inbox: InboxService?,
-    pro: ProStore
+    pro: ProStore, reminders: ReviewReminders
   ) {
     self.repository = repository
     self.files = files
     self.inbox = inbox
     self.pro = pro
+    self.reminders = reminders
     importer = ImportService(repository: repository, files: files, lock: storageLock)
     deleter = NoteDeleter(repository: repository, files: files, lock: storageLock)
     reconciler = Reconciler(
@@ -135,6 +137,7 @@ final class AppDependencies {
       throw error
     }
     closeInkSession(for: noteID)
+    reminders.remove(noteID: noteID)
     deletedNotes.announce(noteID)
   }
 
@@ -175,7 +178,8 @@ final class AppDependencies {
         repository: SwiftDataNoteRepository.make(container: container),
         files: files,
         inbox: groupID.flatMap(InboxService.appGroup),
-        pro: pro
+        pro: pro,
+        reminders: ReviewReminders(center: SystemReminderCenter())
       )
       Task { await dependencies.removeLeftoverAnswers() }
       return dependencies
@@ -189,7 +193,8 @@ final class AppDependencies {
   /// Seeded notes get a minimal document on disk, so launch reconciliation keeps them and
   /// they open in the reader.
   static func inMemory(
-    _ notes: [NoteSummary] = [], pro: ProStore? = nil, inbox: InboxService? = nil
+    _ notes: [NoteSummary] = [], pro: ProStore? = nil, inbox: InboxService? = nil,
+    reminders: ReviewReminders? = nil
   ) -> AppDependencies {
     let root = FileManager.default.temporaryDirectory
       .appending(path: "InMemory-\(UUID().uuidString)", directoryHint: .isDirectory)
@@ -202,7 +207,8 @@ final class AppDependencies {
     }
     return AppDependencies(
       repository: InMemoryNoteRepository(notes), files: files, inbox: inbox,
-      pro: pro ?? ProStore(isEnabled: false))
+      pro: pro ?? ProStore(isEnabled: false),
+      reminders: reminders ?? ReviewReminders(center: SystemReminderCenter()))
   }
 
   /// Legacy encodings to try for undeclared files, from the user's language.

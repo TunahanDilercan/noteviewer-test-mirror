@@ -145,7 +145,9 @@ struct ReaderScreen: View {
         webView(rules: rules)
           .overlay {
             if hasLoadFailed {
-              loadFailedCard
+              ReaderLoadFailedCard(isRepairing: isRepairing) {
+                Task { await reloadAfterFailure() }
+              }
             } else if hasCrashed {
               ReaderCrashCard {
                 hasCrashed = false
@@ -183,30 +185,6 @@ struct ReaderScreen: View {
     .id(note.id)
   }
 
-  private var loadFailedCard: some View {
-    InlineMessage(
-      systemImage: "exclamationmark.triangle",
-      title: Text(.Reader.loadFailedTitle),
-      message: Text(.Reader.loadFailedMessage)
-    ) {
-      Button {
-        Task { await reloadAfterFailure() }
-      } label: {
-        if isRepairing {
-          ProgressView()
-        } else {
-          Text(.Reader.reload)
-        }
-      }
-      .mainActionStyle()
-      .disabled(isRepairing)
-      .accessibilityIdentifier("reader.reload")
-    }
-    .readableContentWidth()
-    .padding()
-    .accessibilityIdentifier("reader.loadFailed")
-  }
-
   // MARK: - Toolbar
 
   private var inkSession: InkSession { dependencies.inkSession(for: note.id) }
@@ -221,6 +199,9 @@ struct ReaderScreen: View {
       ReaderMoreMenu(
         pageZoom: $pageZoom, canExportPDF: dependencies.pro.canUseProFeatures,
         isFavorite: note.isFavorite, actions: actions,
+        reminder: ReviewReminderMenu(
+          reminders: dependencies.reminders, noteID: note.id,
+          title: note.title.isEmpty ? String(localized: .Library.untitled) : note.title),
         find: { controller.showFind() }, exportPDF: { exportPDF() },
         resetAnswers: { isConfirmingReset = true })
     }

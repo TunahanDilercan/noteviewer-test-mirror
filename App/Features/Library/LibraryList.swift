@@ -38,16 +38,18 @@ struct LibraryList: View {
   }
 
   private func row(_ note: NoteSummary) -> some View {
-    NoteRow(note: note, hasHandwriting: model.hasHandwriting(note))
-      .tag(note.id)
-      // Not the destructive role: the row would slide away before the answer.
-      .swipeActions(edge: .trailing) { deleteButton(note, role: nil).tint(.red) }
-      .swipeActions(edge: .leading) { favoriteButton(note).tint(.yellow) }
-      .contextMenu {
-        favoriteButton(note)
-        moveButton(note)
-        deleteButton(note, role: .destructive)
-      }
+    NoteRow(
+      note: note, hasHandwriting: model.hasHandwriting(note), hasReminder: model.hasReminder(note)
+    )
+    .tag(note.id)
+    // Not the destructive role: the row would slide away before the answer.
+    .swipeActions(edge: .trailing) { deleteButton(note, role: nil).tint(.red) }
+    .swipeActions(edge: .leading) { favoriteButton(note).tint(.yellow) }
+    .contextMenu {
+      favoriteButton(note)
+      moveButton(note)
+      deleteButton(note, role: .destructive)
+    }
   }
 
   private func favoriteButton(_ note: NoteSummary) -> some View {

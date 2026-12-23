@@ -37,3 +37,31 @@ struct ReaderOnlineNotice: View {
     .background(.bar)
   }
 }
+
+/// The page did not load. Reload rebuilds the copy it is shown from; the original is safe.
+struct ReaderLoadFailedCard: View {
+  let isRepairing: Bool
+  let reload: () -> Void
+
+  var body: some View {
+    InlineMessage(
+      systemImage: "exclamationmark.triangle",
+      title: Text(.Reader.loadFailedTitle),
+      message: Text(.Reader.loadFailedMessage)
+    ) {
+      Button(action: reload) {
+        if isRepairing {
+          ProgressView()
+        } else {
+          Text(.Reader.reload)
+        }
+      }
+      .mainActionStyle()
+      .disabled(isRepairing)
+      .accessibilityIdentifier("reader.reload")
+    }
+    .readableContentWidth()
+    .padding()
+    .accessibilityIdentifier("reader.loadFailed")
+  }
+}

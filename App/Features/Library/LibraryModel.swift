@@ -84,10 +84,16 @@ final class LibraryModel {
     dependencies.inkMarks.noteIDs.contains(note.id)
   }
 
+  /// A review reminder is still to come (the bell in its row).
+  func hasReminder(_ note: NoteSummary) -> Bool {
+    dependencies.reminders.dates[note.id] != nil
+  }
+
   /// Imports pending share-extension deliveries, then reloads the list.
   func refresh() async {
     await processInbox()
     await reload()
+    await dependencies.reminders.refresh()
   }
 
   func reload() async {

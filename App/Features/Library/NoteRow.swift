@@ -8,6 +8,7 @@ struct NoteRow: View {
 
   let note: NoteSummary
   var hasHandwriting = false
+  var hasReminder = false
 
   var body: some View {
     HStack(spacing: Spacing.s) {
@@ -38,6 +39,11 @@ struct NoteRow: View {
             Image(systemName: "pencil.and.scribble")
               .foregroundStyle(.tint)
               .accessibilityLabel(Text(.Library.hasHandwriting))
+          }
+          if hasReminder {
+            Image(systemName: "bell.fill")
+              .foregroundStyle(.secondary)
+              .accessibilityLabel(Text(.Library.hasReminder))
           }
           if note.isFavorite {
             Image(systemName: "star.fill")

@@ -11,6 +11,7 @@ struct ReaderMoreMenu: View {
   let canExportPDF: Bool
   let isFavorite: Bool
   let actions: ReaderNoteActions
+  let reminder: ReviewReminderMenu
   let find: () -> Void
   let exportPDF: () -> Void
   let resetAnswers: () -> Void
@@ -20,6 +21,7 @@ struct ReaderMoreMenu: View {
       Section {
         FavoriteButton(isFavorite: isFavorite, action: actions.toggleFavorite)
         MoveToFolderButton(action: actions.move)
+        reminder
       }
       zoomButtons
       Button {

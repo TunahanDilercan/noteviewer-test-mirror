@@ -74,6 +74,7 @@ struct LibraryScreen: View {
       WelcomeSheet { router.firstNotePlace = $0 }
     }
     .userFacingErrorAlert($router.presentedError)
+    .reminderPermissionAlert(dependencies.reminders)
     .deleteNoteAlert($router.deletingNote) { note in
       Task { await model.delete(note.id) }
     }
@@ -82,6 +83,9 @@ struct LibraryScreen: View {
       Task { await model.noteWasDeleted(deletion.noteID) }
     }
     .onChange(of: opener?.pendingFiles.count ?? 0) { importOpenedFiles() }
+    // A reminder was tapped, also the one that launched the app.
+    .onChange(of: ReminderTaps.shared.openedNote, initial: true) { openRemindedNote() }
+    .onChange(of: model.hasLoaded) { openRemindedNote() }
     // A note arrived from another app meanwhile: it comes first, not the questions.
     .onChange(of: model.notes.isEmpty) { _, isEmpty in
       if !isEmpty { router.isWelcomePresented = false }
@@ -123,6 +127,12 @@ struct LibraryScreen: View {
         await model.importFile(at: url, source: .openIn)
       }
     }
+  }
+
+  private func openRemindedNote() {
+    guard model.hasLoaded, let id = ReminderTaps.shared.openedNote else { return }
+    ReminderTaps.shared.openedNote = nil
+    if model.note(id: id) != nil { router.selectedNoteID = id }
   }
 
   private func askWelcomeQuestions() {
