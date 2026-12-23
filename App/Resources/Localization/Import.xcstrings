@@ -2,73 +2,73 @@
   "sourceLanguage" : "en",
   "strings" : {
     "aiPrompt" : {
-      "comment" : "Prompt the user copies into their AI tool (ChatGPT, Claude, Gemini…). Keep 'HTML', 'CSS', 'JavaScript', 'SVG' and 'prefers-color-scheme' untranslated. Plain imperative voice addressed to the AI.",
+      "comment" : "Prompt the user copies into their AI tool (ChatGPT, Claude, Gemini…). Keep 'HTML', 'CSS', 'JavaScript', 'SVG', 'break-inside: avoid' and 'prefers-color-scheme' untranslated. Plain imperative voice addressed to the AI.",
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Mach aus meinen Lernnotizen eine einzige, eigenständige HTML-Datei. Schreibe das gesamte CSS und JavaScript in die Datei und lade nichts aus dem Internet (keine CDNs, Webfonts oder Bildlinks; zeichne Abbildungen als eingebettetes SVG). Gestalte sie zuerst für das Smartphone, sodass sie bei 360 Pixeln Breite funktioniert, und unterstütze hellen und dunklen Modus mit prefers-color-scheme. Aufbau: Titel, kurzes Inhaltsverzeichnis, Abschnitte, Zusammenfassung und am Ende ein Quiz mit sofortigem Feedback und einer Erklärung zu jeder Antwort. Antworte nur mit dem HTML-Code."
+            "value" : "Mach aus meinen Lernnotizen eine einzige, eigenständige HTML-Datei. Schreibe das gesamte CSS und JavaScript in die Datei und lade nichts aus dem Internet (keine CDNs, Webfonts oder Bildlinks; zeichne Abbildungen als eingebettetes SVG). Gestalte sie zuerst für das Smartphone, sodass sie bei 360 Pixeln Breite funktioniert, und unterstütze hellen und dunklen Modus mit prefers-color-scheme. Aufbau: Titel, kurzes Inhaltsverzeichnis, Abschnitte, Zusammenfassung und am Ende ein Quiz mit sofortigem Feedback und einer Erklärung zu jeder Antwort. Halte beim Drucken jede Überschrift mit dem folgenden Text und jede Frage mit ihren Antworten auf einer Seite zusammen (break-inside: avoid). Antworte nur mit dem HTML-Code."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Turn my study notes into one self-contained HTML file. Put all CSS and JavaScript inside the file and load nothing from the internet (no CDNs, web fonts or image links; draw figures with inline SVG). Make it mobile-first so it works on a 360-pixel-wide phone, and support light and dark mode with prefers-color-scheme. Structure: title, short table of contents, sections, a summary, then a quiz with instant feedback and an explanation for every answer. Reply with only the HTML code."
+            "value" : "Turn my study notes into one self-contained HTML file. Put all CSS and JavaScript inside the file and load nothing from the internet (no CDNs, web fonts or image links; draw figures with inline SVG). Make it mobile-first so it works on a 360-pixel-wide phone, and support light and dark mode with prefers-color-scheme. Structure: title, short table of contents, sections, a summary, then a quiz with instant feedback and an explanation for every answer. For printing, keep each heading with the text below it and each question with its answers on one page (break-inside: avoid). Reply with only the HTML code."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Convierte mis apuntes en un único archivo HTML autónomo. Incluye todo el CSS y el JavaScript dentro del archivo y no cargues nada de internet (sin CDN, fuentes web ni enlaces a imágenes; dibuja las figuras con SVG integrado). Diséñalo primero para móvil, para que funcione en una pantalla de 360 píxeles de ancho, y admite modo claro y oscuro con prefers-color-scheme. Estructura: título, índice breve, secciones, resumen y, al final, un cuestionario con respuesta inmediata y una explicación para cada respuesta. Responde solo con el código HTML."
+            "value" : "Convierte mis apuntes en un único archivo HTML autónomo. Incluye todo el CSS y el JavaScript dentro del archivo y no cargues nada de internet (sin CDN, fuentes web ni enlaces a imágenes; dibuja las figuras con SVG integrado). Diséñalo primero para móvil, para que funcione en una pantalla de 360 píxeles de ancho, y admite modo claro y oscuro con prefers-color-scheme. Estructura: título, índice breve, secciones, resumen y, al final, un cuestionario con respuesta inmediata y una explicación para cada respuesta. Para la impresión, mantén cada título junto al texto que le sigue y cada pregunta junto a sus respuestas en la misma página (break-inside: avoid). Responde solo con el código HTML."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Transforme mes notes de cours en un seul fichier HTML autonome. Mets tout le CSS et le JavaScript dans le fichier et ne charge rien depuis Internet (pas de CDN, de polices web ni de liens d’images ; dessine les figures en SVG intégré). Conçois-le d’abord pour mobile afin qu’il fonctionne sur un écran de 360 pixels de large, et prends en charge les modes clair et sombre avec prefers-color-scheme. Structure : titre, courte table des matières, sections, résumé, puis un quiz avec un retour immédiat et une explication pour chaque réponse. Réponds uniquement avec le code HTML."
+            "value" : "Transforme mes notes de cours en un seul fichier HTML autonome. Mets tout le CSS et le JavaScript dans le fichier et ne charge rien depuis Internet (pas de CDN, de polices web ni de liens d’images ; dessine les figures en SVG intégré). Conçois-le d’abord pour mobile afin qu’il fonctionne sur un écran de 360 pixels de large, et prends en charge les modes clair et sombre avec prefers-color-scheme. Structure : titre, courte table des matières, sections, résumé, puis un quiz avec un retour immédiat et une explication pour chaque réponse. Pour l’impression, garde chaque titre avec le texte qui le suit et chaque question avec ses réponses sur la même page (break-inside: avoid). Réponds uniquement avec le code HTML."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ubah catatan belajarku menjadi satu file HTML yang berdiri sendiri. Masukkan semua CSS dan JavaScript ke dalam file dan jangan memuat apa pun dari internet (tanpa CDN, font web, atau tautan gambar; gambar ilustrasi dengan SVG sebaris). Buat dengan pendekatan mobile-first agar berfungsi di ponsel selebar 360 piksel, dan dukung mode terang dan gelap dengan prefers-color-scheme. Struktur: judul, daftar isi singkat, bagian-bagian, ringkasan, lalu kuis dengan umpan balik langsung dan penjelasan untuk setiap jawaban. Balas hanya dengan kode HTML."
+            "value" : "Ubah catatan belajarku menjadi satu file HTML yang berdiri sendiri. Masukkan semua CSS dan JavaScript ke dalam file dan jangan memuat apa pun dari internet (tanpa CDN, font web, atau tautan gambar; gambar ilustrasi dengan SVG sebaris). Buat dengan pendekatan mobile-first agar berfungsi di ponsel selebar 360 piksel, dan dukung mode terang dan gelap dengan prefers-color-scheme. Struktur: judul, daftar isi singkat, bagian-bagian, ringkasan, lalu kuis dengan umpan balik langsung dan penjelasan untuk setiap jawaban. Untuk pencetakan, jaga agar setiap judul bagian tetap bersama teks di bawahnya dan setiap pertanyaan bersama jawabannya di halaman yang sama (break-inside: avoid). Balas hanya dengan kode HTML."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Trasforma i miei appunti di studio in un unico file HTML autonomo. Inserisci tutto il CSS e il JavaScript nel file e non caricare nulla da internet (niente CDN, font web o link a immagini; disegna le figure con SVG incorporato). Progettalo prima per il telefono, in modo che funzioni su uno schermo largo 360 pixel, e supporta le modalità chiara e scura con prefers-color-scheme. Struttura: titolo, breve indice, sezioni, un riepilogo e infine un quiz con feedback immediato e una spiegazione per ogni risposta. Rispondi solo con il codice HTML."
+            "value" : "Trasforma i miei appunti di studio in un unico file HTML autonomo. Inserisci tutto il CSS e il JavaScript nel file e non caricare nulla da internet (niente CDN, font web o link a immagini; disegna le figure con SVG incorporato). Progettalo prima per il telefono, in modo che funzioni su uno schermo largo 360 pixel, e supporta le modalità chiara e scura con prefers-color-scheme. Struttura: titolo, breve indice, sezioni, un riepilogo e infine un quiz con feedback immediato e una spiegazione per ogni risposta. Per la stampa, tieni ogni titolo insieme al testo che segue e ogni domanda insieme alle sue risposte nella stessa pagina (break-inside: avoid). Rispondi solo con il codice HTML."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "私の学習ノートを、1つで完結するHTMLファイルにしてください。CSSとJavaScriptはすべてファイル内に書き、インターネットからは何も読み込まないでください（CDN、Webフォント、画像リンクは使わず、図はインラインSVGで描いてください）。幅360ピクセルのスマートフォンで使えるモバイルファーストのデザインにし、prefers-color-schemeでライトモードとダークモードに対応してください。構成：タイトル、短い目次、各セクション、まとめ、最後にすぐ正誤がわかり、すべての答えに解説が付いたクイズ。HTMLコードだけを返してください。"
+            "value" : "私の学習ノートを、1つで完結するHTMLファイルにしてください。CSSとJavaScriptはすべてファイル内に書き、インターネットからは何も読み込まないでください（CDN、Webフォント、画像リンクは使わず、図はインラインSVGで描いてください）。幅360ピクセルのスマートフォンで使えるモバイルファーストのデザインにし、prefers-color-schemeでライトモードとダークモードに対応してください。構成：タイトル、短い目次、各セクション、まとめ、最後にすぐ正誤がわかり、すべての答えに解説が付いたクイズ。印刷時は、見出しとその直後の本文、問題とその選択肢がそれぞれ同じページに収まるようにしてください（break-inside: avoid）。HTMLコードだけを返してください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "내 공부 노트를 하나로 완결된 HTML 파일로 만들어 주세요. 모든 CSS와 JavaScript를 파일 안에 넣고 인터넷에서는 아무것도 불러오지 마세요(CDN, 웹 폰트, 이미지 링크 없이, 그림은 인라인 SVG로 그려 주세요). 너비 360픽셀 휴대폰에서도 잘 보이도록 모바일 우선으로 만들고, prefers-color-scheme으로 라이트 모드와 다크 모드를 지원해 주세요. 구성: 제목, 짧은 목차, 섹션, 요약, 마지막으로 즉시 피드백과 모든 답에 대한 해설이 있는 퀴즈. HTML 코드만 답해 주세요."
+            "value" : "내 공부 노트를 하나로 완결된 HTML 파일로 만들어 주세요. 모든 CSS와 JavaScript를 파일 안에 넣고 인터넷에서는 아무것도 불러오지 마세요(CDN, 웹 폰트, 이미지 링크 없이, 그림은 인라인 SVG로 그려 주세요). 너비 360픽셀 휴대폰에서도 잘 보이도록 모바일 우선으로 만들고, prefers-color-scheme으로 라이트 모드와 다크 모드를 지원해 주세요. 구성: 제목, 짧은 목차, 섹션, 요약, 마지막으로 즉시 피드백과 모든 답에 대한 해설이 있는 퀴즈. 인쇄할 때는 제목과 바로 아래 본문, 문제와 보기가 각각 같은 페이지에 있도록 해 주세요(break-inside: avoid). HTML 코드만 답해 주세요."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Transforme minhas anotações de estudo em um único arquivo HTML independente. Coloque todo o CSS e o JavaScript dentro do arquivo e não carregue nada da internet (sem CDN, fontes da web ou links de imagens; desenhe as figuras com SVG embutido). Faça pensando primeiro no celular, para funcionar em uma tela de 360 pixels de largura, e suporte modo claro e escuro com prefers-color-scheme. Estrutura: título, sumário curto, seções, um resumo e, por fim, um quiz com feedback imediato e uma explicação para cada resposta. Responda apenas com o código HTML."
+            "value" : "Transforme minhas anotações de estudo em um único arquivo HTML independente. Coloque todo o CSS e o JavaScript dentro do arquivo e não carregue nada da internet (sem CDN, fontes da web ou links de imagens; desenhe as figuras com SVG embutido). Faça pensando primeiro no celular, para funcionar em uma tela de 360 pixels de largura, e suporte modo claro e escuro com prefers-color-scheme. Estrutura: título, sumário curto, seções, um resumo e, por fim, um quiz com feedback imediato e uma explicação para cada resposta. Para impressão, mantenha cada título junto do texto que vem depois e cada pergunta junto das respostas na mesma página (break-inside: avoid). Responda apenas com o código HTML."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ders notlarımı kendi içinde eksiksiz, tek bir HTML dosyasına dönüştür. Tüm CSS ve JavaScript'i dosyanın içine yaz ve internetten hiçbir şey yükleme (CDN, web fontu ya da görsel bağlantısı kullanma; şekilleri satır içi SVG ile çiz). Önce mobil için tasarla, 360 piksel genişliğinde bir telefonda çalışsın; prefers-color-scheme ile açık ve koyu modu destekle. Yapı: başlık, kısa içindekiler, bölümler, özet ve en sonda anında geri bildirim veren, her cevap için açıklaması olan bir test. Yanıt olarak yalnızca HTML kodunu ver."
+            "value" : "Ders notlarımı kendi içinde eksiksiz, tek bir HTML dosyasına dönüştür. Tüm CSS ve JavaScript'i dosyanın içine yaz ve internetten hiçbir şey yükleme (CDN, web fontu ya da görsel bağlantısı kullanma; şekilleri satır içi SVG ile çiz). Önce mobil için tasarla, 360 piksel genişliğinde bir telefonda çalışsın; prefers-color-scheme ile açık ve koyu modu destekle. Yapı: başlık, kısa içindekiler, bölümler, özet ve en sonda anında geri bildirim veren, her cevap için açıklaması olan bir test. Yazdırırken her başlığı altındaki metinle, her soruyu şıklarıyla aynı sayfada tut (break-inside: avoid). Yanıt olarak yalnızca HTML kodunu ver."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "把我的学习笔记做成一个完全独立的 HTML 文件。所有 CSS 和 JavaScript 都写在文件内，不要从网络加载任何内容（不用 CDN、网络字体或图片链接；图形用内嵌 SVG 绘制）。采用移动优先设计，确保在宽 360 像素的手机上正常显示，并通过 prefers-color-scheme 支持浅色和深色模式。结构：标题、简短目录、各章节、总结，最后是一个即时反馈且每个答案都有解析的测验。只回复 HTML 代码。"
+            "value" : "把我的学习笔记做成一个完全独立的 HTML 文件。所有 CSS 和 JavaScript 都写在文件内，不要从网络加载任何内容（不用 CDN、网络字体或图片链接；图形用内嵌 SVG 绘制）。采用移动优先设计，确保在宽 360 像素的手机上正常显示，并通过 prefers-color-scheme 支持浅色和深色模式。结构：标题、简短目录、各章节、总结，最后是一个即时反馈且每个答案都有解析的测验。打印时，让每个标题与其下方的正文、每道题与其选项保持在同一页（break-inside: avoid）。只回复 HTML 代码。"
           }
         }
       }

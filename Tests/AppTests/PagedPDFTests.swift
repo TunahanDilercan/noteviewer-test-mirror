@@ -55,7 +55,48 @@ struct PagedPDFTests {
     }
   }
 
+  /// The pages a student writes on: a heading alone at the bottom of one, or a question
+  /// apart from its answers, would be hard to work with.
+  @Test(
+    "The sample keeps headings with their text and questions with their answers",
+    arguments: ["en", "de", "ja", "tr"])
+  func sampleBreaksBetweenSections(language: String) async throws {
+    struct Question: Decodable {
+      let q: String
+      let options: [String]
+    }
+    let url = try #require(
+      Bundle.main.url(forResource: "sample-note-\(language)", withExtension: "html"))
+    let html = try String(contentsOf: url, encoding: .utf8)
+    let json = try #require(html.firstMatch(of: /var QUESTIONS = (.+);\n/)).1
+    let questions = try JSONDecoder().decode([Question].self, from: Data(json.utf8))
+    let quiz = try #require(html.firstMatch(of: /<h2 id="quiz">(.+?)<\/h2>/)).1
+
+    let pdf = try await pagedPDF(SandboxPreparer.prepare(html))
+    let document = try #require(PDFDocument(data: pdf))
+    let pages = (0..<document.pageCount).map { plain(document.page(at: $0)?.string ?? "") }
+    func together(_ texts: [String]) -> Bool {
+      pages.contains { page in texts.allSatisfy { page.contains(plain($0)) } }
+    }
+
+    for match in html.matches(of: /<h2>(.+?)<\/h2>\s*<p>(.+?)<\/p>/) {
+      #expect(together([String(match.1), String(match.2)]), "\(match.1)")
+    }
+    #expect(together([String(quiz), questions[0].q]), "the quiz heading and its first question")
+    for question in questions {
+      #expect(together([question.q] + question.options), "\(question.q)")
+    }
+  }
+
   // MARK: - Helpers
+
+  /// Text without spaces, line breaks and HTML escapes, to compare a page with its source.
+  private func plain(_ text: String) -> String {
+    text.replacing("&#x27;", with: "'").replacing("&quot;", with: "\"").replacing(
+      "&amp;", with: "&"
+    )
+    .precomposedStringWithCompatibilityMapping.filter { !$0.isWhitespace }
+  }
 
   private nonisolated static let redSquareSVG =
     #"<svg width="300" height="300" style="display:block">"#

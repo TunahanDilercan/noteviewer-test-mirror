@@ -35,11 +35,11 @@ struct EditHistoryTests {
   @Test("One pass of the eraser is one step, the next one is another")
   func gestureIsOneStep() {
     var history = EditHistory<String>()
-    history.beginGesture()
+    history.beginGesture(page: 0)
     history.record(page: 0, before: "abc", after: "ab")
     history.record(page: 0, before: "ab", after: "a")
     history.endGesture()
-    history.beginGesture()
+    history.beginGesture(page: 0)
     history.record(page: 0, before: "a", after: "")
     history.endGesture()
 
@@ -52,7 +52,7 @@ struct EditHistoryTests {
   @Test("Changes without a tool on the page (cut, paste) are steps of their own")
   func changesOutsideGestures() {
     var history = EditHistory<String>()
-    history.beginGesture()
+    history.beginGesture(page: 0)
     history.record(page: 0, before: "", after: "a")
     history.endGesture()
     history.record(page: 0, before: "a", after: "aa")
@@ -65,7 +65,7 @@ struct EditHistoryTests {
   func undoDuringGesture() {
     var history = EditHistory<String>()
     history.record(page: 0, before: "", after: "a")
-    history.beginGesture()
+    history.beginGesture(page: 0)
     history.record(page: 0, before: "a", after: "ab")
     expect(history.undo(), 0, "a")
     history.record(page: 0, before: "a", after: "ac")
@@ -83,6 +83,17 @@ struct EditHistoryTests {
     history.forget(page: 1)
     #expect(!history.canRedo)
     expect(history.undo(), 0, "")
+    #expect(!history.canUndo)
+  }
+
+  @Test("Another window writing on another page does not split a pass of the eraser")
+  func otherPageDuringGesture() {
+    var history = EditHistory<String>()
+    history.beginGesture(page: 0)
+    history.record(page: 0, before: "abc", after: "ab")
+    history.forget(page: 6)
+    history.record(page: 0, before: "ab", after: "a")
+    expect(history.undo(), 0, "abc")
     #expect(!history.canUndo)
   }
 

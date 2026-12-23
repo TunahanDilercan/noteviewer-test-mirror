@@ -48,6 +48,8 @@
     color: #fff; background: var(--accent); border: 0; border-radius: 10px;
   }
   footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.9rem; }
+  /* On paper pages: a heading stays with its text, a question with its answers. */
+  @media print { section { break-inside: avoid; } .retry { display: none; } }
 </style>
 </head>
 <body>
@@ -69,14 +71,23 @@
     </svg>
   </figure>
 
-  <h2>Évaporation</h2>
-  <p>Le soleil chauffe l’eau des océans, des lacs et des rivières. Elle se transforme en vapeur et monte dans l’air.</p>
-  <h2>Condensation</h2>
-  <p>En altitude, la vapeur se refroidit et forme de minuscules gouttelettes. Ensemble, elles forment les nuages.</p>
-  <h2>Précipitations</h2>
-  <p>Quand les gouttes deviennent lourdes, elles tombent en pluie, neige ou grêle et retournent à la mer.</p>
+  <section>
+    <h2>Évaporation</h2>
+    <p>Le soleil chauffe l’eau des océans, des lacs et des rivières. Elle se transforme en vapeur et monte dans l’air.</p>
+  </section>
+  <section>
+    <h2>Condensation</h2>
+    <p>En altitude, la vapeur se refroidit et forme de minuscules gouttelettes. Ensemble, elles forment les nuages.</p>
+  </section>
+  <section>
+    <h2>Précipitations</h2>
+    <p>Quand les gouttes deviennent lourdes, elles tombent en pluie, neige ou grêle et retournent à la mer.</p>
+  </section>
 
-  <h2 id="quiz">Petit quiz</h2>
+  <section>
+    <h2 id="quiz">Petit quiz</h2>
+    <div id="first-question"></div>
+  </section>
   <div id="questions"></div>
   <p class="score" id="score" aria-live="polite"></p>
   <button class="retry" id="retry" type="button">Réessayer</button>
@@ -97,7 +108,9 @@
   function render() {
     var answers = load();
     var root = document.getElementById("questions");
+    var first = document.getElementById("first-question");
     root.innerHTML = "";
+    first.innerHTML = "";
     var correct = 0;
     QUESTIONS.forEach(function (q, qi) {
       var box = document.createElement("section");
@@ -131,7 +144,7 @@
         feedback.textContent = (ok ? "✓ " + TEXT.correct : "✗ " + TEXT.wrong) + " " + q.why;
       }
       box.appendChild(feedback);
-      root.appendChild(box);
+      (qi === 0 ? first : root).appendChild(box);
     });
     var answered = Object.keys(answers).length;
     document.getElementById("score").textContent =

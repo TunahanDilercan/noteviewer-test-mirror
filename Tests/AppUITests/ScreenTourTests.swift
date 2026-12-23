@@ -62,13 +62,22 @@ final class ScreenTourTests: XCTestCase {
     XCUIDevice.shared.press(.home)
     let icon = home.icons["AI Viewer"]
     XCTAssertTrue(icon.waitForExistence(timeout: 30))
-    // New apps land on the last page.
-    for _ in 0..<4 where !icon.isHittable { home.swipeLeft() }
+    // New apps land on the last page. Each page gets time to come to rest: a look during the
+    // animation misses the icon and ends in the App Library.
+    for _ in 0..<4 where !isShown(icon) { home.swipeLeft() }
     picture(of: home, "home-screen")
+    XCTAssertTrue(isShown(icon), "the icon is on a page of the home screen")
     let close = XCTAttachment(screenshot: icon.screenshot())
     close.name = "home-screen-icon"
     close.lifetime = .keepAlways
     add(close)
+  }
+
+  @MainActor
+  private func isShown(_ icon: XCUIElement) -> Bool {
+    let shown = XCTNSPredicateExpectation(
+      predicate: NSPredicate(format: "isHittable == true"), object: icon)
+    return XCTWaiter.wait(for: [shown], timeout: 5) == .completed
   }
 
   @MainActor

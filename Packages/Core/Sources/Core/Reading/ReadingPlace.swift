@@ -82,7 +82,8 @@ public struct WritingPlaces: Equatable, Sendable {
   ) -> ReadingPlace? {
     guard let anchor = link?.anchor, let currentPage else { return nil }
     if visiblePages.contains(anchor) || currentPage == anchor {
-      link = Link(reading: reading, anchor: anchor, lastShown: currentPage)
+      // The first place measured stays: many short steps must add up to a move.
+      link = Link(reading: link?.reading ?? reading, anchor: anchor, lastShown: currentPage)
       return nil
     }
     let target = ReadingPlace(page: currentPage, pageCount: pageCount)

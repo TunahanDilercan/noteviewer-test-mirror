@@ -267,7 +267,11 @@ struct InkDocumentView: UIViewRepresentable {
       historyDidChange()
     }
 
-    func canvasViewDidBeginUsingTool(_ canvasView: PKCanvasView) { history.beginGesture() }
+    func canvasViewDidBeginUsingTool(_ canvasView: PKCanvasView) {
+      guard let overlay = canvasView.superview as? InkPageOverlay else { return }
+      history.beginGesture(page: overlay.pageIndex)
+    }
+
     func canvasViewDidEndUsingTool(_ canvasView: PKCanvasView) { history.endGesture() }
   }
 }

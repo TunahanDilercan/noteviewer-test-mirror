@@ -15,6 +15,8 @@ run() {
 run Core swift test --package-path Packages/Core
 run Persistence swift test --package-path Packages/Persistence
 DEST="$(scripts/ci/sim_destination.sh)"
+# A simulator that has just started is too busy to launch a test host (SETTLE_MINUTES).
+scripts/ci/settle_simulator.sh "$DEST"
 run ReaderKit scripts/ci/test_ios_package.sh ReaderKit "$DEST"
 run DesignSystem scripts/ci/test_ios_package.sh DesignSystem "$DEST"
 

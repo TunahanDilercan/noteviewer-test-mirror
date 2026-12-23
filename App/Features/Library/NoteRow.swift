@@ -58,6 +58,8 @@ struct NoteRow: View {
         }
         .imageScale(.small)
       }
+      // The selected row of an iPad sidebar tints its text; the tinted date was too faint to read.
+      .foregroundStyle(Color.primary, Color.secondary)
       // Every separator starts at the title, whatever badges the row has.
       .alignmentGuide(.listRowSeparatorLeading) { $0[.leading] }
     }

@@ -54,9 +54,16 @@ struct ProScreen: View {
         }
       }
     }
+    // Separate tasks: a store that is slow to say what is owned does not hold back the price.
+    .task { await store.refresh() }
     .task {
-      await store.refresh()
       await store.loadProduct()
+      hasLoaded = true
+    }
+    .task {
+      // A store that never answers must not leave a spinner. The price still replaces the
+      // message when it comes later.
+      try? await Task.sleep(for: .seconds(10))
       hasLoaded = true
     }
   }

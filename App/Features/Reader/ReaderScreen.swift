@@ -271,7 +271,7 @@ struct ReaderScreen: View {
       // A page that reloaded itself (a quiz starting over) keeps the place it chose.
       let needsRestore = !position.isApplied
       Task {
-        if needsRestore { await restoreReadingPosition() }
+        if needsRestore, await restoreReadingPosition() == .userMoved { places.stopWaiting() }
         await followWriting()
       }
     case .failed:
@@ -377,14 +377,15 @@ struct ReaderScreen: View {
       default: return position.userTookOver()
       }
     }
+    places.stopWaiting()
   }
 
   /// Restores the saved position once the page had a moment to lay out.
-  private func restoreReadingPosition() async {
+  private func restoreReadingPosition() async -> ScrollRestoreOutcome {
     let target = position.saved
     guard target > 0 else {
       position.markApplied()
-      return
+      return .reached
     }
     let controller = self.controller
     let restorer =
@@ -400,6 +401,7 @@ struct ReaderScreen: View {
     // Not reached: the saved place stays the one that is stored on leaving.
     case .gaveUp: break
     }
+    return outcome
   }
 
   /// Shares the working copy with the handwriting drawn on it (what is on screen, even

@@ -48,6 +48,8 @@
     color: #fff; background: var(--accent); border: 0; border-radius: 10px;
   }
   footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.9rem; }
+  /* On paper pages: a heading stays with its text, a question with its answers. */
+  @media print { section { break-inside: avoid; } .retry { display: none; } }
 </style>
 </head>
 <body>
@@ -69,14 +71,23 @@
     </svg>
   </figure>
 
-  <h2>Evaporación</h2>
-  <p>El sol calienta el agua de océanos, lagos y ríos. Se convierte en vapor de agua y sube al aire.</p>
-  <h2>Condensación</h2>
-  <p>En lo alto, el vapor se enfría y forma gotitas. Juntas forman las nubes.</p>
-  <h2>Precipitación</h2>
-  <p>Cuando las gotas pesan demasiado, caen como lluvia, nieve o granizo y vuelven al mar.</p>
+  <section>
+    <h2>Evaporación</h2>
+    <p>El sol calienta el agua de océanos, lagos y ríos. Se convierte en vapor de agua y sube al aire.</p>
+  </section>
+  <section>
+    <h2>Condensación</h2>
+    <p>En lo alto, el vapor se enfría y forma gotitas. Juntas forman las nubes.</p>
+  </section>
+  <section>
+    <h2>Precipitación</h2>
+    <p>Cuando las gotas pesan demasiado, caen como lluvia, nieve o granizo y vuelven al mar.</p>
+  </section>
 
-  <h2 id="quiz">Cuestionario rápido</h2>
+  <section>
+    <h2 id="quiz">Cuestionario rápido</h2>
+    <div id="first-question"></div>
+  </section>
   <div id="questions"></div>
   <p class="score" id="score" aria-live="polite"></p>
   <button class="retry" id="retry" type="button">Volver a intentarlo</button>
@@ -97,7 +108,9 @@
   function render() {
     var answers = load();
     var root = document.getElementById("questions");
+    var first = document.getElementById("first-question");
     root.innerHTML = "";
+    first.innerHTML = "";
     var correct = 0;
     QUESTIONS.forEach(function (q, qi) {
       var box = document.createElement("section");
@@ -131,7 +144,7 @@
         feedback.textContent = (ok ? "✓ " + TEXT.correct : "✗ " + TEXT.wrong) + " " + q.why;
       }
       box.appendChild(feedback);
-      root.appendChild(box);
+      (qi === 0 ? first : root).appendChild(box);
     });
     var answered = Object.keys(answers).length;
     document.getElementById("score").textContent =

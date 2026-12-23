@@ -32,8 +32,18 @@ final class WritingPlaceKeeper {
       waitingTarget = target ?? waitingTarget
       return false
     }
-    guard let target else { return false }
-    return move(reader, to: target) == .reached
+    // A newer place than the one still waiting, if there is one.
+    let goal = target ?? waitingTarget
+    stopWaiting()
+    guard let goal else { return false }
+    return move(reader, to: goal) == .reached
+  }
+
+  /// The student moved the page themselves, or it never got a layout: it stays where it is.
+  /// Without this a later reload (a quiz starting over) would jump to an old place.
+  func stopWaiting() {
+    isWaitingForPage = false
+    waitingTarget = nil
   }
 
   /// The live page finished loading and is back at its saved place.
@@ -42,14 +52,11 @@ final class WritingPlaceKeeper {
     guard isWaitingForPage else { return nil }
     guard let target = waitingTarget else {
       places.settled(reading: reading)
-      isWaitingForPage = false
+      stopWaiting()
       return nil
     }
     let result = move(reader, to: target)
-    if result == .reached {
-      isWaitingForPage = false
-      waitingTarget = nil
-    }
+    if result == .reached { stopWaiting() }
     return result
   }
 

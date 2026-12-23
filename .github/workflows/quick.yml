@@ -26,7 +26,7 @@ jobs:
             only: HTMLAIViewerUITests/ScreenTourTests
           - name: pages
             only: >-
-              HTMLAIViewerTests/FormulaNoteTests HTMLAIViewerTests/WritingPlaceTests
+              HTMLAIViewerTests/FormulaNoteTests HTMLAIViewerTests/WritingPlaceTests HTMLAIViewerTests/PagedPDFTests
               HTMLAIViewerTests/MultiPageInkTests
               HTMLAIViewerTests/LibraryModelTests
               HTMLAIViewerUITests/InkTests/testInkOnSampleSurvivesReopenAndStaysEditable

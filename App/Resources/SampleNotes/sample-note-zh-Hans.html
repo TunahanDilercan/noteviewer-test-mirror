@@ -48,6 +48,8 @@
     color: #fff; background: var(--accent); border: 0; border-radius: 10px;
   }
   footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.9rem; }
+  /* On paper pages: a heading stays with its text, a question with its answers. */
+  @media print { section { break-inside: avoid; } .retry { display: none; } }
 </style>
 </head>
 <body>
@@ -69,14 +71,23 @@
     </svg>
   </figure>
 
-  <h2>蒸发</h2>
-  <p>太阳加热海洋、湖泊和河流中的水，水变成水蒸气升入空中。</p>
-  <h2>凝结</h2>
-  <p>在高空，水蒸气冷却后形成细小的水滴，许多水滴聚在一起就成了云。</p>
-  <h2>降水</h2>
-  <p>水滴变重后，会以雨、雪或冰雹的形式落下，再流回大海。</p>
+  <section>
+    <h2>蒸发</h2>
+    <p>太阳加热海洋、湖泊和河流中的水，水变成水蒸气升入空中。</p>
+  </section>
+  <section>
+    <h2>凝结</h2>
+    <p>在高空，水蒸气冷却后形成细小的水滴，许多水滴聚在一起就成了云。</p>
+  </section>
+  <section>
+    <h2>降水</h2>
+    <p>水滴变重后，会以雨、雪或冰雹的形式落下，再流回大海。</p>
+  </section>
 
-  <h2 id="quiz">小测验</h2>
+  <section>
+    <h2 id="quiz">小测验</h2>
+    <div id="first-question"></div>
+  </section>
   <div id="questions"></div>
   <p class="score" id="score" aria-live="polite"></p>
   <button class="retry" id="retry" type="button">再试一次</button>
@@ -97,7 +108,9 @@
   function render() {
     var answers = load();
     var root = document.getElementById("questions");
+    var first = document.getElementById("first-question");
     root.innerHTML = "";
+    first.innerHTML = "";
     var correct = 0;
     QUESTIONS.forEach(function (q, qi) {
       var box = document.createElement("section");
@@ -131,7 +144,7 @@
         feedback.textContent = (ok ? "✓ " + TEXT.correct : "✗ " + TEXT.wrong) + " " + q.why;
       }
       box.appendChild(feedback);
-      root.appendChild(box);
+      (qi === 0 ? first : root).appendChild(box);
     });
     var answered = Object.keys(answers).length;
     document.getElementById("score").textContent =

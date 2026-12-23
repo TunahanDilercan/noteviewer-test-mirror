@@ -139,6 +139,38 @@ struct WritingPlaceTests {
     #expect(place(in: reader)?.page(of: pageCount) == shown)
   }
 
+  @Test("A place that waited for the page gives way to a newer one, or is given up")
+  func waitingPlaceIsNotAppliedLater() async throws {
+    let reader = try await openNote()
+    defer { reader.close() }
+    let session = try await inkSession(for: reader)
+    let pageCount = try #require(session.workingCopy?.pageCount)
+    let keeper = WritingPlaceKeeper()
+    let ink = InkController()
+    func leave(from page: Int, reading: ReadingPlace?) async throws -> (moved: Bool, page: Int?) {
+      keeper.open(ink, session: session, reading: reading)
+      let writing = try await HostedInk(session: session, ink: ink)
+      defer { writing.close() }
+      ink.show(page: page)
+      try await Task.sleep(for: .milliseconds(300))
+      let shown = ink.shownPages?.current
+      return (keeper.close(ink, reader: reader.controller, reading: reading), shown)
+    }
+
+    _ = try await leave(from: pageCount - 1, reading: nil)
+    #expect(keeper.isWaitingForPage)
+    let second = try await leave(from: 2, reading: place(in: reader))
+    #expect(second.moved)
+    #expect(!keeper.isWaitingForPage)
+    #expect(keeper.pageIsReady(reader.controller, reading: place(in: reader)) == nil)
+    #expect(place(in: reader)?.page(of: pageCount) == second.page)
+
+    _ = try await leave(from: pageCount - 1, reading: nil)
+    keeper.stopWaiting()
+    #expect(keeper.pageIsReady(reader.controller, reading: place(in: reader)) == nil)
+    #expect(place(in: reader)?.page(of: pageCount) == second.page)
+  }
+
   @Test("Write chosen while the note is still loading waits for it; a failed page does not")
   func writeWaitsForThePage() async throws {
     let reader = try await HostedReader(html: Self.longNote)

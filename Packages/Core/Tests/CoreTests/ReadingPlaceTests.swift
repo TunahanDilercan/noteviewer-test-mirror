@@ -137,6 +137,23 @@ struct WritingPlacesTests {
     }
   }
 
+  @Test("Reading on in small steps, with a look at the writing view each time, adds up")
+  func smallStepsAddUp() throws {
+    var places = WritingPlaces()
+    var opened = 0
+    for step in 0...10 {
+      let reading = try #require(
+        ReadingPlace(
+          offset: 2000 + Double(step) * 40, viewportHeight: 800, contentHeight: 10_000))
+      opened = places.open(reading: reading, lastWrittenPage: nil, pageCount: 100)
+      #expect(abs(opened - reading.page(of: 100)) <= 1)
+      let target = places.close(
+        currentPage: opened, visiblePages: [opened], reading: reading, pageCount: 100)
+      #expect(target == nil)
+    }
+    #expect(opened >= 23)
+  }
+
   @Test("Left before the live page loaded: once it has, going back keeps the page")
   func leftBeforeTheLivePageLoaded() {
     var places = WritingPlaces()

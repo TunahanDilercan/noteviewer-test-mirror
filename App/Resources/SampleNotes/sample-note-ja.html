@@ -48,6 +48,8 @@
     color: #fff; background: var(--accent); border: 0; border-radius: 10px;
   }
   footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.9rem; }
+  /* On paper pages: a heading stays with its text, a question with its answers. */
+  @media print { section { break-inside: avoid; } .retry { display: none; } }
 </style>
 </head>
 <body>
@@ -69,14 +71,23 @@
     </svg>
   </figure>
 
-  <h2>蒸発</h2>
-  <p>太陽が海や湖、川の水を温めます。水は水蒸気になって空気中へ上がっていきます。</p>
-  <h2>凝結</h2>
-  <p>上空で水蒸気が冷えると、小さな水滴になります。その水滴が集まって雲になります。</p>
-  <h2>降水</h2>
-  <p>水滴が重くなると、雨や雪、ひょうとなって降り、海へ戻っていきます。</p>
+  <section>
+    <h2>蒸発</h2>
+    <p>太陽が海や湖、川の水を温めます。水は水蒸気になって空気中へ上がっていきます。</p>
+  </section>
+  <section>
+    <h2>凝結</h2>
+    <p>上空で水蒸気が冷えると、小さな水滴になります。その水滴が集まって雲になります。</p>
+  </section>
+  <section>
+    <h2>降水</h2>
+    <p>水滴が重くなると、雨や雪、ひょうとなって降り、海へ戻っていきます。</p>
+  </section>
 
-  <h2 id="quiz">ミニクイズ</h2>
+  <section>
+    <h2 id="quiz">ミニクイズ</h2>
+    <div id="first-question"></div>
+  </section>
   <div id="questions"></div>
   <p class="score" id="score" aria-live="polite"></p>
   <button class="retry" id="retry" type="button">もう一度</button>
@@ -97,7 +108,9 @@
   function render() {
     var answers = load();
     var root = document.getElementById("questions");
+    var first = document.getElementById("first-question");
     root.innerHTML = "";
+    first.innerHTML = "";
     var correct = 0;
     QUESTIONS.forEach(function (q, qi) {
       var box = document.createElement("section");
@@ -131,7 +144,7 @@
         feedback.textContent = (ok ? "✓ " + TEXT.correct : "✗ " + TEXT.wrong) + " " + q.why;
       }
       box.appendChild(feedback);
-      root.appendChild(box);
+      (qi === 0 ? first : root).appendChild(box);
     });
     var answered = Object.keys(answers).length;
     document.getElementById("score").textContent =
