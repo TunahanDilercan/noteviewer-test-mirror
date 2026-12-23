@@ -7,7 +7,7 @@ struct ReaderMoreMenu: View {
   private static let zoomStep = 0.1
 
   /// The note's name, where the bar has no room for it.
-  let title: Text?
+  let title: String?
   let isWriting: Bool
   /// Share with Handwriting, where the bar has no room for it.
   let shareMarked: (() -> Void)?
@@ -29,7 +29,7 @@ struct ReaderMoreMenu: View {
         MoveToFolderButton(action: actions.move)
         reminder
       } header: {
-        title
+        if let title { Text(verbatim: title) }
       }
       if !isWriting { pageActions }
       DeleteNoteButton(action: actions.delete)

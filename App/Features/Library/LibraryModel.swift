@@ -98,13 +98,18 @@ final class LibraryModel {
     await dependencies.reminders.refresh()
   }
 
-  func reload() async {
+  /// Returns whether the list is up to date now.
+  @discardableResult
+  func reload() async -> Bool {
+    var isCurrent = true
     do {
       notes = try await dependencies.repository.allNotes()
     } catch {
+      isCurrent = false
       Logger.app.error("Loading notes failed: \(error.localizedDescription, privacy: .public)")
     }
     hasLoaded = true
+    return isCurrent
   }
 
   // MARK: - Import

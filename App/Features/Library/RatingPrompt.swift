@@ -25,23 +25,29 @@ struct RatingPrompt: ViewModifier {
   private func leftNote(_ id: UUID) {
     guard let session = dependencies.openInkSession(for: id), session.lastWrittenPage != nil
     else { return }
-    let defaults = UserDefaults.standard
-    var rule =
-      defaults.data(forKey: Self.key).flatMap {
-        try? JSONDecoder().decode(RatingRule.self, from: $0)
-      } ?? RatingRule()
+    var rule = Self.stored
     let version =
       Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
     let hasProblem =
       session.saveState == .failed || session.saveState == .conflict
       || router.presentedError != nil
     let asks = rule.leftWrittenNote(version: version, hasProblem: hasProblem)
-    defaults.set(try? JSONEncoder().encode(rule), forKey: Self.key)
+    Self.stored = rule
     guard asks else { return }
     Task {
       // Once the screen is calm, and never over something else.
       try? await Task.sleep(for: .seconds(1))
-      if !router.isPresenting { requestReview() }
+      guard !router.isPresenting, Self.stored.askedVersion != version else { return }
+      Self.stored.asked(version: version)
+      requestReview()
     }
+  }
+
+  private static var stored: RatingRule {
+    get {
+      UserDefaults.standard.data(forKey: key)
+        .flatMap { try? JSONDecoder().decode(RatingRule.self, from: $0) } ?? RatingRule()
+    }
+    set { UserDefaults.standard.set(try? JSONEncoder().encode(newValue), forKey: key) }
   }
 }

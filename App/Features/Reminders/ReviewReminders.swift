@@ -21,6 +21,8 @@ final class ReviewReminders {
   }
 
   private let center: any ReminderCenter
+  /// Grows with every reminder set or removed here.
+  @ObservationIgnored private var changes = 0
 
   init(center: any ReminderCenter) {
     self.center = center
@@ -28,8 +30,12 @@ final class ReviewReminders {
 
   /// Reads what is still pending; reminders that came are gone from the list.
   func refresh() async {
+    let before = changes
+    let pending = await center.pendingDates()
+    // Something was set or removed meanwhile, maybe in another window: that is newer.
+    guard before == changes else { return }
     var found: [UUID: Date] = [:]
-    for (identifier, date) in await center.pendingDates() {
+    for (identifier, date) in pending {
       if let id = ReminderIdentifier.noteID(in: identifier) { found[id] = date }
     }
     dates = found
@@ -53,12 +59,14 @@ final class ReviewReminders {
       return .failed
     }
     dates[noteID] = date
+    changes += 1
     return .set
   }
 
   func remove(noteID: UUID) {
     center.remove(identifier: ReminderIdentifier.make(noteID))
     dates[noteID] = nil
+    changes += 1
   }
 }
 

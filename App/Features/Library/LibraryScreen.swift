@@ -128,6 +128,10 @@ struct LibraryScreen: View {
     }
     .onChange(of: scenePhase) { _, phase in
       if phase == .active {
+        if let id = router.unopenedReminder {
+          router.unopenedReminder = nil
+          ReminderTaps.shared.openedNote = id
+        }
         openRemindedNote()
         importOpenedFiles()
         Task { await model.refresh() }
@@ -140,7 +144,8 @@ struct LibraryScreen: View {
   /// Runs when a file arrives, when the library starts and when the app becomes active,
   /// which is when a file that could not be saved is tried again.
   private func importOpenedFiles() {
-    guard let opener, !opener.pendingFiles.isEmpty else { return }
+    // Not into a window that is not on screen; becoming active runs this again.
+    guard scenePhase == .active, let opener, !opener.pendingFiles.isEmpty else { return }
     Task {
       await opener.importPendingFiles { url in
         await model.importFile(at: url, source: .openIn)
@@ -165,8 +170,14 @@ struct LibraryScreen: View {
     ReminderTaps.shared.openedNote = nil
     Task {
       // Another window may have added it.
-      if model.note(id: id) == nil { await model.reload() }
-      if model.note(id: id) != nil { router.show(id) }
+      let isKnown = model.note(id: id) != nil
+      let isCurrent = isKnown ? true : await model.reload()
+      if model.note(id: id) != nil {
+        router.show(id)
+      } else if !isCurrent {
+        // The library could not be read now: tried again when the app becomes active.
+        router.unopenedReminder = id
+      }
     }
   }
 
@@ -180,15 +191,14 @@ struct LibraryScreen: View {
       hasWaitingShares: model.hasWaitingShares)
     {
       router.isWelcomePresented = true
-    } else {
-      // Started without them; asking weeks later, once the library is empty, makes no sense.
-      wasWelcomeAsked = true
     }
+    // Counted at once: a second window must not ask too, and someone who started without
+    // the questions is not asked weeks later, once the library happens to be empty.
+    wasWelcomeAsked = true
   }
 
-  /// Answered, skipped or swiped away: never asked again. Then what the user chose opens.
+  /// Answered, skipped or swiped away. What the user chose opens.
   private func welcomeEnded() {
-    wasWelcomeAsked = true
     switch router.takeFirstNotePlace() {
     case .files: router.isFileImporterPresented = true
     case .aiChat: router.isAIPromptSheetPresented = true

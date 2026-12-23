@@ -11,7 +11,10 @@ struct RatingRuleTests {
   private func finish(
     _ rule: inout RatingRule, at date: Date, version: String = "1.0", hasProblem: Bool = false
   ) -> Bool {
-    rule.leftWrittenNote(version: version, hasProblem: hasProblem, now: date, calendar: calendar)
+    let asks = rule.leftWrittenNote(
+      version: version, hasProblem: hasProblem, now: date, calendar: calendar)
+    if asks { rule.asked(version: version) }
+    return asks
   }
 
   @Test("Not on the first day, asked once on a later one")
@@ -21,6 +24,16 @@ struct RatingRuleTests {
     #expect(!finish(&rule, at: first.addingTimeInterval(60)))
     #expect(finish(&rule, at: nextDay))
     #expect(!finish(&rule, at: nextDay.addingTimeInterval(60)))
+  }
+
+  @Test("Not shown after all (something else was on screen): the chance is kept")
+  func notShown() {
+    var rule = RatingRule()
+    _ = finish(&rule, at: first)
+    let asks = rule.leftWrittenNote(
+      version: "1.0", hasProblem: false, now: nextDay, calendar: calendar)
+    #expect(asks)
+    #expect(finish(&rule, at: nextDay))
   }
 
   @Test("Once per version")

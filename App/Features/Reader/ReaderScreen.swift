@@ -194,27 +194,33 @@ struct ReaderScreen: View {
     note.title.isEmpty ? Text(.Library.untitled) : Text(verbatim: note.title)
   }
 
+  private var isCompact: Bool { sizeClass != .regular }
+
   private var toolbarContent: some ToolbarContent {
-    let isCompact = sizeClass != .regular
-    return ReaderToolbar(
-      title: title, isCompact: isCompact,
-      isWriting: isWriting, isPreparing: isPreparingInk, controller: inkController,
-      start: { Task { await startWriting() } }, stop: stopWriting, shareMarked: shareMarkedPDF
+    ReaderToolbar(
+      title: title, isCompact: isCompact, isWriting: isWriting, isPreparing: isPreparingInk,
+      controller: inkController, start: { Task { await startWriting() } }, stop: stopWriting,
+      shareMarked: shareMarkedPDF
     ) {
       originalShareLink
     } more: {
-      ReaderMoreMenu(
-        title: isCompact ? title : nil, isWriting: isWriting,
-        shareMarked: isCompact && isWriting ? shareMarkedPDF : nil,
-        pageZoom: $pageZoom, canExportPDF: dependencies.pro.canUseProFeatures,
-        isFavorite: note.isFavorite, actions: actions,
-        reminder: ReviewReminderMenu(
-          reminders: dependencies.reminders, noteID: note.id,
-          title: note.title.isEmpty ? String(localized: .Library.untitled) : note.title,
-          onFailure: actions.reminderFailed),
-        find: { controller.showFind() }, exportPDF: { exportPDF() },
-        resetAnswers: { isConfirmingReset = true })
+      moreMenu
     }
+  }
+
+  private var moreMenu: some View {
+    let isShareInMenu = isCompact && isWriting
+    let share: (() -> Void)? = isShareInMenu ? { shareMarkedPDF() } : nil
+    let name = note.title.isEmpty ? String(localized: .Library.untitled) : note.title
+    return ReaderMoreMenu(
+      title: isCompact ? name : nil, isWriting: isWriting, shareMarked: share,
+      pageZoom: $pageZoom, canExportPDF: dependencies.pro.canUseProFeatures,
+      isFavorite: note.isFavorite, actions: actions,
+      reminder: ReviewReminderMenu(
+        reminders: dependencies.reminders, noteID: note.id, title: name,
+        onFailure: actions.reminderFailed),
+      find: { controller.showFind() }, exportPDF: { exportPDF() },
+      resetAnswers: { isConfirmingReset = true })
   }
 
   private var originalShareLink: some View {

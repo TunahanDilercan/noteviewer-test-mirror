@@ -18,6 +18,8 @@ final class AppRouter {
   var isWelcomePresented = false
   /// A reminder was wanted but notifications are off for the app.
   var isReminderPermissionMissing = false
+  /// The note of a tapped reminder that could not be looked up yet.
+  var unopenedReminder: UUID?
   /// The last welcome answer. What it opens is presented once that sheet is gone.
   var firstNotePlace: FirstNotePlace?
   /// The note whose folder is being chosen.

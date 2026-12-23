@@ -10,8 +10,8 @@ public struct RatingRule: Codable, Equatable, Sendable {
 
   public init() {}
 
-  /// The user left a note that has their writing on it. Returns whether to ask now; if
-  /// so, this version counts as asked.
+  /// The user left a note that has their writing on it. Returns whether to ask now; the
+  /// version counts as asked only once the window was really asked for (`asked`).
   /// - Parameter hasProblem: an error or an unsaved or conflicted drawing. Then nothing is
   ///   asked, but the day still counts.
   public mutating func leftWrittenNote(
@@ -24,7 +24,10 @@ public struct RatingRule: Codable, Equatable, Sendable {
     guard !hasProblem, askedVersion != version, now > first,
       !calendar.isDate(first, inSameDayAs: now)
     else { return false }
-    askedVersion = version
     return true
+  }
+
+  public mutating func asked(version: String) {
+    askedVersion = version
   }
 }
