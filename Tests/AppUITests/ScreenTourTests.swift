@@ -8,15 +8,15 @@ final class ScreenTourTests: XCTestCase {
 
   @MainActor
   func testTourDarkGerman() throws {
-    XCUIDevice.shared.appearance = .dark
-    addTeardownBlock { @MainActor in XCUIDevice.shared.appearance = .light }
-    try tour("dark-de", language: "de", locale: "de_DE")
+    try tour("dark-de", language: "de", locale: "de_DE", extra: ["-UITestDark"])
   }
 
   /// First launch: two questions, then the sample note to write on.
   @MainActor
   func testWelcomeLeadsToTheSampleNote() throws {
-    let app = launch(["-UITestWelcome", "-UITestTips"], language: "en", locale: "en_US")
+    let app = launch(
+      ["-UITestWelcome", "-welcomeWasAsked", "NO", "-UITestTips"], language: "en",
+      locale: "en_US")
     let exams = app.buttons["welcome.goal.exams"]
     XCTAssertTrue(exams.waitForExistence(timeout: 30))
     picture(of: app, "welcome-1")
@@ -36,7 +36,8 @@ final class ScreenTourTests: XCTestCase {
   @MainActor
   func testWelcomeCanBeSkippedAndGoalPicksThePrompt() throws {
     let app = launch(
-      ["-UITestWelcome", "-studyGoal", "exams"], language: "en", locale: "en_US")
+      ["-UITestWelcome", "-welcomeWasAsked", "NO", "-studyGoal", "exams"], language: "en",
+      locale: "en_US")
     let skip = app.buttons["welcome.skip"]
     XCTAssertTrue(skip.waitForExistence(timeout: 30))
     skip.tap()
@@ -49,8 +50,10 @@ final class ScreenTourTests: XCTestCase {
   }
 
   @MainActor
-  private func tour(_ name: String, language: String, locale: String) throws {
-    let app = launch([], language: language, locale: locale)
+  private func tour(
+    _ name: String, language: String, locale: String, extra: [String] = []
+  ) throws {
+    let app = launch(extra, language: language, locale: locale)
     XCTAssertTrue(app.buttons["library.openNote"].waitForExistence(timeout: 30))
     picture(of: app, "\(name)-1-empty")
     app.buttons["library.emptyAIPrompt"].tap()
@@ -58,7 +61,7 @@ final class ScreenTourTests: XCTestCase {
     picture(of: app, "\(name)-2-ai-prompt")
     app.terminate()
 
-    let filled = launch(["-UITestSeedFolders"], language: language, locale: locale)
+    let filled = launch(["-UITestSeedFolders"] + extra, language: language, locale: locale)
     XCTAssertTrue(filled.buttons["library.add"].waitForExistence(timeout: 30))
     XCTAssertTrue(filled.cells.firstMatch.waitForExistence(timeout: 30))
     picture(of: filled, "\(name)-3-library")
@@ -78,6 +81,11 @@ final class ScreenTourTests: XCTestCase {
     XCTAssertTrue(filled.writeMode.waitUntilSelected(), "the writing screen opens")
     _ = filled.staticTexts["ink.hint"].waitForExistence(timeout: 10)
     picture(of: filled, "\(name)-7-write")
+    filled.buttons["reader.more"].firstMatch.tap()
+    XCTAssertTrue(filled.buttons["reader.delete"].waitForExistence(timeout: 30))
+    picture(of: filled, "\(name)-8-write-more")
+    XCTAssertFalse(
+      filled.buttons["reader.exportPDF"].exists, "page actions are not offered while writing")
   }
 
   @MainActor

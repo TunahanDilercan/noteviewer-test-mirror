@@ -8,6 +8,8 @@ struct ReviewReminderMenu: View {
   let reminders: ReviewReminders
   let noteID: UUID
   let title: String
+  /// Not set; the window says why.
+  let onFailure: (ReviewReminders.Outcome) -> Void
 
   var body: some View {
     Menu {
@@ -21,11 +23,11 @@ struct ReviewReminderMenu: View {
           .accessibilityIdentifier("reader.remind.\(delay.rawValue)")
         }
       } header: {
-        if let date = reminders.dates[noteID] {
+        if let date = reminders.nextDate(for: noteID) {
           Text(date, format: .dateTime.weekday().day().month().hour().minute())
         }
       }
-      if reminders.dates[noteID] != nil {
+      if reminders.nextDate(for: noteID) != nil {
         Button(role: .destructive) {
           reminders.remove(noteID: noteID)
         } label: {
@@ -41,7 +43,7 @@ struct ReviewReminderMenu: View {
       Label {
         Text(.Reader.reminderMenu)
       } icon: {
-        Image(systemName: reminders.dates[noteID] == nil ? "bell" : "bell.fill")
+        Image(systemName: reminders.nextDate(for: noteID) == nil ? "bell" : "bell.fill")
       }
     }
     .accessibilityIdentifier("reader.remind")
@@ -49,7 +51,8 @@ struct ReviewReminderMenu: View {
 
   private func set(_ delay: ReviewDelay) {
     Task {
-      guard await reminders.remind(noteID: noteID, title: title, after: delay) else { return }
+      let outcome = await reminders.remind(noteID: noteID, title: title, after: delay)
+      guard outcome == .set else { return onFailure(outcome) }
       UINotificationFeedbackGenerator().notificationOccurred(.success)
       AccessibilityNotification.Announcement(String(localized: .Library.hasReminder)).post()
     }
@@ -68,18 +71,18 @@ extension ReviewDelay {
 
 extension View {
   /// Says why no reminder was set and leads to the setting that allows it.
-  func reminderPermissionAlert(_ reminders: ReviewReminders) -> some View {
-    modifier(ReminderPermissionAlert(reminders: reminders))
+  func reminderPermissionAlert(isPresented: Binding<Bool>) -> some View {
+    modifier(ReminderPermissionAlert(isPresented: isPresented))
   }
 }
 
 private struct ReminderPermissionAlert: ViewModifier {
   @Environment(\.openURL) private var openURL
-  @Bindable var reminders: ReviewReminders
+  @Binding var isPresented: Bool
 
   func body(content: Content) -> some View {
     content.alert(
-      Text(.Reader.reminderDeniedTitle), isPresented: $reminders.isPermissionMissing
+      Text(.Reader.reminderDeniedTitle), isPresented: $isPresented
     ) {
       Button {
         if let url = URL(string: UIApplication.openNotificationSettingsURLString) { openURL(url) }

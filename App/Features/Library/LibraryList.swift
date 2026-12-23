@@ -4,6 +4,8 @@ import SwiftUI
 
 /// The notes, newest first, under headings that say when they were last opened.
 struct LibraryList: View {
+  @Environment(\.supportsMultipleWindows) private var supportsMultipleWindows
+  @Environment(\.openWindow) private var openWindow
   @Bindable var router: AppRouter
   @Bindable var model: LibraryModel
 
@@ -46,6 +48,9 @@ struct LibraryList: View {
     .swipeActions(edge: .trailing) { deleteButton(note, role: nil).tint(.red) }
     .swipeActions(edge: .leading) { favoriteButton(note).tint(.yellow) }
     .contextMenu {
+      if supportsMultipleWindows {
+        OpenInNewWindowButton { openWindow(value: note.id) }
+      }
       favoriteButton(note)
       moveButton(note)
       deleteButton(note, role: .destructive)

@@ -22,6 +22,11 @@ final class ProTests: XCTestCase {
 
     XCTAssertTrue(app.navigationBars["Pro"].waitForExistence(timeout: 30))
     XCTAssertTrue(app.staticTexts["Export notes as PDF"].exists)
+    XCTAssertTrue(app.staticTexts["pro.staysFree"].exists, "says what stays free")
+    // What was tapped comes first.
+    XCTAssertLessThan(
+      app.staticTexts["Export notes as PDF"].frame.minY,
+      app.staticTexts["Unlimited folders"].frame.minY)
     XCTAssertTrue(app.buttons["pro.restore"].exists)
     // UI tests run without the StoreKit file: the screen must explain that Pro is
     // unavailable instead of showing an empty purchase control.

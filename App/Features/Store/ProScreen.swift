@@ -22,6 +22,8 @@ struct ProScreen: View {
   @State private var hasLoaded = false
 
   let store: ProStore
+  /// What the user tapped to get here; nil from the library's menu.
+  var wanted: ProFeature?
 
   var body: some View {
     NavigationStack {
@@ -73,8 +75,15 @@ struct ProScreen: View {
 
   private var benefits: some View {
     VStack(alignment: .leading, spacing: Spacing.m) {
-      benefit(.Store.pdfFeature, systemImage: "doc.richtext")
-      benefit(.Store.foldersFeature, systemImage: "folder")
+      ForEach(ProFeature.listed(startingWith: wanted)) { feature in
+        benefit(feature.title, systemImage: feature.symbol)
+          .fontWeight(feature == wanted ? .semibold : .regular)
+      }
+      Text(.Store.staysFree)
+        .font(.footnote)
+        .foregroundStyle(.secondary)
+        .fixedSize(horizontal: false, vertical: true)
+        .accessibilityIdentifier("pro.staysFree")
     }
   }
 

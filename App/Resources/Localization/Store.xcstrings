@@ -721,6 +721,78 @@
         }
       }
     },
+    "staysFree" : {
+      "comment" : "Pro screen, under the benefits: what never costs money.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notizen öffnen, darauf schreiben und Geschriebenes teilen bleibt kostenlos."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opening notes, writing on them and sharing your writing stay free."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Abrir notas, escribir en ellas y compartir lo que escribes sigue siendo gratis."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ouvrir des notes, écrire dessus et partager vos écrits reste gratuit."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Membuka catatan, menulis di atasnya, dan membagikan tulisanmu tetap gratis."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aprire le note, scriverci sopra e condividere ciò che scrivi resta gratuito."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ノートを開くこと、書き込むこと、書き込みを共有することはこれからも無料です。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "노트 열기, 쓰기, 쓴 내용 공유는 계속 무료예요."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Abrir notas, escrever nelas e compartilhar o que você escreveu continua grátis."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Not açmak, üzerine yazmak ve yazdıklarını paylaşmak ücretsiz kalır."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "打开笔记、在上面书写和分享书写内容始终免费。"
+          }
+        }
+      }
+    },
     "tryAgain" : {
       "comment" : "Shown when a purchase or a restore fails.",
       "extractionState" : "manual",

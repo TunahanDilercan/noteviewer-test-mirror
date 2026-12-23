@@ -75,7 +75,7 @@ struct FolderPickerSheet: View {
         }
       }
     }
-    .sheet(isPresented: $showsPro) { ProScreen(store: pro) }
+    .sheet(isPresented: $showsPro) { ProScreen(store: pro, wanted: .folders) }
     .userFacingErrorAlert($error)
   }
 

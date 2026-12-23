@@ -16,6 +16,8 @@ final class AppRouter {
   var opensPasteAfterAIPrompt = false
   var isProSheetPresented = false
   var isWelcomePresented = false
+  /// A reminder was wanted but notifications are off for the app.
+  var isReminderPermissionMissing = false
   /// The last welcome answer. What it opens is presented once that sheet is gone.
   var firstNotePlace: FirstNotePlace?
   /// The note whose folder is being chosen.
@@ -33,6 +35,24 @@ final class AppRouter {
   func takeFirstNotePlace() -> FirstNotePlace? {
     defer { firstNotePlace = nil }
     return firstNotePlace
+  }
+
+  /// Something is shown over the library or the note.
+  var isPresenting: Bool {
+    isFileImporterPresented || isPasteSheetPresented || isAIPromptSheetPresented
+      || isProSheetPresented || isWelcomePresented || isReminderPermissionMissing
+      || movingNote != nil || deletingNote != nil || presentedError != nil
+  }
+
+  /// Opens a note the user asked for outside this window's list; sheets make way for it.
+  func show(_ noteID: UUID) {
+    isFileImporterPresented = false
+    isPasteSheetPresented = false
+    isAIPromptSheetPresented = false
+    isProSheetPresented = false
+    isWelcomePresented = false
+    movingNote = nil
+    selectedNoteID = noteID
   }
 
   func present(_ error: UserFacingError) {

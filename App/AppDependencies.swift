@@ -91,6 +91,9 @@ final class AppDependencies {
     return session
   }
 
+  /// The session of a note that was opened, without making one.
+  func openInkSession(for noteID: UUID) -> InkSession? { inkSessions[noteID] }
+
   private func inkStore(for noteID: UUID) -> InkStore {
     let original = files.originalURL(for: noteID).path(percentEncoded: false)
     return InkStore(

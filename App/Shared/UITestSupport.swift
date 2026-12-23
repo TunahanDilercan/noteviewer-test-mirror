@@ -11,6 +11,9 @@ enum UITestSupport {
   /// (`-UITestWelcome`).
   static var allowsWelcome: Bool { !isInMemory || arguments.contains("-UITestWelcome") }
 
+  /// `-UITestDark`: dark appearance. Switching the simulator from a test had no effect.
+  static var isDark: Bool { isInMemory && arguments.contains("-UITestDark") }
+
   /// Tips cover other controls, so tests see them only with `-UITestTips`.
   static var allowsTips: Bool { !isInMemory || arguments.contains("-UITestTips") }
 

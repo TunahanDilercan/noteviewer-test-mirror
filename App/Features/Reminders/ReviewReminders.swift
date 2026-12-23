@@ -12,8 +12,13 @@ import os
 final class ReviewReminders {
   /// Notes with a reminder that has not come yet.
   private(set) var dates: [UUID: Date] = [:]
-  /// The user wanted a reminder but notifications are off for the app.
-  var isPermissionMissing = false
+
+  enum Outcome {
+    case set
+    /// Notifications are off for the app.
+    case notAllowed
+    case failed
+  }
 
   private let center: any ReminderCenter
 
@@ -30,13 +35,14 @@ final class ReviewReminders {
     dates = found
   }
 
-  /// Returns whether the reminder is set. A note has one reminder: a new one replaces it.
-  @discardableResult
-  func remind(noteID: UUID, title: String, after delay: ReviewDelay) async -> Bool {
-    guard await center.requestPermission() else {
-      isPermissionMissing = true
-      return false
-    }
+  /// When the note's reminder comes; nil without one, or once it came.
+  func nextDate(for noteID: UUID, now: Date = .now) -> Date? {
+    dates[noteID].flatMap { $0 > now ? $0 : nil }
+  }
+
+  /// A note has one reminder: a new one replaces it.
+  func remind(noteID: UUID, title: String, after delay: ReviewDelay) async -> Outcome {
+    guard await center.requestPermission() else { return .notAllowed }
     let date = delay.date()
     do {
       try await center.add(
@@ -44,10 +50,10 @@ final class ReviewReminders {
         body: String(localized: .Reader.reminderBody), date: date)
     } catch {
       Logger.app.error("Reminder failed: \(error.logCode, privacy: .public)")
-      return false
+      return .failed
     }
     dates[noteID] = date
-    return true
+    return .set
   }
 
   func remove(noteID: UUID) {

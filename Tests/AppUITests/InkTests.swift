@@ -65,7 +65,11 @@ final class InkTests: XCTestCase {
     expectStrokes("1", in: app)
     XCTAssertFalse(app.buttons["reader.share"].exists, "one share button while writing")
 
-    app.buttons["ink.shareMarked"].tap()
+    // In the bar on iPad, first in the More menu on iPhone.
+    let share = app.buttons["ink.shareMarked"]
+    if !share.exists { app.buttons["reader.more"].firstMatch.tap() }
+    XCTAssertTrue(share.waitForExistence(timeout: 10))
+    share.tap()
     XCTAssertTrue(
       app.otherElements["ActivityListView"].waitForExistence(timeout: 10)
         || app.sheets.firstMatch.waitForExistence(timeout: 5),

@@ -1,11 +1,16 @@
 import SwiftUI
 
-/// The reader's More menu: what the library offers for the note, page zoom, find, PDF
-/// export and resetting quiz answers.
+/// The reader's More menu: what the library offers for the note and, for the interactive
+/// page, zoom, find, PDF export and resetting quiz answers.
 struct ReaderMoreMenu: View {
   private static let zoomRange = 0.5...3.0
   private static let zoomStep = 0.1
 
+  /// The note's name, where the bar has no room for it.
+  let title: Text?
+  let isWriting: Bool
+  /// Share with Handwriting, where the bar has no room for it.
+  let shareMarked: (() -> Void)?
   @Binding var pageZoom: Double
   /// Pro unlocked: PDF export runs; otherwise the menu shows a lock and opens Pro.
   let canExportPDF: Bool
@@ -19,11 +24,31 @@ struct ReaderMoreMenu: View {
   var body: some View {
     Menu {
       Section {
+        if let shareMarked { ShareMarkedButton(action: shareMarked) }
         FavoriteButton(isFavorite: isFavorite, action: actions.toggleFavorite)
         MoveToFolderButton(action: actions.move)
         reminder
+      } header: {
+        title
       }
-      zoomButtons
+      if !isWriting { pageActions }
+      DeleteNoteButton(action: actions.delete)
+        .accessibilityIdentifier("reader.delete")
+    } label: {
+      Label {
+        Text(.Reader.more)
+      } icon: {
+        Image(systemName: "ellipsis")
+      }
+    }
+    .accessibilityIdentifier("reader.more")
+  }
+
+  @ViewBuilder
+  private var pageActions: some View {
+    ControlGroup { zoomButtons }
+      .controlGroupStyle(.compactMenu)
+    Section {
       Button {
         find()
       } label: {
@@ -45,26 +70,16 @@ struct ReaderMoreMenu: View {
       }
       .keyboardShortcut("p", modifiers: .command)
       .accessibilityIdentifier("reader.exportPDF")
-      Divider()
-      Button(role: .destructive) {
-        resetAnswers()
-      } label: {
-        Label {
-          Text(.Reader.resetAnswers)
-        } icon: {
-          Image(systemName: "arrow.counterclockwise")
-        }
-      }
-      DeleteNoteButton(action: actions.delete)
-        .accessibilityIdentifier("reader.delete")
+    }
+    Button(role: .destructive) {
+      resetAnswers()
     } label: {
       Label {
-        Text(.Reader.more)
+        Text(.Reader.resetAnswers)
       } icon: {
-        Image(systemName: "ellipsis")
+        Image(systemName: "arrow.counterclockwise")
       }
     }
-    .accessibilityIdentifier("reader.more")
   }
 
   @ViewBuilder

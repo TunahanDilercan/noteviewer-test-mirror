@@ -21,6 +21,7 @@ struct ReaderScreen: View {
   let actions: ReaderNoteActions
 
   @Environment(\.scenePhase) private var scenePhase
+  @Environment(\.horizontalSizeClass) private var sizeClass
   @State private var phase: Phase = .preparing
   @State private var controller = ReaderController()
   @State private var reloadToken = 0
@@ -53,7 +54,7 @@ struct ReaderScreen: View {
 
   var body: some View {
     content
-      .navigationTitle(note.title.isEmpty ? Text(.Library.untitled) : Text(verbatim: note.title))
+      .navigationTitle(title)
       .navigationBarTitleDisplayMode(.inline)
       .toolbar { toolbarContent }
       .task(id: note.id) { await prepare() }
@@ -79,7 +80,7 @@ struct ReaderScreen: View {
         Text(.Reader.inkLoadFailedMessage)
       }
       .sheet(isPresented: $isProSheetPresented) {
-        ProScreen(store: dependencies.pro)
+        ProScreen(store: dependencies.pro, wanted: .pdfExport)
       }
       .confirmationDialog(
         Text(.Reader.openLinkTitle),
@@ -189,19 +190,28 @@ struct ReaderScreen: View {
 
   private var inkSession: InkSession { dependencies.inkSession(for: note.id) }
 
+  private var title: Text {
+    note.title.isEmpty ? Text(.Library.untitled) : Text(verbatim: note.title)
+  }
+
   private var toolbarContent: some ToolbarContent {
-    ReaderToolbar(
+    let isCompact = sizeClass != .regular
+    return ReaderToolbar(
+      title: title, isCompact: isCompact,
       isWriting: isWriting, isPreparing: isPreparingInk, controller: inkController,
       start: { Task { await startWriting() } }, stop: stopWriting, shareMarked: shareMarkedPDF
     ) {
       originalShareLink
     } more: {
       ReaderMoreMenu(
+        title: isCompact ? title : nil, isWriting: isWriting,
+        shareMarked: isCompact && isWriting ? shareMarkedPDF : nil,
         pageZoom: $pageZoom, canExportPDF: dependencies.pro.canUseProFeatures,
         isFavorite: note.isFavorite, actions: actions,
         reminder: ReviewReminderMenu(
           reminders: dependencies.reminders, noteID: note.id,
-          title: note.title.isEmpty ? String(localized: .Library.untitled) : note.title),
+          title: note.title.isEmpty ? String(localized: .Library.untitled) : note.title,
+          onFailure: actions.reminderFailed),
         find: { controller.showFind() }, exportPDF: { exportPDF() },
         resetAnswers: { isConfirmingReset = true })
     }
@@ -211,8 +221,7 @@ struct ReaderScreen: View {
     ShareLink(
       item: NoteFile(
         url: dependencies.files.originalURL(for: note.id), filename: note.shareFilename),
-      preview: SharePreview(
-        note.title.isEmpty ? Text(.Library.untitled) : Text(verbatim: note.title))
+      preview: SharePreview(title)
     ) {
       Label {
         Text(.Reader.share)

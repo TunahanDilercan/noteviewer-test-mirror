@@ -24,6 +24,8 @@ final class LibraryModel {
   private(set) var hasWaitingShares = false
   /// A Try Again is running; another tap starts nothing.
   private(set) var isRetryingShares = false
+  /// The note being deleted: closing it is not "leaving a note" (`RatingPrompt`).
+  private(set) var deletingID: UUID?
   var searchText = ""
   var filter: LibraryFilter = .all
 
@@ -86,7 +88,7 @@ final class LibraryModel {
 
   /// A review reminder is still to come (the bell in its row).
   func hasReminder(_ note: NoteSummary) -> Bool {
-    dependencies.reminders.dates[note.id] != nil
+    dependencies.reminders.nextDate(for: note.id) != nil
   }
 
   /// Imports pending share-extension deliveries, then reloads the list.
@@ -251,6 +253,8 @@ final class LibraryModel {
 
   /// Deletes the note with its handwriting and answers, for good. The screen asks first.
   func delete(_ id: UUID) async {
+    deletingID = id
+    defer { deletingID = nil }
     // Close the reader first: its web data store cannot be removed while in use.
     if router.selectedNoteID == id { router.selectedNoteID = nil }
     do {

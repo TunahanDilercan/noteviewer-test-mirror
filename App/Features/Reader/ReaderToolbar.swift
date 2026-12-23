@@ -7,27 +7,42 @@ struct ReaderNoteActions {
   let toggleFavorite: () -> Void
   let move: () -> Void
   let delete: () -> Void
+  let reminderFailed: (ReviewReminders.Outcome) -> Void
 }
 
 /// The open note's bar. The Page | Write switch keeps its place in both views, so it
 /// always says which one is shown and that the other is one tap away: handwriting is not
 /// lost when the interactive page is back.
 struct ReaderToolbar<Share: View, More: View>: ToolbarContent {
-  @Environment(\.horizontalSizeClass) private var sizeClass
+  let title: Text
+  let isCompact: Bool
   let isWriting: Bool
   let isPreparing: Bool
   let controller: InkController
   let start: () -> Void
   let stop: () -> Void
   let shareMarked: () -> Void
-  /// Reading: share the original file, and the More menu.
+  /// Reading: share the original file.
   @ViewBuilder let share: Share
   @ViewBuilder let more: More
 
   var body: some ToolbarContent {
-    ToolbarItem(placement: .principal) {
+    // The switch takes the title's place. Wide windows still name the note, because two
+    // can be side by side; on iPhone the More menu does.
+    if !isCompact {
+      ToolbarItem(placement: .topBarLeading) {
+        title
+          .font(.headline)
+          .lineLimit(1)
+          .accessibilityAddTraits(.isHeader)
+          .accessibilityIdentifier("reader.title")
+      }
+      .sharedBackgroundVisibility(.hidden)
+    }
+    // Beside Back on iPhone: in the middle it moved aside for undo and redo.
+    ToolbarItem(placement: isCompact ? .topBarLeading : .principal) {
       ReaderModeSwitch(
-        isWriting: isWriting, isPreparing: isPreparing, isCompact: sizeClass != .regular,
+        isWriting: isWriting, isPreparing: isPreparing, isCompact: isCompact,
         start: start, stop: stop)
     }
     if isWriting {
@@ -37,15 +52,10 @@ struct ReaderToolbar<Share: View, More: View>: ToolbarContent {
       ToolbarSpacer(.fixed, placement: .primaryAction)
       // While writing, sharing sends the page with the handwriting; the original file is
       // shared from the interactive page.
-      ToolbarItem(placement: .primaryAction) {
-        Button(action: shareMarked) {
-          Label {
-            Text(.Reader.inkShareMarked)
-          } icon: {
-            Image(systemName: "square.and.arrow.up")
-          }
-        }
-        .accessibilityIdentifier("ink.shareMarked")
+      // An iPhone has room for one of the two: there it leads the More menu.
+      ToolbarItemGroup(placement: .primaryAction) {
+        if !isCompact { ShareMarkedButton(action: shareMarked) }
+        more
       }
     } else {
       ToolbarItemGroup(placement: .primaryAction) {
@@ -53,6 +63,21 @@ struct ReaderToolbar<Share: View, More: View>: ToolbarContent {
         more
       }
     }
+  }
+}
+
+struct ShareMarkedButton: View {
+  let action: () -> Void
+
+  var body: some View {
+    Button(action: action) {
+      Label {
+        Text(.Reader.inkShareMarked)
+      } icon: {
+        Image(systemName: "square.and.arrow.up")
+      }
+    }
+    .accessibilityIdentifier("ink.shareMarked")
   }
 }
 
@@ -123,6 +148,7 @@ private struct InkUndoButtons: View {
         Image(systemName: "arrow.uturn.backward")
       }
     }
+    .keyboardShortcut("z", modifiers: .command)
     .accessibilityIdentifier("ink.undo")
     Button {
       controller.redo()
@@ -133,6 +159,7 @@ private struct InkUndoButtons: View {
         Image(systemName: "arrow.uturn.forward")
       }
     }
+    .keyboardShortcut("z", modifiers: [.command, .shift])
     .accessibilityIdentifier("ink.redo")
   }
 }

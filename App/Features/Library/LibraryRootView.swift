@@ -7,12 +7,15 @@ import SwiftUI
 /// queued for the library; share-extension deliveries wait in the App Group inbox.
 struct LibraryRootView: View {
   let opener: LibraryOpener<AppDependencies>
+  /// The note this window was opened for (Open in New Window).
+  @Binding var windowNoteID: UUID?
 
   var body: some View {
     Group {
       switch opener.state {
       case .open(let dependencies):
-        LibraryScreen(dependencies: dependencies, opener: opener)
+        LibraryScreen(
+          dependencies: dependencies, opener: opener, windowNoteID: $windowNoteID)
       case .opening:
         ProgressView {
           Text(.Library.storageOpening)
@@ -24,6 +27,7 @@ struct LibraryRootView: View {
         }
       }
     }
+    .preferredColorScheme(UITestSupport.isDark ? .dark : nil)
     .onOpenURL { url in
       if url.isFileURL { opener.receive(file: url) }
     }

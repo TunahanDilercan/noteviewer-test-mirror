@@ -33,8 +33,8 @@ struct ReviewRemindersTests {
     let id = UUID()
     #expect(center.asked == 0, "permission is not asked before it is needed")
 
-    #expect(await reminders.remind(noteID: id, title: "Mitosis", after: .week))
-    #expect(await reminders.remind(noteID: id, title: "Mitosis", after: .tomorrow))
+    #expect(await reminders.remind(noteID: id, title: "Mitosis", after: .week) == .set)
+    #expect(await reminders.remind(noteID: id, title: "Mitosis", after: .tomorrow) == .set)
     #expect(center.pending.count == 1)
     #expect(reminders.dates[id] == center.pending.values.first)
 
@@ -49,8 +49,7 @@ struct ReviewRemindersTests {
     center.allows = false
     let reminders = ReviewReminders(center: center)
     let id = UUID()
-    #expect(await !reminders.remind(noteID: id, title: "Mitosis", after: .week))
-    #expect(reminders.isPermissionMissing)
+    #expect(await reminders.remind(noteID: id, title: "Mitosis", after: .week) == .notAllowed)
     #expect(reminders.dates.isEmpty)
   }
 
@@ -62,6 +61,8 @@ struct ReviewRemindersTests {
     let reminders = ReviewReminders(center: center)
     await reminders.refresh()
     #expect(Array(reminders.dates.keys) == [id])
+    #expect(reminders.nextDate(for: id, now: .distantPast) != nil)
+    #expect(reminders.nextDate(for: id, now: .distantFuture) == nil, "it came already")
   }
 
   @Test("Deleting a note takes its reminder with it")
@@ -71,7 +72,7 @@ struct ReviewRemindersTests {
     let dependencies = AppDependencies.inMemory(reminders: reminders)
     let note = try await dependencies.importer.importNote(
       ImportRequest(payload: .text("<html><body><p>Hi</p></body></html>"), source: .paste))
-    #expect(await reminders.remind(noteID: note.id, title: "Hi", after: .week))
+    #expect(await reminders.remind(noteID: note.id, title: "Hi", after: .week) == .set)
     try await dependencies.delete(note.id)
     #expect(center.pending.isEmpty)
   }

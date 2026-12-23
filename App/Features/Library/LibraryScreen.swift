@@ -13,14 +13,24 @@ struct LibraryScreen: View {
   @State private var router: AppRouter
   @State private var model: LibraryModel
   @State private var isLinkHelpPresented = false
+  /// The system finds and restores a window made by Open in New Window by this note. It
+  /// follows what the window shows; the first window has none and starts in the library.
+  @Binding private var windowNoteID: UUID?
+  @State private var isNoteWindow: Bool
   private let dependencies: AppDependencies
   /// Files opened in the app ("Open in…"), queued until a library is open. Nil in previews.
   private let opener: LibraryOpener<AppDependencies>?
 
-  init(dependencies: AppDependencies, opener: LibraryOpener<AppDependencies>? = nil) {
+  init(
+    dependencies: AppDependencies, opener: LibraryOpener<AppDependencies>? = nil,
+    windowNoteID: Binding<UUID?> = .constant(nil)
+  ) {
+    _windowNoteID = windowNoteID
+    _isNoteWindow = State(initialValue: windowNoteID.wrappedValue != nil)
     self.dependencies = dependencies
     self.opener = opener
     let router = AppRouter()
+    router.selectedNoteID = windowNoteID.wrappedValue
     _router = State(initialValue: router)
     _model = State(initialValue: LibraryModel(dependencies: dependencies, router: router))
   }
@@ -41,6 +51,7 @@ struct LibraryScreen: View {
               router: router, model: model, isLinkHelpPresented: $isLinkHelpPresented)
           }
         }
+        .acceptsDroppedNotes(importDropped)
       }
     }
     .fileImporter(
@@ -73,8 +84,10 @@ struct LibraryScreen: View {
     .sheet(isPresented: $router.isWelcomePresented, onDismiss: welcomeEnded) {
       WelcomeSheet { router.firstNotePlace = $0 }
     }
+    .linkHelpAlert(isPresented: $isLinkHelpPresented, router: router)
     .userFacingErrorAlert($router.presentedError)
-    .reminderPermissionAlert(dependencies.reminders)
+    .reminderPermissionAlert(isPresented: $router.isReminderPermissionMissing)
+    .modifier(RatingPrompt(router: router, model: model, dependencies: dependencies))
     .deleteNoteAlert($router.deletingNote) { note in
       Task { await model.delete(note.id) }
     }
@@ -90,9 +103,14 @@ struct LibraryScreen: View {
     .onChange(of: model.notes.isEmpty) { _, isEmpty in
       if !isEmpty { router.isWelcomePresented = false }
     }
-    // Back in the library: the note just read is the newest one now.
+    // The note just left is the newest one now.
     .onChange(of: router.selectedNoteID) { _, selected in
-      if selected == nil { Task { await model.reload() } }
+      if isNoteWindow { windowNoteID = selected }
+      Task { await model.reload() }
+    }
+    // An error came first (a shared file that is no note): the questions waited for it.
+    .onChange(of: router.presentedError == nil) { _, isGone in
+      if isGone, model.hasLoaded { askWelcomeQuestions() }
     }
     .task {
       await dependencies.pro.refresh()
@@ -110,6 +128,7 @@ struct LibraryScreen: View {
     }
     .onChange(of: scenePhase) { _, phase in
       if phase == .active {
+        openRemindedNote()
         importOpenedFiles()
         Task { await model.refresh() }
         Task { await dependencies.pro.refresh() }
@@ -129,20 +148,42 @@ struct LibraryScreen: View {
     }
   }
 
+  /// One after the other, like files opened in the app; the last one is shown.
+  private func importDropped(_ notes: [DroppedNote]) {
+    Task {
+      for note in notes {
+        await model.importFile(at: note.url, source: .filePicker)
+        await note.discard()
+      }
+    }
+  }
+
   private func openRemindedNote() {
-    guard model.hasLoaded, let id = ReminderTaps.shared.openedNote else { return }
+    // Only the window in use takes it.
+    guard scenePhase == .active, model.hasLoaded, let id = ReminderTaps.shared.openedNote
+    else { return }
     ReminderTaps.shared.openedNote = nil
-    if model.note(id: id) != nil { router.selectedNoteID = id }
+    Task {
+      // Another window may have added it.
+      if model.note(id: id) == nil { await model.reload() }
+      if model.note(id: id) != nil { router.show(id) }
+    }
   }
 
   private func askWelcomeQuestions() {
-    guard UITestSupport.allowsWelcome,
-      WelcomeRule.shouldAsk(
-        wasAskedBefore: wasWelcomeAsked, noteCount: model.notes.count,
-        isOpeningFile: !(opener?.pendingFiles.isEmpty ?? true),
-        hasWaitingShares: model.hasWaitingShares)
-    else { return }
-    router.isWelcomePresented = true
+    guard UITestSupport.allowsWelcome, !wasWelcomeAsked, router.presentedError == nil else {
+      return
+    }
+    if WelcomeRule.shouldAsk(
+      wasAskedBefore: wasWelcomeAsked, noteCount: model.notes.count,
+      isOpeningFile: !(opener?.pendingFiles.isEmpty ?? true),
+      hasWaitingShares: model.hasWaitingShares)
+    {
+      router.isWelcomePresented = true
+    } else {
+      // Started without them; asking weeks later, once the library is empty, makes no sense.
+      wasWelcomeAsked = true
+    }
   }
 
   /// Answered, skipped or swiped away: never asked again. Then what the user chose opens.
@@ -160,7 +201,14 @@ struct LibraryScreen: View {
     ReaderNoteActions(
       toggleFavorite: { Task { await model.toggleFavorite(note) } },
       move: { router.movingNote = note },
-      delete: { router.deletingNote = note })
+      delete: { router.deletingNote = note },
+      reminderFailed: { outcome in
+        if outcome == .notAllowed {
+          router.isReminderPermissionMissing = true
+        } else {
+          router.present(.reminderFailure)
+        }
+      })
   }
 
   private var sidebar: some View {
@@ -183,6 +231,7 @@ struct LibraryScreen: View {
         LibraryList(router: router, model: model)
       }
     }
+    .acceptsDroppedNotes(importDropped)
     .safeAreaInset(edge: .bottom) {
       if model.hasWaitingShares {
         WaitingSharesNotice(isRetrying: model.isRetryingShares) {
@@ -193,24 +242,6 @@ struct LibraryScreen: View {
     .navigationTitle(Text(.Library.title))
     // On its own line: beside the buttons of the iPad sidebar it was cut to one letter.
     .navigationBarTitleDisplayMode(.large)
-    .alert(Text(.Library.linkHelp), isPresented: $isLinkHelpPresented) {
-      Button {
-        router.isFileImporterPresented = true
-      } label: {
-        Text(.Library.openFile)
-      }
-      Button {
-        router.isPasteSheetPresented = true
-      } label: {
-        Text(.Library.pasteHTML)
-      }
-      Button(role: .cancel) {
-      } label: {
-        Text(.Import.cancelAction)
-      }
-    } message: {
-      Text(.Library.linkHelpMessage)
-    }
     .toolbar {
       LibraryToolbar(
         router: router, model: model, isCompact: sizeClass != .regular,

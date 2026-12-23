@@ -66,6 +66,10 @@ extension UserFacingError {
   static let deleteFailure = UserFacingError(
     title: .Errors.deleteTitle, message: .Errors.deleteMessage, recovery: .dismiss)
 
+  /// The system did not take the review reminder.
+  static let reminderFailure = UserFacingError(
+    title: .Errors.reminderTitle, message: .Errors.reminderMessage, recovery: .dismiss)
+
   init(_ error: CoreError) {
     switch error {
     case .emptyInput:

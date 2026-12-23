@@ -69,6 +69,7 @@ struct AddNoteButtons<Footer: View>: View {
   private func mainLabel(_ title: LocalizedStringResource) -> some View {
     Text(title)
       .multilineTextAlignment(.center)
+      .fixedSize(horizontal: false, vertical: true)
       .frame(maxWidth: .infinity)
   }
 }

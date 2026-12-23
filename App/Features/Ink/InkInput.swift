@@ -42,7 +42,7 @@ struct InkHintLabel: View {
   @State private var input: InkInput?
   @State private var toolPickerHeight: CGFloat = 0
   /// The tool picker's own height when it floats or is shrunk to a circle.
-  @ScaledMetric private var floatingPicker: CGFloat = 88
+  @ScaledMetric private var floatingPicker: CGFloat = 128
 
   var body: some View {
     // Not a Group: an empty Group has no view for `.task` to run on.

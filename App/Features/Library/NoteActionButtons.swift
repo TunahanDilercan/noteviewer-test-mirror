@@ -46,3 +46,19 @@ struct DeleteNoteButton: View {
     }
   }
 }
+
+/// iPad: two notes side by side, or the same note twice.
+struct OpenInNewWindowButton: View {
+  let action: () -> Void
+
+  var body: some View {
+    Button(action: action) {
+      Label {
+        Text(.Library.openInNewWindow)
+      } icon: {
+        Image(systemName: "macwindow.badge.plus")
+      }
+    }
+    .accessibilityIdentifier("library.openInNewWindow")
+  }
+}

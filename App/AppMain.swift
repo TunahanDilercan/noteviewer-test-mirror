@@ -15,8 +15,9 @@ struct HTMLAIViewerApp: App {
   }
 
   var body: some Scene {
-    WindowGroup {
-      LibraryRootView(opener: opener)
+    // A window opened for one note carries its id; the first window has none.
+    WindowGroup(for: UUID.self) { $noteID in
+      LibraryRootView(opener: opener, windowNoteID: $noteID)
     }
   }
 }
