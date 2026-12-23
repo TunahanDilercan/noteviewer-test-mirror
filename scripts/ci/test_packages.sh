@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Runs every local package's tests. A failing (or crashing) package does not stop
 # the others, so one red result never hides the rest; the exit code is non-zero if
-# any package failed.
+# any package failed. PACKAGE_LIMIT (optional): minutes for each package.
 set -uo pipefail
 
 failed=()
@@ -9,7 +9,7 @@ run() {
   local name="$1"
   shift
   echo "== $name"
-  if ! "$@"; then failed+=("$name"); fi
+  if ! scripts/ci/limit.sh "${PACKAGE_LIMIT:-15}" "$@"; then failed+=("$name"); fi
 }
 
 run Core swift test --package-path Packages/Core

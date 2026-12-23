@@ -51,7 +51,10 @@ struct WelcomeSheet: View {
             Image(systemName: "chevron.backward")
           }
           .labelStyle(.iconOnly)
-          .frame(minWidth: Metrics.minTapTarget, minHeight: Metrics.minTapTarget)
+          .frame(
+            minWidth: Metrics.minTapTarget, minHeight: Metrics.minTapTarget,
+            alignment: .leading
+          )
           .contentShape(.rect)
         }
         .accessibilityIdentifier("welcome.back")
