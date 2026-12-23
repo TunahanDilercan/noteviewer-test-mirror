@@ -79,6 +79,20 @@
 		<string>az</string>
 		<string>fa</string>
 		<string>fil</string>
+		<string>lt</string>
+		<string>kk</string>
+		<string>sw</string>
+		<string>sr</string>
+		<string>bs</string>
+		<string>sq</string>
+		<string>lv</string>
+		<string>et</string>
+		<string>mk</string>
+		<string>is</string>
+		<string>eu</string>
+		<string>gl</string>
+		<string>uz</string>
+		<string>be</string>
 	</array>
 	<!-- "Open in" for .html files. Alternate: we never try to become the default
 	     HTML handler. The system copies the file into our container (no in-place

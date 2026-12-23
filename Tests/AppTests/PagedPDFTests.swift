@@ -142,11 +142,11 @@ struct PagedPDFTests {
   /// Text without spaces, line breaks and HTML escapes, to compare a page with its source.
   /// The system font draws some letters of two alphabets with one shape, and the PDF names
   /// only one of them: Cyrillic "\u{43A}" comes back as "\u{138}", Vietnamese "\u{110}" as
-  /// "\u{D0}". The page looks right.
+  /// "\u{D0}", Azerbaijani "\u{259}" as "\u{1DD}". The page looks right.
   private func plain(_ text: String) -> String {
     let shared: [Character: Character] = [
       "\u{138}": "\u{43A}", "\u{1A9}": "\u{3A3}", "\u{2EDB}": "\u{98CE}",
-      "\u{D0}": "\u{110}",
+      "\u{D0}": "\u{110}", "\u{1DD}": "\u{259}", "\u{18E}": "\u{18F}",
     ]
     return String(
       text.replacing("&#x27;", with: "'").replacing("&quot;", with: "\"")

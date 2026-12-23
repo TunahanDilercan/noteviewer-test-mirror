@@ -17,6 +17,12 @@
             "value" : "Dərs qeydlərimi heç bir əlavə fayla ehtiyacı olmayan tək HTML faylına çevir. Bütün CSS və JavaScript kodunu faylın içinə yaz, internetdən heç nə yükləmə (CDN-lərdən, veb şriftlərdən və şəkil keçidlərindən istifadə etmə, təsvirləri faylın içində SVG ilə çək). Səhifəni ilk növbədə mobil cihazlar üçün hazırla ki, eni 360 piksel olan telefon ekranında da işləsin. prefers-color-scheme vasitəsilə həm açıq, həm də tünd rejimi dəstəklə. Quruluş belə olsun: başlıq, qısa mündəricat, bölmələr, xülasə və sonda hər cavabın düzgün olub-olmadığını dərhal bildirən və hər cavabı izah edən test. Çap zamanı hər başlıq altındakı mətnlə, hər sual isə cavabları ilə eyni səhifədə qalsın (break-inside: avoid). Cavabda yalnız HTML kodunu ver."
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ператвары мае вучэбныя нататкі ў адзін самастойны HTML-файл. Увесь код CSS і JavaScript змясці ў сам файл і нічога не загружай з інтэрнэту (без CDN, вэб-шрыфтоў і спасылак на выявы; малюнкі зрабі з дапамогай убудаванага ў файл SVG). Рабі старонку найперш для тэлефона, каб яна працавала на экране шырынёй 360 пікселяў, і падтрымай светлы і цёмны рэжымы праз prefers-color-scheme. Структура: загаловак, кароткі змест, раздзелы, рэзюмэ, а ў канцы тэст, які адразу паказвае, ці правільны адказ, і тлумачыць кожны адказ. Пры друку кожны загаловак павінен заставацца на адной старонцы з тэкстам пад ім, а кожнае пытанне — са сваімі адказамі (break-inside: avoid). У адказе дай толькі HTML-код."
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -27,6 +33,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "আমার পড়ার নোটগুলোকে একটি স্বয়ংসম্পূর্ণ HTML ফাইলে রূপান্তর করো। সব CSS ও JavaScript ফাইলের ভিতরে রাখো এবং ইন্টারনেট থেকে কিছু লোড কোরো না (কোনো CDN, ওয়েব ফন্ট বা ছবির লিঙ্ক নয়; ছবিগুলো ইনলাইন SVG হিসেবে আঁকো)। ডিজাইন আগে মোবাইলের জন্য করো, যাতে পেজটি 360 পিক্সেল চওড়া ফোনে ঠিকমতো চলে, এবং prefers-color-scheme দিয়ে লাইট ও ডার্ক মোড সমর্থন করো। কাঠামো: শিরোনাম, ছোট সূচিপত্র, বিভিন্ন অংশ, সারসংক্ষেপ, তারপর এমন একটি কুইজ যেখানে প্রতিটি উত্তর দেওয়ার সঙ্গে সঙ্গে তা ঠিক না ভুল জানানো হবে এবং উত্তরটির ব্যাখ্যা দেওয়া হবে। প্রিন্টের জন্য প্রতিটি শিরোনামকে তার নিচের লেখার সঙ্গে এবং প্রতিটি প্রশ্নকে তার উত্তরগুলোর সঙ্গে একই পৃষ্ঠায় রাখো (break-inside: avoid)। উত্তরে শুধু HTML কোড দাও।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pretvori moje bilješke za učenje u jedan samostalan HTML fajl. Sav CSS i JavaScript stavi u sam fajl i ništa ne učitavaj s interneta (bez CDN-a, web-fontova i linkova na slike; crteže napravi pomoću SVG-a ugrađenog u fajl). Prilagodi stranicu prije svega telefonu, tako da radi na ekranu širine 360 piksela, i podrži svijetli i tamni način rada pomoću prefers-color-scheme. Struktura: naslov, kratak sadržaj, odjeljci, sažetak, a na kraju kviz koji odmah pokazuje je li odgovor tačan i objašnjava svaki odgovor. Pri štampanju svaki naslov treba ostati na istoj stranici s tekstom ispod njega, a svako pitanje sa svojim odgovorima (break-inside: avoid). Odgovori samo HTML kodom."
           }
         },
         "ca" : {
@@ -77,6 +89,18 @@
             "value" : "Convierte mis apuntes en un único archivo HTML autónomo. Incluye todo el CSS y el JavaScript dentro del archivo y no cargues nada de internet (sin CDN, fuentes web ni enlaces a imágenes; dibuja las figuras con SVG integrado). Diséñalo primero para celulares, para que funcione en una pantalla de 360 píxeles de ancho, y admite los modos claro y oscuro con prefers-color-scheme. Estructura: título, índice breve, secciones, resumen y, al final, un cuestionario con retroalimentación inmediata y una explicación para cada respuesta. Para la impresión, mantén cada título junto al texto que le sigue y cada pregunta junto a sus respuestas en la misma página (break-inside: avoid). Responde solo con el código HTML."
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tee minu õppemärkmetest üks iseseisev HTML-fail. Pane kogu CSS ja JavaScript faili sisse ning ära laadi midagi internetist (ei mingeid CDN-e, veebifonte ega pildilinke; joonista joonised faili sisse lisatud SVG abil). Kujunda leht kõigepealt telefoni jaoks, nii et see töötaks 360 piksli laiusel ekraanil, ning toeta heledat ja tumedat režiimi prefers-color-scheme’i abil. Ülesehitus: pealkiri, lühike sisukord, jaotised, kokkuvõte ja lõpus viktoriin, mis näitab kohe, kas vastus on õige, ja selgitab iga vastust. Printimisel peab iga pealkiri jääma samale lehele selle all oleva tekstiga ja iga küsimus oma vastustega (break-inside: avoid). Vasta ainult HTML-koodiga."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bihurtu nire ikasketa-oharrak HTML fitxategi autonomo bakar. Jarri CSS eta JavaScript guztia fitxategiaren barruan eta ez kargatu ezer internetetik (CDNrik, web-letra-tiporik eta irudi-estekarik gabe; marraztu irudiak fitxategian txertatutako SVG bidez). Diseinatu lehenik mugikorrerako, 360 pixel zabal den telefono batean ondo ibil dadin, eta onartu modu argia eta iluna prefers-color-scheme erabiliz. Egitura: izenburua, aurkibide laburra, atalak, laburpena eta, amaieran, erantzuna zuzena den berehala erakusten duen eta erantzun bakoitza azaltzen duen galdetegia. Inprimatzean, mantendu izenburu bakoitza azpiko testuarekin orri berean, eta galdera bakoitza bere erantzunekin orri berean (break-inside: avoid). Erantzun HTML kodearekin soilik."
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -105,6 +129,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Transforme mes notes de cours en un seul fichier HTML autonome. Mets tout le CSS et le JavaScript dans le fichier et ne charge rien depuis Internet (pas de CDN, de polices web ni de liens d’images; dessine les figures en SVG intégré). Conçois-le d’abord pour mobile afin qu’il fonctionne sur un écran de 360 pixels de large, et prends en charge les modes clair et sombre avec prefers-color-scheme. Structure : titre, courte table des matières, sections, résumé, puis un quiz avec un retour immédiat et une explication pour chaque réponse. Pour l’impression, garde chaque titre avec le texte qui le suit et chaque question avec ses réponses sur la même page (break-inside: avoid). Réponds uniquement avec le code HTML."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Converte os meus apuntamentos de estudo nun só ficheiro HTML autónomo. Pon todo o CSS e o JavaScript dentro do ficheiro e non cargues nada de internet (sen CDN, tipos de letra web nin ligazóns a imaxes; debuxa as figuras con SVG incluído no ficheiro). Deséñao primeiro para o móbil, de xeito que funcione nun teléfono de 360 píxeles de largo, e admite o modo claro e o escuro con prefers-color-scheme. Estrutura: título, índice breve, seccións, un resumo e, ao final, un cuestionario que indique ao momento se a resposta é correcta e explique cada resposta. Ao imprimir, mantén cada título na mesma páxina que o texto que ten debaixo e cada pregunta na mesma páxina que as súas respostas (break-inside: avoid). Responde só co código HTML."
           }
         },
         "gu" : {
@@ -143,6 +173,12 @@
             "value" : "Ubah catatan belajarku menjadi satu file HTML yang berdiri sendiri. Masukkan semua CSS dan JavaScript ke dalam file dan jangan memuat apa pun dari internet (tanpa CDN, font web, atau tautan gambar; gambar ilustrasi dengan SVG sebaris). Buat dengan pendekatan mobile-first agar berfungsi di ponsel selebar 360 piksel, dan dukung mode terang dan gelap dengan prefers-color-scheme. Struktur: judul, daftar isi singkat, bagian-bagian, ringkasan, lalu kuis dengan umpan balik langsung dan penjelasan untuk setiap jawaban. Untuk pencetakan, jaga agar setiap judul bagian tetap bersama teks di bawahnya dan setiap pertanyaan bersama jawabannya di halaman yang sama (break-inside: avoid). Balas hanya dengan kode HTML."
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Breyttu námsglósunum mínum í eina sjálfstæða HTML-skrá. Settu allt CSS og JavaScript inn í skrána og sæktu ekkert af netinu (engin CDN, vefletur eða myndatengla; teiknaðu myndir með SVG inni í skránni). Hannaðu fyrst fyrir síma þannig að síðan virki á 360 pixla breiðum skjá og styddu ljósa og dökka stillingu með prefers-color-scheme. Uppbygging: titill, stutt efnisyfirlit, kaflar, samantekt og svo próf sem sýnir strax hvort svarið er rétt og útskýrir hvert svar. Við prentun á hver fyrirsögn að vera á sömu síðu og textinn fyrir neðan hana og hver spurning á sömu síðu og svörin við henni (break-inside: avoid). Svaraðu aðeins með HTML-kóðanum."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -155,6 +191,12 @@
             "value" : "私の学習ノートを、1つで完結するHTMLファイルにしてください。CSSとJavaScriptはすべてファイル内に書き、インターネットからは何も読み込まないでください（CDN、Webフォント、画像リンクは使わず、図はインラインSVGで描いてください）。幅360ピクセルのスマートフォンで使えるモバイルファーストのデザインにし、prefers-color-schemeでライトモードとダークモードに対応してください。構成：タイトル、短い目次、各セクション、まとめ、最後にすぐ正誤がわかり、すべての答えに解説が付いたクイズ。印刷時は、見出しとその直後の本文、問題とその選択肢がそれぞれ同じページに収まるようにしてください（break-inside: avoid）。HTMLコードだけを返してください。"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Оқу жазбаларымды өз алдына жұмыс істейтін бір HTML файлына айналдыр. Бүкіл CSS пен JavaScript кодын файлдың ішіне сал және интернеттен ештеңе жүктеме (CDN, веб-қаріптер және суреттерге сілтемелер болмасын; суреттерді файлдың ішіндегі SVG арқылы сыз). Ең алдымен мобильді құрылғыларға бейімде. Бет экранының ені 360 пиксель болатын телефонда да дұрыс жұмыс істесін. prefers-color-scheme арқылы жарық және қараңғы режимдерді қолда. Құрылымы: тақырып, бөлімдердің қысқаша тізімі, бөлімдер, түйін, содан кейін жауаптың дұрыс-бұрысын бірден көрсетіп, әр жауапты түсіндіретін тест. Басып шығарғанда әр тақырып астындағы мәтінмен, ал әр сұрақ жауаптарымен бір бетте қалсын (break-inside: avoid). Жауап ретінде тек HTML кодын бер."
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -165,6 +207,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "내 공부 노트를 하나로 완결된 HTML 파일로 만들어 주세요. 모든 CSS와 JavaScript를 파일 안에 넣고 인터넷에서는 아무것도 불러오지 마세요(CDN, 웹 폰트, 이미지 링크 없이, 그림은 인라인 SVG로 그려 주세요). 너비 360픽셀 휴대폰에서도 잘 보이도록 모바일 우선으로 만들고, prefers-color-scheme으로 라이트 모드와 다크 모드를 지원해 주세요. 구성: 제목, 짧은 목차, 섹션, 요약, 마지막으로 즉시 피드백과 모든 답에 대한 해설이 있는 퀴즈. 인쇄할 때는 제목과 바로 아래 본문, 문제와 보기가 각각 같은 페이지에 있도록 해 주세요(break-inside: avoid). HTML 코드만 답해 주세요."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Paversk mano mokymosi užrašus vienu savarankišku HTML failu. Visą CSS ir „JavaScript“ kodą įdėk į patį failą ir nieko neįkelk iš interneto (jokių CDN, žiniatinklio šriftų ar vaizdų nuorodų; paveikslus nupiešk į failą įterptu SVG). Pirmiausia pritaikyk telefonui, kad puslapis veiktų 360 pikselių pločio ekrane, ir palaikyk šviesųjį bei tamsųjį režimus naudodamas prefers-color-scheme. Struktūra: pavadinimas, trumpas turinys, skyriai, santrauka, o pabaigoje testas su iškart rodomu įvertinimu ir kiekvieno atsakymo paaiškinimu. Spausdinant kiekviena antraštė turi likti viename puslapyje su po ja esančiu tekstu, o kiekvienas klausimas – su savo atsakymais (break-inside: avoid). Atsakyk tik HTML kodu."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pārveido manas mācību piezīmes par vienu patstāvīgu HTML failu. Visu CSS un JavaScript kodu ievieto pašā failā un neko neielādē no interneta (bez CDN, tīmekļa fontiem un attēlu saitēm; attēlus uzzīmē ar failā iegultu SVG). Vispirms pielāgo lapu tālrunim, lai tā darbotos 360 pikseļus platā ekrānā, un atbalsti gaišo un tumšo režīmu, izmantojot prefers-color-scheme. Struktūra: virsraksts, īss satura rādītājs, sadaļas, kopsavilkums un beigās tests, kas uzreiz parāda, vai atbilde ir pareiza, un paskaidro katru atbildi. Drukājot katram virsrakstam jāpaliek vienā lapā ar tekstu zem tā un katram jautājumam – ar tā atbildēm (break-inside: avoid). Atbildi tikai ar HTML kodu."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Претвори ги моите белешки за учење во една самостојна HTML-датотека. Вгради го целиот код напишан на CSS и JavaScript во самата датотека и не вчитувај ништо од интернет (без CDN, веб-фонтови и врски до слики; цртежите направи ги со SVG вграден во датотеката). Приспособи ја страницата пред сè за телефон, така што ќе работи на екран широк 360 пиксели, и поддржи светол и темен режим преку prefers-color-scheme. Структура: наслов, краток список на деловите, делови, резиме, а на крајот квиз што веднаш покажува дали одговорот е точен и го објаснува секој одговор. При печатење секој наслов треба да остане на иста страница со текстот под него, а секое прашање со своите одговори (break-inside: avoid). Одговори само со HTML-кодот."
           }
         },
         "ml" : {
@@ -251,10 +311,28 @@
             "value" : "Pretvori moje študijske zapiske v eno samostojno datoteko HTML. Ves CSS in JavaScript vstavi v datoteko in ničesar ne nalagaj z interneta (brez CDN-jev, spletnih pisav in povezav do slik; slike nariši kot vdelan SVG). Stran najprej zasnuj za mobilnik, da bo delovala na telefonu širine 360 pik, ter podpri svetli in temni način s prefers-color-scheme. Zgradba: naslov, kratko kazalo, razdelki, povzetek in nato kviz s takojšnjo povratno informacijo in razlago vsakega odgovora. Pri tiskanju naj vsak naslov ostane skupaj z besedilom pod njim, vsako vprašanje pa z odgovori na isti strani (break-inside: avoid). Odgovori samo s kodo HTML."
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ktheji shënimet e mia të studimit në një skedar të vetëm HTML që punon më vete. Vendos gjithë kodin CSS dhe JavaScript brenda skedarit dhe mos ngarko asgjë nga interneti (pa CDN, fonte uebi apo lidhje imazhesh; vizatoji figurat me SVG brenda skedarit). Projektoje fillimisht për celular, që të funksionojë në një telefon me gjerësi 360 pikselë, dhe mbështet pamjen e çelët e të errët me prefers-color-scheme. Struktura: titulli, një tabelë e shkurtër e përmbajtjes, seksionet, një përmbledhje, pastaj një kuiz që tregon menjëherë nëse përgjigjja është e saktë dhe e shpjegon çdo përgjigje. Gjatë printimit, mbaje çdo titull në një faqe me tekstin poshtë tij dhe çdo pyetje në një faqe me përgjigjet e saj (break-inside: avoid). Përgjigju vetëm me kodin HTML."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Претвори моје белешке за учење у један самосталан HTML фајл. Сав CSS и JavaScript стави у сам фајл и ништа не учитавај са интернета (без CDN-а, веб-фонтова и линкова до слика; цртеже направи помоћу SVG-а уграђеног у фајл). Прилагоди страницу пре свега телефону, тако да ради на екрану ширине 360 пиксела, и подржи светли и тамни режим помоћу prefers-color-scheme. Структура: наслов, кратак садржај, одељци, резиме, а на крају квиз који одмах показује да ли је одговор тачан и објашњава сваки одговор. При штампању сваки наслов треба да остане на истој страници са текстом испод њега, а свако питање са својим одговорима (break-inside: avoid). Одговори само HTML кодом."
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Gör om mina studieanteckningar till en enda fristående HTML-fil. Lägg all CSS och JavaScript i filen och läs inte in något från internet (inga CDN:er, webbtypsnitt eller bildlänkar; rita figurer som inbäddad SVG). Utforma sidan för mobilen först så att den fungerar på en 360 pixlar bred telefon, och ge stöd för ljust och mörkt läge med prefers-color-scheme. Upplägg: rubrik, kort innehållsförteckning, avsnitt, en sammanfattning och sedan ett quiz med direkt återkoppling och en förklaring till varje svar. Vid utskrift ska varje rubrik hållas ihop med texten under och varje fråga med sina svar på samma sida (break-inside: avoid). Svara bara med HTML-koden."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Geuza madokezo yangu ya masomo kuwa faili moja ya HTML inayojitegemea. Weka CSS na JavaScript yote ndani ya faili na usipakie chochote kutoka kwenye intaneti (bila CDN, fonti za wavuti wala viungo vya picha; chora michoro kwa SVG iliyo ndani ya faili). Itengeneze kwanza kwa ajili ya simu ili ifanye kazi kwenye simu yenye upana wa pikseli 360, na iwe na hali ya mwangaza na ya giza kwa kutumia prefers-color-scheme. Muundo: kichwa, orodha fupi ya yaliyomo, sehemu, muhtasari, kisha jaribio linalotoa mrejesho papo hapo na maelezo ya kila jibu. Wakati wa kuchapisha, hakikisha kila kichwa na maandishi yaliyo chini yake vinabaki kwenye ukurasa mmoja, na kila swali na majibu yake yanabaki kwenye ukurasa mmoja (break-inside: avoid). Jibu kwa msimbo wa HTML pekee."
           }
         },
         "ta" : {
@@ -293,6 +371,12 @@
             "value" : "میری پڑھائی کے نوٹس کو ایک ہی ایسی HTML فائل میں تبدیل کرو جس میں تمام ضروری مواد موجود ہو۔ سارا CSS اور JavaScript فائل کے اندر ہی رکھو، انٹرنیٹ سے کچھ لوڈ نہ کرو (نہ CDN، نہ ویب فونٹ، نہ تصویروں کے لنک؛ خاکے اِن لائن SVG سے بناؤ)۔ پہلے موبائل کے لیے ڈیزائن کرو تاکہ صفحہ 360 پکسل چوڑے فون پر بھی ٹھیک چلے۔ prefers-color-scheme کے ذریعے روشن اور تاریک دونوں موڈ کو سپورٹ کرو۔ ترتیب یہ ہو: عنوان، مختصر فہرستِ مضامین، حصے، خلاصہ، پھر ایک کوئز جس میں ہر جواب پر فوراً رائے اور وضاحت دی جائے۔ پرنٹ کرتے وقت ہر سرخی اپنے نیچے کے متن کے ساتھ اور ہر سوال اپنے جوابوں کے ساتھ ایک ہی صفحے پر رہے (break-inside: avoid)۔ جواب میں صرف HTML کوڈ دو۔"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "O‘quv qaydlarimni mustaqil ishlaydigan bitta HTML faylga aylantir. Barcha CSS va JavaScript kodini fayl ichiga joylashtir va internetdan hech narsa yuklama (CDN, veb-shrift va rasm havolalari bo‘lmasin; chizmalarni fayl ichidagi SVG bilan chiz). Avval mobil qurilma uchun loyihala, sahifa eni 360 piksel bo‘lgan telefonda ishlasin, prefers-color-scheme orqali yorug‘ va qorong‘i rejimni qo‘lla. Tuzilishi: sarlavha, qisqa mundarija, bo‘limlar, xulosa, so‘ngra javob to‘g‘ri yoki noto‘g‘riligini darhol ko‘rsatib, har bir javobni tushuntiradigan test. Chop etishda har bir sarlavha ostidagi matn bilan, har bir savol esa javoblari bilan bitta sahifada qolsin (break-inside: avoid). Javobda faqat HTML kodini ber."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -329,6 +413,12 @@
             "value" : "Prompt kopyalandı"
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Запыт скапіраваны"
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -339,6 +429,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "প্রম্পট কপি করা হয়েছে"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Upit je kopiran"
           }
         },
         "ca" : {
@@ -389,6 +485,18 @@
             "value" : "Prompt copiado"
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Viip on kopeeritud"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Eskaera kopiatu da"
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -417,6 +525,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prompt copié"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Instrución copiada"
           }
         },
         "gu" : {
@@ -455,6 +569,12 @@
             "value" : "Prompt Disalin"
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fyrirmæli afrituð"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -467,6 +587,12 @@
             "value" : "プロンプトをコピーしました"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сұрау көшірілді"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -477,6 +603,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "프롬프트를 복사했습니다"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Užklausa nukopijuota"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Uzvedne nokopēta"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Барањето е копирано"
           }
         },
         "ml" : {
@@ -563,10 +707,28 @@
             "value" : "Poziv je kopiran"
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kërkesa u kopjua"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Упит је копиран"
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prompten har kopierats"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Maagizo Yamenakiliwa"
           }
         },
         "ta" : {
@@ -605,6 +767,12 @@
             "value" : "پرامپٹ کاپی ہو گیا"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt nusxalandi"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -641,6 +809,12 @@
             "value" : "Promptu kopyala"
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Скапіраваць запыт"
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -651,6 +825,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "প্রম্পট কপি করুন"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopiraj upit"
           }
         },
         "ca" : {
@@ -701,6 +881,18 @@
             "value" : "Copiar prompt"
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopeeri viip"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopiatu eskaera"
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -729,6 +921,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Copier le prompt"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copiar a instrución"
           }
         },
         "gu" : {
@@ -767,6 +965,12 @@
             "value" : "Salin Prompt"
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Afrita fyrirmæli"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -779,6 +983,12 @@
             "value" : "プロンプトをコピー"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сұрауды көшіру"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -789,6 +999,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "프롬프트 복사"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopijuoti užklausą"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopēt uzvedni"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Копирај го барањето"
           }
         },
         "ml" : {
@@ -875,10 +1103,28 @@
             "value" : "Kopiraj poziv"
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopjo kërkesën"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Копирај упит"
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kopiera prompt"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nakili Maagizo"
           }
         },
         "ta" : {
@@ -917,6 +1163,12 @@
             "value" : "پرامپٹ کاپی کریں"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Promptni nusxalash"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -953,6 +1205,12 @@
             "value" : "Mövzunun başa düşülməsinə diqqət yetir: hər mövzunu sadə sözlərlə izah et, bütün əsas terminlərə tərif ver, faydalı olan yerdə hissələrinin adları yazılmış sxem əlavə et."
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Засяродзься на разуменні матэрыялу. Растлумач кожную тэму простымі словамі, дай азначэнне кожнаму ключавому тэрміну і дадай схему з подпісамі там, дзе яна дапаможа."
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -963,6 +1221,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "বোঝার উপর জোর দাও: প্রতিটি বিষয় সহজ ভাষায় ব্যাখ্যা করো, সব মূল শব্দের সংজ্ঞা দাও এবং যেখানে বুঝতে সুবিধা হয় সেখানে লেবেলসহ চিত্র যোগ করো।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Usredotoči se na razumijevanje: objasni svaku temu jednostavnim riječima, definiraj sve ključne pojmove i dodaj dijagram s oznakama tamo gdje pomaže."
           }
         },
         "ca" : {
@@ -1013,6 +1277,18 @@
             "value" : "Enfócate en la comprensión: explica cada tema con palabras sencillas, define todos los términos clave y agrega un diagrama con etiquetas donde ayude."
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Keskendu mõistmisele: selgita iga teemat lihtsate sõnadega, defineeri kõik võtmemõisted ja lisa siltidega skeem seal, kus sellest on abi."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Eman lehentasuna ulermenari: azaldu gai bakoitza hitz errazez, definitu funtsezko termino guztiak eta gehitu diagrama etiketatu bat lagungarria den lekuetan."
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1041,6 +1317,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Concentre-toi sur la compréhension : explique chaque sujet avec des mots simples, définis tous les termes clés et ajoute un schéma légendé quand c’est utile."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Céntrate na comprensión: explica cada tema con palabras sinxelas, define todos os termos clave e engade un diagrama con etiquetas cando sexa útil."
           }
         },
         "gu" : {
@@ -1079,6 +1361,12 @@
             "value" : "Fokus pada pemahaman: jelaskan setiap topik dengan kata-kata sederhana, definisikan semua istilah penting, dan tambahkan diagram berlabel bila membantu."
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Leggðu áherslu á skilning: útskýrðu hvert efni með einföldum orðum, skilgreindu öll lykilhugtök og bættu við merktri skýringarmynd þar sem hún hjálpar."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1091,6 +1379,12 @@
             "value" : "理解しやすさを重視してください。各トピックをやさしい言葉で説明し、重要な用語をすべて定義し、役立つところにはラベル付きの図を入れてください。"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Түсінуге баса назар аудар: әр тақырыпты қарапайым сөзбен түсіндір, әрбір негізгі терминге анықтама бер және тақырыпты түсінуге көмектесетін тұстарда бөліктері белгіленген сызба қос."
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1101,6 +1395,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "이해하기 쉽게 설명하는 데 집중해 주세요. 각 주제를 쉬운 말로 설명하고, 핵심 용어를 모두 정의하고, 도움이 되는 경우 각 부분의 명칭을 표시한 도해를 넣어 주세요."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Daugiausia dėmesio skirk supratimui: kiekvieną temą paaiškink paprastais žodžiais, apibrėžk visus svarbiausius terminus ir, kur tai padeda, pridėk schemą su užrašais."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Galveno uzmanību pievērs izpratnei: izskaidro katru tēmu vienkāršiem vārdiem, definē visus galvenos jēdzienus un, kur tas palīdz, pievieno shēmu ar uzrakstiem."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Насочи се кон разбирањето: објасни ја секоја тема со едноставни зборови, дефинирај ги сите клучни поими и додај дијаграм со ознаки таму каде што помага."
           }
         },
         "ml" : {
@@ -1187,10 +1499,28 @@
             "value" : "Osredotoči se na razumevanje: vsako temo razloži s preprostimi besedami, opredeli vse ključne pojme in dodaj označen diagram, kjer to pomaga."
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Përqendrohu te të kuptuarit: shpjegoje çdo temë me fjalë të thjeshta, përkufizoji të gjithë termat kyç dhe shto një diagram me emërtime aty ku ndihmon."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Усредсреди се на разумевање: објасни сваку тему једноставним речима, дефиниши све кључне појмове и додај дијаграм са ознакама тамо где помаже."
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Fokusera på förståelse: förklara varje ämne med enkla ord, definiera alla viktiga begrepp och lägg till ett diagram med etiketter där det hjälper."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zingatia uelewa: eleza kila mada kwa maneno rahisi, fafanua kila neno muhimu na uongeze mchoro wenye majina ya sehemu pale unaposaidia."
           }
         },
         "ta" : {
@@ -1229,6 +1559,12 @@
             "value" : "سمجھنے پر توجہ دو: ہر موضوع کو آسان لفظوں میں سمجھاؤ، تمام اہم اصطلاحات کی تعریف دو، جہاں مدد ملے وہاں ایسا خاکہ شامل کرو جس میں حصوں کے نام لکھے ہوں۔"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tushunishga e’tibor qarat: har bir mavzuni oddiy so‘zlar bilan tushuntir, barcha asosiy atamalarga ta’rif ber va foydali bo‘lgan joyda qismlari nomlangan sxema qo‘sh."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1265,6 +1601,12 @@
             "value" : "İmtahana hazırlığa diqqət yetir: bütün mövzuları əhatə edən, müxtəlif çətinlikdə ən azı 15 sual yaz və hər səhv variantın niyə səhv olduğunu izah et."
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Засяродзься на падрыхтоўцы да экзамену. Складзі не менш за 15 пытанняў рознай складанасці, якія ахопліваюць усе тэмы, і растлумач, у чым памылка кожнага няправільнага варыянта адказу."
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1275,6 +1617,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "পরীক্ষার অনুশীলনের উপর জোর দাও: সব বিষয় অন্তর্ভুক্ত করে সহজ থেকে কঠিন বিভিন্ন স্তরের অন্তত 15টি প্রশ্ন লেখো এবং প্রতিটি ভুল বিকল্প কেন ভুল তা ব্যাখ্যা করো।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Usredotoči se na vježbanje za ispit: napiši najmanje 15 pitanja različite težine koja obuhvataju sve teme i za svaki netačan ponuđeni odgovor objasni u čemu je greška."
           }
         },
         "ca" : {
@@ -1325,6 +1673,18 @@
             "value" : "Enfócate en practicar para exámenes: escribe al menos 15 preguntas de dificultad variada que cubran todos los temas y explica por qué cada opción incorrecta lo es."
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Keskendu eksamiks harjutamisele: kirjuta vähemalt 15 eri raskusega küsimust, mis hõlmavad kõiki teemasid, ja selgita, miks iga vale vastusevariant on vale."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Eman lehentasuna azterketarako praktikari: idatzi gutxienez 15 galdera, zailtasun desberdinekoak eta gai guztiak hartzen dituztenak, eta azaldu zergatik den okerra aukera oker bakoitza."
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1353,6 +1713,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Concentre-toi sur l’entraînement aux examens : écris au moins 15 questions de difficulté variée couvrant tous les sujets et explique pourquoi chaque mauvaise réponse est fausse."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Céntrate na práctica para o exame: escribe polo menos 15 preguntas de dificultade variada que cubran todos os temas e explica por que é incorrecta cada opción incorrecta."
           }
         },
         "gu" : {
@@ -1391,6 +1757,12 @@
             "value" : "Fokus pada latihan ujian: tulis minimal 15 soal dengan tingkat kesulitan beragam yang mencakup semua topik, dan jelaskan mengapa setiap pilihan yang salah itu salah."
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Leggðu áherslu á prófæfingar: skrifaðu að minnsta kosti 15 misþungar spurningar sem ná yfir allt efnið og útskýrðu hvers vegna hver rangur svarmöguleiki er rangur."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1403,6 +1775,12 @@
             "value" : "試験対策を重視してください。すべてのトピックを網羅する、難易度の異なる問題を15問以上作り、不正解の選択肢についても、それぞれなぜ誤りなのかを説明してください。"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Емтиханға дайындалуға баса назар аудар: барлық тақырыпты қамтитын, қиындығы әртүрлі кемінде 15 сұрақ жаз және әр қате нұсқаның неге қате екенін түсіндір."
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1413,6 +1791,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "시험 연습에 집중해 주세요. 모든 주제를 다루는 다양한 난이도의 문제를 15개 이상 만들고, 틀린 선택지가 왜 틀렸는지도 설명해 주세요."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Daugiausia dėmesio skirk pasiruošimui egzaminui: parašyk bent 15 įvairaus sunkumo klausimų, apimančių visas temas, ir paaiškink, kuo klaidingas kiekvienas neteisingas atsakymo variantas."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Galveno uzmanību pievērs praktiskiem uzdevumiem, lai sagatavotos eksāmenam: uzraksti vismaz 15 dažādu grūtības pakāpju jautājumus, kas aptver visas tēmas, un paskaidro, kāpēc katrs nepareizais atbildes variants ir nepareizs."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Насочи се кон вежбање за испит: напиши најмалку 15 прашања со различна тежина што ги опфаќаат сите теми и за секој неточен понуден одговор објасни зошто не е точен."
           }
         },
         "ml" : {
@@ -1499,10 +1895,28 @@
             "value" : "Osredotoči se na vajo za izpit: napiši vsaj 15 različno zahtevnih vprašanj, ki pokrivajo vse teme, in razloži, zakaj je vsak napačen odgovor napačen."
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Përqendrohu te ushtrimet për provim: shkruaj të paktën 15 pyetje të niveleve të ndryshme të vështirësisë që mbulojnë çdo temë dhe shpjego pse secila nga alternativat e gabuara është e pasaktë."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Усредсреди се на вежбање за испит: напиши најмање 15 питања различите тежине која обухватају све теме и за сваки нетачан понуђени одговор објасни у чему је грешка."
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Fokusera på provträning: skriv minst 15 frågor av varierande svårighetsgrad som täcker alla ämnen och förklara varför varje felaktigt alternativ är fel."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zingatia mazoezi ya mtihani: andika angalau maswali 15 yenye viwango tofauti vya ugumu yanayogusa kila mada, na ueleze kosa lililopo katika kila chaguo lisilo sahihi."
           }
         },
         "ta" : {
@@ -1541,6 +1955,12 @@
             "value" : "امتحان کی مشق پر توجہ دو: تمام موضوعات کا احاطہ کرنے والے کم از کم 15 سوال لکھو۔ ان میں آسان، درمیانے درجے کے اور مشکل سوال شامل کرو اور سمجھاؤ کہ ہر غلط آپشن کیوں غلط ہے۔"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Imtihon mashqlariga e’tibor qarat: barcha mavzularni qamrab oladigan, qiyinlik darajasi turlicha bo‘lgan kamida 15 ta savol tuz va har bir noto‘g‘ri variant nima uchun noto‘g‘ri ekanini tushuntir."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1577,6 +1997,12 @@
             "value" : "İşə diqqət yetir: yarım səhifəlik icmalla başla, sonda isə test əvəzinə qərarları, məsul şəxsləri və növbəti addımları göstərən cədvəl ver."
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Засяродзься на працы. Пачні з агляду на паўстаронкі, а ў канцы замест тэсту дай табліцу з рашэннямі, адказнымі асобамі і наступнымі крокамі."
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1587,6 +2013,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "কাজের উপর জোর দাও: আধ পৃষ্ঠার সারকথা দিয়ে শুরু করো এবং শেষে কুইজের বদলে সিদ্ধান্ত, দায়িত্বপ্রাপ্ত ব্যক্তি ও পরবর্তী পদক্ষেপের একটি টেবিল দাও।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Usredotoči se na posao: počni pregledom od pola stranice, a na kraju umjesto kviza daj tabelu s odlukama, odgovornim osobama i sljedećim koracima."
           }
         },
         "ca" : {
@@ -1637,6 +2069,18 @@
             "value" : "Enfócate en el trabajo: empieza con un resumen de media página y, en lugar del cuestionario, termina con una tabla de decisiones, responsables y próximos pasos."
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Keskendu tööle: alusta poole lehekülje pikkuse ülevaatega ja anna lõpus viktoriini asemel tabel otsuste, vastutavate inimeste ja järgmiste sammudega."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Eman lehentasuna lanari: hasi orri erdiko ikuspegi orokor batekin eta, galdetegiaren ordez, amaitu erabakiak, arduradunak eta hurrengo urratsak biltzen dituen taula batekin."
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1665,6 +2109,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Concentre-toi sur le travail : commence par une synthèse d’une demi-page et, à la place du quiz, termine par un tableau des décisions, des responsables et des prochaines étapes."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Céntrate no traballo: comeza cunha visión xeral de media páxina e, en lugar do cuestionario, remata cunha táboa coas decisións, as persoas responsables e os seguintes pasos."
           }
         },
         "gu" : {
@@ -1703,6 +2153,12 @@
             "value" : "Fokus pada pekerjaan: mulai dengan ringkasan setengah halaman, dan sebagai ganti kuis akhiri dengan tabel keputusan, penanggung jawab, dan langkah berikutnya."
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Leggðu áherslu á vinnu: byrjaðu á hálfrar síðu yfirliti og endaðu á töflu yfir ákvarðanir, ábyrgðaraðila og næstu skref í stað prófsins."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1715,6 +2171,12 @@
             "value" : "仕事向けにしてください。最初に半ページ程度の概要を置き、クイズの代わりに、決定事項・担当者・次のステップの表で締めくくってください。"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Жұмысқа баса назар аудар: жарты беттік шолудан баста, соңында тесттің орнына шешімдер, жауапты адамдар және келесі қадамдар көрсетілген кесте бер."
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1725,6 +2187,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "업무용으로 만들어 주세요. 반 페이지 분량의 개요로 시작하고, 퀴즈 대신 결정 사항, 담당자, 다음 할 일을 정리한 표로 끝내 주세요."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Daugiausia dėmesio skirk darbui: pradėk pusės puslapio apžvalga, o pabaigoje vietoj testo pateik lentelę su sprendimais, atsakingais žmonėmis ir tolesniais veiksmais."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Galveno uzmanību pievērs darbam: sāc ar pusi lapas garu pārskatu un beigās testa vietā sniedz tabulu ar lēmumiem, atbildīgajām personām un turpmākajiem soļiem."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Насочи се кон работата: почни со преглед од половина страница, а на крајот наместо квиз дај табела со одлуките, одговорните лица и следните чекори."
           }
         },
         "ml" : {
@@ -1811,10 +2291,28 @@
             "value" : "Osredotoči se na delo: začni s pregledom na pol strani, namesto s kvizom pa končaj s tabelo odločitev, odgovornih oseb in naslednjih korakov."
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Përqendrohu te puna: fillo me një përmbledhje gjysmë faqeje dhe, në vend të kuizit, mbylle me një tabelë me vendimet, personat përgjegjës dhe hapat e ardhshëm."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Усредсреди се на посао: почни прегледом од пола странице, а на крају уместо квиза дај табелу са одлукама, одговорним особама и следећим корацима."
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Fokusera på arbete: börja med en översikt på en halv sida och avsluta med en tabell över beslut, ansvariga och nästa steg i stället för quizet."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zingatia kazi: anza na muhtasari wa nusu ukurasa, na badala ya jaribio umalize kwa jedwali la maamuzi, watu wanaowajibika na hatua zinazofuata."
           }
         },
         "ta" : {
@@ -1853,6 +2351,12 @@
             "value" : "کام پر توجہ دو: آدھے صفحے کے جائزے سے شروع کرو اور آخر میں کوئز کے بجائے ایک جدول بناؤ جس میں فیصلے، ذمہ دار افراد اور اگلے اقدامات درج ہوں۔"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ishga e’tibor qarat: yarim sahifalik umumiy sharhdan boshla, oxirida esa test o‘rniga qarorlar, mas’ul shaxslar va keyingi qadamlar jadvalini ber."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1889,6 +2393,12 @@
             "value" : "Prompt"
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Запыт"
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1899,6 +2409,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "প্রম্পট"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Upit"
           }
         },
         "ca" : {
@@ -1949,6 +2465,18 @@
             "value" : "Prompt"
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Viip"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Eskaera"
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1977,6 +2505,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prompt"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Instrución"
           }
         },
         "gu" : {
@@ -2015,6 +2549,12 @@
             "value" : "Prompt"
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fyrirmæli"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2027,6 +2567,12 @@
             "value" : "プロンプト"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сұрау"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2037,6 +2583,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "프롬프트"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Užklausa"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Uzvedne"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Барање"
           }
         },
         "ml" : {
@@ -2123,10 +2687,28 @@
             "value" : "Poziv"
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kërkesa"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Упит"
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prompt"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Maagizo"
           }
         },
         "ta" : {
@@ -2165,6 +2747,12 @@
             "value" : "پرامپٹ"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2201,6 +2789,12 @@
             "value" : "Süni intellektin cavabını yerləşdir"
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Уставіць адказ ШІ"
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2211,6 +2805,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "AI-এর উত্তর পেস্ট করুন"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zalijepi odgovor AI-ja"
           }
         },
         "ca" : {
@@ -2261,6 +2861,18 @@
             "value" : "Pegar respuesta de la IA"
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kleebi TI vastus"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Itsatsi AAren erantzuna"
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2289,6 +2901,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Coller la réponse de l’IA"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pegar a resposta da IA"
           }
         },
         "gu" : {
@@ -2327,6 +2945,12 @@
             "value" : "Tempel Balasan AI"
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Líma svar gervigreindar"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2339,6 +2963,12 @@
             "value" : "AIの返答をペースト"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ЖИ жауабын қою"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2349,6 +2979,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "AI 답변 붙여넣기"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Įklijuoti DI atsakymą"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ielīmēt MI atbildi"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Залепи го одговорот од AI"
           }
         },
         "ml" : {
@@ -2435,10 +3083,28 @@
             "value" : "Prilepi odgovor UI"
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ngjit përgjigjen e IA-së"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Налепи одговор AI-ја"
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Klistra in AI-svar"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bandika Jibu la AI"
           }
         },
         "ta" : {
@@ -2477,6 +3143,12 @@
             "value" : "AI کا جواب پیسٹ کریں"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "SI javobini qo‘yish"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2513,6 +3185,12 @@
             "value" : "Qeydlərinizi hansı süni intellekt tətbiqinin alacağını siz seçirsiniz. Bu tətbiq süni intellektə sorğu göndərmir və heç nə ötürmür."
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вы самі выбіраеце, якая праграма з ШІ атрымае вашы нататкі. Гэта праграма не робіць запытаў да ШІ і нічога не адпраўляе."
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2523,6 +3201,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "কোন AI অ্যাপ আপনার নোট পাবে তা আপনিই ঠিক করেন। এই অ্যাপ AI-এর কাছে কোনো অনুরোধ করে না এবং কোথাও কোনো তথ্য পাঠায় না।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vi birate koja AI aplikacija dobija vaše bilješke. Ova aplikacija ne šalje upite AI-ju i ne šalje nikakve podatke."
           }
         },
         "ca" : {
@@ -2573,6 +3257,18 @@
             "value" : "Tú eliges qué app de IA recibe tus apuntes. Esta app no hace solicitudes a servicios de IA ni envía nada."
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sina valid, milline TI-rakendus sinu märkmed saab. See rakendus ei saada TI-le päringuid ega edasta mingeid andmeid."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zuk aukeratzen duzu AAko zein aplikaziok jasoko dituen zure oharrak. Aplikazio honek ez dio AAri eskaerarik egiten eta ez du ezer bidaltzen."
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2601,6 +3297,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "C’est vous qui choisissez l’app d’IA qui reçoit vos notes. Cette app n’adresse aucune requête à un service d’IA et n’envoie rien."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ti elixes que app de IA recibe as túas notas. Esta app non fai solicitudes á IA nin envía nada."
           }
         },
         "gu" : {
@@ -2639,6 +3341,12 @@
             "value" : "Kamu yang memilih aplikasi AI mana yang menerima catatanmu. Aplikasi ini tidak membuat permintaan AI dan tidak mengirim apa pun."
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Þú velur hvaða gervigreindarforrit fær glósurnar þínar. Þetta forrit sendir engar beiðnir til gervigreindar og sendir engin gögn."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2651,6 +3359,12 @@
             "value" : "ノートをどのAIアプリに渡すかは自分で選べます。このアプリがAIにリクエストしたり、何かを送信したりすることはありません。"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Жазбаларыңызды қай ЖИ қолданбасы алатынын өзіңіз таңдайсыз. Бұл қолданба ЖИ-ге сұрау жібермейді және ешқандай дерек жөнелтпейді."
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2661,6 +3375,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "노트를 어떤 AI 앱에 보낼지는 직접 선택합니다. 이 앱은 AI에 요청하지 않으며 아무것도 보내지 않습니다."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jūs renkatės, kuri DI programa gaus jūsų užrašus. Ši programa neteikia DI užklausų ir nieko nesiunčia."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jūs izvēlaties, kura MI lietotne saņem jūsu piezīmes. Šī lietotne nesūta pieprasījumus MI un nenosūta nekādus datus."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вие избирате која AI-апликација ги добива вашите белешки. Оваа апликација не праќа барања до AI и не испраќа никакви податоци."
           }
         },
         "ml" : {
@@ -2747,10 +3479,28 @@
             "value" : "Sami izberete, katera aplikacija z UI bo prejela vaše zapiske. Ta aplikacija ne pošilja zahtevkov umetni inteligenci in ne pošilja nobenih podatkov."
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ti zgjedh cili aplikacion i IA-së i merr shënimet e tua. Ky aplikacion nuk i bën asnjë kërkesë IA-së dhe nuk dërgon asgjë."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ви бирате која AI апликација добија ваше белешке. Ова апликација не шаље упите AI-ју и не шаље никакве податке."
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Du väljer vilken AI-app som får dina anteckningar. Den här appen gör inga AI-anrop och skickar ingenting."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wewe ndiye unayechagua programu ya AI itakayopata madokezo yako. Programu hii haitumi maombi yoyote kwa AI na haitumi chochote."
           }
         },
         "ta" : {
@@ -2789,6 +3539,12 @@
             "value" : "آپ کے نوٹ کس AI ایپ کو ملیں، یہ آپ خود چنتے ہیں۔ یہ ایپ AI کو کوئی درخواست نہیں بھیجتی اور نہ ہی کچھ اور بھیجتی ہے۔"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Qaydlaringiz qaysi SI ilovasiga borishini o‘zingiz tanlaysiz. Bu ilova SIga so‘rov yubormaydi va hech qanday ma’lumot jo‘natmaydi."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2825,6 +3581,12 @@
             "value" : "Promptu paylaş"
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Падзяліцца запытам"
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2835,6 +3597,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "প্রম্পট শেয়ার করুন"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Podijeli upit"
           }
         },
         "ca" : {
@@ -2885,6 +3653,18 @@
             "value" : "Compartir prompt"
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jaga viipa"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Partekatu eskaera"
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2913,6 +3693,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Partager le prompt"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Compartir a instrución"
           }
         },
         "gu" : {
@@ -2951,6 +3737,12 @@
             "value" : "Bagikan Prompt"
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Deila fyrirmælum"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2963,6 +3755,12 @@
             "value" : "プロンプトを共有"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сұрауды бөлісу"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2973,6 +3771,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "프롬프트 공유"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bendrinti užklausą"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopīgot uzvedni"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сподели го барањето"
           }
         },
         "ml" : {
@@ -3059,10 +3875,28 @@
             "value" : "Deli poziv"
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ndaj kërkesën"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Подели упит"
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Dela prompt"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Shiriki Maagizo"
           }
         },
         "ta" : {
@@ -3101,6 +3935,12 @@
             "value" : "پرامپٹ شیئر کریں"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Promptni ulashish"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3137,6 +3977,12 @@
             "value" : "Aşağıdakı promptu kopyalayın və ya paylaşın."
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Скапіруйце запыт ніжэй або падзяліцеся ім."
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3147,6 +3993,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "নিচের প্রম্পটটি কপি বা শেয়ার করুন।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopirajte ili podijelite upit ispod."
           }
         },
         "ca" : {
@@ -3197,6 +4049,18 @@
             "value" : "Copia o comparte el prompt de abajo."
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopeeri allolev viip või jaga seda."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopiatu edo partekatu beheko eskaera."
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3225,6 +4089,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Copiez ou partagez le prompt ci-dessous."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copia ou comparte a instrución de abaixo."
           }
         },
         "gu" : {
@@ -3263,6 +4133,12 @@
             "value" : "Salin atau bagikan prompt di bawah."
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Afritaðu fyrirmælin hér að neðan eða deildu þeim."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3275,6 +4151,12 @@
             "value" : "下のプロンプトをコピーまたは共有します。"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Төмендегі сұрауды көшіріңіз немесе бөлісіңіз."
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3285,6 +4167,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "아래 프롬프트를 복사하거나 공유하세요."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nukopijuokite arba bendrinkite toliau pateiktą užklausą."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopējiet vai kopīgojiet tālāk redzamo uzvedni."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Копирајте го или споделете го барањето подолу."
           }
         },
         "ml" : {
@@ -3371,10 +4271,28 @@
             "value" : "Kopirajte ali delite spodnji poziv."
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopjo ose ndaj kërkesën më poshtë."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Копирајте или поделите упит испод."
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kopiera eller dela prompten nedan."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nakili au shiriki maagizo yaliyo hapa chini."
           }
         },
         "ta" : {
@@ -3413,6 +4331,12 @@
             "value" : "نیچے دیا گیا پرامپٹ کاپی یا شیئر کریں۔"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Quyidagi promptdan nusxa oling yoki uni ulashing."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3449,6 +4373,12 @@
             "value" : "ChatGPT, Claude, Gemini və ya başqa süni intellekt tətbiqini açın. Promptu yerləşdirin, qeydlərinizi əlavə edin və hamısını birlikdə göndərin."
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Адкрыйце ChatGPT, Claude, Gemini або іншую праграму з ШІ. Устаўце запыт, дадайце свае нататкі і адпраўце ўсё разам."
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3459,6 +4389,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "ChatGPT, Claude, Gemini বা অন্য কোনো AI অ্যাপ খুলুন। প্রম্পটটি পেস্ট করুন, আপনার নোট যোগ করুন এবং সব একসঙ্গে পাঠান।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otvorite ChatGPT, Claude, Gemini ili neku drugu AI aplikaciju. Zalijepite upit, dodajte svoje bilješke i pošaljite sve zajedno."
           }
         },
         "ca" : {
@@ -3509,6 +4445,18 @@
             "value" : "Abre ChatGPT, Claude, Gemini u otra app de IA. Pega el prompt, agrega tus apuntes y envíalo todo junto."
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ava ChatGPT, Claude, Gemini või mõni muu TI-rakendus. Kleebi viip, lisa oma märkmed ja saada kõik korraga."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ireki ChatGPT, Claude, Gemini edo AAko beste aplikazio bat. Itsatsi eskaera, gehitu zure oharrak eta bidali dena batera."
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3537,6 +4485,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ouvrez ChatGPT, Claude, Gemini ou une autre app d’IA. Collez le prompt, ajoutez vos notes et envoyez le tout ensemble."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Abre ChatGPT, Claude, Gemini ou outra app de IA. Pega a instrución, engade as túas notas e envíao todo xunto."
           }
         },
         "gu" : {
@@ -3575,6 +4529,12 @@
             "value" : "Buka ChatGPT, Claude, Gemini, atau aplikasi AI lain. Tempel prompt, tambahkan catatanmu, lalu kirim keduanya bersamaan."
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Opnaðu ChatGPT, Claude, Gemini eða annað gervigreindarforrit. Límdu fyrirmælin, bættu glósunum þínum við og sendu allt saman."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3587,6 +4547,12 @@
             "value" : "ChatGPT、Claude、GeminiなどのAIアプリを開きます。プロンプトをペーストし、自分のノートを追加して、一緒に送信します。"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ChatGPT, Claude, Gemini немесе басқа ЖИ қолданбасын ашыңыз. Сұрауды қойып, жазбаларыңызды қосыңыз да, бәрін бірге жіберіңіз."
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3597,6 +4563,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "ChatGPT, Claude, Gemini 등 AI 앱을 여세요. 프롬프트를 붙여넣고 내 노트를 추가한 다음 함께 보내세요."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Atidarykite „ChatGPT“, „Claude“, „Gemini“ ar kitą DI programą. Įklijuokite užklausą, pridėkite savo užrašus ir išsiųskite viską kartu."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Atveriet ChatGPT, Claude, Gemini vai citu MI lietotni. Ielīmējiet uzvedni, pievienojiet savas piezīmes un nosūtiet visu kopā."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Отворете ChatGPT, Claude, Gemini или друга AI-апликација. Залепете го барањето, додајте ги вашите белешки и испратете сè заедно."
           }
         },
         "ml" : {
@@ -3683,10 +4667,28 @@
             "value" : "Odprite ChatGPT, Claude, Gemini ali drugo aplikacijo z UI. Prilepite poziv, dodajte svoje zapiske in vse pošljite skupaj."
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hap ChatGPT, Claude, Gemini ose një aplikacion tjetër të IA-së. Ngjit kërkesën, shto shënimet e tua dhe dërgoji të gjitha bashkë."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Отворите ChatGPT, Claude, Gemini или неку другу AI апликацију. Налепите упит, додајте своје белешке и пошаљите све заједно."
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Öppna ChatGPT, Claude, Gemini eller en annan AI-app. Klistra in prompten, lägg till dina anteckningar och skicka allt tillsammans."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fungua ChatGPT, Claude, Gemini au programu nyingine ya AI. Bandika maagizo, ongeza madokezo yako na utume yote pamoja."
           }
         },
         "ta" : {
@@ -3725,6 +4727,12 @@
             "value" : "‏ChatGPT، Claude، Gemini یا کوئی اور AI ایپ کھولیں۔ پرامپٹ پیسٹ کریں، اپنے نوٹ شامل کریں اور سب کچھ ایک ساتھ بھیجیں۔"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ChatGPT, Claude, Gemini yoki boshqa SI ilovasini oching. Promptni qo‘ying, qaydlaringizni qo‘shing va hammasini birga yuboring."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3761,6 +4769,12 @@
             "value" : "Süni intellektin cavabını bütövlükdə kopyalayın, bura qayıdın və “Süni intellektin cavabını yerləşdir” düyməsinə toxunun."
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Скапіруйце ўвесь адказ ШІ, вярніцеся сюды і дакраніцеся да «Уставіць адказ ШІ»."
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3771,6 +4785,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "AI-এর পুরো উত্তরটি কপি করুন, এখানে ফিরে আসুন এবং “AI-এর উত্তর পেস্ট করুন” বোতামে ট্যাপ করুন।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopirajte cijeli odgovor AI-ja, vratite se ovdje i dodirnite „Zalijepi odgovor AI-ja“."
           }
         },
         "ca" : {
@@ -3821,6 +4841,18 @@
             "value" : "Copia la respuesta completa de la IA, vuelve y toca “Pegar respuesta de la IA”."
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopeeri TI kogu vastus, tule siia tagasi ja puuduta „Kleebi TI vastus“."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopiatu AAren erantzun osoa, itzuli hona eta sakatu “Itsatsi AAren erantzuna”."
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3849,6 +4881,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Copiez toute la réponse de l’IA, revenez ici et touchez « Coller la réponse de l’IA »."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copia a resposta completa da IA, volve aquí e toca «Pegar a resposta da IA»."
           }
         },
         "gu" : {
@@ -3887,6 +4925,12 @@
             "value" : "Salin seluruh balasan AI, kembali ke sini, lalu ketuk “Tempel Balasan AI”."
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Afritaðu allt svar gervigreindarinnar, komdu aftur hingað og ýttu á „Líma svar gervigreindar“."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3899,6 +4943,12 @@
             "value" : "AIの返答全体をコピーしてここに戻り、「AIの返答をペースト」をタップします。"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ЖИ жауабын толық көшіріп, осында оралыңыз да, «ЖИ жауабын қою» түймесін түртіңіз."
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3909,6 +4959,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "AI의 답변 전체를 복사한 다음 여기로 돌아와 ‘AI 답변 붙여넣기’를 탭하세요."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nukopijuokite visą DI atsakymą, grįžkite čia ir palieskite „Įklijuoti DI atsakymą“."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nokopējiet visu MI atbildi, atgriezieties šeit un pieskarieties “Ielīmēt MI atbildi”."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Копирајте го целиот одговор од AI, вратете се тука и допрете „Залепи го одговорот од AI“."
           }
         },
         "ml" : {
@@ -3995,10 +5063,28 @@
             "value" : "Kopirajte celoten odgovor UI, se vrnite sem in tapnite »Prilepi odgovor UI«."
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopjo gjithë përgjigjen e IA-së, kthehu këtu dhe prek “Ngjit përgjigjen e IA-së”."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Копирајте цео одговор AI-ја, вратите се овде и додирните „Налепи одговор AI-ја“."
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kopiera hela svaret från AI:n, kom tillbaka och tryck på ”Klistra in AI-svar”."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nakili jibu lote la AI, rudi hapa na uguse “Bandika Jibu la AI.”"
           }
         },
         "ta" : {
@@ -4037,6 +5123,12 @@
             "value" : "AI کا پورا جواب کاپی کریں، یہاں واپس آئیں اور ”AI کا جواب پیسٹ کریں“ پر ٹیپ کریں۔"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "SI javobini to‘liq nusxalab, bu yerga qayting va “SI javobini qo‘yish” tugmasiga teging."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4073,6 +5165,12 @@
             "value" : "Süni intellektlə qeyd yarat"
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Стварыць нататку з ШІ"
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4083,6 +5181,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "AI দিয়ে নোট তৈরি করুন"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Napravi bilješku uz AI"
           }
         },
         "ca" : {
@@ -4133,6 +5237,18 @@
             "value" : "Crear nota con IA"
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Loo märge TI abil"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sortu oharra AArekin"
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4161,6 +5277,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Créer une note avec l’IA"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Crear unha nota con IA"
           }
         },
         "gu" : {
@@ -4199,6 +5321,12 @@
             "value" : "Buat Catatan dengan AI"
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Búa til glósu með gervigreind"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4211,6 +5339,12 @@
             "value" : "AIでノートを作成"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ЖИ көмегімен жазба жасау"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4221,6 +5355,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "AI로 노트 만들기"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sukurti užrašą su DI"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Izveidot piezīmi ar MI"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Направи белешка со AI"
           }
         },
         "ml" : {
@@ -4307,10 +5459,28 @@
             "value" : "Ustvari zapisek z UI"
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Krijo një shënim me IA"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Направи белешку уз AI"
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Skapa en anteckning med AI"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tengeneza Dokezo kwa AI"
           }
         },
         "ta" : {
@@ -4349,6 +5519,12 @@
             "value" : "AI سے نوٹ بنائیں"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "SI yordamida qayd yaratish"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4385,6 +5561,12 @@
             "value" : "Ləğv et"
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Скасаваць"
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4395,6 +5577,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "বাতিল করুন"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otkaži"
           }
         },
         "ca" : {
@@ -4445,6 +5633,18 @@
             "value" : "Cancelar"
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tühista"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Utzi"
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4473,6 +5673,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Annuler"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Cancelar"
           }
         },
         "gu" : {
@@ -4511,6 +5717,12 @@
             "value" : "Batalkan"
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hætta við"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4523,6 +5735,12 @@
             "value" : "キャンセル"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Бас тарту"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4533,6 +5751,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "취소"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Atšaukti"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Atcelt"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Откажи"
           }
         },
         "ml" : {
@@ -4619,10 +5855,28 @@
             "value" : "Prekliči"
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Anulo"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Откажи"
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Avbryt"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ghairi"
           }
         },
         "ta" : {
@@ -4661,6 +5915,12 @@
             "value" : "منسوخ کریں"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bekor qilish"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4697,6 +5957,12 @@
             "value" : "HTML səhifəsi tapıldı"
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Знойдзена HTML-старонка"
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4707,6 +5973,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "HTML পেজ পাওয়া গেছে"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pronađena je HTML stranica"
           }
         },
         "ca" : {
@@ -4757,6 +6029,18 @@
             "value" : "Página HTML encontrada"
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML-leht on leitud"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML orri bat aurkitu da"
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4785,6 +6069,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Page HTML trouvée"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Atopouse unha páxina HTML"
           }
         },
         "gu" : {
@@ -4823,6 +6113,12 @@
             "value" : "Halaman HTML ditemukan"
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML-síða fannst"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4835,6 +6131,12 @@
             "value" : "HTMLページが見つかりました"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML беті табылды"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4845,6 +6147,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "HTML 페이지를 찾았습니다"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Rastas HTML puslapis"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Atrasta HTML lapa"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Најдена е HTML-страница"
           }
         },
         "ml" : {
@@ -4931,10 +6251,28 @@
             "value" : "Stran HTML je najdena"
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "U gjet një faqe HTML"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Пронађена је HTML страница"
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "HTML-sida hittad"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ukurasa wa HTML umepatikana"
           }
         },
         "ta" : {
@@ -4973,6 +6311,12 @@
             "value" : "‏HTML صفحہ مل گیا"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML sahifa topildi"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5009,6 +6353,12 @@
             "value" : "Hələ tam HTML səhifəsi yoxdur"
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Поўнай HTML-старонкі пакуль няма"
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5019,6 +6369,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "এখনও কোনো সম্পূর্ণ HTML পেজ নেই"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Još nema cijele HTML stranice"
           }
         },
         "ca" : {
@@ -5069,6 +6425,18 @@
             "value" : "Aún no hay una página HTML completa"
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Terviklikku HTML-lehte veel pole"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Oraindik ez dago HTML orri osorik"
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5097,6 +6465,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Pas encore de page HTML complète"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aínda non hai unha páxina HTML completa"
           }
         },
         "gu" : {
@@ -5135,6 +6509,12 @@
             "value" : "Belum ada halaman HTML lengkap"
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Engin heil HTML-síða enn"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5147,6 +6527,12 @@
             "value" : "まだ完全なHTMLページがありません"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Толық HTML беті әлі жоқ"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5157,6 +6543,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "아직 완전한 HTML 페이지가 없습니다"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Viso HTML puslapio dar nėra"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pilnas HTML lapas vēl nav"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сè уште нема цела HTML-страница"
           }
         },
         "ml" : {
@@ -5243,10 +6647,28 @@
             "value" : "Celotne strani HTML še ni"
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ende nuk ka faqe të plotë HTML"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Још нема целе HTML странице"
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ingen komplett HTML-sida än"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bado hakuna ukurasa kamili wa HTML"
           }
         },
         "ta" : {
@@ -5285,6 +6707,12 @@
             "value" : "ابھی مکمل HTML صفحہ نہیں ہے"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hali to‘liq HTML sahifa yo‘q"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5321,6 +6749,12 @@
             "value" : "Aç"
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Адкрыць"
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5331,6 +6765,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "খুলুন"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Otvori"
           }
         },
         "ca" : {
@@ -5381,6 +6821,18 @@
             "value" : "Abrir"
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ava"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ireki"
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5409,6 +6861,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ouvrir"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Abrir"
           }
         },
         "gu" : {
@@ -5447,6 +6905,12 @@
             "value" : "Buka"
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Opna"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5459,6 +6923,12 @@
             "value" : "開く"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ашу"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5469,6 +6939,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "열기"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Atidaryti"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Atvērt"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Отвори"
           }
         },
         "ml" : {
@@ -5555,10 +7043,28 @@
             "value" : "Odpri"
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hap"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Отвори"
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Öppna"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fungua"
           }
         },
         "ta" : {
@@ -5597,6 +7103,12 @@
             "value" : "کھولیں"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ochish"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5633,6 +7145,12 @@
             "value" : "Süni intellektinizdən aldığınız səhifəni yerləşdirin. Koddan əvvəlki və sonrakı mətn avtomatik silinir."
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Устаўце старонку, якую вы атрымалі ад свайго ШІ. Тэкст да і пасля кода выдаляецца аўтаматычна."
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5643,6 +7161,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "আপনার AI যে পেজটি দিয়েছে তা পেস্ট করুন। কোডের আগের ও পরের লেখা নিজে থেকেই বাদ যায়।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zalijepite stranicu koju ste dobili od svog AI-ja. Tekst prije i poslije koda automatski se uklanja."
           }
         },
         "ca" : {
@@ -5693,6 +7217,18 @@
             "value" : "Pega la página que te dio tu IA. El texto que haya antes o después del código se elimina automáticamente."
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kleebi leht, mille said oma TI-lt. Koodi ees ja järel olev tekst eemaldatakse automaatselt."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Itsatsi zure AAk emandako orria. Kodearen aurreko eta ondorengo testua automatikoki kentzen da."
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5721,6 +7257,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Collez la page fournie par votre IA. Le texte situé avant ou après le code est supprimé automatiquement."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pega a páxina que che deu a IA. O texto anterior e posterior ao código elimínase automaticamente."
           }
         },
         "gu" : {
@@ -5759,6 +7301,12 @@
             "value" : "Tempel halaman yang kamu dapat dari AI. Teks sebelum atau sesudah kode dihapus otomatis."
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Límdu síðuna sem þú fékkst frá gervigreindinni. Texti á undan og eftir kóðanum er fjarlægður sjálfkrafa."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5771,6 +7319,12 @@
             "value" : "AIから受け取ったページをペーストしてください。コードの前後の文章は自動的に取り除かれます。"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ЖИ берген бетті қойыңыз. Кодқа дейінгі және кодтан кейінгі мәтін автоматты түрде алынып тасталады."
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5781,6 +7335,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "AI에게서 받은 페이지를 붙여넣으세요. 코드 앞뒤의 텍스트는 자동으로 제거됩니다."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Įklijuokite iš savo DI gautą puslapį. Tekstas prieš kodą ir po jo pašalinamas automatiškai."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ielīmējiet no sava MI saņemto lapu. Teksts pirms un pēc koda tiek noņemts automātiski."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Залепете ја страницата што ја добивте од вашиот AI. Текстот пред и по кодот се отстранува автоматски."
           }
         },
         "ml" : {
@@ -5867,10 +7439,28 @@
             "value" : "Prilepite stran, ki ste jo dobili od svoje UI. Besedilo pred kodo in za njo se samodejno odstrani."
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ngjit faqen që more nga IA-ja jote. Teksti para dhe pas kodit hiqet automatikisht."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Налепите страницу коју сте добили од свог AI-ја. Текст пре и после кода се аутоматски уклања."
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Klistra in sidan du fick av din AI. Text före och efter koden tas bort automatiskt."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bandika ukurasa uliopata kutoka kwa AI yako. Maandishi yaliyo kabla au baada ya msimbo huondolewa kiotomatiki."
           }
         },
         "ta" : {
@@ -5909,6 +7499,12 @@
             "value" : "اپنے AI کا دیا ہوا صفحہ پیسٹ کریں۔ کوڈ سے پہلے اور بعد کا متن خود بخود ہٹا دیا جاتا ہے۔"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "SIdan olgan sahifangizni qo‘ying. Koddan oldingi va keyingi matn avtomatik olib tashlanadi."
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5945,6 +7541,12 @@
             "value" : "HTML kodunu bura yerləşdirin"
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Устаўце HTML сюды"
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5955,6 +7557,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "এখানে HTML পেস্ট করুন"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ovdje zalijepite HTML"
           }
         },
         "ca" : {
@@ -6005,6 +7613,18 @@
             "value" : "Pega el HTML aquí"
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kleebi HTML siia"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Itsatsi HTMLa hemen"
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6033,6 +7653,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Collez le HTML ici"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pega o HTML aquí"
           }
         },
         "gu" : {
@@ -6071,6 +7697,12 @@
             "value" : "Tempel HTML di sini"
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Límdu HTML hér"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6083,6 +7715,12 @@
             "value" : "ここにHTMLをペースト"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML кодын осында қойыңыз"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6093,6 +7731,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "여기에 HTML을 붙여넣으세요"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Įklijuokite HTML čia"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ielīmējiet HTML šeit"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Залепете HTML тука"
           }
         },
         "ml" : {
@@ -6179,10 +7835,28 @@
             "value" : "Sem prilepite HTML"
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ngjite HTML-në këtu"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Овде налепите HTML"
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Klistra in HTML här"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bandika HTML hapa"
           }
         },
         "ta" : {
@@ -6221,6 +7895,12 @@
             "value" : "‏HTML یہاں پیسٹ کریں"
           }
         },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTMLni shu yerga qo‘ying"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6257,6 +7937,12 @@
             "value" : "Səhifə kodunu yerləşdir"
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Уставіць код старонкі"
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6267,6 +7953,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "পেজের কোড পেস্ট করুন"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zalijepi kod stranice"
           }
         },
         "ca" : {
@@ -6317,6 +8009,18 @@
             "value" : "Pegar código de página"
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kleebi lehe kood"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Itsatsi orriaren kodea"
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6345,6 +8049,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Coller le code de la page"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pegar o código da páxina"
           }
         },
         "gu" : {
@@ -6383,6 +8093,12 @@
             "value" : "Tempel Kode Halaman"
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Líma síðukóða"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6395,6 +8111,12 @@
             "value" : "ページのコードをペースト"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Бет кодын қою"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6405,6 +8127,24 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "페이지 코드 붙여넣기"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Įklijuoti puslapio kodą"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ielīmēt lapas kodu"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Залепи код на страница"
           }
         },
         "ml" : {
@@ -6491,10 +8231,28 @@
             "value" : "Prilepi kodo strani"
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ngjit kodin e faqes"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Налепи код странице"
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Klistra in sidkod"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bandika Msimbo wa Ukurasa"
           }
         },
         "ta" : {
@@ -6531,6 +8289,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "صفحے کا کوڈ پیسٹ کریں"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sahifa kodini qo‘yish"
           }
         },
         "vi" : {

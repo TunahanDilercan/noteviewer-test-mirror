@@ -16,6 +16,12 @@
             "value" : "AI Viewer"
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "translated",
@@ -23,6 +29,12 @@
           }
         },
         "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "bs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"
@@ -76,6 +88,18 @@
             "value" : "AI Viewer"
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
@@ -101,6 +125,12 @@
           }
         },
         "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "gl" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"
@@ -142,6 +172,12 @@
             "value" : "AI Viewer"
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -154,6 +190,12 @@
             "value" : "AI Viewer"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "translated",
@@ -161,6 +203,24 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "mk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"
@@ -250,7 +310,25 @@
             "value" : "AI Viewer"
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "sw" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"
@@ -287,6 +365,12 @@
           }
         },
         "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "uz" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"

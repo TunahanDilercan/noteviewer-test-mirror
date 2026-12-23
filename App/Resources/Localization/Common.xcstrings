@@ -17,6 +17,12 @@
             "value" : "HTML AI&Viewer"
           }
         },
+        "be" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
         "bg" : {
           "stringUnit" : {
             "state" : "translated",
@@ -24,6 +30,12 @@
           }
         },
         "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "bs" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTML AI&Viewer"
@@ -77,6 +89,18 @@
             "value" : "HTML AI&Viewer"
           }
         },
+        "et" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
@@ -102,6 +126,12 @@
           }
         },
         "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "gl" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTML AI&Viewer"
@@ -143,6 +173,12 @@
             "value" : "HTML AI&Viewer"
           }
         },
+        "is" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -155,6 +191,12 @@
             "value" : "HTML AI&Viewer"
           }
         },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
         "kn" : {
           "stringUnit" : {
             "state" : "translated",
@@ -162,6 +204,24 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "mk" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTML AI&Viewer"
@@ -251,7 +311,25 @@
             "value" : "HTML AI&Viewer"
           }
         },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
         "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "sw" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTML AI&Viewer"
@@ -288,6 +366,12 @@
           }
         },
         "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "uz" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTML AI&Viewer"
