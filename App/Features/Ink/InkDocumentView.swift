@@ -13,6 +13,9 @@ final class InkController {
   /// What writes on the pages right now; nil when no pages are on screen.
   var input: InkInput? { coordinator?.input }
 
+  /// How much of the pages' lower edge the tool picker covers (0 when it floats).
+  var toolPickerHeight: CGFloat { coordinator?.toolPickerHeight(in: pdfView) ?? 0 }
+
   func undo() { pdfView?.undoManager?.undo() }
   func redo() { pdfView?.undoManager?.redo() }
 
@@ -145,6 +148,12 @@ struct InkDocumentView: UIViewRepresentable {
       isStopped = true
       session.removeListener(origin)
       for overlay in overlays.values { release(overlay) }
+    }
+
+    func toolPickerHeight(in view: UIView?) -> CGFloat {
+      guard let view else { return 0 }
+      let covered = toolPicker.frameObscured(in: view)
+      return covered.isNull ? 0 : max(0, view.bounds.maxY - covered.minY)
     }
 
     /// Whether the tool picker is on screen.

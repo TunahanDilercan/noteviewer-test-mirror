@@ -18,6 +18,16 @@ public enum Metrics {
   public static let readableWidth: CGFloat = 680
   /// Minimum touch target (Human Interface Guidelines).
   public static let minTapTarget: CGFloat = 44
+  /// Widest a pair of stacked main buttons gets on a large window.
+  public static let actionWidth: CGFloat = 340
   /// Avatar size in library rows, before Dynamic Type scaling.
   public static let rowAvatar: CGFloat = 40
+}
+
+/// Corner radii of our own cards and boxes. Buttons and bars use the system's shapes.
+public enum Radius {
+  /// A small box inside other content, such as the prompt text or a hint.
+  public static let box: CGFloat = 12
+  /// A card or a row that stands on its own.
+  public static let card: CGFloat = 16
 }

@@ -1,3 +1,4 @@
+import Core
 import DesignSystem
 import SwiftUI
 import UIKit
@@ -8,11 +9,15 @@ import UIKit
 struct AIPromptSheet: View {
   @Environment(\.dismiss) private var dismiss
   @State private var didCopy = false
+  @AppStorage(StudyGoal.storageKey) private var goal = StudyGoal.classes
 
   /// Called when the user wants to paste the AI's reply; the sheet then closes.
   let onPasteReply: () -> Void
 
-  private var prompt: String { String(localized: .Import.aiPrompt) }
+  /// The shared prompt, then one sentence that fits what the notes are for.
+  private var prompt: String {
+    String(localized: .Import.aiPrompt) + " " + String(localized: goal.promptFocus)
+  }
 
   private var copyTitle: LocalizedStringResource {
     didCopy ? .Import.aiPromptCopied : .Import.aiPromptCopy
@@ -25,6 +30,7 @@ struct AIPromptSheet: View {
       ScrollView {
         VStack(alignment: .leading, spacing: Spacing.xl) {
           steps
+          goalPicker
           promptBox
           actions
         }
@@ -63,12 +69,29 @@ struct AIPromptSheet: View {
     }
   }
 
+  private var goalPicker: some View {
+    VStack(alignment: .leading, spacing: Spacing.xs) {
+      Text(.Welcome.goalTitle)
+        .font(.headline)
+        .accessibilityAddTraits(.isHeader)
+      Picker(selection: $goal) {
+        ForEach(StudyGoal.allCases, id: \.self) { Text($0.title).tag($0) }
+      } label: {
+        Text(.Welcome.goalTitle)
+      }
+      .pickerStyle(.menu)
+      .buttonStyle(.bordered)
+      .accessibilityIdentifier("aiPrompt.goal")
+      .onChange(of: goal) { didCopy = false }
+    }
+  }
+
   private var promptBox: some View {
     VStack(alignment: .leading, spacing: Spacing.s) {
       Text(.Import.aiPromptHeading)
         .font(.headline)
         .accessibilityAddTraits(.isHeader)
-      Text(.Import.aiPrompt)
+      Text(verbatim: prompt)
         .font(.body)
         .textSelection(.enabled)
         .fixedSize(horizontal: false, vertical: true)
@@ -76,7 +99,7 @@ struct AIPromptSheet: View {
         .padding(Spacing.m)
         .background(
           Color(uiColor: .secondarySystemBackground),
-          in: RoundedRectangle(cornerRadius: Spacing.s)
+          in: RoundedRectangle(cornerRadius: Radius.box)
         )
         .accessibilityIdentifier("aiPrompt.text")
     }
@@ -89,7 +112,7 @@ struct AIPromptSheet: View {
       } label: {
         actionLabel(copyTitle, symbol: didCopy ? "checkmark" : "doc.on.doc")
       }
-      .buttonStyle(.borderedProminent)
+      .mainActionStyle()
       .accessibilityIdentifier("aiPrompt.copy")
 
       ShareLink(item: prompt) {

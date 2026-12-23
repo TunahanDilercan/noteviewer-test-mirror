@@ -1,3 +1,4 @@
+import Core
 import Foundation
 import Observation
 import Persistence
@@ -14,6 +15,9 @@ final class AppRouter {
   /// because SwiftUI presents only one sheet at a time.
   var opensPasteAfterAIPrompt = false
   var isProSheetPresented = false
+  var isWelcomePresented = false
+  /// The last welcome answer. What it opens is presented once that sheet is gone.
+  var firstNotePlace: FirstNotePlace?
   /// The note whose folder is being chosen.
   var movingNote: NoteSummary?
   /// The note the user asked to delete, until they confirm.
@@ -24,6 +28,11 @@ final class AppRouter {
     guard opensPasteAfterAIPrompt else { return }
     opensPasteAfterAIPrompt = false
     isPasteSheetPresented = true
+  }
+
+  func takeFirstNotePlace() -> FirstNotePlace? {
+    defer { firstNotePlace = nil }
+    return firstNotePlace
   }
 
   func present(_ error: UserFacingError) {

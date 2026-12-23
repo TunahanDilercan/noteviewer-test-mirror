@@ -1,0 +1,101 @@
+import XCTest
+
+/// Walks through the main screens and keeps a picture of each, for looking at the design
+/// after a change. Checks only that each screen is reached.
+final class ScreenTourTests: XCTestCase {
+  @MainActor
+  func testTourLight() throws { try tour("light", language: "en", locale: "en_US") }
+
+  @MainActor
+  func testTourDarkGerman() throws {
+    XCUIDevice.shared.appearance = .dark
+    addTeardownBlock { @MainActor in XCUIDevice.shared.appearance = .light }
+    try tour("dark-de", language: "de", locale: "de_DE")
+  }
+
+  /// First launch: two questions, then the sample note to write on.
+  @MainActor
+  func testWelcomeLeadsToTheSampleNote() throws {
+    let app = launch(["-UITestWelcome", "-UITestTips"], language: "en", locale: "en_US")
+    let exams = app.buttons["welcome.goal.exams"]
+    XCTAssertTrue(exams.waitForExistence(timeout: 30))
+    picture(of: app, "welcome-1")
+    try AccessibilityAudit.run(on: app, overSheet: true)
+    exams.tap()
+    let sample = app.buttons["welcome.place.nowhereYet"]
+    XCTAssertTrue(sample.waitForExistence(timeout: 30))
+    picture(of: app, "welcome-2")
+    try AccessibilityAudit.run(on: app, overSheet: true)
+    sample.tap()
+    XCTAssertTrue(app.webViews.staticTexts["The Water Cycle"].waitForExistence(timeout: 60))
+    _ = app.staticTexts["Write on This Note"].waitForExistence(timeout: 10)
+    picture(of: app, "welcome-3-sample-with-tip")
+  }
+
+  /// Skipping leaves an ordinary empty library, and the answer changes the AI prompt.
+  @MainActor
+  func testWelcomeCanBeSkippedAndGoalPicksThePrompt() throws {
+    let app = launch(
+      ["-UITestWelcome", "-studyGoal", "exams"], language: "en", locale: "en_US")
+    let skip = app.buttons["welcome.skip"]
+    XCTAssertTrue(skip.waitForExistence(timeout: 30))
+    skip.tap()
+    let prompt = app.buttons["library.emptyAIPrompt"]
+    XCTAssertTrue(prompt.waitForExistence(timeout: 30))
+    prompt.tap()
+    let text = app.staticTexts["aiPrompt.text"]
+    XCTAssertTrue(text.waitForExistence(timeout: 30))
+    XCTAssertTrue(text.label.contains("at least 15 questions"), "the prompt fits the goal")
+  }
+
+  @MainActor
+  private func tour(_ name: String, language: String, locale: String) throws {
+    let app = launch([], language: language, locale: locale)
+    XCTAssertTrue(app.buttons["library.openNote"].waitForExistence(timeout: 30))
+    picture(of: app, "\(name)-1-empty")
+    app.buttons["library.emptyAIPrompt"].tap()
+    XCTAssertTrue(app.buttons["aiPrompt.close"].waitForExistence(timeout: 30))
+    picture(of: app, "\(name)-2-ai-prompt")
+    app.terminate()
+
+    let filled = launch(["-UITestSeedFolders"], language: language, locale: locale)
+    XCTAssertTrue(filled.buttons["library.add"].waitForExistence(timeout: 30))
+    XCTAssertTrue(filled.cells.firstMatch.waitForExistence(timeout: 30))
+    picture(of: filled, "\(name)-3-library")
+    filled.buttons["library.add"].tap()
+    let sample = filled.buttons["library.menuSample"]
+    XCTAssertTrue(sample.waitForExistence(timeout: 30))
+    picture(of: filled, "\(name)-4-add-menu")
+    sample.tap()
+    XCTAssertTrue(filled.webViews.staticTexts.firstMatch.waitForExistence(timeout: 60))
+    picture(of: filled, "\(name)-5-page")
+    filled.buttons["reader.more"].firstMatch.tap()
+    XCTAssertTrue(filled.buttons["reader.delete"].waitForExistence(timeout: 30))
+    picture(of: filled, "\(name)-6-more")
+    filled.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.9)).tap()
+    XCTAssertTrue(filled.writeMode.waitForExistence(timeout: 30))
+    filled.writeMode.tap()
+    XCTAssertTrue(filled.writeMode.waitUntilSelected(), "the writing screen opens")
+    _ = filled.staticTexts["ink.hint"].waitForExistence(timeout: 10)
+    picture(of: filled, "\(name)-7-write")
+  }
+
+  @MainActor
+  private func picture(of app: XCUIApplication, _ name: String) {
+    let screenshot = XCTAttachment(screenshot: app.screenshot())
+    screenshot.name = name
+    screenshot.lifetime = .keepAlways
+    add(screenshot)
+  }
+
+  @MainActor
+  private func launch(_ extra: [String], language: String, locale: String) -> XCUIApplication {
+    let app = XCUIApplication()
+    app.launchArguments += [
+      "-UITestInMemory", "-AppleLanguages", "(\(language))", "-AppleLocale", locale,
+    ]
+    app.launchArguments += extra
+    app.launch()
+    return app
+  }
+}

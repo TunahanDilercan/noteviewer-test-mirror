@@ -14,7 +14,7 @@ struct ReaderCrashCard: View {
       Button(action: reload) {
         Text(.Reader.reload)
       }
-      .buttonStyle(.borderedProminent)
+      .mainActionStyle()
     }
     .readableContentWidth()
     .padding()

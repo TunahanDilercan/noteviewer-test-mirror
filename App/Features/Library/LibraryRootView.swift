@@ -52,7 +52,7 @@ struct LibraryUnavailableView: View {
       Button(action: tryAgain) {
         Text(.Library.storageTryAgain)
       }
-      .buttonStyle(.borderedProminent)
+      .mainActionStyle()
       .accessibilityIdentifier("storage.tryAgain")
     }
     .accessibilityElement(children: .contain)

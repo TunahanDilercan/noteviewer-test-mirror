@@ -8,6 +8,8 @@ import UniformTypeIdentifiers
 /// regular widths and stacked on compact widths (docs/13 §3.1 rule 3).
 struct LibraryScreen: View {
   @Environment(\.scenePhase) private var scenePhase
+  @Environment(\.horizontalSizeClass) private var sizeClass
+  @AppStorage(WelcomeSheet.wasAskedKey) private var wasWelcomeAsked = false
   @State private var router: AppRouter
   @State private var model: LibraryModel
   @State private var isLinkHelpPresented = false
@@ -30,19 +32,13 @@ struct LibraryScreen: View {
       if let note = model.note(id: router.selectedNoteID) {
         // One reader per note: switching notes side by side on iPad saves the old
         // note's place (onDisappear) and starts the new one with its own zoom and place.
-        ReaderScreen(note: note, dependencies: dependencies)
+        ReaderScreen(note: note, dependencies: dependencies, actions: actions(for: note))
           .id(note.id)
       } else {
         CenteredScrollView {
-          ContentUnavailableView {
-            Label {
-              Text(.Library.selectNoteTitle)
-            } icon: {
-              Image(systemName: "sidebar.left")
-                .accessibilityHidden(true)
-            }
-          } description: {
-            Text(.Library.selectNoteMessage)
+          if model.hasLoaded {
+            LibraryStartView(
+              router: router, model: model, isLinkHelpPresented: $isLinkHelpPresented)
           }
         }
       }
@@ -74,6 +70,9 @@ struct LibraryScreen: View {
     .sheet(isPresented: $router.isProSheetPresented) {
       ProScreen(store: dependencies.pro)
     }
+    .sheet(isPresented: $router.isWelcomePresented, onDismiss: welcomeEnded) {
+      WelcomeSheet { router.firstNotePlace = $0 }
+    }
     .userFacingErrorAlert($router.presentedError)
     .deleteNoteAlert($router.deletingNote) { note in
       Task { await model.delete(note.id) }
@@ -83,12 +82,21 @@ struct LibraryScreen: View {
       Task { await model.noteWasDeleted(deletion.noteID) }
     }
     .onChange(of: opener?.pendingFiles.count ?? 0) { importOpenedFiles() }
+    // A note arrived from another app meanwhile: it comes first, not the questions.
+    .onChange(of: model.notes.isEmpty) { _, isEmpty in
+      if !isEmpty { router.isWelcomePresented = false }
+    }
+    // Back in the library: the note just read is the newest one now.
+    .onChange(of: router.selectedNoteID) { _, selected in
+      if selected == nil { Task { await model.reload() } }
+    }
     .task {
       await dependencies.pro.refresh()
     }
     .task {
       await model.start()
       importOpenedFiles()
+      askWelcomeQuestions()
       if let html = UITestSupport.importHTML {
         _ = await model.importPasted(html)
         if UITestSupport.breaksRender, let id = router.selectedNoteID {
@@ -117,16 +125,52 @@ struct LibraryScreen: View {
     }
   }
 
+  private func askWelcomeQuestions() {
+    guard UITestSupport.allowsWelcome,
+      WelcomeRule.shouldAsk(
+        wasAskedBefore: wasWelcomeAsked, noteCount: model.notes.count,
+        isOpeningFile: !(opener?.pendingFiles.isEmpty ?? true),
+        hasWaitingShares: model.hasWaitingShares)
+    else { return }
+    router.isWelcomePresented = true
+  }
+
+  /// Answered, skipped or swiped away: never asked again. Then what the user chose opens.
+  private func welcomeEnded() {
+    wasWelcomeAsked = true
+    switch router.takeFirstNotePlace() {
+    case .files: router.isFileImporterPresented = true
+    case .aiChat: router.isAIPromptSheetPresented = true
+    case .nowhereYet: Task { await model.importSample() }
+    case nil: break
+    }
+  }
+
+  private func actions(for note: NoteSummary) -> ReaderNoteActions {
+    ReaderNoteActions(
+      toggleFavorite: { Task { await model.toggleFavorite(note) } },
+      move: { router.movingNote = note },
+      delete: { router.deletingNote = note })
+  }
+
   private var sidebar: some View {
     Group {
       if model.hasLoaded && model.notes.isEmpty {
         // Scrollable, so large text sizes and long translations never get clipped.
         CenteredScrollView {
-          EmptyLibraryView(
-            router: router, model: model, isLinkHelpPresented: $isLinkHelpPresented)
+          if sizeClass == .regular {
+            // The ways to add a note are beside it (`LibraryStartView`).
+            Text(.Library.emptyTitle)
+              .foregroundStyle(.secondary)
+              .padding()
+              .accessibilityIdentifier("library.emptySidebar")
+          } else {
+            EmptyLibraryView(
+              router: router, model: model, isLinkHelpPresented: $isLinkHelpPresented)
+          }
         }
       } else {
-        noteList
+        LibraryList(router: router, model: model)
       }
     }
     .safeAreaInset(edge: .bottom) {
@@ -158,219 +202,10 @@ struct LibraryScreen: View {
       Text(.Library.linkHelpMessage)
     }
     .toolbar {
-      // With notes in the library the empty-state button is gone; Open Note stays one
-      // tap away next to the Add menu.
-      if !model.notes.isEmpty {
-        ToolbarItem(placement: .primaryAction) {
-          Button {
-            router.isFileImporterPresented = true
-          } label: {
-            Label {
-              Text(.Library.openFile)
-            } icon: {
-              Image(systemName: "folder")
-            }
-          }
-          .accessibilityIdentifier("library.toolbarOpenNote")
-        }
-      }
-      ToolbarItem(placement: .primaryAction) { addMenu }
-      if dependencies.pro.isEnabled {
-        ToolbarItem(placement: .secondaryAction) {
-          Button {
-            router.isProSheetPresented = true
-          } label: {
-            Label {
-              Text(.Store.proTitle)
-            } icon: {
-              Image(systemName: "star")
-            }
-          }
-          .accessibilityIdentifier("library.pro")
-        }
-      }
-      if !model.notes.isEmpty {
-        ToolbarItem(placement: .topBarLeading) { filterMenu }
-      }
+      LibraryToolbar(
+        router: router, model: model, isCompact: sizeClass != .regular,
+        offersPro: dependencies.pro.isEnabled, isLinkHelpPresented: $isLinkHelpPresented)
     }
-  }
-
-  private var filterMenu: some View {
-    Menu {
-      Picker(selection: $model.filter) {
-        Label {
-          Text(.Library.allNotes)
-        } icon: {
-          Image(systemName: "tray.full")
-        }
-        .tag(LibraryFilter.all)
-        Label {
-          Text(.Library.favoritesFilter)
-        } icon: {
-          Image(systemName: "star")
-        }
-        .tag(LibraryFilter.favorites)
-        if !model.folders.isEmpty {
-          Section {
-            ForEach(model.folders, id: \.self) { name in
-              Label {
-                Text(verbatim: name)
-              } icon: {
-                Image(systemName: "folder")
-              }
-              .tag(LibraryFilter.folder(name))
-            }
-          } header: {
-            Text(.Library.folders)
-          }
-        }
-      } label: {
-        Text(.Library.filterMenu)
-      }
-      .pickerStyle(.inline)
-    } label: {
-      Label {
-        Text(.Library.filterMenu)
-      } icon: {
-        Image(
-          systemName: model.filter == .all
-            ? "line.3.horizontal.decrease.circle" : "line.3.horizontal.decrease.circle.fill")
-      }
-    }
-    .accessibilityIdentifier("library.filter")
-  }
-
-  private var noteList: some View {
-    List(selection: $router.selectedNoteID) {
-      ForEach(model.visibleNotes) { note in
-        NoteRow(note: note, hasHandwriting: model.hasHandwriting(note))
-          .tag(note.id)
-          // Not the destructive role: the row would slide away before the answer.
-          .swipeActions(edge: .trailing) { deleteButton(note, role: nil).tint(.red) }
-          .swipeActions(edge: .leading) { favoriteButton(note) }
-          .contextMenu {
-            favoriteButton(note)
-            moveButton(note)
-            deleteButton(note, role: .destructive)
-          }
-      }
-    }
-    .overlay {
-      if model.isSearchingWithoutResults {
-        ContentUnavailableView.search(text: model.searchText)
-      } else if model.isFilteredEmpty {
-        ContentUnavailableView {
-          Label {
-            Text(.Library.noResultsTitle)
-          } icon: {
-            Image(systemName: "line.3.horizontal.decrease.circle")
-              .accessibilityHidden(true)
-          }
-        }
-      }
-    }
-    .searchable(text: $model.searchText, prompt: Text(.Library.searchPrompt))
-    .refreshable { await model.refresh() }
-  }
-
-  private var addMenu: some View {
-    Menu {
-      Button {
-        router.isFileImporterPresented = true
-      } label: {
-        Label {
-          Text(.Library.openFile)
-        } icon: {
-          Image(systemName: "folder")
-        }
-      }
-      .keyboardShortcut("o", modifiers: .command)
-      Button {
-        router.isPasteSheetPresented = true
-      } label: {
-        Label {
-          Text(.Library.pasteHTML)
-        } icon: {
-          Image(systemName: "doc.on.clipboard")
-        }
-      }
-      .keyboardShortcut("v", modifiers: [.command, .shift])
-      Button {
-        router.isAIPromptSheetPresented = true
-      } label: {
-        Label {
-          Text(.Import.aiPromptTitle)
-        } icon: {
-          Image(systemName: "text.bubble")
-        }
-      }
-      .accessibilityIdentifier("library.menuAIPrompt")
-      Button {
-        isLinkHelpPresented = true
-      } label: {
-        Label {
-          Text(.Library.linkHelp)
-        } icon: {
-          Image(systemName: "link")
-        }
-      }
-      .accessibilityIdentifier("library.menuLinkHelp")
-      Divider()
-      Button {
-        Task { await model.importSample() }
-      } label: {
-        Label {
-          Text(.Library.trySample)
-        } icon: {
-          Image(systemName: "sparkles")
-        }
-      }
-      .accessibilityIdentifier("library.menuSample")
-    } label: {
-      Label {
-        Text(.Library.addMenu)
-      } icon: {
-        Image(systemName: "plus")
-      }
-    }
-    .accessibilityIdentifier("library.add")
-  }
-
-  private func deleteButton(_ note: NoteSummary, role: ButtonRole?) -> some View {
-    Button(role: role) {
-      router.deletingNote = note
-    } label: {
-      Label {
-        Text(.Library.delete)
-      } icon: {
-        Image(systemName: "trash")
-      }
-    }
-  }
-
-  private func moveButton(_ note: NoteSummary) -> some View {
-    Button {
-      router.movingNote = note
-    } label: {
-      Label {
-        Text(.Library.moveToFolder)
-      } icon: {
-        Image(systemName: "folder")
-      }
-    }
-  }
-
-  private func favoriteButton(_ note: NoteSummary) -> some View {
-    Button {
-      Task { await model.toggleFavorite(note) }
-    } label: {
-      Label {
-        note.isFavorite ? Text(.Library.unfavorite) : Text(.Library.favorite)
-      } icon: {
-        Image(systemName: note.isFavorite ? "star.slash" : "star")
-      }
-    }
-    .tint(.yellow)
   }
 }
 

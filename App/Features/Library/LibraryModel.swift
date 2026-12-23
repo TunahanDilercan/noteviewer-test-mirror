@@ -61,6 +61,9 @@ final class LibraryModel {
     filter != .all && searchText.isEmpty && visibleNotes.isEmpty
   }
 
+  /// The note to go on with (notes are kept newest first).
+  var lastOpenedNote: NoteSummary? { notes.first }
+
   func note(id: UUID?) -> NoteSummary? {
     id.flatMap { id in notes.first { $0.id == id } }
   }

@@ -217,6 +217,222 @@
         }
       }
     },
+    "aiPromptFocusClasses" : {
+      "comment" : "Added at the end of the AI prompt when notes are for classes. Read by an AI model.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Konzentriere dich auf das Verständnis: Erkläre jedes Thema in einfachen Worten, definiere alle Schlüsselbegriffe und füge ein beschriftetes Schaubild ein, wo es hilft."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Focus on understanding: explain each topic in simple words, define every key term and add a labelled diagram where it helps."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Céntrate en la comprensión: explica cada tema con palabras sencillas, define todos los términos clave y añade un diagrama con etiquetas donde ayude."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Concentre-toi sur la compréhension : explique chaque sujet avec des mots simples, définis tous les termes clés et ajoute un schéma légendé quand c’est utile."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fokus pada pemahaman: jelaskan setiap topik dengan kata-kata sederhana, definisikan semua istilah penting, dan tambahkan diagram berlabel bila membantu."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Concentrati sulla comprensione: spiega ogni argomento con parole semplici, definisci tutti i termini chiave e aggiungi uno schema con etichette dove serve."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "理解しやすさを重視してください。各トピックをやさしい言葉で説明し、重要な用語をすべて定義し、役立つところにはラベル付きの図を入れてください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "이해하기 쉽게 만드는 데 집중해 주세요. 각 주제를 쉬운 말로 설명하고, 핵심 용어를 모두 정의하고, 도움이 되는 곳에는 이름표가 있는 그림을 넣어 주세요."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Foque na compreensão: explique cada tópico com palavras simples, defina todos os termos-chave e adicione um diagrama com legendas onde ajudar."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Anlamaya odaklan: her konuyu basit sözlerle anlat, bütün önemli terimleri tanımla ve işe yaradığı yere etiketli bir şema ekle."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "重点放在理解上：用简单的话解释每个主题，定义所有关键术语，并在有帮助的地方加入带标注的图示。"
+          }
+        }
+      }
+    },
+    "aiPromptFocusExams" : {
+      "comment" : "Added at the end of the AI prompt when notes are for exams. Read by an AI model.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Konzentriere dich auf Prüfungsübung: Schreibe mindestens 15 Fragen unterschiedlicher Schwierigkeit zu allen Themen und erkläre, warum jede falsche Antwort falsch ist."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Focus on exam practice: write at least 15 questions of mixed difficulty that cover every topic, and explain why each wrong option is wrong."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Céntrate en practicar para exámenes: escribe al menos 15 preguntas de dificultad variada que cubran todos los temas y explica por qué cada opción incorrecta lo es."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Concentre-toi sur l’entraînement aux examens : écris au moins 15 questions de difficulté variée couvrant tous les sujets et explique pourquoi chaque mauvaise réponse est fausse."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fokus pada latihan ujian: tulis minimal 15 soal dengan tingkat kesulitan beragam yang mencakup semua topik, dan jelaskan mengapa setiap pilihan yang salah itu salah."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Concentrati sulla preparazione agli esami: scrivi almeno 15 domande di difficoltà mista che coprano tutti gli argomenti e spiega perché ogni opzione sbagliata è sbagliata."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "試験対策を重視してください。すべてのトピックを扱う、難易度の異なる問題を15問以上作り、間違いの選択肢がなぜ違うのかも説明してください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "시험 연습에 집중해 주세요. 모든 주제를 다루는 다양한 난이도의 문제를 15개 이상 만들고, 틀린 선택지가 왜 틀렸는지도 설명해 주세요."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Foque no treino para provas: escreva pelo menos 15 questões de dificuldade variada que cubram todos os tópicos e explique por que cada opção errada está errada."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sınav çalışmasına odaklan: her konuyu kapsayan, zorluğu değişen en az 15 soru yaz ve yanlış şıkların neden yanlış olduğunu da açıkla."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "重点放在考试练习上：编写至少 15 道难度不同、覆盖所有主题的题目，并说明每个错误选项为什么错。"
+          }
+        }
+      }
+    },
+    "aiPromptFocusWork" : {
+      "comment" : "Added at the end of the AI prompt when notes are for work. Read by an AI model.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Konzentriere dich auf die Arbeit: Beginne mit einem halbseitigen Überblick und ende statt mit dem Quiz mit einer Tabelle aus Entscheidungen, Zuständigen und nächsten Schritten."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Focus on work: start with a half-page overview, and instead of the quiz end with a table of decisions, owners and next steps."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Céntrate en el trabajo: empieza con un resumen de media página y, en lugar del cuestionario, termina con una tabla de decisiones, responsables y próximos pasos."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Concentre-toi sur le travail : commence par une synthèse d’une demi-page et, à la place du quiz, termine par un tableau des décisions, des responsables et des prochaines étapes."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fokus pada pekerjaan: mulai dengan ringkasan setengah halaman, dan sebagai ganti kuis akhiri dengan tabel keputusan, penanggung jawab, dan langkah berikutnya."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Concentrati sul lavoro: inizia con una panoramica di mezza pagina e, al posto del quiz, chiudi con una tabella di decisioni, responsabili e prossimi passi."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "仕事向けにしてください。最初に半ページ程度の概要を置き、クイズの代わりに、決定事項・担当者・次のステップの表で締めくくってください。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "업무용으로 만들어 주세요. 반 페이지 분량의 개요로 시작하고, 퀴즈 대신 결정 사항, 담당자, 다음 할 일을 정리한 표로 끝내 주세요."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Foque no trabalho: comece com uma visão geral de meia página e, em vez do quiz, termine com uma tabela de decisões, responsáveis e próximos passos."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "İşe odaklan: yarım sayfalık bir özetle başla ve test yerine kararları, sorumluları ve sıradaki adımları gösteren bir tabloyla bitir."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "面向工作：开头写半页概述，结尾不用测验，而是用表格列出决定、负责人和后续步骤。"
+          }
+        }
+      }
+    },
     "aiPromptHeading" : {
       "comment" : "Section header above the prompt text on the Make a Note with AI screen. One word.",
       "extractionState" : "manual",

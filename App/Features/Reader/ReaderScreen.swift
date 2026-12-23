@@ -18,6 +18,7 @@ struct ReaderScreen: View {
 
   let note: NoteSummary
   let dependencies: AppDependencies
+  let actions: ReaderNoteActions
 
   @Environment(\.scenePhase) private var scenePhase
   @State private var phase: Phase = .preparing
@@ -42,9 +43,10 @@ struct ReaderScreen: View {
   @State private var isInkLoadFailed = false
   @State private var inkController = InkController()
 
-  init(note: NoteSummary, dependencies: AppDependencies) {
+  init(note: NoteSummary, dependencies: AppDependencies, actions: ReaderNoteActions) {
     self.note = note
     self.dependencies = dependencies
+    self.actions = actions
     _pageZoom = State(initialValue: note.pageZoom)
     _position = State(initialValue: ReadingPosition(libraryValue: note.scrollPosition))
   }
@@ -131,7 +133,7 @@ struct ReaderScreen: View {
         } label: {
           Text(.Errors.tryAgainAction)
         }
-        .buttonStyle(.borderedProminent)
+        .mainActionStyle()
       }
       .readableContentWidth()
       .padding()
@@ -196,7 +198,7 @@ struct ReaderScreen: View {
           Text(.Reader.reload)
         }
       }
-      .buttonStyle(.borderedProminent)
+      .mainActionStyle()
       .disabled(isRepairing)
       .accessibilityIdentifier("reader.reload")
     }
@@ -209,22 +211,18 @@ struct ReaderScreen: View {
 
   private var inkSession: InkSession { dependencies.inkSession(for: note.id) }
 
-  @ToolbarContentBuilder
   private var toolbarContent: some ToolbarContent {
-    ToolbarItemGroup(placement: .primaryAction) {
-      InkToolbarButtons(
-        isWriting: isWriting, isPreparing: isPreparingInk, controller: inkController,
-        start: { Task { await startWriting() } }, stop: stopWriting,
-        shareMarked: shareMarkedPDF)
-      // While writing, sharing sends the page with the handwriting (above); the original
-      // file is shared from the interactive page.
-      if !isWriting {
-        originalShareLink
-        ReaderMoreMenu(
-          pageZoom: $pageZoom, canExportPDF: dependencies.pro.canUseProFeatures,
-          find: { controller.showFind() }, exportPDF: { exportPDF() },
-          resetAnswers: { isConfirmingReset = true })
-      }
+    ReaderToolbar(
+      isWriting: isWriting, isPreparing: isPreparingInk, controller: inkController,
+      start: { Task { await startWriting() } }, stop: stopWriting, shareMarked: shareMarkedPDF
+    ) {
+      originalShareLink
+    } more: {
+      ReaderMoreMenu(
+        pageZoom: $pageZoom, canExportPDF: dependencies.pro.canUseProFeatures,
+        isFavorite: note.isFavorite, actions: actions,
+        find: { controller.showFind() }, exportPDF: { exportPDF() },
+        resetAnswers: { isConfirmingReset = true })
     }
   }
 

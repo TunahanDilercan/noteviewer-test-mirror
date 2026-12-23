@@ -1010,73 +1010,73 @@
       }
     },
     "inkPrepareFailedMessage" : {
-      "comment" : "Alert message for inkPrepareFailedTitle. The button name must match writeOn.",
+      "comment" : "Alert message for inkPrepareFailedTitle. The button name must match modeWrite.",
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Warte, bis die Notiz vollständig geladen ist, und tippe dann erneut auf „Darauf schreiben“."
+            "value" : "Warte, bis die Notiz vollständig geladen ist, und wähle dann erneut „Schreiben“."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wait until the note has fully loaded, then tap Write On again."
+            "value" : "Wait until the note has fully loaded, then choose Write again."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Espera a que la nota se cargue por completo y vuelve a tocar Escribir encima."
+            "value" : "Espera a que la nota se cargue por completo y vuelve a elegir Escribir."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Attendez que la note soit entièrement chargée, puis touchez à nouveau Écrire dessus."
+            "value" : "Attendez que la note soit entièrement chargée, puis choisissez à nouveau Écrire."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tunggu sampai catatan selesai dimuat, lalu ketuk Tulis di Atasnya lagi."
+            "value" : "Tunggu sampai catatan selesai dimuat, lalu pilih Tulis lagi."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Attendi che la nota sia caricata del tutto, poi tocca di nuovo Scrivi sopra."
+            "value" : "Attendi che la nota sia caricata del tutto, poi scegli di nuovo Scrivi."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ノートの読み込みが完了するまで待ってから、もう一度「書き込む」をタップしてください。"
+            "value" : "ノートの読み込みが完了するまで待ってから、もう一度「書く」を選んでください。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "노트가 모두 로드될 때까지 기다린 다음 ‘위에 쓰기’를 다시 탭하세요."
+            "value" : "노트가 모두 로드될 때까지 기다린 다음 ‘쓰기’를 다시 선택하세요."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Espere a nota carregar por completo e toque em Escrever por cima novamente."
+            "value" : "Espere a nota carregar por completo e escolha Escrever novamente."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Not tamamen yüklenene kadar bekle, sonra Üzerine Yaz’a tekrar dokun."
+            "value" : "Not tamamen yüklenene kadar bekle, sonra yeniden Yaz’ı seç."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "请等待笔记完全加载，然后再次轻点“在上面书写”。"
+            "value" : "请等待笔记完全加载，然后再次选择“书写”。"
           }
         }
       }
@@ -2017,78 +2017,6 @@
         }
       }
     },
-    "interactivePage" : {
-      "comment" : "Reader toolbar button while writing: goes back to the live page where quizzes and scripts work. Short.",
-      "extractionState" : "manual",
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Interaktive Seite"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Interactive Page"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Página interactiva"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Page interactive"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Halaman Interaktif"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Pagina interattiva"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "インタラクティブページ"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "인터랙티브 페이지"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Página interativa"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "Etkileşimli Sayfa"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "needs_review",
-            "value" : "交互页面"
-          }
-        }
-      }
-    },
     "loadFailedMessage" : {
       "comment" : "Explains a load failure; the 'Reload' button below rebuilds the page from the saved file and tries again.",
       "extractionState" : "manual",
@@ -2445,6 +2373,222 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "无法读取第 %lld 页，PDF 将不完整。未共享任何内容。请关闭笔记后重新打开，再试一次。"
+          }
+        }
+      }
+    },
+    "modeLabel" : {
+      "comment" : "VoiceOver name of the Page | Write switch.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ansicht"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "View"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vista"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Affichage"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tampilan"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vista"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "表示"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "보기"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Visualização"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Görünüm"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "视图"
+          }
+        }
+      }
+    },
+    "modePage" : {
+      "comment" : "Switch: the live, interactive page. One short word.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Seite"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Página"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Page"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Halaman"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pagina"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ページ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "페이지"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Página"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sayfa"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "页面"
+          }
+        }
+      }
+    },
+    "modeWrite" : {
+      "comment" : "Switch: writing on the note. One short word.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Schreiben"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Write"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Escribir"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Écrire"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tulis"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Scrivi"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "書く"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "쓰기"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Escrever"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Yaz"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "书写"
           }
         }
       }
@@ -3817,74 +3961,146 @@
         }
       }
     },
-    "writeOn" : {
-      "comment" : "Reader toolbar button: opens a fixed-layout copy of the note to write on with Apple Pencil (handwriting, circling diagrams). Short.",
+    "writeTipMessage" : {
+      "comment" : "Under the tip title. Page and Write are the names of the switch.",
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Darauf schreiben"
+            "value" : "Wechsle zu „Schreiben“ und nutze Apple Pencil oder den Finger. Deine Originaldatei bleibt unverändert."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Write On"
+            "value" : "Switch to Write and use Apple Pencil or your finger. Your original file never changes."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Escribir encima"
+            "value" : "Cambia a Escribir y usa el Apple Pencil o el dedo. Tu archivo original no cambia."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Écrire dessus"
+            "value" : "Passez à Écrire et utilisez l’Apple Pencil ou votre doigt. Votre fichier d’origine ne change pas."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Tulis di Atasnya"
+            "value" : "Beralih ke Tulis, lalu pakai Apple Pencil atau jari. File aslimu tidak berubah."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Scrivi sopra"
+            "value" : "Passa a Scrivi e usa Apple Pencil o il dito. Il file originale non cambia."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "書き込む"
+            "value" : "「書く」に切り替えて、Apple Pencilか指で書き込めます。元のファイルは変わりません。"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "위에 쓰기"
+            "value" : "쓰기로 전환한 뒤 Apple Pencil이나 손가락으로 쓰세요. 원본 파일은 바뀌지 않아요."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Escrever por cima"
+            "value" : "Mude para Escrever e use o Apple Pencil ou o dedo. Seu arquivo original não muda."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Üzerine Yaz"
+            "value" : "Yaz’a geç, Apple Pencil’ı veya parmağını kullan. Özgün dosyan değişmez."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "在上面书写"
+            "value" : "切换到“书写”，用 Apple Pencil 或手指书写。原始文件不会改变。"
+          }
+        }
+      }
+    },
+    "writeTipTitle" : {
+      "comment" : "Tip that points at the Write switch until it was used once.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Auf diese Notiz schreiben"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Write on This Note"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Escribe en esta nota"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Écrire sur cette note"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tulis di Catatan Ini"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Scrivi su questa nota"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "このノートに書き込む"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "이 노트에 쓰기"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Escreva nesta nota"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu Notun Üzerine Yaz"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "在这份笔记上书写"
           }
         }
       }

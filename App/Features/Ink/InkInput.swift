@@ -40,6 +40,9 @@ final class InkCanvasView: PKCanvasView {
 struct InkHintLabel: View {
   let controller: InkController
   @State private var input: InkInput?
+  @State private var toolPickerHeight: CGFloat = 0
+  /// The tool picker's own height when it floats or is shrunk to a circle.
+  @ScaledMetric private var floatingPicker: CGFloat = 88
 
   var body: some View {
     // Not a Group: an empty Group has no view for `.task` to run on.
@@ -51,17 +54,20 @@ struct InkHintLabel: View {
           .fixedSize(horizontal: false, vertical: true)
           .padding(.horizontal, Spacing.m)
           .padding(.vertical, Spacing.xs)
-          .background(.regularMaterial, in: .rect(cornerRadius: Spacing.m))
+          .background(.regularMaterial, in: .rect(cornerRadius: Radius.box))
           .accessibilityIdentifier("ink.hint")
       }
     }
     .padding(Spacing.s)
+    // Above the tools, so it covers neither the page's title nor the first stroke.
+    .padding(.bottom, max(toolPickerHeight, floatingPicker))
     .allowsHitTesting(false)
     .task {
       // There is no notification for the drawing setting, so it is read again while the
       // hint is up. The first read waits until the tool picker is on screen.
       while (try? await Task.sleep(for: .seconds(1))) != nil {
         input = controller.input
+        toolPickerHeight = controller.toolPickerHeight
       }
     }
   }

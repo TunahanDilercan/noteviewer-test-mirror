@@ -140,7 +140,7 @@ struct ProScreen: View {
         }
         .frame(maxWidth: .infinity, minHeight: Metrics.minTapTarget)
       }
-      .buttonStyle(.borderedProminent)
+      .mainActionStyle()
       .disabled(isWorking)
       .accessibilityIdentifier("pro.buy")
     } else if hasLoaded {

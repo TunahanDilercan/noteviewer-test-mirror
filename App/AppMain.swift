@@ -1,11 +1,17 @@
 import Core
 import SwiftUI
+import TipKit
 
 @main
 struct HTMLAIViewerApp: App {
   /// The library, shared by all windows. UI tests use throwaway storage but the build's
   /// real Pro setting, so Pro gating is exercised exactly as users see it.
   @State private var opener = LibraryOpener { try AppDependencies.open() }
+
+  init() {
+    // Without a store tips stay hidden, which is right for UI tests that do not ask.
+    if UITestSupport.allowsTips { try? Tips.configure() }
+  }
 
   var body: some Scene {
     WindowGroup {

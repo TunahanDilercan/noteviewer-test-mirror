@@ -39,7 +39,7 @@ public struct InlineMessage<Actions: View>: View {
     }
     .padding(Spacing.m)
     .frame(maxWidth: .infinity, alignment: .leading)
-    .background(.background.secondary, in: .rect(cornerRadius: 16))
+    .background(.background.secondary, in: .rect(cornerRadius: Radius.card))
     .accessibilityElement(children: .contain)
   }
 }

@@ -24,14 +24,14 @@ final class InkTests: XCTestCase {
     XCTAssertTrue(hint.waitForNonExistence(timeout: 30), "gone after the first stroke")
 
     // Back to the interactive page: the live note (and its quiz) is shown again.
-    app.buttons["reader.interactivePage"].tap()
-    XCTAssertTrue(app.buttons["reader.writeOn"].waitForExistence(timeout: 30))
+    app.pageMode.tap()
+    XCTAssertTrue(app.pageMode.waitUntilSelected(), "the page is shown")
     XCTAssertTrue(app.webViews.firstMatch.isHittable)
 
     // Close the note (open another one), then open the sample again: the library marks
-    // it, and it opens showing the writing, with Interactive Page one tap away.
+    // it, and it opens showing the writing, with Page one tap away.
     openNote(titled: "Other Note", in: app)
-    XCTAssertTrue(app.buttons["reader.writeOn"].waitForExistence(timeout: 30), "not written on")
+    XCTAssertTrue(app.pageMode.waitUntilSelected(), "not written on")
     showLibrary(in: app)
     XCTAssertTrue(
       handwritingMark(on: "The Water Cycle", in: app).waitForExistence(timeout: 30), "marked")
@@ -39,7 +39,7 @@ final class InkTests: XCTestCase {
     attachScreenshot(of: app, named: "library-handwriting-mark")
     openNote(titled: "The Water Cycle", in: app)
     let reopened = writingScreen(in: app)
-    XCTAssertTrue(app.buttons["reader.interactivePage"].exists)
+    XCTAssertTrue(app.writeMode.waitUntilSelected(), "opens showing the writing")
     expectStrokes("1", in: app, "the stroke came back")
 
     // Still editable: a new stroke joins the old one; undo removes only the new one
@@ -148,19 +148,18 @@ final class InkTests: XCTestCase {
     XCTAssertTrue(app.navigationBars[title].waitForExistence(timeout: 30))
   }
 
-  /// Taps Write On and returns the working copy's PDF view. PDFKit does not expose the
+  /// Switches to Write and returns the working copy's PDF view. PDFKit does not expose the
   /// per-page canvases to accessibility, so tests draw on the PDF view and read the
   /// stroke count from the test-only `ink.strokes` element. If the writing screen does
   /// not open, the screenshot and any alert text say why.
   @MainActor
   private func startWriting(in app: XCUIApplication) -> XCUIElement {
-    let writeOn = app.buttons["reader.writeOn"]
-    XCTAssertTrue(writeOn.waitForExistence(timeout: 30))
-    writeOn.tap()
+    XCTAssertTrue(app.writeMode.waitForExistence(timeout: 30))
+    app.writeMode.tap()
     return writingScreen(in: app)
   }
 
-  /// The writing screen, opened by Write On or by opening a note that has writing.
+  /// The writing screen, opened by the switch or by opening a note that has writing.
   @MainActor
   private func writingScreen(in app: XCUIApplication) -> XCUIElement {
     let document = app.descendants(matching: .any)["ink.document"]

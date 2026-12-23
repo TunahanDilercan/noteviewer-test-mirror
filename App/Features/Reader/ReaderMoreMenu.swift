@@ -1,6 +1,7 @@
 import SwiftUI
 
-/// The reader's More menu: page zoom, find, PDF export and resetting quiz answers.
+/// The reader's More menu: what the library offers for the note, page zoom, find, PDF
+/// export and resetting quiz answers.
 struct ReaderMoreMenu: View {
   private static let zoomRange = 0.5...3.0
   private static let zoomStep = 0.1
@@ -8,12 +9,18 @@ struct ReaderMoreMenu: View {
   @Binding var pageZoom: Double
   /// Pro unlocked: PDF export runs; otherwise the menu shows a lock and opens Pro.
   let canExportPDF: Bool
+  let isFavorite: Bool
+  let actions: ReaderNoteActions
   let find: () -> Void
   let exportPDF: () -> Void
   let resetAnswers: () -> Void
 
   var body: some View {
     Menu {
+      Section {
+        FavoriteButton(isFavorite: isFavorite, action: actions.toggleFavorite)
+        MoveToFolderButton(action: actions.move)
+      }
       zoomButtons
       Button {
         find()
@@ -46,11 +53,13 @@ struct ReaderMoreMenu: View {
           Image(systemName: "arrow.counterclockwise")
         }
       }
+      DeleteNoteButton(action: actions.delete)
+        .accessibilityIdentifier("reader.delete")
     } label: {
       Label {
         Text(.Reader.more)
       } icon: {
-        Image(systemName: "ellipsis.circle")
+        Image(systemName: "ellipsis")
       }
     }
     .accessibilityIdentifier("reader.more")

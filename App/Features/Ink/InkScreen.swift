@@ -25,7 +25,7 @@ struct InkScreen: View {
       hint: { String(localized: $0.hint) }
     )
     .ignoresSafeArea(edges: .bottom)
-    .overlay(alignment: .top) {
+    .overlay(alignment: .bottom) {
       if isUntouched, session.writtenPages.isEmpty { InkHintLabel(controller: controller) }
     }
     .onChange(of: session.changeCount) { withAnimation { isUntouched = false } }
@@ -141,7 +141,7 @@ struct InkScreen: View {
         } label: {
           Text(.Reader.inkKeepMine)
         }
-        .buttonStyle(.borderedProminent)
+        .mainActionStyle()
         .accessibilityIdentifier("ink.keepMine")
         Button {
           Task { for page in session.conflictedPages { await session.useOther(page: page) } }
@@ -175,7 +175,7 @@ struct InkScreen: View {
       } label: {
         Text(.Reader.inkRetry)
       }
-      .buttonStyle(.borderedProminent)
+      .mainActionStyle()
       .accessibilityIdentifier("ink.retry")
     }
     .padding(.horizontal, Spacing.m)

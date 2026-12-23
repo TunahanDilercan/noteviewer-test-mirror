@@ -34,13 +34,14 @@ final class ReadAndShareTests: XCTestCase {
     XCTAssertEqual(app.cells.staticTexts.matching(identifier: "The Water Cycle").count, 1)
   }
 
-  /// With notes in the library, Open Note is still one tap away in the toolbar.
+  /// With notes in the library, Open Note comes first in the Add menu.
   @MainActor
-  func testOpenNoteStaysInToolbarWhenLibraryHasNotes() throws {
+  func testOpenNoteStaysInAddMenuWhenLibraryHasNotes() throws {
     let app = launch(importing: Self.longPage)
     XCTAssertTrue(app.webViews.staticTexts["Section 1"].waitForExistence(timeout: 30))
     showLibrary(in: app)
-    let open = app.buttons["library.toolbarOpenNote"]
+    app.buttons["library.add"].tap()
+    let open = app.buttons["library.menuOpenNote"]
     XCTAssertTrue(open.waitForExistence(timeout: 30))
     XCTAssertTrue(open.isHittable)
     XCTAssertEqual(open.label, "Open Note")

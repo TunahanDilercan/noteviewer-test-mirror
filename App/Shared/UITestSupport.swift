@@ -7,6 +7,13 @@ enum UITestSupport {
 
   static var isInMemory: Bool { arguments.contains("-UITestInMemory") }
 
+  /// The first-launch questions stay away from UI tests that do not ask for them
+  /// (`-UITestWelcome`).
+  static var allowsWelcome: Bool { !isInMemory || arguments.contains("-UITestWelcome") }
+
+  /// Tips cover other controls, so tests see them only with `-UITestTips`.
+  static var allowsTips: Bool { !isInMemory || arguments.contains("-UITestTips") }
+
   /// `-UITestImportHTML <base64>`: a document to import on launch, so reader tests do
   /// not have to type HTML into the paste sheet.
   static var importHTML: String? {

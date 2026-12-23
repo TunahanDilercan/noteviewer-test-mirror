@@ -14,6 +14,7 @@ final class LaunchTests: XCTestCase {
   func testRealLibraryOpensAndStaysOpen() throws {
     let app = XCUIApplication()
     app.launchArguments += ["-AppleLanguages", "(en)", "-AppleLocale", "en_US"]
+    app.launchArguments += ["-welcomeWasAsked", "YES"]
     app.launch()
     XCTAssertTrue(app.buttons["library.add"].waitForExistence(timeout: 30))
     XCTAssertFalse(app.wait(for: .notRunning, timeout: 8), "the app closed after launch")
@@ -95,7 +96,8 @@ final class LaunchTests: XCTestCase {
     let app = launch(language: "en", locale: "en_US")
     XCUIDevice.shared.orientation = .landscapeLeft
     XCTAssertTrue(app.staticTexts["No notes yet"].waitForExistence(timeout: 30))
-    XCTAssertTrue(app.staticTexts["No note selected"].waitForExistence(timeout: 30))
+    XCTAssertTrue(app.staticTexts["library.emptySidebar"].waitForExistence(timeout: 30))
+    XCTAssertTrue(app.buttons["library.openNote"].isHittable, "ways to start, not an empty area")
     try AccessibilityAudit.run(on: app)
   }
 
