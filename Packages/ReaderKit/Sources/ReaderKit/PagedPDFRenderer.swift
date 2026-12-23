@@ -51,7 +51,8 @@ enum PagedPDFRenderer {
     return accept(data, pageCount: drawnPages)
   }
 
-  /// Whether every pixel of a page has the same colour.
+  /// Whether a page shows nothing but one colour inside its margins: the white paper, or
+  /// the background of the note.
   private static func isBlank(page: Int, of renderer: UIPrintPageRenderer) -> Bool {
     let width = Int(renderer.paperRect.width)
     let height = Int(renderer.paperRect.height)
@@ -63,12 +64,23 @@ enum PagedPDFRenderer {
           bytesPerRow: width * 4, space: CGColorSpaceCreateDeviceRGB(),
           bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)
       else { return false }
+      // The paper: a note's own white background must look the same as no background.
+      context.setFillColor(UIColor.white.cgColor)
+      context.fill(CGRect(x: 0, y: 0, width: width, height: height))
       UIGraphicsPushContext(context)
       renderer.drawPage(at: page, in: renderer.paperRect)
       UIGraphicsPopContext()
       return true
     }
-    return drawn && pixels.allSatisfy { $0 == pixels[0] }
+    guard drawn else { return false }
+    // One pixel in from each edge, where a background can be half covered.
+    let inside = renderer.printableRect.insetBy(dx: 1, dy: 1)
+    let columns = Int(inside.minX.rounded(.up))..<Int(inside.maxX)
+    let rows = Int(inside.minY.rounded(.up))..<Int(inside.maxY)
+    let first = pixels[rows.lowerBound * width + columns.lowerBound]
+    return rows.allSatisfy { row in
+      columns.allSatisfy { pixels[row * width + $0] == first }
+    }
   }
 
   /// The export result for a rendered PDF: nil (the reader's PDF error) when no page

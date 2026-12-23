@@ -10,6 +10,18 @@
             "value" : "AI Viewer"
           }
         },
+        "az" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
@@ -64,7 +76,19 @@
             "value" : "AI Viewer"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "fil" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"
@@ -77,6 +101,12 @@
           }
         },
         "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "gu" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"
@@ -124,7 +154,19 @@
             "value" : "AI Viewer"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "ml" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"
@@ -149,6 +191,18 @@
           }
         },
         "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "pa" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"
@@ -227,6 +281,12 @@
           }
         },
         "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "ur" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"

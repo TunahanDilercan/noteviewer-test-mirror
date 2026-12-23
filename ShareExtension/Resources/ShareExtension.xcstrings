@@ -11,6 +11,18 @@
             "value" : "إلغاء"
           }
         },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ləğv et"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Отказ"
+          }
+        },
         "bn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -65,10 +77,22 @@
             "value" : "Cancelar"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "لغو"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kumoa"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kanselahin"
           }
         },
         "fr" : {
@@ -81,6 +105,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Annuler"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "રદ કરો"
           }
         },
         "he" : {
@@ -125,10 +155,22 @@
             "value" : "キャンセル"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ರದ್ದು"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "취소"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "റദ്ദാക്കൂ"
           }
         },
         "mr" : {
@@ -153,6 +195,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Annuleer"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ବାତିଲ୍ କରନ୍ତୁ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਰੱਦ ਕਰੋ"
           }
         },
         "pl" : {
@@ -233,6 +287,12 @@
             "value" : "Скасувати"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "منسوخ کریں"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -261,6 +321,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "تم"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hazırdır"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Готово"
           }
         },
         "bn" : {
@@ -317,10 +389,22 @@
             "value" : "Listo"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تمام"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Valmis"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tapos Na"
           }
         },
         "fr" : {
@@ -333,6 +417,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "OK"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "પૂર્ણ"
           }
         },
         "he" : {
@@ -377,10 +467,22 @@
             "value" : "完了"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಮುಗಿದಿದೆ"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "완료"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "കഴിഞ്ഞു"
           }
         },
         "mr" : {
@@ -405,6 +507,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Gereed"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ସମ୍ପୂର୍ଣ୍ଣ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਹੋ ਗਿਆ"
           }
         },
         "pl" : {
@@ -485,6 +599,12 @@
             "value" : "Готово"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ہو گیا"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -513,6 +633,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "لا يمكن الوصول إلى ملاحظاتك. افتح AI Viewer مرة واحدة، ثم حاول مرة أخرى."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Qeydlərinizə daxil olmaq mümkün deyil. AI Viewer tətbiqini bir dəfə açın, sonra yenidən cəhd edin."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Няма достъп до бележките ви. Отворете AI Viewer веднъж и опитайте отново."
           }
         },
         "bn" : {
@@ -569,10 +701,22 @@
             "value" : "No se puede acceder a tus notas. Abre AI Viewer una vez y vuelve a intentarlo."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "دسترسی به یادداشت‌های شما ممکن نیست. یک بار AI Viewer را باز کنید، سپس دوباره امتحان کنید."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Muistiinpanoihin ei saada yhteyttä. Avaa AI Viewer kerran ja yritä uudelleen."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hindi ma-access ang mga note mo. Buksan nang isang beses ang AI Viewer, saka subukan ulit."
           }
         },
         "fr" : {
@@ -585,6 +729,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Impossible d’accéder à vos notes. Ouvrez AI Viewer une fois, puis réessayez."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "તમારી નોટ્સ સુધી પહોંચી શકાતું નથી. AI Viewer એક વાર ખોલો, પછી ફરી પ્રયત્ન કરો."
           }
         },
         "he" : {
@@ -629,10 +779,22 @@
             "value" : "ノートにアクセスできません。AI Viewerを一度開いてから、もう一度お試しください。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ನಿಮ್ಮ ಟಿಪ್ಪಣಿಗಳನ್ನು ಪ್ರವೇಶಿಸಲು ಆಗುತ್ತಿಲ್ಲ. AI Viewer ಅನ್ನು ಒಮ್ಮೆ ತೆರೆದು, ಪುನಃ ಪ್ರಯತ್ನಿಸಿ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "노트에 접근할 수 없습니다. AI Viewer를 한 번 연 뒤 다시 시도하세요."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "നിങ്ങളുടെ കുറിപ്പുകൾ ആക്സസ് ചെയ്യാനാവുന്നില്ല. AI Viewer ഒരു തവണ തുറന്ന ശേഷം വീണ്ടും ശ്രമിക്കൂ."
           }
         },
         "mr" : {
@@ -657,6 +819,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Je notities zijn niet bereikbaar. Open AI Viewer een keer en probeer het opnieuw."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଆପଣଙ୍କ ନୋଟ୍‌ଗୁଡ଼ିକ ଆକ୍ସେସ୍ କରାଯାଇପାରୁନାହିଁ। AI Viewer ଥରେ ଖୋଲନ୍ତୁ, ତା’ପରେ ପୁନଃ ଚେଷ୍ଟା କରନ୍ତୁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਤੁਹਾਡੇ ਨੋਟਸ ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਹੋ ਰਹੀ। AI Viewer ਨੂੰ ਇੱਕ ਵਾਰ ਖੋਲ੍ਹੋ, ਫਿਰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
           }
         },
         "pl" : {
@@ -737,6 +911,12 @@
             "value" : "Немає доступу до ваших нотаток. Відкрийте AI Viewer один раз і повторіть спробу."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "آپ کے نوٹس تک رسائی نہیں ہو رہی۔ AI Viewer کو ایک بار کھولیں، پھر دوبارہ کوشش کریں۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -765,6 +945,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "لا يحتوي هذا العنصر على صفحة HTML أو نص يمكن حفظه."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Burada yadda saxlamaq üçün HTML səhifəsi və ya mətn yoxdur."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Тук няма HTML страница или текст за запазване."
           }
         },
         "bn" : {
@@ -821,10 +1013,22 @@
             "value" : "Este elemento no tiene ninguna página HTML ni texto para guardar."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "این مورد هیچ صفحهٔ HTML یا متنی برای ذخیره کردن ندارد."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Tässä ei ole tallennettavaa HTML-sivua tai tekstiä."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Walang HTML page o text na mase-save dito."
           }
         },
         "fr" : {
@@ -837,6 +1041,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Cet élément ne contient ni page HTML ni texte à enregistrer."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "આમાં સેવ કરવા માટે કોઈ HTML પાનું કે ટેક્સ્ટ નથી."
           }
         },
         "he" : {
@@ -881,10 +1091,22 @@
             "value" : "この項目には保存できるHTMLページやテキストがありません。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಇದರಲ್ಲಿ ಸೇವ್ ಮಾಡಲು HTML ಪುಟವಾಗಲಿ ಪಠ್ಯವಾಗಲಿ ಇಲ್ಲ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "이 항목에는 저장할 HTML 페이지나 텍스트가 없습니다."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഇതിൽ സേവ് ചെയ്യാൻ HTML പേജോ ടെക്സ്റ്റോ ഇല്ല."
           }
         },
         "mr" : {
@@ -909,6 +1131,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Dit onderdeel bevat geen HTML-pagina of tekst om te bewaren."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଏଥିରେ ସେଭ୍ କରିବାକୁ କୌଣସି HTML ପୃଷ୍ଠା କିମ୍ବା ଟେକ୍ସ୍‌ଟ୍ ନାହିଁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਇਸ ਵਿੱਚ ਸੰਭਾਲਣ ਲਈ ਕੋਈ HTML ਪੰਨਾ ਜਾਂ ਟੈਕਸਟ ਨਹੀਂ ਹੈ।"
           }
         },
         "pl" : {
@@ -989,6 +1223,12 @@
             "value" : "Тут немає HTML-сторінки чи тексту для збереження."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اس میں محفوظ کرنے کے لیے کوئی HTML صفحہ یا متن نہیں ہے۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1017,6 +1257,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "تعذرت قراءة هذا الملف. انتظر لحظة، ثم حاول مرة أخرى."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu fayl oxunmadı. Bir az gözləyin, sonra yenidən cəhd edin."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Този файл не можа да бъде прочетен. Изчакайте малко и опитайте отново."
           }
         },
         "bn" : {
@@ -1073,10 +1325,22 @@
             "value" : "No se pudo leer este archivo. Espera un momento y vuelve a intentarlo."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "این فایل خوانده نشد. کمی صبر کنید، سپس دوباره امتحان کنید."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Tiedostoa ei voitu lukea. Odota hetki ja yritä uudelleen."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hindi mabasa ang file na ito. Maghintay sandali, saka subukan ulit."
           }
         },
         "fr" : {
@@ -1089,6 +1353,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ce fichier n’a pas pu être lu. Patientez un instant, puis réessayez."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "આ ફાઇલ વાંચી શકાઈ નહિ. થોડી વાર રાહ જુઓ, પછી ફરી પ્રયત્ન કરો."
           }
         },
         "he" : {
@@ -1133,10 +1403,22 @@
             "value" : "このファイルを読み込めませんでした。少し待ってからもう一度お試しください。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಈ ಫೈಲ್ ಅನ್ನು ಓದಲು ಆಗಲಿಲ್ಲ. ಸ್ವಲ್ಪ ಸಮಯ ಕಾದು, ಪುನಃ ಪ್ರಯತ್ನಿಸಿ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "이 파일을 읽지 못했습니다. 잠시 후 다시 시도하세요."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഈ ഫയൽ വായിക്കാനായില്ല. അൽപ്പം കാത്തിരുന്ന ശേഷം വീണ്ടും ശ്രമിക്കൂ."
           }
         },
         "mr" : {
@@ -1161,6 +1443,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Dit bestand kon niet worden gelezen. Wacht even en probeer het opnieuw."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଏହି ଫାଇଲ୍ ପଢ଼ାଯାଇପାରିଲା ନାହିଁ। ଟିକେ ଅପେକ୍ଷା କରନ୍ତୁ, ତା’ପରେ ପୁନଃ ଚେଷ୍ଟା କରନ୍ତୁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਇਹ ਫ਼ਾਈਲ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ। ਥੋੜ੍ਹੀ ਉਡੀਕ ਕਰੋ, ਫਿਰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
           }
         },
         "pl" : {
@@ -1241,6 +1535,12 @@
             "value" : "Не вдалося прочитати цей файл. Зачекайте трохи й спробуйте ще раз."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یہ فائل پڑھی نہیں جا سکی۔ تھوڑا انتظار کریں، پھر دوبارہ کوشش کریں۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1269,6 +1569,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "هذا العنصر فارغ."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu element boşdur."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Този елемент е празен."
           }
         },
         "bn" : {
@@ -1325,10 +1637,22 @@
             "value" : "Este elemento está vacío."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "این مورد خالی است."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kohde on tyhjä."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Walang laman ang item na ito."
           }
         },
         "fr" : {
@@ -1341,6 +1665,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Cet élément est vide."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "આ ખાલી છે."
           }
         },
         "he" : {
@@ -1385,10 +1715,22 @@
             "value" : "この項目は空です。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಇದು ಖಾಲಿಯಾಗಿದೆ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "이 항목은 비어 있습니다."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഇത് ശൂന്യമാണ്."
           }
         },
         "mr" : {
@@ -1413,6 +1755,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Dit onderdeel is leeg."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଏହା ଖାଲି ଅଛି।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਇਹ ਖਾਲੀ ਹੈ।"
           }
         },
         "pl" : {
@@ -1493,6 +1847,12 @@
             "value" : "Цей об’єкт порожній."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یہ خالی ہے۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1521,6 +1881,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "هذا جزء من صفحة فقط. اطلب من الذكاء الاصطناعي ملف HTML الكامل."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu, səhifənin yalnız bir hissəsidir. Süni intellektinizdən tam HTML faylını istəyin."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Това е само част от страница. Поискайте от вашия AI целия HTML файл."
           }
         },
         "bn" : {
@@ -1577,10 +1949,22 @@
             "value" : "Esto es solo una parte de una página. Pide a tu IA el archivo HTML completo."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "این فقط بخشی از یک صفحه است. از هوش مصنوعی خود فایل کامل HTML را بخواهید."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Tämä on vain osa sivua. Pyydä tekoälyltä koko HTML-tiedosto."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bahagi lang ito ng isang page. Humingi sa AI mo ng buong HTML file."
           }
         },
         "fr" : {
@@ -1593,6 +1977,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ce n’est qu’une partie de page. Demandez à votre IA le fichier HTML complet."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "આ પાનાનો ફક્ત એક ભાગ છે. તમારા AI પાસે આખી HTML ફાઇલ માગો."
           }
         },
         "he" : {
@@ -1637,10 +2027,22 @@
             "value" : "これはページの一部だけです。完全なHTMLファイルをAIに依頼してください。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಇದು ಪುಟದ ಒಂದು ಭಾಗ ಮಾತ್ರ. ಪೂರ್ಣ HTML ಫೈಲ್ ಕೊಡುವಂತೆ ನಿಮ್ಮ AI ಅನ್ನು ಕೇಳಿ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "페이지의 일부일 뿐입니다. AI에게 완전한 HTML 파일을 요청하세요."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഇത് പേജിന്റെ ഒരു ഭാഗം മാത്രമാണ്. പൂർണമായ HTML ഫയൽ തരാൻ നിങ്ങളുടെ AI-യോട് ആവശ്യപ്പെടൂ."
           }
         },
         "mr" : {
@@ -1665,6 +2067,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Dit is maar een deel van een pagina. Vraag je AI om het volledige HTML-bestand."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଏହା ପୃଷ୍ଠାର କେବଳ ଗୋଟିଏ ଅଂଶ। ସମ୍ପୂର୍ଣ୍ଣ HTML ଫାଇଲ୍ ଦେବାକୁ ଆପଣଙ୍କ AIକୁ କୁହନ୍ତୁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਇਹ ਪੰਨੇ ਦਾ ਸਿਰਫ਼ ਇੱਕ ਹਿੱਸਾ ਹੈ। ਆਪਣੇ AI ਤੋਂ ਪੂਰੀ HTML ਫ਼ਾਈਲ ਮੰਗੋ।"
           }
         },
         "pl" : {
@@ -1745,6 +2159,12 @@
             "value" : "Це лише частина сторінки. Попросіть ШІ надіслати повний HTML-файл."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یہ صفحے کا صرف ایک حصہ ہے۔ اپنے AI سے پوری HTML فائل مانگیں۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1773,6 +2193,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "هذا كود React وليس صفحة. اطلب من الذكاء الاصطناعي ملف HTML واحدًا يحتوي على كود JavaScript مضمّن فيه مباشرةً."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu, səhifə deyil, React kodudur. Süni intellektinizdən JavaScript kodunun da faylın içinə yerləşdirildiyi tək HTML faylı istəyin."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Това е код на React, а не страница. Поискайте от вашия AI един HTML файл, в който е включен и кодът на JavaScript."
           }
         },
         "bn" : {
@@ -1829,10 +2261,22 @@
             "value" : "Esto es código de React, no una página. Pide a tu IA un único archivo HTML con JavaScript integrado."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "این کد React است، نه صفحه. از هوش مصنوعی خود یک فایل HTML بخواهید که کد JavaScript هم داخل آن باشد."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Tämä on React-koodia, ei verkkosivu. Pyydä tekoälyltä yksi HTML-tiedosto, johon JavaScript-koodi on upotettu."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "React code ito, hindi page. Humingi sa AI mo ng iisang HTML file na nasa loob na rin ang JavaScript."
           }
         },
         "fr" : {
@@ -1845,6 +2289,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ceci est du code React, pas une page. Demandez à votre IA un seul fichier HTML avec JavaScript intégré."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "આ React કોડ છે, પાનું નથી. તમારા AI પાસે એક જ HTML ફાઇલ માગો, જેમાં JavaScript કોડ ફાઇલની અંદર જ હોય."
           }
         },
         "he" : {
@@ -1889,10 +2339,22 @@
             "value" : "これはページではなくReactのコードです。JavaScriptを埋め込んだ1つのHTMLファイルをAIに依頼してください。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಇದು React ಕೋಡ್, ಪುಟವಲ್ಲ. JavaScript ಕೋಡ್ ಫೈಲ್‌ನ ಒಳಗೇ ಇರುವ ಒಂದೇ HTML ಫೈಲ್ ಕೊಡುವಂತೆ ನಿಮ್ಮ AI ಅನ್ನು ಕೇಳಿ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "페이지가 아니라 React 코드입니다. AI에게 JavaScript가 포함된 HTML 파일 하나를 요청하세요."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഇത് React കോഡാണ്, പേജല്ല. JavaScript കോഡ് ഫയലിനുള്ളിൽത്തന്നെയുള്ള ഒറ്റ HTML ഫയൽ തരാൻ നിങ്ങളുടെ AI-യോട് ആവശ്യപ്പെടൂ."
           }
         },
         "mr" : {
@@ -1917,6 +2379,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Dit is React-code, geen pagina. Vraag je AI om één HTML-bestand met de JavaScript erin."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଏହା React କୋଡ୍, ପୃଷ୍ଠା ନୁହେଁ। ଗୋଟିଏ HTML ଫାଇଲ୍ ଦେବାକୁ ଆପଣଙ୍କ AIକୁ କୁହନ୍ତୁ, ଯେଉଁଥିରେ JavaScript କୋଡ୍ ଫାଇଲ୍ ଭିତରେ ହିଁ ଥିବ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਇਹ React ਕੋਡ ਹੈ, ਪੰਨਾ ਨਹੀਂ। ਆਪਣੇ AI ਤੋਂ ਇੱਕੋ HTML ਫ਼ਾਈਲ ਮੰਗੋ, ਜਿਸ ਵਿੱਚ JavaScript ਕੋਡ ਫ਼ਾਈਲ ਦੇ ਅੰਦਰ ਹੀ ਹੋਵੇ।"
           }
         },
         "pl" : {
@@ -1997,6 +2471,12 @@
             "value" : "Це код React, а не сторінка. Попросіть ШІ зробити один HTML-файл із вбудованим JavaScript."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یہ React کوڈ ہے، صفحہ نہیں۔ اپنے AI سے ایک ہی HTML فائل مانگیں جس میں JavaScript کوڈ فائل کے اندر ہی ہو۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2025,6 +2505,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "هذا نص Markdown. اطلب من الذكاء الاصطناعي تحويله إلى ملف HTML واحد."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu, Markdown mətnidir. Süni intellektinizdən onu tək HTML faylına çevirməsini istəyin."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Това е текст в Markdown. Помолете вашия AI да го превърне в един HTML файл."
           }
         },
         "bn" : {
@@ -2081,10 +2573,22 @@
             "value" : "Esto es texto Markdown. Pide a tu IA que lo convierta en un único archivo HTML."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "این متن Markdown است. از هوش مصنوعی خود بخواهید آن را به یک فایل HTML تبدیل کند."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Tämä on Markdown-tekstiä. Pyydä tekoälyä muuttamaan se yhdeksi HTML-tiedostoksi."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Markdown text ito. Hilingin sa AI mo na gawin itong iisang HTML file."
           }
         },
         "fr" : {
@@ -2097,6 +2601,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ceci est du texte Markdown. Demandez à votre IA de le convertir en un seul fichier HTML."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "આ Markdown ટેક્સ્ટ છે. તમારા AIને આને એક જ HTML ફાઇલમાં ફેરવવા કહો."
           }
         },
         "he" : {
@@ -2141,10 +2651,22 @@
             "value" : "これはMarkdownテキストです。1つのHTMLファイルに変換するようAIに依頼してください。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಇದು Markdown ಪಠ್ಯ. ಇದನ್ನು ಒಂದೇ HTML ಫೈಲ್ ಆಗಿ ಪರಿವರ್ತಿಸಲು ನಿಮ್ಮ AI ಅನ್ನು ಕೇಳಿ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Markdown 텍스트입니다. AI에게 HTML 파일 하나로 변환해 달라고 요청하세요."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഇത് Markdown ടെക്സ്റ്റാണ്. ഇത് ഒറ്റ HTML ഫയലാക്കി മാറ്റാൻ നിങ്ങളുടെ AI-യോട് ആവശ്യപ്പെടൂ."
           }
         },
         "mr" : {
@@ -2169,6 +2691,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Dit is Markdown-tekst. Vraag je AI om er één HTML-bestand van te maken."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଏହା Markdown ଟେକ୍ସ୍‌ଟ୍। ଏହାକୁ ଗୋଟିଏ HTML ଫାଇଲ୍‌ରେ ବଦଳାଇବାକୁ ଆପଣଙ୍କ AIକୁ କୁହନ୍ତୁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਇਹ Markdown ਟੈਕਸਟ ਹੈ। ਆਪਣੇ AI ਨੂੰ ਇਸਨੂੰ ਇੱਕੋ HTML ਫ਼ਾਈਲ ਵਿੱਚ ਬਦਲਣ ਲਈ ਕਹੋ।"
           }
         },
         "pl" : {
@@ -2249,6 +2783,12 @@
             "value" : "Це текст у форматі Markdown. Попросіть ШІ перетворити його на один HTML-файл."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یہ Markdown متن ہے۔ اپنے AI سے کہیں کہ اسے ایک ہی HTML فائل میں تبدیل کرے۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2277,6 +2817,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "لا يحتوي هذا النص على صفحة HTML. شارك ملف HTML أو انسخ الصفحة كاملة من الذكاء الاصطناعي."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu mətndə HTML səhifəsi yoxdur. HTML faylını paylaşın və ya süni intellektinizdən bütün səhifəni kopyalayın."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "В този текст няма HTML страница. Споделете HTML файла или копирайте цялата страница от вашия AI."
           }
         },
         "bn" : {
@@ -2333,10 +2885,22 @@
             "value" : "Este texto no contiene ninguna página HTML. Comparte el archivo HTML o copia la página completa de tu IA."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "در این متن صفحهٔ HTML نیست. فایل HTML را هم‌رسانی کنید یا کل صفحه را از هوش مصنوعی خود کپی کنید."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Tekstissä ei ole HTML-sivua. Jaa HTML-tiedosto tai kopioi koko sivu tekoälyltä."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Walang HTML page sa text na ito. I-share ang HTML file, o kopyahin ang buong page mula sa AI mo."
           }
         },
         "fr" : {
@@ -2349,6 +2913,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ce texte ne contient pas de page HTML. Partagez le fichier HTML ou copiez la page complète depuis votre IA."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "આ ટેક્સ્ટમાં HTML પાનું નથી. HTML ફાઇલ શેર કરો અથવા તમારા AIમાંથી આખું પાનું કૉપિ કરો."
           }
         },
         "he" : {
@@ -2393,10 +2963,22 @@
             "value" : "このテキストにはHTMLページがありません。HTMLファイルを共有するか、AIからページ全体をコピーしてください。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಈ ಪಠ್ಯದಲ್ಲಿ HTML ಪುಟವಿಲ್ಲ. HTML ಫೈಲ್ ಹಂಚಿಕೊಳ್ಳಿ ಅಥವಾ ನಿಮ್ಮ AI ನಿಂದ ಪೂರ್ಣ ಪುಟವನ್ನು ಕಾಪಿ ಮಾಡಿ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "이 텍스트에는 HTML 페이지가 없습니다. HTML 파일을 공유하거나 AI에서 전체 페이지를 복사하세요."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഈ ടെക്സ്റ്റിൽ HTML പേജില്ല. HTML ഫയൽ പങ്കിടൂ അല്ലെങ്കിൽ നിങ്ങളുടെ AI-യിൽ നിന്ന് പേജ് മുഴുവനായി കോപ്പി ചെയ്യൂ."
           }
         },
         "mr" : {
@@ -2421,6 +3003,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Deze tekst bevat geen HTML-pagina. Deel het HTML-bestand of kopieer de volledige pagina uit je AI."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଏହି ଟେକ୍ସ୍‌ଟ୍‌ରେ HTML ପୃଷ୍ଠା ନାହିଁ। HTML ଫାଇଲ୍ ଶେୟର୍ କରନ୍ତୁ କିମ୍ବା ଆପଣଙ୍କ AIରୁ ସମ୍ପୂର୍ଣ୍ଣ ପୃଷ୍ଠା କପି କରନ୍ତୁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਇਸ ਟੈਕਸਟ ਵਿੱਚ HTML ਪੰਨਾ ਨਹੀਂ ਹੈ। HTML ਫ਼ਾਈਲ ਸਾਂਝੀ ਕਰੋ ਜਾਂ ਆਪਣੇ AI ਤੋਂ ਪੂਰਾ ਪੰਨਾ ਕਾਪੀ ਕਰੋ।"
           }
         },
         "pl" : {
@@ -2501,6 +3095,12 @@
             "value" : "У цьому тексті немає HTML-сторінки. Поширте HTML-файл або скопіюйте всю сторінку зі ШІ."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اس متن میں HTML صفحہ نہیں ہے۔ HTML فائل شیئر کریں یا اپنے AI سے پورا صفحہ کاپی کریں۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2529,6 +3129,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "لا يمكن قراءة هذا الملف. ترميز النص المستخدم فيه غير مدعوم."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu faylı oxumaq mümkün deyil. Onun mətn kodlaşdırması dəstəklənmir."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Този файл не може да бъде прочетен. Кодирането на текста му не се поддържа."
           }
         },
         "bn" : {
@@ -2585,10 +3197,22 @@
             "value" : "No se puede leer este archivo. Su codificación de texto no es compatible."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "این فایل خوانده نمی‌شود. کدگذاری متن آن پشتیبانی نمی‌شود."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Tiedostoa ei voida lukea. Sen tekstikoodausta ei tueta."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hindi mabasa ang file na ito. Hindi sinusuportahan ang text encoding nito."
           }
         },
         "fr" : {
@@ -2601,6 +3225,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Impossible de lire ce fichier. Son encodage de texte n’est pas pris en charge."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "આ ફાઇલ વાંચી શકાતી નથી. તેના ટેક્સ્ટ એન્કોડિંગને સપોર્ટ નથી."
           }
         },
         "he" : {
@@ -2645,10 +3275,22 @@
             "value" : "このファイルは読み込めません。文字コードに対応していません。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಈ ಫೈಲ್ ಅನ್ನು ಓದಲು ಆಗುತ್ತಿಲ್ಲ. ಇದರ ಪಠ್ಯ ಎನ್‌ಕೋಡಿಂಗ್‌ಗೆ ಬೆಂಬಲವಿಲ್ಲ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "이 파일을 읽을 수 없습니다. 텍스트 인코딩이 지원되지 않습니다."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഈ ഫയൽ വായിക്കാനാവുന്നില്ല. ഇതിന്റെ ടെക്സ്റ്റ് എൻകോഡിങ്ങിന് പിന്തുണയില്ല."
           }
         },
         "mr" : {
@@ -2673,6 +3315,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Dit bestand kan niet worden gelezen. De tekstcodering wordt niet ondersteund."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଏହି ଫାଇଲ୍ ପଢ଼ାଯାଇପାରୁନାହିଁ। ଏହାର ଟେକ୍ସ୍‌ଟ୍ ଏନ୍‌କୋଡିଂ ସପୋର୍ଟ୍ ହୁଏ ନାହିଁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਇਹ ਫ਼ਾਈਲ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕਦੀ। ਇਸਦੀ ਟੈਕਸਟ ਐਨਕੋਡਿੰਗ ਸਮਰਥਿਤ ਨਹੀਂ ਹੈ।"
           }
         },
         "pl" : {
@@ -2753,6 +3407,12 @@
             "value" : "Не вдається прочитати цей файл. Його кодування тексту не підтримується."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یہ فائل پڑھی نہیں جا سکتی۔ اس کی ٹیکسٹ اِنکوڈنگ سپورٹ نہیں ہوتی۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2781,6 +3441,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "افتح AI Viewer لإضافتها إلى ملاحظاتك."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Onu qeydlərinizə əlavə etmək üçün AI Viewer tətbiqini açın."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Отворете AI Viewer, за да се добави към бележките ви."
           }
         },
         "bn" : {
@@ -2837,10 +3509,22 @@
             "value" : "Abre AI Viewer para agregarla a tus notas."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "برای افزودن به یادداشت‌هایتان، AI Viewer را باز کنید."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Lisää se muistiinpanoihisi avaamalla AI Viewer."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Buksan ang AI Viewer para maidagdag ito sa mga note mo."
           }
         },
         "fr" : {
@@ -2853,6 +3537,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ouvrez AI Viewer pour l’ajouter à vos notes."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "આને તમારી નોટ્સમાં ઉમેરવા માટે AI Viewer ખોલો."
           }
         },
         "he" : {
@@ -2897,10 +3587,22 @@
             "value" : "AI Viewerを開くと、ノートに追加されます。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಇದನ್ನು ನಿಮ್ಮ ಟಿಪ್ಪಣಿಗಳಿಗೆ ಸೇರಿಸಲು AI Viewer ತೆರೆಯಿರಿ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "AI Viewer를 열면 내 노트에 추가됩니다."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഇത് നിങ്ങളുടെ കുറിപ്പുകളിൽ ചേർക്കാൻ AI Viewer തുറക്കൂ."
           }
         },
         "mr" : {
@@ -2925,6 +3627,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Open AI Viewer om de notitie aan je notities toe te voegen."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଏହାକୁ ଆପଣଙ୍କ ନୋଟ୍‌ଗୁଡ଼ିକରେ ଯୋଡ଼ିବାକୁ AI Viewer ଖୋଲନ୍ତୁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਇਸਨੂੰ ਆਪਣੇ ਨੋਟਸ ਵਿੱਚ ਜੋੜਨ ਲਈ AI Viewer ਖੋਲ੍ਹੋ।"
           }
         },
         "pl" : {
@@ -3005,6 +3719,12 @@
             "value" : "Відкрийте AI Viewer, щоб додати її до своїх нотаток."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اسے اپنے نوٹس میں شامل کرنے کے لیے AI Viewer کھولیں۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3033,6 +3753,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "تم الإرسال إلى AI Viewer"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI Viewer tətbiqinə göndərildi"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Изпратено до AI Viewer"
           }
         },
         "bn" : {
@@ -3089,10 +3821,22 @@
             "value" : "Enviado a AI Viewer"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "به AI Viewer فرستاده شد"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Lähetetty AI Vieweriin"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Naipadala sa AI Viewer"
           }
         },
         "fr" : {
@@ -3105,6 +3849,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Envoyé à AI Viewer"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI Viewerને મોકલ્યું"
           }
         },
         "he" : {
@@ -3149,10 +3899,22 @@
             "value" : "AI Viewerに送信しました"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI Viewer ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "AI Viewer로 보냈습니다"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI Viewer-ലേക്ക് അയച്ചു"
           }
         },
         "mr" : {
@@ -3177,6 +3939,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Verstuurd naar AI Viewer"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI Viewerକୁ ପଠାଗଲା"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI Viewer ਨੂੰ ਭੇਜਿਆ ਗਿਆ"
           }
         },
         "pl" : {
@@ -3257,6 +4031,12 @@
             "value" : "Надіслано до AI Viewer"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "‏AI Viewer کو بھیج دیا گیا"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3285,6 +4065,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "يجري الحفظ…"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Yadda saxlanılır…"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Запазване…"
           }
         },
         "bn" : {
@@ -3341,10 +4133,22 @@
             "value" : "Guardando…"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "در حال ذخیره…"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Tallennetaan…"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sine-save…"
           }
         },
         "fr" : {
@@ -3357,6 +4161,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Enregistrement…"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "સેવ થઈ રહ્યું છે…"
           }
         },
         "he" : {
@@ -3401,10 +4211,22 @@
             "value" : "保存中…"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಸೇವ್ ಮಾಡಲಾಗುತ್ತಿದೆ…"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "저장 중…"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "സേവ് ചെയ്യുന്നു…"
           }
         },
         "mr" : {
@@ -3429,6 +4251,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Bewaren…"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ସେଭ୍ ହେଉଛି…"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਸੰਭਾਲਿਆ ਜਾ ਰਿਹਾ ਹੈ…"
           }
         },
         "pl" : {
@@ -3509,6 +4343,12 @@
             "value" : "Збереження…"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "محفوظ کیا جا رہا ہے…"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3534,6 +4374,18 @@
       "extractionState" : "manual",
       "localizations" : {
         "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "bg" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"
@@ -3593,7 +4445,19 @@
             "value" : "AI Viewer"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "fil" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"
@@ -3606,6 +4470,12 @@
           }
         },
         "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "gu" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"
@@ -3653,7 +4523,19 @@
             "value" : "AI Viewer"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "ml" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"
@@ -3678,6 +4560,18 @@
           }
         },
         "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
+        "pa" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "AI Viewer"
@@ -3761,6 +4655,12 @@
             "value" : "AI Viewer"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "AI Viewer"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3789,6 +4689,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "هذا الملف أكبر من أن يُحفظ."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu fayl yadda saxlanmaq üçün çox böyükdür."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Този файл е твърде голям, за да бъде запазен."
           }
         },
         "bn" : {
@@ -3845,10 +4757,22 @@
             "value" : "Este archivo es demasiado grande para guardarlo."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "این فایل برای ذخیره شدن خیلی بزرگ است."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Tiedosto on liian suuri tallennettavaksi."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Masyadong malaki ang file na ito para ma-save."
           }
         },
         "fr" : {
@@ -3861,6 +4785,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ce fichier est trop volumineux pour être enregistré."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "આ ફાઇલ ખૂબ મોટી છે, તેથી સેવ થઈ શકશે નહિ."
           }
         },
         "he" : {
@@ -3905,10 +4835,22 @@
             "value" : "このファイルは大きすぎて保存できません。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಈ ಫೈಲ್ ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ, ಸೇವ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "이 파일은 너무 커서 저장할 수 없습니다."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഈ ഫയൽ വളരെ വലുതാണ്, സേവ് ചെയ്യാനാവില്ല."
           }
         },
         "mr" : {
@@ -3933,6 +4875,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Dit bestand is te groot om te bewaren."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଏହି ଫାଇଲ୍ ବହୁତ ବଡ଼, ତେଣୁ ସେଭ୍ ହୋଇପାରିବ ନାହିଁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਇਹ ਫ਼ਾਈਲ ਬਹੁਤ ਵੱਡੀ ਹੈ, ਇਸ ਲਈ ਸੰਭਾਲੀ ਨਹੀਂ ਜਾ ਸਕਦੀ।"
           }
         },
         "pl" : {
@@ -4013,6 +4967,12 @@
             "value" : "Цей файл завеликий для збереження."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یہ فائل بہت بڑی ہے، اس لیے محفوظ نہیں ہو سکتی۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4041,6 +5001,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "حاول مرة أخرى"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Yenidən cəhd et"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Опитай отново"
           }
         },
         "bn" : {
@@ -4097,10 +5069,22 @@
             "value" : "Reintentar"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تلاش دوباره"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Yritä uudelleen"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Subukan Ulit"
           }
         },
         "fr" : {
@@ -4113,6 +5097,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Réessayer"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ફરી પ્રયત્ન કરો"
           }
         },
         "he" : {
@@ -4157,10 +5147,22 @@
             "value" : "再試行"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಪುನಃ ಪ್ರಯತ್ನಿಸಿ"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "다시 시도"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "വീണ്ടും ശ്രമിക്കൂ"
           }
         },
         "mr" : {
@@ -4185,6 +5187,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Probeer opnieuw"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ପୁନଃ ଚେଷ୍ଟା କରନ୍ତୁ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ"
           }
         },
         "pl" : {
@@ -4265,6 +5279,12 @@
             "value" : "Спробувати ще раз"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "دوبارہ کوشش کریں"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4293,6 +5313,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "تعذر الحفظ. تأكد من توفر مساحة خالية على جهازك."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Yadda saxlanmadı. Cihazınızda boş yer olduğuna əmin olun."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Запазването не бе успешно. Уверете се, че на устройството има свободно място."
           }
         },
         "bn" : {
@@ -4349,10 +5381,22 @@
             "value" : "No se pudo guardar. Asegúrate de que tu dispositivo tenga espacio libre."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ذخیره نشد. مطمئن شوید دستگاه فضای خالی دارد."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Tallennus ei onnistunut. Varmista, että laitteessa on vapaata tilaa."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hindi na-save. Tiyaking may bakanteng espasyo ang device mo."
           }
         },
         "fr" : {
@@ -4365,6 +5409,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "L’enregistrement a échoué. Vérifiez qu’il reste de l’espace sur l’appareil."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "સેવ થઈ શક્યું નહિ. તમારા ડિવાઇસમાં ખાલી જગ્યા છે કે નહિ તે જુઓ."
           }
         },
         "he" : {
@@ -4409,10 +5459,22 @@
             "value" : "保存できませんでした。デバイスに空き容量があるか確認してください。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಸೇವ್ ಮಾಡಲು ಆಗಲಿಲ್ಲ. ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ ಖಾಲಿ ಸ್ಥಳವಿದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸಿ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "저장하지 못했습니다. 기기에 여유 공간이 있는지 확인하세요."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "സേവ് ചെയ്യാനായില്ല. നിങ്ങളുടെ ഉപകരണത്തിൽ ഒഴിഞ്ഞ ഇടമുണ്ടോ എന്ന് നോക്കൂ."
           }
         },
         "mr" : {
@@ -4437,6 +5499,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Bewaren is niet gelukt. Zorg dat er vrije ruimte op je apparaat is."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ସେଭ୍ ହୋଇପାରିଲା ନାହିଁ। ଆପଣଙ୍କ ଡିଭାଇସ୍‌ରେ ଖାଲି ସ୍ଥାନ ଅଛି କି ନାହିଁ ଦେଖନ୍ତୁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਦੇਖੋ ਕਿ ਤੁਹਾਡੇ ਡਿਵਾਈਸ ਵਿੱਚ ਖਾਲੀ ਥਾਂ ਹੈ ਜਾਂ ਨਹੀਂ।"
           }
         },
         "pl" : {
@@ -4515,6 +5589,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Не вдалося зберегти. Переконайтеся, що на пристрої є вільне місце."
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "محفوظ نہیں ہو سکا۔ دیکھیں کہ آپ کے آلے میں خالی جگہ ہے یا نہیں۔"
           }
         },
         "vi" : {

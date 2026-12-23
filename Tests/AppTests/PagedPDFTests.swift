@@ -65,7 +65,11 @@ struct PagedPDFTests {
     let sample = try SampleNote(language: language)
     let pdf = try await pagedPDF(SandboxPreparer.prepare(try sample.marked()))
     let document = try #require(PDFDocument(data: pdf))
-    let pages = (0..<document.pageCount).map { plain(document.page(at: $0)?.string ?? "") }
+    // Only the Latin letters: in Hindi and Marathi a vowel sign of the next line can land
+    // inside a mark when the text is read back.
+    let pages = (0..<document.pageCount).map { index in
+      (document.page(at: index)?.string ?? "").filter { $0.isASCII && $0.isLetter }
+    }
     for group in sample.marks {
       #expect(
         pages.contains { page in group.allSatisfy(page.contains) }, "\(group): \(pages)")
@@ -83,7 +87,7 @@ struct PagedPDFTests {
     let document = try #require(PDFDocument(data: pdf))
     let text = plain((0..<document.pageCount).compactMap { document.page(at: $0)?.string }.joined())
     let missing = try sample.texts.filter { !text.contains(plain($0)) }
-    if ["ar", "he", "ur", "hi", "mr", "bn", "gu", "pa", "or", "ta", "te", "kn", "ml", "th"]
+    if ["ar", "he", "ur", "fa", "hi", "mr", "bn", "gu", "pa", "or", "ta", "te", "kn", "ml", "th"]
       .contains(language)
     {
       withKnownIssue("\(language): shaped scripts", isIntermittent: true) {
@@ -99,12 +103,14 @@ struct PagedPDFTests {
     #expect(Set(["en", "de", "tr"]).isSubset(of: SampleNote.languages))
   }
 
-  @Test("A short note is one page, and the space below a long one adds no empty sheet")
-  func noEmptySheetAtTheEnd() async throws {
+  @Test(
+    "A short note is one page, and the space below a long one adds no empty sheet",
+    arguments: ["", ";background:#fff", ";background:#fdf6e3"])
+  func noEmptySheetAtTheEnd(background: String) async throws {
     func pages(_ html: String) async throws -> Int {
       try #require(PDFDocument(data: try await pagedPDF(html))).pageCount
     }
-    let start = "<!DOCTYPE html><html><body style=\"margin:0\"><p>Text</p>"
+    let start = "<!DOCTYPE html><html><body style=\"margin:0\(background)\"><p>Text</p>"
     #expect(try await pages(start + "</body></html>") == 1)
     #expect(
       try await pages(start + "<div style=\"height:900px\"></div></body></html>") == 1)
@@ -135,10 +141,12 @@ struct PagedPDFTests {
 
   /// Text without spaces, line breaks and HTML escapes, to compare a page with its source.
   /// The system font draws some letters of two alphabets with one shape, and the PDF names
-  /// only one of them: Cyrillic "\u{43A}" comes back as "\u{138}". The page looks right.
+  /// only one of them: Cyrillic "\u{43A}" comes back as "\u{138}", Vietnamese "\u{110}" as
+  /// "\u{D0}". The page looks right.
   private func plain(_ text: String) -> String {
     let shared: [Character: Character] = [
       "\u{138}": "\u{43A}", "\u{1A9}": "\u{3A3}", "\u{2EDB}": "\u{98CE}",
+      "\u{D0}": "\u{110}",
     ]
     return String(
       text.replacing("&#x27;", with: "'").replacing("&quot;", with: "\"")

@@ -11,6 +11,18 @@
             "value" : "حوّل ملاحظاتي الدراسية إلى ملف HTML واحد مكتفٍ بذاته. ضع كل كود CSS وJavaScript داخل الملف ولا تحمّل أي شيء من الإنترنت (بدون CDN أو خطوط ويب أو روابط صور؛ ارسم الأشكال بصيغة SVG مضمّنة). صمّم الصفحة للهاتف أولًا بحيث تعمل على شاشة عرضها 360 بكسل، وادعم الوضعين الفاتح والداكن باستخدام prefers-color-scheme. البنية: عنوان، ثم فهرس قصير، ثم الأقسام، ثم ملخص، ثم اختبار قصير يقدّم ملاحظات فورية وشرحًا لكل إجابة. عند الطباعة، أبقِ كل عنوان مع النص الذي يليه، وكل سؤال مع إجاباته في الصفحة نفسها (break-inside: avoid). أجب بكود HTML فقط."
           }
         },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dərs qeydlərimi heç bir əlavə fayla ehtiyacı olmayan tək HTML faylına çevir. Bütün CSS və JavaScript kodunu faylın içinə yaz, internetdən heç nə yükləmə (CDN-lərdən, veb şriftlərdən və şəkil keçidlərindən istifadə etmə, təsvirləri faylın içində SVG ilə çək). Səhifəni ilk növbədə mobil cihazlar üçün hazırla ki, eni 360 piksel olan telefon ekranında da işləsin. prefers-color-scheme vasitəsilə həm açıq, həm də tünd rejimi dəstəklə. Quruluş belə olsun: başlıq, qısa mündəricat, bölmələr, xülasə və sonda hər cavabın düzgün olub-olmadığını dərhal bildirən və hər cavabı izah edən test. Çap zamanı hər başlıq altındakı mətnlə, hər sual isə cavabları ilə eyni səhifədə qalsın (break-inside: avoid). Cavabda yalnız HTML kodunu ver."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Превърни учебните ми записки в един самостоятелен HTML файл. Постави целия CSS и JavaScript във файла и не зареждай нищо от интернет (без CDN, уеб шрифтове и връзки към изображения; рисувай фигурите с вграден SVG). Проектирай първо за мобилен телефон, така че страницата да работи на екран с ширина 360 пиксела, и поддържай светъл и тъмен режим чрез prefers-color-scheme. Структура: заглавие, кратко съдържание, раздели, обобщение, а накрая тест с незабавна обратна връзка и обяснение за всеки отговор. При печат всяко заглавие трябва да остане на една страница с текста под него, а всеки въпрос – с отговорите си (break-inside: avoid). Отговори само с HTML кода."
+          }
+        },
         "bn" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -65,10 +77,22 @@
             "value" : "Convierte mis apuntes en un único archivo HTML autónomo. Incluye todo el CSS y el JavaScript dentro del archivo y no cargues nada de internet (sin CDN, fuentes web ni enlaces a imágenes; dibuja las figuras con SVG integrado). Diséñalo primero para celulares, para que funcione en una pantalla de 360 píxeles de ancho, y admite los modos claro y oscuro con prefers-color-scheme. Estructura: título, índice breve, secciones, resumen y, al final, un cuestionario con retroalimentación inmediata y una explicación para cada respuesta. Para la impresión, mantén cada título junto al texto que le sigue y cada pregunta junto a sus respuestas en la misma página (break-inside: avoid). Responde solo con el código HTML."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یادداشت‌های درسی من را به یک فایل HTML مستقل تبدیل کن. همهٔ کدهای CSS و JavaScript را داخل همان فایل بگذار و هیچ چیزی از اینترنت بارگذاری نکن (بدون CDN، فونت وب یا پیوند تصویر؛ شکل‌ها را با SVG درون همان فایل بکش). اول برای موبایل طراحی کن تا روی گوشی با عرض 360 پیکسل درست کار کند، و با prefers-color-scheme از حالت روشن و تیره پشتیبانی کن. ساختار: عنوان، فهرست کوتاه مطالب، بخش‌ها، خلاصه، و بعد آزمونی که برای هر پاسخ بلافاصله بازخورد و توضیح بدهد. هنگام چاپ، هر عنوان با متن زیرش و هر پرسش با پاسخ‌هایش در یک صفحه بماند (break-inside: avoid). در پاسخ فقط کد HTML را بده."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Muuta opiskelumuistiinpanoni yhdeksi itsenäiseksi HTML-tiedostoksi. Sijoita kaikki CSS ja JavaScript tiedoston sisään äläkä lataa mitään internetistä (ei CDN-palveluita, verkkofontteja eikä kuvalinkkejä; piirrä kuviot upotettuna SVG:nä). Suunnittele sivu ensin mobiilille niin, että se toimii 360 pikseliä leveässä puhelimessa, ja tue vaaleaa ja tummaa tilaa prefers-color-scheme-määrityksellä. Rakenne: otsikko, lyhyt sisällysluettelo, osiot, yhteenveto ja lopuksi tietovisa, joka antaa palautteen heti ja selittää jokaisen vastauksen. Pidä tulostettaessa jokainen otsikko yhdessä sen alla olevan tekstin kanssa ja jokainen kysymys vastauksineen samalla sivulla (break-inside: avoid). Vastaa pelkällä HTML-koodilla."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gawin mong iisang kumpletong HTML file ang mga note ko sa pag-aaral. Ilagay ang lahat ng CSS at JavaScript sa loob ng file at huwag mag-load ng kahit ano mula sa internet (walang CDN, web font, o link ng larawan; iguhit ang mga larawan gamit ang SVG na nasa loob ng file). Idisenyo muna ito para sa mobile para gumana sa teleponong 360 pixel ang lapad, at suportahan ang light at dark mode gamit ang prefers-color-scheme. Ayos: pamagat, maikling talaan ng nilalaman, mga seksyon, buod, at saka quiz na may agarang feedback at paliwanag sa bawat sagot. Sa pag-print, panatilihin sa iisang page ang bawat heading at ang text sa ilalim nito, at ang bawat tanong at ang mga sagot nito (break-inside: avoid). HTML code lang ang isagot mo."
           }
         },
         "fr" : {
@@ -81,6 +105,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Transforme mes notes de cours en un seul fichier HTML autonome. Mets tout le CSS et le JavaScript dans le fichier et ne charge rien depuis Internet (pas de CDN, de polices web ni de liens d’images; dessine les figures en SVG intégré). Conçois-le d’abord pour mobile afin qu’il fonctionne sur un écran de 360 pixels de large, et prends en charge les modes clair et sombre avec prefers-color-scheme. Structure : titre, courte table des matières, sections, résumé, puis un quiz avec un retour immédiat et une explication pour chaque réponse. Pour l’impression, garde chaque titre avec le texte qui le suit et chaque question avec ses réponses sur la même page (break-inside: avoid). Réponds uniquement avec le code HTML."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "મારી અભ્યાસની નોટ્સને એક જ સ્વયંપૂર્ણ HTML ફાઇલમાં ફેરવ. બધું CSS અને JavaScript ફાઇલની અંદર જ રાખ, ઇન્ટરનેટ પરથી કંઈ લોડ ન કર (CDN, વેબ ફૉન્ટ અને ચિત્રોની લિંક નહિ; ચિત્રો ઇનલાઇન SVG તરીકે દોર). પહેલાં મોબાઇલ માટે ડિઝાઇન કર, 360 પિક્સેલ પહોળા ફોન પર પાનું બરાબર ચાલવું જોઈએ, prefers-color-scheme વડે લાઇટ અને ડાર્ક મોડને સપોર્ટ કર. રચના: શીર્ષક, ટૂંકી અનુક્રમણિકા, વિભાગો, સારાંશ, પછી દરેક જવાબ પર તરત પ્રતિભાવ અને સમજૂતી આપતી ક્વિઝ. છાપતી વખતે દરેક મથાળું તેની નીચેના ટેક્સ્ટ સાથે અને દરેક પ્રશ્ન તેના જવાબો સાથે એક જ પાના પર રહે (break-inside: avoid). જવાબમાં ફક્ત HTML કોડ આપ."
           }
         },
         "he" : {
@@ -125,10 +155,22 @@
             "value" : "私の学習ノートを、1つで完結するHTMLファイルにしてください。CSSとJavaScriptはすべてファイル内に書き、インターネットからは何も読み込まないでください（CDN、Webフォント、画像リンクは使わず、図はインラインSVGで描いてください）。幅360ピクセルのスマートフォンで使えるモバイルファーストのデザインにし、prefers-color-schemeでライトモードとダークモードに対応してください。構成：タイトル、短い目次、各セクション、まとめ、最後にすぐ正誤がわかり、すべての答えに解説が付いたクイズ。印刷時は、見出しとその直後の本文、問題とその選択肢がそれぞれ同じページに収まるようにしてください（break-inside: avoid）。HTMLコードだけを返してください。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ನನ್ನ ಅಧ್ಯಯನ ಟಿಪ್ಪಣಿಗಳನ್ನು ಸ್ವಯಂಪೂರ್ಣವಾದ ಒಂದೇ HTML ಫೈಲ್ ಆಗಿ ಪರಿವರ್ತಿಸು. ಎಲ್ಲಾ CSS ಮತ್ತು JavaScript ಅನ್ನು ಫೈಲ್‌ನ ಒಳಗೇ ಇಡು, ಇಂಟರ್ನೆಟ್‌ನಿಂದ ಏನನ್ನೂ ಲೋಡ್ ಮಾಡಬೇಡ (CDN, ವೆಬ್ ಫಾಂಟ್‌ಗಳು, ಚಿತ್ರದ ಲಿಂಕ್‌ಗಳು ಬೇಡ; ಚಿತ್ರಗಳನ್ನು ಇನ್‌ಲೈನ್ SVG ಆಗಿ ಬಿಡಿಸು). ಮೊದಲು ಮೊಬೈಲ್‌ಗಾಗಿ ವಿನ್ಯಾಸ ಮಾಡು, 360 ಪಿಕ್ಸೆಲ್ ಅಗಲದ ಫೋನ್‌ನಲ್ಲಿ ಪುಟ ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡಬೇಕು, prefers-color-scheme ಮೂಲಕ ಲೈಟ್ ಮತ್ತು ಡಾರ್ಕ್ ಮೋಡ್‌ಗಳನ್ನು ಬೆಂಬಲಿಸು. ರಚನೆ: ಶೀರ್ಷಿಕೆ, ಚಿಕ್ಕ ಪರಿವಿಡಿ, ವಿಭಾಗಗಳು, ಸಾರಾಂಶ, ನಂತರ ಪ್ರತಿ ಉತ್ತರಕ್ಕೂ ತಕ್ಷಣದ ಪ್ರತಿಕ್ರಿಯೆ ಮತ್ತು ವಿವರಣೆ ನೀಡುವ ಕ್ವಿಜ್. ಮುದ್ರಿಸುವಾಗ ಪ್ರತಿ ಶೀರ್ಷಿಕೆ ಅದರ ಕೆಳಗಿನ ಪಠ್ಯದೊಂದಿಗೆ ಮತ್ತು ಪ್ರತಿ ಪ್ರಶ್ನೆ ಅದರ ಉತ್ತರಗಳೊಂದಿಗೆ ಒಂದೇ ಪುಟದಲ್ಲಿ ಇರಲಿ (break-inside: avoid). HTML ಕೋಡ್ ಅನ್ನು ಮಾತ್ರ ಉತ್ತರವಾಗಿ ಕೊಡು."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "내 공부 노트를 하나로 완결된 HTML 파일로 만들어 주세요. 모든 CSS와 JavaScript를 파일 안에 넣고 인터넷에서는 아무것도 불러오지 마세요(CDN, 웹 폰트, 이미지 링크 없이, 그림은 인라인 SVG로 그려 주세요). 너비 360픽셀 휴대폰에서도 잘 보이도록 모바일 우선으로 만들고, prefers-color-scheme으로 라이트 모드와 다크 모드를 지원해 주세요. 구성: 제목, 짧은 목차, 섹션, 요약, 마지막으로 즉시 피드백과 모든 답에 대한 해설이 있는 퀴즈. 인쇄할 때는 제목과 바로 아래 본문, 문제와 보기가 각각 같은 페이지에 있도록 해 주세요(break-inside: avoid). HTML 코드만 답해 주세요."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "എന്റെ പഠനക്കുറിപ്പുകൾ സ്വയം പൂർണമായ ഒറ്റ HTML ഫയലാക്കി മാറ്റുക. CSS, JavaScript എന്നിവയെല്ലാം ഫയലിനുള്ളിൽത്തന്നെ വയ്ക്കുക, ഇന്റർനെറ്റിൽ നിന്ന് ഒന്നും ലോഡ് ചെയ്യരുത് (CDN, വെബ് ഫോണ്ടുകൾ, ചിത്രങ്ങളിലേക്കുള്ള ലിങ്കുകൾ എന്നിവ വേണ്ട; ചിത്രങ്ങൾ ഇൻലൈൻ SVG ആയി വരയ്ക്കുക). ആദ്യം മൊബൈലിനായി ഡിസൈൻ ചെയ്യുക, 360 പിക്സൽ വീതിയുള്ള ഫോണിൽ പേജ് നന്നായി പ്രവർത്തിക്കണം, prefers-color-scheme വഴി ലൈറ്റ്, ഡാർക്ക് മോഡുകൾ പിന്തുണയ്ക്കുക. ഘടന: ശീർഷകം, ചെറിയ ഉള്ളടക്കപ്പട്ടിക, വിഭാഗങ്ങൾ, സംഗ്രഹം, തുടർന്ന് ഓരോ ഉത്തരത്തിനും ഉടനടി പ്രതികരണവും വിശദീകരണവും നൽകുന്ന ക്വിസ്. പ്രിന്റ് ചെയ്യുമ്പോൾ ഓരോ തലക്കെട്ടും അതിനു താഴെയുള്ള ടെക്സ്റ്റിനൊപ്പവും ഓരോ ചോദ്യവും അതിന്റെ ഉത്തരങ്ങൾക്കൊപ്പവും ഒരേ പേജിൽ വരണം (break-inside: avoid). HTML കോഡ് മാത്രം മറുപടിയായി നൽകുക."
           }
         },
         "mr" : {
@@ -153,6 +195,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Maak van mijn studienotities één op zichzelf staand HTML-bestand. Zet alle CSS en JavaScript in het bestand en laad niets van internet (geen CDN’s, webfonts of links naar afbeeldingen; teken figuren als inline SVG). Ontwerp het eerst voor mobiel, zodat het werkt op een telefoon van 360 pixels breed, en ondersteun een lichte en donkere modus met prefers-color-scheme. Opbouw: titel, korte inhoudsopgave, onderdelen, een samenvatting en daarna een quiz met directe feedback en uitleg bij elk antwoord. Houd bij het afdrukken elke kop bij de tekst eronder en elke vraag met de antwoorden op één pagina (break-inside: avoid). Antwoord met alleen de HTML-code."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ମୋର ପାଠପଢ଼ା ନୋଟ୍‌ଗୁଡ଼ିକୁ ଗୋଟିଏ ସ୍ୱୟଂସମ୍ପୂର୍ଣ୍ଣ HTML ଫାଇଲ୍‌ରେ ବଦଳାଅ। ସମସ୍ତ CSS ଓ JavaScript ଫାଇଲ୍ ଭିତରେ ହିଁ ରଖ, ଇଣ୍ଟର୍‌ନେଟ୍‌ରୁ କିଛି ଲୋଡ୍ କର ନାହିଁ (CDN, ୱେବ୍ ଫଣ୍ଟ୍ ଓ ଛବିର ଲିଙ୍କ୍ ନୁହେଁ; ଛବିଗୁଡ଼ିକୁ ଇନ୍‌ଲାଇନ୍ SVG ଭାବେ ଆଙ୍କ)। ପ୍ରଥମେ ମୋବାଇଲ୍ ପାଇଁ ଡିଜାଇନ୍ କର, 360 ପିକ୍ସେଲ୍ ଚଉଡ଼ା ଫୋନ୍‌ରେ ପୃଷ୍ଠାଟି ଠିକ୍ ଭାବେ ଚାଲିବା ଦରକାର, prefers-color-scheme ଦ୍ୱାରା ଲାଇଟ୍ ଓ ଡାର୍କ୍ ମୋଡ୍‌କୁ ସପୋର୍ଟ୍ କର। ଗଠନ: ଶୀର୍ଷକ, ଛୋଟ ସୂଚୀପତ୍ର, ବିଭାଗ, ସାରାଂଶ, ତା’ପରେ ପ୍ରତ୍ୟେକ ଉତ୍ତର ପାଇଁ ତୁରନ୍ତ ଫିଡ୍‌ବ୍ୟାକ୍ ଓ ବ୍ୟାଖ୍ୟା ଦେଉଥିବା କୁଇଜ୍। ପ୍ରିଣ୍ଟ୍ କଲାବେଳେ ପ୍ରତ୍ୟେକ ଶିରୋନାମା ତା’ ତଳର ଟେକ୍ସ୍‌ଟ୍ ସହ ଓ ପ୍ରତ୍ୟେକ ପ୍ରଶ୍ନ ତା’ର ଉତ୍ତରଗୁଡ଼ିକ ସହ ଗୋଟିଏ ପୃଷ୍ଠାରେ ରହିବା ଦରକାର (break-inside: avoid)। ଉତ୍ତରରେ କେବଳ HTML କୋଡ୍ ଦିଅ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਮੇਰੇ ਪੜ੍ਹਾਈ ਦੇ ਨੋਟਸ ਨੂੰ ਆਪਣੇ-ਆਪ ਵਿੱਚ ਪੂਰੀ ਇੱਕੋ HTML ਫ਼ਾਈਲ ਵਿੱਚ ਬਦਲ ਦੇ। ਸਾਰਾ CSS ਅਤੇ JavaScript ਫ਼ਾਈਲ ਦੇ ਅੰਦਰ ਹੀ ਰੱਖ, ਇੰਟਰਨੈੱਟ ਤੋਂ ਕੁਝ ਵੀ ਲੋਡ ਨਾ ਕਰ (CDN, ਵੈੱਬ ਫੌਂਟ ਅਤੇ ਤਸਵੀਰਾਂ ਦੇ ਲਿੰਕ ਨਹੀਂ; ਤਸਵੀਰਾਂ ਇਨਲਾਈਨ SVG ਵਜੋਂ ਬਣਾ)। ਪਹਿਲਾਂ ਮੋਬਾਈਲ ਲਈ ਡਿਜ਼ਾਈਨ ਕਰ, 360 ਪਿਕਸਲ ਚੌੜੇ ਫ਼ੋਨ ’ਤੇ ਪੰਨਾ ਠੀਕ ਚੱਲਣਾ ਚਾਹੀਦਾ ਹੈ, prefers-color-scheme ਰਾਹੀਂ ਲਾਈਟ ਅਤੇ ਡਾਰਕ ਮੋਡ ਦਾ ਸਮਰਥਨ ਕਰ। ਬਣਤਰ: ਸਿਰਲੇਖ, ਛੋਟੀ ਵਿਸ਼ਾ-ਸੂਚੀ, ਭਾਗ, ਸੰਖੇਪ, ਫਿਰ ਹਰ ਜਵਾਬ ’ਤੇ ਤੁਰੰਤ ਫੀਡਬੈਕ ਅਤੇ ਵਿਆਖਿਆ ਦੇਣ ਵਾਲਾ ਕੁਇਜ਼। ਛਾਪਣ ਵੇਲੇ ਹਰ ਸਿਰਲੇਖ ਆਪਣੇ ਹੇਠਲੇ ਟੈਕਸਟ ਨਾਲ ਅਤੇ ਹਰ ਸਵਾਲ ਆਪਣੇ ਜਵਾਬਾਂ ਨਾਲ ਇੱਕੋ ਪੰਨੇ ’ਤੇ ਰਹੇ (break-inside: avoid)। ਜਵਾਬ ਵਿੱਚ ਸਿਰਫ਼ HTML ਕੋਡ ਦੇ।"
           }
         },
         "pl" : {
@@ -233,6 +287,12 @@
             "value" : "Перетвори мої навчальні нотатки на один самодостатній HTML-файл. Помісти весь CSS і JavaScript усередину файлу й нічого не завантажуй з інтернету (без CDN, вебшрифтів і посилань на зображення; створюй рисунки за допомогою вбудованого SVG). Спочатку зверстай сторінку для телефона, щоб вона працювала на екрані завширшки 360 пікселів, і додай підтримку світлої та темної тем через prefers-color-scheme. Структура: заголовок, короткий зміст із переліком розділів, самі розділи, підсумок, а наприкінці тест із миттєвою перевіркою та поясненням кожної відповіді. Для друку зроби так, щоб кожен заголовок і текст під ним, а також кожне запитання та його варіанти відповіді залишалися разом на одній сторінці (break-inside: avoid). У відповіді надішли лише HTML-код."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "میری پڑھائی کے نوٹس کو ایک ہی ایسی HTML فائل میں تبدیل کرو جس میں تمام ضروری مواد موجود ہو۔ سارا CSS اور JavaScript فائل کے اندر ہی رکھو، انٹرنیٹ سے کچھ لوڈ نہ کرو (نہ CDN، نہ ویب فونٹ، نہ تصویروں کے لنک؛ خاکے اِن لائن SVG سے بناؤ)۔ پہلے موبائل کے لیے ڈیزائن کرو تاکہ صفحہ 360 پکسل چوڑے فون پر بھی ٹھیک چلے۔ prefers-color-scheme کے ذریعے روشن اور تاریک دونوں موڈ کو سپورٹ کرو۔ ترتیب یہ ہو: عنوان، مختصر فہرستِ مضامین، حصے، خلاصہ، پھر ایک کوئز جس میں ہر جواب پر فوراً رائے اور وضاحت دی جائے۔ پرنٹ کرتے وقت ہر سرخی اپنے نیچے کے متن کے ساتھ اور ہر سوال اپنے جوابوں کے ساتھ ایک ہی صفحے پر رہے (break-inside: avoid)۔ جواب میں صرف HTML کوڈ دو۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -261,6 +321,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "تم نسخ المطالبة"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt kopyalandı"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Подканата е копирана"
           }
         },
         "bn" : {
@@ -317,10 +389,22 @@
             "value" : "Prompt copiado"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "دستور کپی شد"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kehote kopioitu"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nakopya ang Prompt"
           }
         },
         "fr" : {
@@ -333,6 +417,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prompt copié"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "પ્રૉમ્પ્ટ કૉપિ થયો"
           }
         },
         "he" : {
@@ -377,10 +467,22 @@
             "value" : "プロンプトをコピーしました"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಪ್ರಾಂಪ್ಟ್ ಕಾಪಿ ಆಗಿದೆ"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "프롬프트를 복사했습니다"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "പ്രോംപ്റ്റ് കോപ്പി ചെയ്തു"
           }
         },
         "mr" : {
@@ -405,6 +507,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prompt gekopieerd"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ପ୍ରମ୍ପ୍ଟ୍ କପି ହେଲା"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਪ੍ਰੌਂਪਟ ਕਾਪੀ ਹੋ ਗਿਆ"
           }
         },
         "pl" : {
@@ -485,6 +599,12 @@
             "value" : "Промпт скопійовано"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پرامپٹ کاپی ہو گیا"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -513,6 +633,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "نسخ المطالبة"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Promptu kopyala"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Копирай подканата"
           }
         },
         "bn" : {
@@ -569,10 +701,22 @@
             "value" : "Copiar prompt"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "کپی دستور"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kopioi kehote"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopyahin ang Prompt"
           }
         },
         "fr" : {
@@ -585,6 +729,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Copier le prompt"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "પ્રૉમ્પ્ટ કૉપિ કરો"
           }
         },
         "he" : {
@@ -629,10 +779,22 @@
             "value" : "プロンプトをコピー"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಪ್ರಾಂಪ್ಟ್ ಕಾಪಿ ಮಾಡಿ"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "프롬프트 복사"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "പ്രോംപ്റ്റ് കോപ്പി ചെയ്യൂ"
           }
         },
         "mr" : {
@@ -657,6 +819,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kopieer prompt"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ପ୍ରମ୍ପ୍ଟ୍ କପି କରନ୍ତୁ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਪ੍ਰੌਂਪਟ ਕਾਪੀ ਕਰੋ"
           }
         },
         "pl" : {
@@ -737,6 +911,12 @@
             "value" : "Скопіювати промпт"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پرامپٹ کاپی کریں"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -765,6 +945,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "ركّز على الفهم: اشرح كل موضوع بكلمات بسيطة، وعرّف كل المصطلحات الأساسية، وأضف رسمًا توضيحيًا بتسميات حيثما كان ذلك مفيدًا."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mövzunun başa düşülməsinə diqqət yetir: hər mövzunu sadə sözlərlə izah et, bütün əsas terminlərə tərif ver, faydalı olan yerdə hissələrinin adları yazılmış sxem əlavə et."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Наблегни на разбирането: обясни всяка тема с прости думи, дай определение на всеки ключов термин и добави схема с надписи там, където помага."
           }
         },
         "bn" : {
@@ -821,10 +1013,22 @@
             "value" : "Enfócate en la comprensión: explica cada tema con palabras sencillas, define todos los términos clave y agrega un diagrama con etiquetas donde ayude."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "روی درک مطلب تمرکز کن: هر موضوع را با کلمات ساده توضیح بده، همهٔ اصطلاحات مهم را تعریف کن و هر جا کمک می‌کند، نموداری با نام بخش‌ها اضافه کن."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Keskity ymmärtämiseen: selitä jokainen aihe yksinkertaisin sanoin, määrittele kaikki keskeiset käsitteet ja lisää tarvittaessa kaavio, jonka osat on nimetty."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tumuon sa pag-unawa: ipaliwanag ang bawat paksa sa simpleng salita, bigyan ng kahulugan ang lahat ng mahalagang termino, at magdagdag ng diagram na may label kung makakatulong ito sa pag-unawa."
           }
         },
         "fr" : {
@@ -837,6 +1041,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Concentre-toi sur la compréhension : explique chaque sujet avec des mots simples, définis tous les termes clés et ajoute un schéma légendé quand c’est utile."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "સમજણ પર ધ્યાન આપ: દરેક વિષય સરળ શબ્દોમાં સમજાવ, બધા મહત્ત્વના શબ્દોની વ્યાખ્યા આપ, જ્યાં ઉપયોગી હોય ત્યાં ભાગોનાં નામ સાથેની આકૃતિ ઉમેર."
           }
         },
         "he" : {
@@ -881,10 +1091,22 @@
             "value" : "理解しやすさを重視してください。各トピックをやさしい言葉で説明し、重要な用語をすべて定義し、役立つところにはラベル付きの図を入れてください。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದರ ಮೇಲೆ ಗಮನ ಕೊಡು: ಪ್ರತಿ ವಿಷಯವನ್ನು ಸರಳ ಪದಗಳಲ್ಲಿ ವಿವರಿಸು, ಮುಖ್ಯ ಪದಗಳೆಲ್ಲವನ್ನೂ ವ್ಯಾಖ್ಯಾನಿಸು, ಉಪಯುಕ್ತವಾಗುವ ಕಡೆ ಭಾಗಗಳ ಹೆಸರುಗಳಿರುವ ರೇಖಾಚಿತ್ರವನ್ನು ಸೇರಿಸು."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "이해하기 쉽게 설명하는 데 집중해 주세요. 각 주제를 쉬운 말로 설명하고, 핵심 용어를 모두 정의하고, 도움이 되는 경우 각 부분의 명칭을 표시한 도해를 넣어 주세요."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "മനസ്സിലാക്കുന്നതിൽ ശ്രദ്ധിക്കുക: ഓരോ വിഷയവും ലളിതമായ വാക്കുകളിൽ വിശദീകരിക്കുക, പ്രധാന പദങ്ങളെല്ലാം നിർവചിക്കുക, ഉപകാരപ്പെടുന്നിടത്ത് ഭാഗങ്ങളുടെ പേരുകൾ അടയാളപ്പെടുത്തിയ ഡയഗ്രം ചേർക്കുക."
           }
         },
         "mr" : {
@@ -909,6 +1131,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Richt je op begrip: leg elk onderwerp in eenvoudige woorden uit, geef een definitie van alle belangrijke begrippen en voeg een schema met labels toe waar dat helpt."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ବୁଝିବା ଉପରେ ଧ୍ୟାନ ଦିଅ: ପ୍ରତ୍ୟେକ ବିଷୟକୁ ସରଳ ଶବ୍ଦରେ ବୁଝାଅ, ସମସ୍ତ ମୁଖ୍ୟ ଶବ୍ଦର ସଂଜ୍ଞା ଦିଅ ଏବଂ ଯେଉଁଠି ଚିତ୍ର ଦେଲେ ବୁଝିବା ସହଜ ହେବ, ସେଠାରେ ଅଂଶଗୁଡ଼ିକର ନାମ ଲେଖାଥିବା ଚିତ୍ର ଯୋଡ଼।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਸਮਝ ’ਤੇ ਧਿਆਨ ਦੇ: ਹਰ ਵਿਸ਼ੇ ਨੂੰ ਸੌਖੇ ਸ਼ਬਦਾਂ ਵਿੱਚ ਸਮਝਾ, ਸਾਰੇ ਮੁੱਖ ਸ਼ਬਦਾਂ ਦੀ ਪਰਿਭਾਸ਼ਾ ਦੇ, ਜਿੱਥੇ ਮਦਦ ਮਿਲੇ ਉੱਥੇ ਹਿੱਸਿਆਂ ਦੇ ਨਾਵਾਂ ਵਾਲਾ ਚਿੱਤਰ ਜੋੜ।"
           }
         },
         "pl" : {
@@ -989,6 +1223,12 @@
             "value" : "Зосередься на розумінні: поясни кожну тему простими словами, дай визначення всіх ключових термінів і додай схему з підписами там, де це допоможе."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "سمجھنے پر توجہ دو: ہر موضوع کو آسان لفظوں میں سمجھاؤ، تمام اہم اصطلاحات کی تعریف دو، جہاں مدد ملے وہاں ایسا خاکہ شامل کرو جس میں حصوں کے نام لکھے ہوں۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1017,6 +1257,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "ركّز على التدريب على الامتحانات: اكتب 15 سؤالًا على الأقل بمستويات صعوبة متفاوتة تغطي كل المواضيع، واشرح سبب خطأ كل إجابة خاطئة."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "İmtahana hazırlığa diqqət yetir: bütün mövzuları əhatə edən, müxtəlif çətinlikdə ən azı 15 sual yaz və hər səhv variantın niyə səhv olduğunu izah et."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Наблегни на подготовката за изпит: състави поне 15 въпроса с различна трудност, които обхващат всички теми, и обясни защо всеки грешен отговор е грешен."
           }
         },
         "bn" : {
@@ -1073,10 +1325,22 @@
             "value" : "Enfócate en practicar para exámenes: escribe al menos 15 preguntas de dificultad variada que cubran todos los temas y explica por qué cada opción incorrecta lo es."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "روی تمرین برای امتحان تمرکز کن: دست‌کم ۱۵ پرسش با درجه‌های دشواری متفاوت بنویس که همهٔ موضوع‌ها را پوشش دهند و توضیح بده چرا هر گزینهٔ نادرست اشتباه است."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Keskity koeharjoitteluun: laadi vähintään 15 eritasoista kysymystä, jotka kattavat kaikki aiheet, ja selitä, miksi kukin väärä vastausvaihtoehto on väärä."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tumuon sa pagsasanay para sa exam: sumulat ng hindi bababa sa 15 tanong na iba-iba ang hirap at sakop ang lahat ng paksa, at ipaliwanag kung bakit mali ang bawat maling pagpipilian."
           }
         },
         "fr" : {
@@ -1089,6 +1353,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Concentre-toi sur l’entraînement aux examens : écris au moins 15 questions de difficulté variée couvrant tous les sujets et explique pourquoi chaque mauvaise réponse est fausse."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "પરીક્ષાની તૈયારી પર ધ્યાન આપ: બધા વિષયોને આવરી લેતા સહેલા, મધ્યમ અને અઘરા મળીને ઓછામાં ઓછા 15 પ્રશ્નો લખ, અને દરેક ખોટો વિકલ્પ કેમ ખોટો છે તે સમજાવ."
           }
         },
         "he" : {
@@ -1133,10 +1403,22 @@
             "value" : "試験対策を重視してください。すべてのトピックを網羅する、難易度の異なる問題を15問以上作り、不正解の選択肢についても、それぞれなぜ誤りなのかを説明してください。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಪರೀಕ್ಷೆಯ ಅಭ್ಯಾಸದ ಮೇಲೆ ಗಮನ ಕೊಡು: ಎಲ್ಲಾ ವಿಷಯಗಳನ್ನು ಒಳಗೊಂಡು ಸುಲಭ, ಮಧ್ಯಮ ಮತ್ತು ಕಠಿಣವಾದ ಕನಿಷ್ಠ 15 ಪ್ರಶ್ನೆಗಳನ್ನು ಬರೆ, ಪ್ರತಿ ತಪ್ಪು ಆಯ್ಕೆ ಏಕೆ ತಪ್ಪು ಎಂದು ವಿವರಿಸು."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "시험 연습에 집중해 주세요. 모든 주제를 다루는 다양한 난이도의 문제를 15개 이상 만들고, 틀린 선택지가 왜 틀렸는지도 설명해 주세요."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "പരീക്ഷാ പരിശീലനത്തിൽ ശ്രദ്ധിക്കുക: എല്ലാ വിഷയങ്ങളും ഉൾപ്പെടുത്തി, എളുപ്പമുള്ളതും ഇടത്തരവും പ്രയാസമുള്ളതുമായ കുറഞ്ഞത് 15 ചോദ്യങ്ങൾ എഴുതുക, തെറ്റായ ഓരോ ഓപ്ഷനും എന്തുകൊണ്ട് തെറ്റാണെന്ന് വിശദീകരിക്കുക."
           }
         },
         "mr" : {
@@ -1161,6 +1443,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Richt je op oefenen voor examens: schrijf minstens 15 vragen van wisselende moeilijkheid over alle onderwerpen en leg uit waarom elk fout antwoord fout is."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ପରୀକ୍ଷା ପ୍ରସ୍ତୁତି ଉପରେ ଧ୍ୟାନ ଦିଅ: ସମସ୍ତ ବିଷୟରୁ ସହଜ, ମଧ୍ୟମ ଓ କଠିନ ମିଶାଇ ଅତି କମ୍‌ରେ 15ଟି ପ୍ରଶ୍ନ ଲେଖ, ଏବଂ ପ୍ରତ୍ୟେକ ଭୁଲ୍ ବିକଳ୍ପ କାହିଁକି ଭୁଲ୍ ତାହା ବୁଝାଅ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਇਮਤਿਹਾਨ ਦੀ ਤਿਆਰੀ ’ਤੇ ਧਿਆਨ ਦੇ: ਸਾਰੇ ਵਿਸ਼ਿਆਂ ਬਾਰੇ ਸੌਖੇ, ਦਰਮਿਆਨੇ ਅਤੇ ਔਖੇ ਮਿਲਾ ਕੇ ਘੱਟੋ-ਘੱਟ 15 ਸਵਾਲ ਲਿਖ, ਅਤੇ ਸਮਝਾ ਕਿ ਹਰ ਗ਼ਲਤ ਵਿਕਲਪ ਗ਼ਲਤ ਕਿਉਂ ਹੈ।"
           }
         },
         "pl" : {
@@ -1241,6 +1535,12 @@
             "value" : "Зосередься на підготовці до іспиту: склади щонайменше 15 запитань різної складності з усіх тем і поясни, у чому полягає помилка в кожному неправильному варіанті відповіді."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "امتحان کی مشق پر توجہ دو: تمام موضوعات کا احاطہ کرنے والے کم از کم 15 سوال لکھو۔ ان میں آسان، درمیانے درجے کے اور مشکل سوال شامل کرو اور سمجھاؤ کہ ہر غلط آپشن کیوں غلط ہے۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1269,6 +1569,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "ركّز على العمل: ابدأ بنظرة عامة من نصف صفحة، واختم بجدول للقرارات والمسؤولين والخطوات التالية بدلًا من الاختبار."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "İşə diqqət yetir: yarım səhifəlik icmalla başla, sonda isə test əvəzinə qərarları, məsul şəxsləri və növbəti addımları göstərən cədvəl ver."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Наблегни на работата: започни с преглед от половин страница, а накрая вместо тест дай таблица с решенията, отговорните хора и следващите стъпки."
           }
         },
         "bn" : {
@@ -1325,10 +1637,22 @@
             "value" : "Enfócate en el trabajo: empieza con un resumen de media página y, en lugar del cuestionario, termina con una tabla de decisiones, responsables y próximos pasos."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "روی کار تمرکز کن: با یک مرور نیم‌صفحه‌ای شروع کن و در پایان به‌جای آزمون، جدولی از تصمیم‌ها، افراد مسئول و گام‌های بعدی بده."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Keskity työhön: aloita puolen sivun yleiskatsauksella ja lopeta tietovisan sijaan taulukkoon, jossa ovat päätökset, vastuuhenkilöt ja seuraavat vaiheet."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tumuon sa trabaho: magsimula sa pangkalahatang-ideya na kalahating page ang haba, at sa halip na quiz, magtapos sa isang talahanayan ng mga desisyon, mga taong responsable, at mga susunod na hakbang."
           }
         },
         "fr" : {
@@ -1341,6 +1665,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Concentre-toi sur le travail : commence par une synthèse d’une demi-page et, à la place du quiz, termine par un tableau des décisions, des responsables et des prochaines étapes."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "કામ પર ધ્યાન આપ: અડધા પાનાની રૂપરેખાથી શરૂઆત કર, અને અંતે ક્વિઝને બદલે નિર્ણયો, જવાબદાર વ્યક્તિઓ અને આગળનાં પગલાંનું ટેબલ આપ."
           }
         },
         "he" : {
@@ -1385,10 +1715,22 @@
             "value" : "仕事向けにしてください。最初に半ページ程度の概要を置き、クイズの代わりに、決定事項・担当者・次のステップの表で締めくくってください。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಕೆಲಸದ ಮೇಲೆ ಗಮನ ಕೊಡು: ಅರ್ಧ ಪುಟದ ಅವಲೋಕನದಿಂದ ಪ್ರಾರಂಭಿಸು, ಕೊನೆಯಲ್ಲಿ ಕ್ವಿಜ್ ಬದಲು ನಿರ್ಧಾರಗಳು, ಜವಾಬ್ದಾರರು ಮತ್ತು ಮುಂದಿನ ಹಂತಗಳಿರುವ ಟೇಬಲ್ ಕೊಡು."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "업무용으로 만들어 주세요. 반 페이지 분량의 개요로 시작하고, 퀴즈 대신 결정 사항, 담당자, 다음 할 일을 정리한 표로 끝내 주세요."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ജോലിയിൽ ശ്രദ്ധിക്കുക: അര പേജ് വരുന്ന അവലോകനത്തിൽ തുടങ്ങുക, അവസാനം ക്വിസിനു പകരം തീരുമാനങ്ങൾ, ചുമതലക്കാർ, അടുത്ത ഘട്ടങ്ങൾ എന്നിവയുള്ള ടേബിൾ നൽകുക."
           }
         },
         "mr" : {
@@ -1413,6 +1755,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Richt je op werk: begin met een overzicht van een halve pagina en sluit af met een tabel met besluiten, verantwoordelijken en volgende stappen in plaats van de quiz."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "କାମ ଉପରେ ଧ୍ୟାନ ଦିଅ: ଅଧା ପୃଷ୍ଠାର ସଂକ୍ଷିପ୍ତ ବିବରଣୀରୁ ଆରମ୍ଭ କର, ଏବଂ ଶେଷରେ କୁଇଜ୍ ବଦଳରେ ନିଷ୍ପତ୍ତି, ଦାୟିତ୍ୱରେ ଥିବା ବ୍ୟକ୍ତି ଓ ପରବର୍ତ୍ତୀ ପଦକ୍ଷେପ ଥିବା ଟେବଲ୍ ଦିଅ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਕੰਮ ’ਤੇ ਧਿਆਨ ਦੇ: ਅੱਧੇ ਪੰਨੇ ਦੀ ਸੰਖੇਪ ਜਾਣਕਾਰੀ ਨਾਲ ਸ਼ੁਰੂ ਕਰ, ਅਤੇ ਅੰਤ ਵਿੱਚ ਕੁਇਜ਼ ਦੀ ਥਾਂ ਫ਼ੈਸਲਿਆਂ, ਜ਼ਿੰਮੇਵਾਰ ਵਿਅਕਤੀਆਂ ਅਤੇ ਅਗਲੇ ਕਦਮਾਂ ਵਾਲਾ ਟੇਬਲ ਦੇ।"
           }
         },
         "pl" : {
@@ -1493,6 +1847,12 @@
             "value" : "Зосередься на роботі: почни з огляду на пів сторінки, а замість тесту заверши таблицею з рішеннями, відповідальними та наступними кроками."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "کام پر توجہ دو: آدھے صفحے کے جائزے سے شروع کرو اور آخر میں کوئز کے بجائے ایک جدول بناؤ جس میں فیصلے، ذمہ دار افراد اور اگلے اقدامات درج ہوں۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1521,6 +1881,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "المطالبة"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Подкана"
           }
         },
         "bn" : {
@@ -1577,10 +1949,22 @@
             "value" : "Prompt"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "دستور"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kehote"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prompt"
           }
         },
         "fr" : {
@@ -1593,6 +1977,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prompt"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "પ્રૉમ્પ્ટ"
           }
         },
         "he" : {
@@ -1637,10 +2027,22 @@
             "value" : "プロンプト"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಪ್ರಾಂಪ್ಟ್"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "프롬프트"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "പ്രോംപ്റ്റ്"
           }
         },
         "mr" : {
@@ -1665,6 +2067,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prompt"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ପ୍ରମ୍ପ୍ଟ୍"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਪ੍ਰੌਂਪਟ"
           }
         },
         "pl" : {
@@ -1745,6 +2159,12 @@
             "value" : "Промпт"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پرامپٹ"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1773,6 +2193,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "لصق رد الذكاء الاصطناعي"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Süni intellektin cavabını yerləşdir"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Постави отговора от AI"
           }
         },
         "bn" : {
@@ -1829,10 +2261,22 @@
             "value" : "Pegar respuesta de la IA"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "چسباندن پاسخ هوش مصنوعی"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Sijoita tekoälyn vastaus"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I-paste ang Sagot ng AI"
           }
         },
         "fr" : {
@@ -1845,6 +2289,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Coller la réponse de l’IA"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AIનો જવાબ પેસ્ટ કરો"
           }
         },
         "he" : {
@@ -1889,10 +2339,22 @@
             "value" : "AIの返答をペースト"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI ಉತ್ತರವನ್ನು ಪೇಸ್ಟ್ ಮಾಡಿ"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "AI 답변 붙여넣기"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI-യുടെ മറുപടി പേസ്റ്റ് ചെയ്യൂ"
           }
         },
         "mr" : {
@@ -1917,6 +2379,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Plak AI-antwoord"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AIର ଉତ୍ତର ପେଷ୍ଟ୍ କରନ୍ତୁ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI ਦਾ ਜਵਾਬ ਪੇਸਟ ਕਰੋ"
           }
         },
         "pl" : {
@@ -1997,6 +2471,12 @@
             "value" : "Вставити відповідь ШІ"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI کا جواب پیسٹ کریں"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2025,6 +2505,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "أنت من يختار تطبيق الذكاء الاصطناعي الذي يحصل على ملاحظاتك. لا يرسل هذا التطبيق أي طلبات إلى الذكاء الاصطناعي ولا يرسل أي بيانات."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Qeydlərinizi hansı süni intellekt tətbiqinin alacağını siz seçirsiniz. Bu tətbiq süni intellektə sorğu göndərmir və heç nə ötürmür."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вие избирате кое AI приложение да получи бележките ви. Това приложение не отправя заявки към AI и не изпраща нищо."
           }
         },
         "bn" : {
@@ -2081,10 +2573,22 @@
             "value" : "Tú eliges qué app de IA recibe tus apuntes. Esta app no hace solicitudes a servicios de IA ni envía nada."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "شما انتخاب می‌کنید یادداشت‌هایتان به کدام برنامهٔ هوش مصنوعی برسد. این برنامه هیچ درخواستی به هوش مصنوعی نمی‌فرستد و چیزی ارسال نمی‌کند."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Sinä valitset, mikä tekoälyappi saa muistiinpanosi. Tämä appi ei tee tekoälypyyntöjä eikä lähetä mitään."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ikaw ang pipili kung aling AI app ang tatanggap ng mga note mo. Walang hinihiling sa AI ang app na ito at wala itong ipinapadala."
           }
         },
         "fr" : {
@@ -2097,6 +2601,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "C’est vous qui choisissez l’app d’IA qui reçoit vos notes. Cette app n’adresse aucune requête à un service d’IA et n’envoie rien."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "તમારી નોટ્સ કઈ AI ઍપને મળે તે તમે જ પસંદ કરો છો. આ ઍપ AIને કોઈ વિનંતી કરતી નથી અને કંઈ મોકલતી નથી."
           }
         },
         "he" : {
@@ -2141,10 +2651,22 @@
             "value" : "ノートをどのAIアプリに渡すかは自分で選べます。このアプリがAIにリクエストしたり、何かを送信したりすることはありません。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ನಿಮ್ಮ ಟಿಪ್ಪಣಿಗಳು ಯಾವ AI ಆ್ಯಪ್‌ಗೆ ಹೋಗಬೇಕು ಎಂಬುದನ್ನು ನೀವೇ ಆಯ್ಕೆ ಮಾಡುತ್ತೀರಿ. ಈ ಆ್ಯಪ್ AI ಗೆ ಯಾವುದೇ ವಿನಂತಿ ಮಾಡುವುದಿಲ್ಲ, ಏನನ್ನೂ ಕಳುಹಿಸುವುದಿಲ್ಲ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "노트를 어떤 AI 앱에 보낼지는 직접 선택합니다. 이 앱은 AI에 요청하지 않으며 아무것도 보내지 않습니다."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "നിങ്ങളുടെ കുറിപ്പുകൾ ഏത് AI ആപ്പിനാണ് ലഭിക്കേണ്ടതെന്ന് നിങ്ങൾതന്നെ തിരഞ്ഞെടുക്കുന്നു. ഈ ആപ്പ് AI-യിലേക്ക് അഭ്യർഥനകളൊന്നും നടത്തുന്നില്ല, ഒന്നും അയയ്ക്കുന്നുമില്ല."
           }
         },
         "mr" : {
@@ -2169,6 +2691,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Jij kiest welke AI-app je notities krijgt. Deze app stelt geen vragen aan AI en verstuurt niets."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଆପଣଙ୍କ ନୋଟ୍ କେଉଁ AI ଆପ୍ ପାଇବ, ତାହା ଆପଣ ନିଜେ ବାଛନ୍ତି। ଏହି ଆପ୍ AIକୁ କୌଣସି ଅନୁରୋଧ କରେ ନାହିଁ ଏବଂ କିଛି ପଠାଏ ନାହିଁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਤੁਹਾਡੇ ਨੋਟਸ ਕਿਸ AI ਐਪ ਨੂੰ ਮਿਲਣ, ਇਹ ਤੁਸੀਂ ਖੁਦ ਚੁਣਦੇ ਹੋ। ਇਹ ਐਪ AI ਨੂੰ ਕੋਈ ਬੇਨਤੀ ਨਹੀਂ ਕਰਦੀ ਅਤੇ ਕੁਝ ਨਹੀਂ ਭੇਜਦੀ।"
           }
         },
         "pl" : {
@@ -2249,6 +2783,12 @@
             "value" : "Ви самі обираєте, яка програма зі ШІ отримає ваші нотатки. Ця програма не звертається до ШІ й нічого не надсилає."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "آپ کے نوٹ کس AI ایپ کو ملیں، یہ آپ خود چنتے ہیں۔ یہ ایپ AI کو کوئی درخواست نہیں بھیجتی اور نہ ہی کچھ اور بھیجتی ہے۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2277,6 +2817,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "مشاركة المطالبة"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Promptu paylaş"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сподели подканата"
           }
         },
         "bn" : {
@@ -2333,10 +2885,22 @@
             "value" : "Compartir prompt"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "هم‌رسانی دستور"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Jaa kehote"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I-share ang Prompt"
           }
         },
         "fr" : {
@@ -2349,6 +2913,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Partager le prompt"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "પ્રૉમ્પ્ટ શેર કરો"
           }
         },
         "he" : {
@@ -2393,10 +2963,22 @@
             "value" : "プロンプトを共有"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಪ್ರಾಂಪ್ಟ್ ಹಂಚಿಕೊಳ್ಳಿ"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "프롬프트 공유"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "പ്രോംപ്റ്റ് പങ്കിടൂ"
           }
         },
         "mr" : {
@@ -2421,6 +3003,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Deel prompt"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ପ୍ରମ୍ପ୍ଟ୍ ଶେୟର୍ କରନ୍ତୁ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਪ੍ਰੌਂਪਟ ਸਾਂਝਾ ਕਰੋ"
           }
         },
         "pl" : {
@@ -2501,6 +3095,12 @@
             "value" : "Поширити промпт"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پرامپٹ شیئر کریں"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2529,6 +3129,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "انسخ المطالبة أدناه أو شاركها."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aşağıdakı promptu kopyalayın və ya paylaşın."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Копирайте или споделете подканата по-долу."
           }
         },
         "bn" : {
@@ -2585,10 +3197,22 @@
             "value" : "Copia o comparte el prompt de abajo."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "دستور زیر را کپی یا هم‌رسانی کنید."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kopioi tai jaa alla oleva kehote."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopyahin o i-share ang prompt sa ibaba."
           }
         },
         "fr" : {
@@ -2601,6 +3225,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Copiez ou partagez le prompt ci-dessous."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "નીચેનો પ્રૉમ્પ્ટ કૉપિ કરો અથવા શેર કરો."
           }
         },
         "he" : {
@@ -2645,10 +3275,22 @@
             "value" : "下のプロンプトをコピーまたは共有します。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಕೆಳಗಿನ ಪ್ರಾಂಪ್ಟ್ ಅನ್ನು ಕಾಪಿ ಮಾಡಿ ಅಥವಾ ಹಂಚಿಕೊಳ್ಳಿ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "아래 프롬프트를 복사하거나 공유하세요."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "താഴെയുള്ള പ്രോംപ്റ്റ് കോപ്പി ചെയ്യുകയോ പങ്കിടുകയോ ചെയ്യൂ."
           }
         },
         "mr" : {
@@ -2673,6 +3315,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kopieer of deel de prompt hieronder."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ତଳେ ଥିବା ପ୍ରମ୍ପ୍ଟ୍‌କୁ କପି କିମ୍ବା ଶେୟର୍ କରନ୍ତୁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਹੇਠਾਂ ਦਿੱਤਾ ਪ੍ਰੌਂਪਟ ਕਾਪੀ ਕਰੋ ਜਾਂ ਸਾਂਝਾ ਕਰੋ।"
           }
         },
         "pl" : {
@@ -2753,6 +3407,12 @@
             "value" : "Скопіюйте або поширте промпт нижче."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "نیچے دیا گیا پرامپٹ کاپی یا شیئر کریں۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2781,6 +3441,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "افتح ChatGPT أو Claude أو Gemini أو تطبيق ذكاء اصطناعي آخر. الصق المطالبة وأضف ملاحظاتك وأرسلها كلها معًا."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ChatGPT, Claude, Gemini və ya başqa süni intellekt tətbiqini açın. Promptu yerləşdirin, qeydlərinizi əlavə edin və hamısını birlikdə göndərin."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Отворете ChatGPT, Claude, Gemini или друго AI приложение. Поставете подканата, добавете бележките си и изпратете всичко заедно."
           }
         },
         "bn" : {
@@ -2837,10 +3509,22 @@
             "value" : "Abre ChatGPT, Claude, Gemini u otra app de IA. Pega el prompt, agrega tus apuntes y envíalo todo junto."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "‏ChatGPT، Claude، Gemini یا برنامهٔ هوش مصنوعی دیگری را باز کنید. دستور را بچسبانید، یادداشت‌های خود را اضافه کنید و هر دو را با هم بفرستید."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Avaa ChatGPT, Claude, Gemini tai jokin muu tekoälyappi. Sijoita kehote, lisää muistiinpanosi ja lähetä ne yhdessä."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Buksan ang ChatGPT, Claude, Gemini, o iba pang AI app. I-paste ang prompt, idagdag ang mga note mo, at ipadala ang lahat nang magkasama."
           }
         },
         "fr" : {
@@ -2853,6 +3537,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ouvrez ChatGPT, Claude, Gemini ou une autre app d’IA. Collez le prompt, ajoutez vos notes et envoyez le tout ensemble."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ChatGPT, Claude, Gemini અથવા બીજી AI ઍપ ખોલો. પ્રૉમ્પ્ટ પેસ્ટ કરો, તમારી નોટ્સ ઉમેરો અને બધું એકસાથે મોકલો."
           }
         },
         "he" : {
@@ -2897,10 +3587,22 @@
             "value" : "ChatGPT、Claude、GeminiなどのAIアプリを開きます。プロンプトをペーストし、自分のノートを追加して、一緒に送信します。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ChatGPT, Claude, Gemini ಅಥವಾ ಬೇರೆ AI ಆ್ಯಪ್ ತೆರೆಯಿರಿ. ಪ್ರಾಂಪ್ಟ್ ಅನ್ನು ಪೇಸ್ಟ್ ಮಾಡಿ, ನಿಮ್ಮ ಟಿಪ್ಪಣಿಗಳನ್ನು ಸೇರಿಸಿ, ಎಲ್ಲವನ್ನೂ ಒಟ್ಟಿಗೆ ಕಳುಹಿಸಿ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "ChatGPT, Claude, Gemini 등 AI 앱을 여세요. 프롬프트를 붙여넣고 내 노트를 추가한 다음 함께 보내세요."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ChatGPT, Claude, Gemini അല്ലെങ്കിൽ മറ്റൊരു AI ആപ്പ് തുറക്കൂ. പ്രോംപ്റ്റ് പേസ്റ്റ് ചെയ്ത്, നിങ്ങളുടെ കുറിപ്പുകൾ ചേർത്ത്, എല്ലാം ഒരുമിച്ച് അയയ്ക്കൂ."
           }
         },
         "mr" : {
@@ -2925,6 +3627,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Open ChatGPT, Claude, Gemini of een andere AI-app. Plak de prompt, voeg je notities toe en verstuur ze samen."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ChatGPT, Claude, Gemini କିମ୍ବା ଅନ୍ୟ କୌଣସି AI ଆପ୍ ଖୋଲନ୍ତୁ। ପ୍ରମ୍ପ୍ଟ୍ ପେଷ୍ଟ୍ କରନ୍ତୁ, ଆପଣଙ୍କ ନୋଟ୍ ଯୋଡ଼ନ୍ତୁ ଏବଂ ସବୁକୁ ଏକାଠି ପଠାନ୍ତୁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ChatGPT, Claude, Gemini ਜਾਂ ਕੋਈ ਹੋਰ AI ਐਪ ਖੋਲ੍ਹੋ। ਪ੍ਰੌਂਪਟ ਪੇਸਟ ਕਰੋ, ਆਪਣੇ ਨੋਟਸ ਜੋੜੋ ਅਤੇ ਸਭ ਕੁਝ ਇਕੱਠਾ ਭੇਜੋ।"
           }
         },
         "pl" : {
@@ -3005,6 +3719,12 @@
             "value" : "Відкрийте ChatGPT, Claude, Gemini чи іншу програму зі ШІ. Вставте промпт, додайте свої нотатки й надішліть усе разом."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "‏ChatGPT، Claude، Gemini یا کوئی اور AI ایپ کھولیں۔ پرامپٹ پیسٹ کریں، اپنے نوٹ شامل کریں اور سب کچھ ایک ساتھ بھیجیں۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3033,6 +3753,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "انسخ رد الذكاء الاصطناعي كاملًا، ثم عد إلى هنا واضغط على ”لصق رد الذكاء الاصطناعي“."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Süni intellektin cavabını bütövlükdə kopyalayın, bura qayıdın və “Süni intellektin cavabını yerləşdir” düyməsinə toxunun."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Копирайте целия отговор на AI, върнете се тук и докоснете „Постави отговора от AI“."
           }
         },
         "bn" : {
@@ -3089,10 +3821,22 @@
             "value" : "Copia la respuesta completa de la IA, vuelve y toca “Pegar respuesta de la IA”."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "کل پاسخ هوش مصنوعی را کپی کنید، به اینجا برگردید و روی «چسباندن پاسخ هوش مصنوعی» ضربه بزنید."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kopioi tekoälyn koko vastaus, palaa tänne ja napauta ”Sijoita tekoälyn vastaus”."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopyahin ang buong sagot ng AI, bumalik dito, at i-tap ang “I-paste ang Sagot ng AI.”"
           }
         },
         "fr" : {
@@ -3105,6 +3849,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Copiez toute la réponse de l’IA, revenez ici et touchez « Coller la réponse de l’IA »."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AIનો આખો જવાબ કૉપિ કરો, અહીં પાછા આવો અને “AIનો જવાબ પેસ્ટ કરો” પર ટૅપ કરો."
           }
         },
         "he" : {
@@ -3149,10 +3899,22 @@
             "value" : "AIの返答全体をコピーしてここに戻り、「AIの返答をペースト」をタップします。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI ಕೊಟ್ಟ ಪೂರ್ಣ ಉತ್ತರವನ್ನು ಕಾಪಿ ಮಾಡಿ, ಇಲ್ಲಿಗೆ ಹಿಂತಿರುಗಿ “AI ಉತ್ತರವನ್ನು ಪೇಸ್ಟ್ ಮಾಡಿ” ಬಟನ್ ಅನ್ನು ಟ್ಯಾಪ್ ಮಾಡಿ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "AI의 답변 전체를 복사한 다음 여기로 돌아와 ‘AI 답변 붙여넣기’를 탭하세요."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI തന്ന മറുപടി മുഴുവനായി കോപ്പി ചെയ്ത്, ഇവിടേക്ക് മടങ്ങിവന്ന് “AI-യുടെ മറുപടി പേസ്റ്റ് ചെയ്യൂ” ടാപ്പ് ചെയ്യൂ."
           }
         },
         "mr" : {
@@ -3177,6 +3939,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kopieer het hele antwoord van de AI, kom terug en tik op ‘Plak AI-antwoord’."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AIର ସମ୍ପୂର୍ଣ୍ଣ ଉତ୍ତର କପି କରନ୍ତୁ, ଏଠାକୁ ଫେରିଆସନ୍ତୁ ଏବଂ “AIର ଉତ୍ତର ପେଷ୍ଟ୍ କରନ୍ତୁ” ଉପରେ ଟାପ୍ କରନ୍ତୁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI ਦਾ ਪੂਰਾ ਜਵਾਬ ਕਾਪੀ ਕਰੋ, ਇੱਥੇ ਵਾਪਸ ਆਓ ਅਤੇ “AI ਦਾ ਜਵਾਬ ਪੇਸਟ ਕਰੋ” ’ਤੇ ਟੈਪ ਕਰੋ।"
           }
         },
         "pl" : {
@@ -3257,6 +4031,12 @@
             "value" : "Скопіюйте всю відповідь ШІ, поверніться сюди й торкніть «Вставити відповідь ШІ»."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI کا پورا جواب کاپی کریں، یہاں واپس آئیں اور ”AI کا جواب پیسٹ کریں“ پر ٹیپ کریں۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3285,6 +4065,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "إنشاء ملاحظة بالذكاء الاصطناعي"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Süni intellektlə qeyd yarat"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Създай бележка с AI"
           }
         },
         "bn" : {
@@ -3341,10 +4133,22 @@
             "value" : "Crear nota con IA"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ساخت یادداشت با هوش مصنوعی"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Luo muistiinpano tekoälyllä"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gumawa ng Note gamit ang AI"
           }
         },
         "fr" : {
@@ -3357,6 +4161,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Créer une note avec l’IA"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI વડે નોટ બનાવો"
           }
         },
         "he" : {
@@ -3401,10 +4211,22 @@
             "value" : "AIでノートを作成"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI ಬಳಸಿ ಟಿಪ್ಪಣಿ ರಚಿಸಿ"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "AI로 노트 만들기"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI ഉപയോഗിച്ച് കുറിപ്പ് സൃഷ്ടിക്കൂ"
           }
         },
         "mr" : {
@@ -3429,6 +4251,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Maak een notitie met AI"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI ସାହାଯ୍ୟରେ ନୋଟ୍ ତିଆରି କରନ୍ତୁ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI ਨਾਲ ਨੋਟ ਬਣਾਓ"
           }
         },
         "pl" : {
@@ -3509,6 +4343,12 @@
             "value" : "Створити нотатку зі ШІ"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI سے نوٹ بنائیں"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3537,6 +4377,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "إلغاء"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ləğv et"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Отказ"
           }
         },
         "bn" : {
@@ -3593,10 +4445,22 @@
             "value" : "Cancelar"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "لغو"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Kumoa"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kanselahin"
           }
         },
         "fr" : {
@@ -3609,6 +4473,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Annuler"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "રદ કરો"
           }
         },
         "he" : {
@@ -3653,10 +4523,22 @@
             "value" : "キャンセル"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ರದ್ದು"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "취소"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "റദ്ദാക്കൂ"
           }
         },
         "mr" : {
@@ -3681,6 +4563,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Annuleer"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ବାତିଲ୍ କରନ୍ତୁ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਰੱਦ ਕਰੋ"
           }
         },
         "pl" : {
@@ -3761,6 +4655,12 @@
             "value" : "Скасувати"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "منسوخ کریں"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3789,6 +4689,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "تم العثور على صفحة HTML"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML səhifəsi tapıldı"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Намерена е HTML страница"
           }
         },
         "bn" : {
@@ -3845,10 +4757,22 @@
             "value" : "Página HTML encontrada"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "صفحهٔ HTML پیدا شد"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "HTML-sivu löytyi"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "May nakitang HTML page"
           }
         },
         "fr" : {
@@ -3861,6 +4785,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Page HTML trouvée"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML પાનું મળ્યું"
           }
         },
         "he" : {
@@ -3905,10 +4835,22 @@
             "value" : "HTMLページが見つかりました"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML ಪುಟ ಸಿಕ್ಕಿದೆ"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "HTML 페이지를 찾았습니다"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML പേജ് കണ്ടെത്തി"
           }
         },
         "mr" : {
@@ -3933,6 +4875,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "HTML-pagina gevonden"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML ପୃଷ୍ଠା ମିଳିଲା"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML ਪੰਨਾ ਮਿਲ ਗਿਆ"
           }
         },
         "pl" : {
@@ -4013,6 +4967,12 @@
             "value" : "HTML-сторінку знайдено"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "‏HTML صفحہ مل گیا"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4041,6 +5001,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "لا توجد صفحة HTML كاملة بعد"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hələ tam HTML səhifəsi yoxdur"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Все още няма цяла HTML страница"
           }
         },
         "bn" : {
@@ -4097,10 +5069,22 @@
             "value" : "Aún no hay una página HTML completa"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "هنوز صفحهٔ کامل HTML نیست"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ei vielä kokonaista HTML-sivua"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Wala pang buong HTML page"
           }
         },
         "fr" : {
@@ -4113,6 +5097,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Pas encore de page HTML complète"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "હજી આખું HTML પાનું નથી"
           }
         },
         "he" : {
@@ -4157,10 +5147,22 @@
             "value" : "まだ完全なHTMLページがありません"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಪೂರ್ಣ HTML ಪುಟ ಇನ್ನೂ ಇಲ್ಲ"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "아직 완전한 HTML 페이지가 없습니다"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "പൂർണമായ HTML പേജ് ഇതുവരെ ഇല്ല"
           }
         },
         "mr" : {
@@ -4185,6 +5187,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Nog geen volledige HTML-pagina"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଏପର୍ଯ୍ୟନ୍ତ ସମ୍ପୂର୍ଣ୍ଣ HTML ପୃଷ୍ଠା ନାହିଁ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਹਾਲੇ ਪੂਰਾ HTML ਪੰਨਾ ਨਹੀਂ ਹੈ"
           }
         },
         "pl" : {
@@ -4265,6 +5279,12 @@
             "value" : "Повної HTML-сторінки ще немає"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ابھی مکمل HTML صفحہ نہیں ہے"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4293,6 +5313,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "فتح"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aç"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Отвори"
           }
         },
         "bn" : {
@@ -4349,10 +5381,22 @@
             "value" : "Abrir"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "باز کردن"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Avaa"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Buksan"
           }
         },
         "fr" : {
@@ -4365,6 +5409,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Ouvrir"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ખોલો"
           }
         },
         "he" : {
@@ -4409,10 +5459,22 @@
             "value" : "開く"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ತೆರೆಯಿರಿ"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "열기"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "തുറക്കൂ"
           }
         },
         "mr" : {
@@ -4437,6 +5499,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Open"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଖୋଲନ୍ତୁ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਖੋਲ੍ਹੋ"
           }
         },
         "pl" : {
@@ -4517,6 +5591,12 @@
             "value" : "Відкрити"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "کھولیں"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4545,6 +5625,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "الصق الصفحة التي حصلت عليها من الذكاء الاصطناعي. تتم إزالة النص الموجود قبل الكود وبعده تلقائيًا."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Süni intellektinizdən aldığınız səhifəni yerləşdirin. Koddan əvvəlki və sonrakı mətn avtomatik silinir."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Поставете страницата, която сте получили от вашия AI. Текстът преди и след кода се премахва автоматично."
           }
         },
         "bn" : {
@@ -4601,10 +5693,22 @@
             "value" : "Pega la página que te dio tu IA. El texto que haya antes o después del código se elimina automáticamente."
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "صفحه‌ای را که از هوش مصنوعی گرفته‌اید بچسبانید. متن قبل و بعد از کد خودکار حذف می‌شود."
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Sijoita tekoälyltä saamasi sivu. Koodia edeltävä ja seuraava teksti poistetaan automaattisesti."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I-paste ang page na nakuha mo sa AI mo. Awtomatikong inaalis ang text bago at pagkatapos ng code."
           }
         },
         "fr" : {
@@ -4617,6 +5721,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Collez la page fournie par votre IA. Le texte situé avant ou après le code est supprimé automatiquement."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "તમારા AIએ આપેલું પાનું પેસ્ટ કરો. કોડની પહેલાં અને પછીનું ટેક્સ્ટ આપમેળે કાઢી નાખવામાં આવે છે."
           }
         },
         "he" : {
@@ -4661,10 +5771,22 @@
             "value" : "AIから受け取ったページをペーストしてください。コードの前後の文章は自動的に取り除かれます。"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ನಿಮ್ಮ AI ಕೊಟ್ಟ ಪುಟವನ್ನು ಪೇಸ್ಟ್ ಮಾಡಿ. ಕೋಡ್‌ಗೆ ಮೊದಲು ಅಥವಾ ನಂತರ ಇರುವ ಯಾವುದೇ ಪಠ್ಯವನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ."
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "AI에게서 받은 페이지를 붙여넣으세요. 코드 앞뒤의 텍스트는 자동으로 제거됩니다."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "നിങ്ങളുടെ AI തന്ന പേജ് പേസ്റ്റ് ചെയ്യൂ. കോഡിന് മുമ്പും ശേഷവുമുള്ള ടെക്സ്റ്റ് സ്വയമേവ നീക്കം ചെയ്യപ്പെടും."
           }
         },
         "mr" : {
@@ -4689,6 +5811,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Plak de pagina die je van je AI hebt gekregen. Tekst voor of na de code wordt automatisch verwijderd."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଆପଣଙ୍କ AI ଦେଇଥିବା ପୃଷ୍ଠାକୁ ପେଷ୍ଟ୍ କରନ୍ତୁ। କୋଡ୍‌ର ପୂର୍ବରୁ ଓ ପରେ ଥିବା ଟେକ୍ସ୍‌ଟ୍ ଆପେ ଆପେ କାଢ଼ି ଦିଆଯାଏ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਤੁਹਾਡੇ AI ਨੇ ਜੋ ਪੰਨਾ ਦਿੱਤਾ ਹੈ, ਉਹ ਪੇਸਟ ਕਰੋ। ਕੋਡ ਤੋਂ ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ ਵਾਲਾ ਟੈਕਸਟ ਆਪਣੇ-ਆਪ ਹਟਾ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।"
           }
         },
         "pl" : {
@@ -4769,6 +5903,12 @@
             "value" : "Вставте сторінку, яку отримали від ШІ. Текст до та після коду буде вилучено автоматично."
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اپنے AI کا دیا ہوا صفحہ پیسٹ کریں۔ کوڈ سے پہلے اور بعد کا متن خود بخود ہٹا دیا جاتا ہے۔"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4797,6 +5937,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "الصق HTML هنا"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML kodunu bura yerləşdirin"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Поставете HTML тук"
           }
         },
         "bn" : {
@@ -4853,10 +6005,22 @@
             "value" : "Pega el HTML aquí"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "‏HTML را اینجا بچسبانید"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Sijoita HTML tähän"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I-paste ang HTML dito"
           }
         },
         "fr" : {
@@ -4869,6 +6033,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Collez le HTML ici"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML અહીં પેસ્ટ કરો"
           }
         },
         "he" : {
@@ -4913,10 +6083,22 @@
             "value" : "ここにHTMLをペースト"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML ಅನ್ನು ಇಲ್ಲಿ ಪೇಸ್ಟ್ ಮಾಡಿ"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "여기에 HTML을 붙여넣으세요"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML ഇവിടെ പേസ്റ്റ് ചെയ്യൂ"
           }
         },
         "mr" : {
@@ -4941,6 +6123,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Plak de HTML hier"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML ଏଠାରେ ପେଷ୍ଟ୍ କରନ୍ତୁ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML ਇੱਥੇ ਪੇਸਟ ਕਰੋ"
           }
         },
         "pl" : {
@@ -5021,6 +6215,12 @@
             "value" : "Вставте HTML сюди"
           }
         },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "‏HTML یہاں پیسٹ کریں"
+          }
+        },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5049,6 +6249,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "لصق كود الصفحة"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Səhifə kodunu yerləşdir"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Постави код на страница"
           }
         },
         "bn" : {
@@ -5105,10 +6317,22 @@
             "value" : "Pegar código de página"
           }
         },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "چسباندن کد صفحه"
+          }
+        },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Sijoita sivun koodi"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I-paste ang Code ng Page"
           }
         },
         "fr" : {
@@ -5121,6 +6345,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Coller le code de la page"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "પાનાનો કોડ પેસ્ટ કરો"
           }
         },
         "he" : {
@@ -5165,10 +6395,22 @@
             "value" : "ページのコードをペースト"
           }
         },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಪುಟದ ಕೋಡ್ ಪೇಸ್ಟ್ ಮಾಡಿ"
+          }
+        },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "페이지 코드 붙여넣기"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "പേജിന്റെ കോഡ് പേസ്റ്റ് ചെയ്യൂ"
           }
         },
         "mr" : {
@@ -5193,6 +6435,18 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Plak paginacode"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ପୃଷ୍ଠାର କୋଡ୍ ପେଷ୍ଟ୍ କରନ୍ତୁ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਪੰਨੇ ਦਾ ਕੋਡ ਪੇਸਟ ਕਰੋ"
           }
         },
         "pl" : {
@@ -5271,6 +6525,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Вставити код сторінки"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "صفحے کا کوڈ پیسٹ کریں"
           }
         },
         "vi" : {

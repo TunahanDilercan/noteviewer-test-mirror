@@ -67,6 +67,16 @@
 		<string>mr</string>
 		<string>ta</string>
 		<string>te</string>
+		<string>kn</string>
+		<string>ml</string>
+		<string>gu</string>
+		<string>pa</string>
+		<string>or</string>
+		<string>ur</string>
+		<string>bg</string>
+		<string>az</string>
+		<string>fa</string>
+		<string>fil</string>
 	</array>
 	<key>NSExtension</key>
 	<dict>
