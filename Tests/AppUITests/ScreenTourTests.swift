@@ -54,6 +54,23 @@ final class ScreenTourTests: XCTestCase {
     XCTAssertTrue(text.label.contains("at least 15 questions"), "the prompt fits the goal")
   }
 
+  /// The icon as the system draws it. A build without one shows an empty grid here.
+  @MainActor
+  func testHomeScreenIcon() throws {
+    launch([], language: "en", locale: "en_US").terminate()
+    let home = XCUIApplication(bundleIdentifier: "com.apple.springboard")
+    XCUIDevice.shared.press(.home)
+    let icon = home.icons["AI Viewer"]
+    XCTAssertTrue(icon.waitForExistence(timeout: 30))
+    // New apps land on the last page.
+    for _ in 0..<4 where !icon.isHittable { home.swipeLeft() }
+    picture(of: home, "home-screen")
+    let close = XCTAttachment(screenshot: icon.screenshot())
+    close.name = "home-screen-icon"
+    close.lifetime = .keepAlways
+    add(close)
+  }
+
   @MainActor
   private func tour(
     _ name: String, language: String, locale: String, extra: [String] = []

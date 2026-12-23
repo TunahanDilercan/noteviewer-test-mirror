@@ -82,25 +82,7 @@ struct ReaderScreen: View {
       .sheet(isPresented: $isProSheetPresented) {
         ProScreen(store: dependencies.pro, wanted: .pdfExport)
       }
-      .confirmationDialog(
-        Text(.Reader.openLinkTitle),
-        isPresented: Binding(
-          get: { externalLink != nil }, set: { if !$0 { externalLink = nil } }),
-        titleVisibility: .visible,
-        presenting: externalLink
-      ) { url in
-        Button {
-          ExternalLinkOpener.open(url)
-        } label: {
-          Text(.Reader.openAction)
-        }
-        Button(role: .cancel) {
-        } label: {
-          Text(.Reader.cancel)
-        }
-      } message: { url in
-        Text(.Reader.openLinkMessage(url.host() ?? url.absoluteString))
-      }
+      .externalLinkDialog($externalLink)
       .confirmationDialog(
         Text(.Reader.resetConfirmTitle), isPresented: $isConfirmingReset,
         titleVisibility: .visible
@@ -164,6 +146,7 @@ struct ReaderScreen: View {
         if isWriting, let url = inkSession.documentURL {
           InkScreen(session: inkSession, documentURL: url, controller: inkController)
         }
+        if isPreparingInk { PreparingPagesLabel() }
       }
     }
   }
@@ -353,12 +336,17 @@ struct ReaderScreen: View {
       isInkLoadFailed = true
       return
     }
-    guard await session.prepareWorkingCopy(from: controller, isPageLoaded: isPageLoaded) else {
+    guard await session.prepareWorkingCopy(from: controller, page: { livePage }) else {
       pdfError = PresentedError(error: .inkPrepareFailure)
       return
     }
-    places.open(inkController, session: session, reading: reading)
+    places.open(inkController, session: session, reading: reading ?? readingPlace)
     isWriting = true
+  }
+
+  private var livePage: LivePage {
+    if hasLoadFailed || hasCrashed { return .failed }
+    return isPageLoaded && !controller.isLoading ? .loaded : .loading
   }
 
   /// Where the student is on the live page; nil while it is not ready. Until the saved

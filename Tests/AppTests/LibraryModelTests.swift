@@ -107,6 +107,22 @@ struct LibraryModelTests {
     #expect(firstWindow.folders.count == 3)
   }
 
+  @Test("A star that could not be saved is not shown, and the user is told")
+  func failedFavorite() async throws {
+    let plain = note("Mitosis")
+    let working = AppDependencies.inMemory([plain])
+    let dependencies = AppDependencies(
+      repository: ReadOnlyRepository(notes: [plain]), files: working.files, inbox: nil,
+      pro: working.pro, reminders: working.reminders)
+    let router = AppRouter()
+    let model = LibraryModel(dependencies: dependencies, router: router)
+    await model.reload()
+
+    await model.toggleFavorite(plain)
+    #expect(router.presentedError != nil)
+    #expect(model.notes.map(\.isFavorite) == [false])
+  }
+
   @Test("A note that cannot be deleted stays, and the user is told")
   func failedDelete() async throws {
     let kept = note("Mitosis")
@@ -171,4 +187,19 @@ struct LibraryModelTests {
       return false
     }
   }
+}
+
+/// A library on a full disk: everything can be read, nothing can be changed.
+private struct ReadOnlyRepository: NoteRepository {
+  let notes: [NoteSummary]
+
+  func allNotes() async throws -> [NoteSummary] { notes }
+  func note(id: UUID) async throws -> NoteSummary? { notes.first { $0.id == id } }
+  func note(deliveryID: UUID) async throws -> NoteSummary? { nil }
+  func allIDs() async throws -> Set<UUID> { Set(notes.map(\.id)) }
+  func insert(_ note: NoteSummary, deliveryID: UUID?) async throws { throw full }
+  func update(id: UUID, _ change: NoteChange) async throws { throw full }
+  func delete(id: UUID) async throws { throw full }
+
+  private var full: CocoaError { CocoaError(.fileWriteOutOfSpace) }
 }

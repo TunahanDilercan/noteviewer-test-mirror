@@ -24,16 +24,18 @@ done
 
 scripts/ci/timed.sh "Build for testing" xcodebuild build-for-testing "${COMMON[@]}" || exit 1
 
+if ((${#APP[@]} + ${#UI[@]})); then
+  scripts/ci/timed.sh "Simulator start (iPhone)" scripts/ci/settle_simulator.sh "$DEST"
+fi
+
 status=0
 if ((${#APP[@]})); then
   # The simulator's first start alone can take 9 minutes.
-  scripts/ci/timed.sh "App tests (iPhone)" scripts/ci/limit.sh "${APP_LIMIT:-20}" \
-    xcodebuild test-without-building "${COMMON[@]}" "${APP[@]}" \
-    -resultBundlePath build/AppTests.xcresult || status=1
+  scripts/ci/timed.sh "App tests (iPhone)" scripts/ci/run_tests.sh "${APP_LIMIT:-20}" \
+    build/AppTests.xcresult xcodebuild test-without-building "${COMMON[@]}" "${APP[@]}" || status=1
 fi
 if ((${#UI[@]})); then
-  scripts/ci/timed.sh "UI tests (iPhone)" scripts/ci/limit.sh "${UI_LIMIT:-40}" \
-    xcodebuild test-without-building "${COMMON[@]}" "${UI[@]}" \
-    -resultBundlePath build/UITests.xcresult || status=1
+  scripts/ci/timed.sh "UI tests (iPhone)" scripts/ci/run_tests.sh "${UI_LIMIT:-40}" \
+    build/UITests.xcresult xcodebuild test-without-building "${COMMON[@]}" "${UI[@]}" || status=1
 fi
 exit "$status"

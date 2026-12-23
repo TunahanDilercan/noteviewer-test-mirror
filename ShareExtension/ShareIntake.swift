@@ -11,7 +11,6 @@ struct SharedPayload: Sendable {
   }
 
   let kind: Kind
-  let typeIdentifiers: [String]
 }
 
 enum ShareIntakeError: Error, Equatable, Sendable {
@@ -20,13 +19,16 @@ enum ShareIntakeError: Error, Equatable, Sendable {
   /// The item can never become a note (plain message, React code…). Permanent.
   case rejected(CoreError)
   case inboxUnavailable
+  /// There is a page or text, but it did not arrive (still downloading, for example).
+  /// Temporary.
+  case readFailed
   /// Writing to the App Group failed. Temporary: the user can try again.
   case writeFailed
 
   /// Whether trying again with the same item can succeed.
   var isRetryable: Bool {
     switch self {
-    case .inboxUnavailable, .writeFailed: true
+    case .inboxUnavailable, .readFailed, .writeFailed: true
     case .nothingSupported, .tooLarge, .rejected: false
     }
   }
@@ -51,19 +53,22 @@ enum ShareIntake {
   @MainActor
   static func read(_ items: [NSExtensionItem]) async throws(ShareIntakeError) -> SharedPayload {
     let providers = items.flatMap { $0.attachments ?? [] }
+    var hasUnread = false
     for provider in providers
     where provider.hasItemConformingToTypeIdentifier(UTType.html.identifier) {
       if let data = try? await loadData(provider, type: .html) {
-        return try checked(.file(data, filename: provider.suggestedName.map(htmlName)), provider)
+        return try checked(.file(data, filename: provider.suggestedName.map(htmlName)))
       }
+      hasUnread = true
     }
     for provider in providers
     where provider.hasItemConformingToTypeIdentifier(UTType.plainText.identifier) {
       if let data = try? await loadData(provider, type: .plainText) {
-        return try checked(.text(try await text(from: data)), provider)
+        return try checked(.text(try await text(from: data)))
       }
+      hasUnread = true
     }
-    throw .nothingSupported
+    throw hasUnread ? .readFailed : .nothingSupported
   }
 
   /// Applies the app's own import rules before anything is handed over, so a message
@@ -114,17 +119,15 @@ enum ShareIntake {
   }
 
   private static func checked(
-    _ kind: SharedPayload.Kind, _ provider: NSItemProvider
-  )
-    throws(ShareIntakeError) -> SharedPayload
-  {
+    _ kind: SharedPayload.Kind
+  ) throws(ShareIntakeError) -> SharedPayload {
     let size: Int
     switch kind {
     case .file(let data, _): size = data.count
     case .text(let text): size = text.utf8.count
     }
     guard size <= maxBytes else { throw .tooLarge }
-    return SharedPayload(kind: kind, typeIdentifiers: provider.registeredTypeIdentifiers)
+    return SharedPayload(kind: kind)
   }
 
   private static func htmlName(_ name: String) -> String {

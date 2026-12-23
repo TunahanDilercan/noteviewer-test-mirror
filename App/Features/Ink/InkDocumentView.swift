@@ -6,9 +6,14 @@ import UIKit
 
 /// Lets the ink screen reach the PDF view (undo, pages, drawing input) without owning it.
 @MainActor
+@Observable
 final class InkController {
-  fileprivate weak var pdfView: PDFView?
-  fileprivate weak var coordinator: InkDocumentView.Coordinator?
+  @ObservationIgnored fileprivate weak var pdfView: PDFView?
+  @ObservationIgnored fileprivate weak var coordinator: InkDocumentView.Coordinator?
+
+  /// Whether there is something to undo or redo; the buttons follow these.
+  fileprivate(set) var canUndo = false
+  fileprivate(set) var canRedo = false
 
   /// What writes on the pages right now; nil when no pages are on screen.
   var input: InkInput? { coordinator?.input }
@@ -17,7 +22,7 @@ final class InkController {
   var toolPickerHeight: CGFloat { coordinator?.toolPickerHeight(in: pdfView) ?? 0 }
 
   /// The page (0-based) the working copy opens on; nil: the one written on last.
-  var openingPage: Int?
+  @ObservationIgnored var openingPage: Int?
 
   /// The pages on screen; nil when the writing view is not.
   var shownPages: (current: Int?, visible: Set<Int>, count: Int)? {
@@ -28,11 +33,8 @@ final class InkController {
     )
   }
 
-  var canUndo: Bool { pdfView?.undoManager?.canUndo ?? false }
-  var canRedo: Bool { pdfView?.undoManager?.canRedo ?? false }
-
-  func undo() { pdfView?.undoManager?.undo() }
-  func redo() { pdfView?.undoManager?.redo() }
+  func undo() { coordinator?.undo() }
+  func redo() { coordinator?.redo() }
 
   /// Puts the tools away. Called before the pages leave the screen.
   func stop() { coordinator?.stop() }
@@ -54,17 +56,6 @@ final class InkPDFView: PDFView {
 
   /// Only the canvases take the focus (`InkCanvasView`).
   override var canBecomeFirstResponder: Bool { false }
-
-  private var hasEnteredWindow = false
-
-  /// The undo history belongs to the window: what is left there is from pages that are
-  /// gone, and undoing it would change nothing the user can see.
-  override func didMoveToWindow() {
-    super.didMoveToWindow()
-    guard window != nil, !hasEnteredWindow else { return }
-    hasEnteredWindow = true
-    undoManager?.removeAllActions()
-  }
 
   override func layoutSubviews() {
     super.layoutSubviews()
@@ -116,6 +107,7 @@ struct InkDocumentView: UIViewRepresentable {
     view.accessibilityIdentifier = "ink.document"
     controller.pdfView = view
     controller.coordinator = context.coordinator
+    context.coordinator.controller = controller
     context.coordinator.start()
     return view
   }
@@ -138,6 +130,10 @@ struct InkDocumentView: UIViewRepresentable {
     private let origin = UUID()
     private let toolPicker = PKToolPicker()
     private var overlays: [Int: InkPageOverlay] = [:]
+    weak var controller: InkController?
+    /// The user's changes, over all pages.
+    private var history = EditHistory<PKDrawing>()
+    private let undoManager = InkUndoManager()
     /// Writing ended: no page may bring the tool picker back.
     private var isStopped = false
 
@@ -154,6 +150,10 @@ struct InkDocumentView: UIViewRepresentable {
       // The page is always white paper, also in Dark Mode: without this PencilKit would
       // show black ink as white on it. Colors in the picker match what is drawn.
       toolPicker.colorUserInterfaceStyle = .light
+      undoManager.canUndoStep = { [weak self] in self?.history.canUndo ?? false }
+      undoManager.canRedoStep = { [weak self] in self?.history.canRedo ?? false }
+      undoManager.undoStep = { [weak self] in self?.undo() }
+      undoManager.redoStep = { [weak self] in self?.redo() }
     }
 
     /// What writes on the pages right now (the tool picker's own switch changes it).
@@ -163,11 +163,34 @@ struct InkDocumentView: UIViewRepresentable {
         pencilOnly: UIPencilInteraction.prefersPencilOnlyDrawing)
     }
 
-    /// Another window drew on the same note: show it here too.
+    /// Another window drew on the same note, or a drawing was recovered: show it here too.
     func start() {
       session.addListener(origin) { [weak self] page, drawing in
         self?.overlays[page]?.show(storedDrawing: drawing)
+        self?.history.forget(page: page)
+        self?.historyDidChange()
       }
+      historyDidChange()
+    }
+
+    func undo() { show(history.undo()) }
+    func redo() { show(history.redo()) }
+
+    /// The page may have scrolled away since: then it is brought back, so the user sees
+    /// what changed.
+    private func show(_ step: (page: Int, drawing: PKDrawing)?) {
+      guard let (page, drawing) = step else { return }
+      overlays[page]?.show(drawing)
+      session.update(page: page, drawing: drawing.dataRepresentation(), from: origin)
+      if controller?.shownPages?.visible.contains(page) == false { controller?.show(page: page) }
+      historyDidChange()
+    }
+
+    private func historyDidChange() {
+      controller?.canUndo = history.canUndo
+      controller?.canRedo = history.canRedo
+      // The tool picker's own undo buttons listen to this.
+      NotificationCenter.default.post(name: .NSUndoManagerDidCloseUndoGroup, object: undoManager)
     }
 
     /// Writing ended (called again when the view goes away). The picker floats over the
@@ -200,6 +223,7 @@ struct InkDocumentView: UIViewRepresentable {
       let overlay = InkPageOverlay(pageIndex: index, pageSize: pageSize)
       let canvas = overlay.canvas
       canvas.delegate = self
+      canvas.history = undoManager
       canvas.drawingPolicy = allowsFingerDrawing ? .anyInput : .default
       canvas.accessibilityLabel = pageLabel(index + 1, pageCount)
       canvas.currentHint = { [weak self] in self.map { $0.hint($0.input) } ?? "" }
@@ -236,10 +260,15 @@ struct InkDocumentView: UIViewRepresentable {
 
     func canvasViewDrawingDidChange(_ canvasView: PKCanvasView) {
       guard let overlay = canvasView.superview as? InkPageOverlay,
-        let drawing = overlay.storedDrawingIfUserChanged()
+        case let before = overlay.stored, let drawing = overlay.storedDrawingIfUserChanged()
       else { return }
+      history.record(page: overlay.pageIndex, before: before, after: overlay.stored)
       session.update(page: overlay.pageIndex, drawing: drawing, from: origin)
+      historyDidChange()
     }
+
+    func canvasViewDidBeginUsingTool(_ canvasView: PKCanvasView) { history.beginGesture() }
+    func canvasViewDidEndUsingTool(_ canvasView: PKCanvasView) { history.endGesture() }
   }
 }
 
@@ -261,89 +290,5 @@ extension InkDocumentView.Coordinator: PDFPageOverlayViewProvider {
     _ pdfView: PDFView, willEndDisplayingOverlayView overlayView: UIView, for page: PDFPage
   ) {
     MainActor.assumeIsolated { overlayWillDisappear(overlayView) }
-  }
-}
-
-/// One page's canvas. Keeps the drawing in page points and shows it scaled to the
-/// overlay's current width, so the same strokes land on the same spot at any size.
-final class InkPageOverlay: UIView {
-  let pageIndex: Int
-  let canvas = InkCanvasView()
-  /// The overlay was put on screen.
-  var onMoveToWindow: (() -> Void)?
-  private let pageSize: CGSize
-  /// The drawing in page points (what is stored).
-  private var stored = PKDrawing()
-  private var appliedWidth: CGFloat = 0
-  /// What `apply()` put on the canvas. A delegate callback for exactly this drawing
-  /// (sync or later) is not a user change, so it is never saved or sent back to
-  /// another window (no ping-pong between two windows on the same note).
-  private var appliedDrawing = PKDrawing()
-
-  init(pageIndex: Int, pageSize: CGSize) {
-    self.pageIndex = pageIndex
-    self.pageSize = pageSize
-    super.init(frame: CGRect(origin: .zero, size: pageSize))
-    backgroundColor = .clear
-    canvas.backgroundColor = .clear
-    canvas.isOpaque = false
-    // Ink is drawn on white paper in Dark Mode too (same as `MarkedPDF`).
-    canvas.overrideUserInterfaceStyle = .light
-    // The PDF view scrolls; the canvas only draws.
-    canvas.isScrollEnabled = false
-    canvas.frame = bounds
-    canvas.autoresizingMask = [.flexibleWidth, .flexibleHeight]
-    addSubview(canvas)
-  }
-
-  @available(*, unavailable)
-  required init?(coder: NSCoder) { fatalError("init(coder:) is not used") }
-
-  override func didMoveToWindow() {
-    super.didMoveToWindow()
-    if window != nil { onMoveToWindow?() }
-  }
-
-  private var scale: CGFloat {
-    pageSize.width > 0 && bounds.width > 0 ? bounds.width / pageSize.width : 1
-  }
-
-  override func layoutSubviews() {
-    super.layoutSubviews()
-    canvas.contentSize = bounds.size
-    if bounds.width != appliedWidth { apply() }
-    if UITestSupport.isInMemory {
-      // Lets UI tests check that ink came back after reopening (not shown to users).
-      canvas.accessibilityValue = String(stored.strokes.count)
-    }
-  }
-
-  /// Shows stored data (page points), e.g. when opening or from another window.
-  func show(storedDrawing data: Data) {
-    guard let drawing = try? PKDrawing(data: data) else {
-      // Not shown, so not writable either: a new stroke would replace what is stored.
-      canvas.isUserInteractionEnabled = false
-      return
-    }
-    canvas.isUserInteractionEnabled = true
-    stored = drawing
-    apply()
-  }
-
-  /// After the user drew or erased: the new drawing in page points, or nil if the
-  /// change came from `show` (nothing to save).
-  func storedDrawingIfUserChanged() -> Data? {
-    guard canvas.drawing != appliedDrawing else { return nil }
-    let inverse = 1 / scale
-    stored = canvas.drawing.transformed(using: CGAffineTransform(scaleX: inverse, y: inverse))
-    appliedDrawing = canvas.drawing
-    if UITestSupport.isInMemory { canvas.accessibilityValue = String(stored.strokes.count) }
-    return stored.dataRepresentation()
-  }
-
-  private func apply() {
-    appliedWidth = bounds.width
-    appliedDrawing = stored.transformed(using: CGAffineTransform(scaleX: scale, y: scale))
-    canvas.drawing = appliedDrawing
   }
 }

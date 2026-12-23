@@ -132,18 +132,6 @@ struct WriteTip: Tip {
 
 private struct InkUndoButtons: View {
   let controller: InkController
-  @State private var canUndo = false
-  @State private var canRedo = false
-
-  private static func changes(_ name: Notification.Name) -> NotificationCenter.Publisher {
-    NotificationCenter.default.publisher(for: name)
-  }
-
-  /// PencilKit registers a stroke after it is drawn; the undo history says when.
-  private func refresh() {
-    canUndo = controller.canUndo
-    canRedo = controller.canRedo
-  }
 
   var body: some View {
     Button {
@@ -156,11 +144,8 @@ private struct InkUndoButtons: View {
       }
     }
     .keyboardShortcut("z", modifiers: .command)
-    .disabled(!canUndo)
+    .disabled(!controller.canUndo)
     .accessibilityIdentifier("ink.undo")
-    .onReceive(Self.changes(.NSUndoManagerDidCloseUndoGroup)) { _ in refresh() }
-    .onReceive(Self.changes(.NSUndoManagerDidUndoChange)) { _ in refresh() }
-    .onReceive(Self.changes(.NSUndoManagerDidRedoChange)) { _ in refresh() }
     Button {
       controller.redo()
     } label: {
@@ -171,7 +156,7 @@ private struct InkUndoButtons: View {
       }
     }
     .keyboardShortcut("z", modifiers: [.command, .shift])
-    .disabled(!canRedo)
+    .disabled(!controller.canRedo)
     .accessibilityIdentifier("ink.redo")
   }
 }

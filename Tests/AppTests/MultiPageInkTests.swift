@@ -105,6 +105,71 @@ struct MultiPageInkTests {
     #expect(dependencies.inkMarks.noteIDs.isEmpty)
   }
 
+  @Test("Undo after the page scrolled away changes the page on screen, not a canvas that is gone")
+  func undoAfterScrollingAway() async throws {
+    let data = workingCopy(pages: 2)
+    let session = try await openSession(workingCopy: data)
+    let document = try #require(PDFDocument(data: data))
+    let page = try #require(document.page(at: 0))
+    let view = PDFView(frame: CGRect(x: 0, y: 0, width: 400, height: 800))
+    view.document = document
+    let coordinator = InkDocumentView.Coordinator(
+      session: session, allowsFingerDrawing: true, pageLabel: { "\($0)/\($1)" }, hint: { _ in "" })
+    coordinator.start()
+    defer { coordinator.stop() }
+    let first = stroke(from: CGPoint(x: 50, y: 50), to: CGPoint(x: 100, y: 50))
+    let second = stroke(from: CGPoint(x: 50, y: 90), to: CGPoint(x: 100, y: 90))
+
+    // Written on, scrolled away and back at another size, written on again.
+    let old = try overlay(coordinator, view, page: page, width: a4.width / 2)
+    let undoManager = try #require(old.canvas.undoManager)
+    #expect(!undoManager.canUndo)
+    old.canvas.drawing = PKDrawing(strokes: [first])
+    coordinator.canvasViewDrawingDidChange(old.canvas)
+    #expect(undoManager.canUndo)
+    coordinator.pdfView(view, willEndDisplayingOverlayView: old, for: page)
+    let shown = try overlay(coordinator, view, page: page, width: a4.width)
+    shown.canvas.drawing = PKDrawing(strokes: shown.canvas.drawing.strokes + [second])
+    coordinator.canvasViewDrawingDidChange(shown.canvas)
+    #expect(try strokes(in: session) == 2)
+
+    // The system's undo (tool picker, three fingers) asks the canvas on screen.
+    let current = try #require(shown.canvas.undoManager)
+    current.undo()
+    #expect(shown.canvas.drawing.strokes.count == 1)
+    #expect(abs(shown.canvas.drawing.bounds.midX - 150) < 5, "the first stroke, at this size")
+    #expect(try strokes(in: session) == 1)
+    current.undo()
+    #expect(shown.canvas.drawing.strokes.isEmpty)
+    #expect(try strokes(in: session) == 0)
+    #expect(!current.canUndo && current.canRedo)
+
+    // Off screen: the drawing changes all the same.
+    coordinator.pdfView(view, willEndDisplayingOverlayView: shown, for: page)
+    current.redo()
+    #expect(try strokes(in: session) == 1)
+
+    // Another window wrote on the page: its writing is not undone from here.
+    session.update(
+      page: 0, drawing: PKDrawing(strokes: [first, second]).dataRepresentation(), from: UUID())
+    #expect(!current.canUndo && !current.canRedo)
+    #expect(try strokes(in: session) == 2)
+  }
+
+  private func openSession(workingCopy data: Data) async throws -> InkSession {
+    let note = NoteSummary(title: "Ink", source: .paste, byteSize: 1)
+    let session = AppDependencies.inMemory([note]).inkSession(for: note.id)
+    await session.load()
+    try await session.createWorkingCopy(
+      document: data, pageCount: 2, pageSize: InkSize(width: a4.width, height: a4.height))
+    return session
+  }
+
+  /// Strokes on page 1, as the session holds them.
+  private func strokes(in session: InkSession) throws -> Int {
+    try session.drawing(page: 0).map { try PKDrawing(data: $0).strokes.count } ?? 0
+  }
+
   @Test("The library marks written notes after a relaunch, and only those")
   func marksAreReadFromDisk() async throws {
     let dependencies = AppDependencies.inMemory()

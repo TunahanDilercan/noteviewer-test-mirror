@@ -139,6 +139,26 @@ struct WritingPlaceTests {
     #expect(place(in: reader)?.page(of: pageCount) == shown)
   }
 
+  @Test("Write chosen while the note is still loading waits for it; a failed page does not")
+  func writeWaitsForThePage() async throws {
+    let reader = try await HostedReader(html: Self.longNote)
+    defer { reader.close() }
+    let note = NoteSummary(title: "Long", source: .paste, byteSize: 1)
+    let session = AppDependencies.inMemory([note]).inkSession(for: note.id)
+    await session.load()
+    #expect(!(await session.prepareWorkingCopy(from: reader.controller, page: { .failed })))
+    #expect(
+      !(await session.prepareWorkingCopy(
+        from: reader.controller, patience: .milliseconds(200), page: { .loading })))
+    #expect(session.workingCopy == nil)
+
+    let isReady = await session.prepareWorkingCopy(
+      from: reader.controller, patience: .seconds(60),
+      page: { reader.events.contains(.loaded) ? .loaded : .loading })
+    #expect(isReady)
+    #expect((session.workingCopy?.pageCount ?? 0) > 5)
+  }
+
   private func inkSession(for reader: HostedReader) async throws -> InkSession {
     let pdf = try #require(await reader.controller.pagedPDF())
     let document = try #require(PDFDocument(data: pdf))

@@ -123,6 +123,8 @@ schemes:
       storeKitConfiguration: Tests/AppTests/Products.storekit
     test:
       config: Debug
+      # Waiting for the debugger made app launches time out on a busy test machine.
+      debugEnabled: false
       gatherCoverageData: true
       targets:
         - HTMLAIViewerTests

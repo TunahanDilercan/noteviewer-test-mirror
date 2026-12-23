@@ -27,6 +27,8 @@ jobs:
           - name: pages
             only: >-
               HTMLAIViewerTests/FormulaNoteTests HTMLAIViewerTests/WritingPlaceTests
+              HTMLAIViewerTests/MultiPageInkTests
+              HTMLAIViewerTests/LibraryModelTests
               HTMLAIViewerUITests/InkTests/testInkOnSampleSurvivesReopenAndStaysEditable
               HTMLAIViewerUITests/ReadAndShareTests/testWritingAndBackKeepsThePlace
           - name: tour-ipad
@@ -39,6 +41,7 @@ jobs:
       ONLY_TESTING: ${{ matrix.only }}
       IPAD_ONLY: HTMLAIViewerUITests/ScreenTourTests
       UI_LIMIT: 40
+      SETTLE_MINUTES: 12
     steps:
       - uses: actions/checkout@v4
       - name: Prepare

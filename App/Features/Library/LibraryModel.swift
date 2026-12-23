@@ -246,7 +246,12 @@ final class LibraryModel {
   }
 
   func toggleFavorite(_ note: NoteSummary) async {
-    try? await dependencies.repository.update(id: note.id, .favorite(!note.isFavorite))
+    do {
+      try await dependencies.repository.update(id: note.id, .favorite(!note.isFavorite))
+    } catch {
+      Logger.app.error("Favorite failed: \(error.logCode, privacy: .public)")
+      router.present(.storageFailure)
+    }
     await reload()
   }
 
@@ -266,7 +271,7 @@ final class LibraryModel {
       try await dependencies.delete(id)
     } catch {
       // Still in the library, so its quiz answers stay too.
-      Logger.app.error("Delete failed: \(error.localizedDescription, privacy: .public)")
+      Logger.app.error("Delete failed: \(error.logCode, privacy: .public)")
       await reload()
       router.present(.deleteFailure)
       return

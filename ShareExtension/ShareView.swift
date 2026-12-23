@@ -13,15 +13,16 @@ final class ShareModel {
   }
 
   private(set) var state: State = .saving
-  private(set) var typeIdentifiers: [String] = []
   /// The note is being written for the app; closing now would cut that short.
   private(set) var isHandingOver = false
   private var isCancelled = false
+  private var items: [NSExtensionItem] = []
   /// Kept so a temporary write failure can be retried without re-reading the item.
   private var payload: SharedPayload?
 
   func start(with items: [NSExtensionItem]) async {
-    typeIdentifiers = items.flatMap { $0.attachments ?? [] }.flatMap(\.registeredTypeIdentifiers)
+    self.items = items
+    state = .saving
     do {
       let payload = try await ShareIntake.read(items)
       try await ShareIntake.validate(payload)
@@ -35,7 +36,7 @@ final class ShareModel {
   /// Try Again after a temporary failure. A second tap finds the first one saving.
   func retry() async {
     guard canRetry else { return }
-    await deliver()
+    if payload == nil { await start(with: items) } else { await deliver() }
   }
 
   /// Writes the validated item to the App Group inbox.
@@ -61,7 +62,7 @@ final class ShareModel {
   }
 
   var canRetry: Bool {
-    if case .failed(let error) = state { return error.isRetryable && payload != nil }
+    if case .failed(let error) = state { return error.isRetryable }
     return false
   }
 }
@@ -77,18 +78,6 @@ struct ShareView: View {
       List {
         Section {
           status
-        }
-        Section {
-          DisclosureGroup {
-            ForEach(model.typeIdentifiers, id: \.self) { identifier in
-              Text(verbatim: identifier)
-                .font(.caption.monospaced())
-                .textSelection(.enabled)
-            }
-            ExtensionLocalizationProbe()
-          } label: {
-            Text(.ShareExtension.detailsHeader)
-          }
         }
       }
       .navigationTitle(Text(.ShareExtension.title))
@@ -169,6 +158,7 @@ struct ShareView: View {
     case .tooLarge: .ShareExtension.tooLarge
     case .rejected(let reason): rejection(reason)
     case .inboxUnavailable: .ShareExtension.inboxUnavailable
+    case .readFailed: .ShareExtension.readFailed
     case .writeFailed: .ShareExtension.writeFailed
     }
   }
@@ -186,28 +176,5 @@ struct ShareView: View {
       case .plainText, .empty, .htmlDocument: .ShareExtension.rejectedPlainText
       }
     }
-  }
-}
-
-/// K1 catalog experiment, kept in Details for device checks (ADR-0004): the extension's
-/// own catalog resolves in several languages.
-private struct ExtensionLocalizationProbe: View {
-  private static let probeLocales = ["en", "de", "ja", "tr"]
-
-  var body: some View {
-    ForEach(Self.probeLocales, id: \.self) { identifier in
-      LabeledContent {
-        Text(verbatim: Self.localizedDone(in: identifier))
-      } label: {
-        Text(verbatim: identifier)
-          .monospaced()
-      }
-    }
-  }
-
-  private static func localizedDone(in identifier: String) -> String {
-    var resource = LocalizedStringResource.ShareExtension.done
-    resource.locale = Locale(identifier: identifier)
-    return String(localized: resource)
   }
 }

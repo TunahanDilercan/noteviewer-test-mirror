@@ -48,6 +48,7 @@ jobs:
       # This machine is slower than the one the default limits were measured on.
       APP_LIMIT: 45
       UI_LIMIT: 90
+      SETTLE_MINUTES: 12
     steps:
       - uses: actions/checkout@v4
       - name: Select newest stable Xcode

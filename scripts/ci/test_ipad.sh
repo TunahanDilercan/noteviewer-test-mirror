@@ -8,8 +8,9 @@ if ! scripts/ci/ipad_ready.sh; then
   exit 1
 fi
 DEST="$(scripts/ci/sim_destination.sh iPad 2>>build/destinations.txt)"
-scripts/ci/timed.sh "UI tests (iPad)" scripts/ci/limit.sh "${UI_LIMIT:-40}" xcodebuild test-without-building \
+scripts/ci/timed.sh "Simulator start (iPad)" scripts/ci/settle_simulator.sh "$DEST"
+scripts/ci/timed.sh "UI tests (iPad)" scripts/ci/run_tests.sh "${UI_LIMIT:-40}" build/iPadTests.xcresult \
+  xcodebuild test-without-building \
   -project "${PROJECT:-HTMLAIViewer.xcodeproj}" -scheme "${SCHEME:-HTMLAIViewer}" \
   -destination "$DEST" -derivedDataPath build/DerivedData \
-  "-only-testing:${IPAD_ONLY:-HTMLAIViewerUITests}" \
-  -resultBundlePath build/iPadTests.xcresult CODE_SIGNING_ALLOWED=NO
+  "-only-testing:${IPAD_ONLY:-HTMLAIViewerUITests}" CODE_SIGNING_ALLOWED=NO

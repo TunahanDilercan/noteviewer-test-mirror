@@ -29,6 +29,10 @@ enum InkInput: Equatable {
 final class InkCanvasView: PKCanvasView {
   var currentHint: (() -> String)?
 
+  /// The note's history instead of the window's (`InkUndoManager`).
+  var history: UndoManager?
+  override var undoManager: UndoManager? { history }
+
   /// The canvas has the focus for the tool picker, not for typing: without this the
   /// keyboard came up when a menu opened over the page.
   private let noKeyboard = UIView()
