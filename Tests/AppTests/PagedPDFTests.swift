@@ -80,6 +80,8 @@ struct PagedPDFTests {
 
   /// What a student searches or copies in the exported PDF. In the scripts below a letter
   /// has several shapes or changes its place, and PDF text does not promise its order.
+  /// In Armenian it is only the question sign over a letter, which becomes one unknown sign
+  /// with it. Of 12 rules only another font helped (run 51554638748), and a note keeps its own.
   @Test("The sample can be read back from the PDF", arguments: SampleNote.languages)
   func sampleTextIsReadable(language: String) async throws {
     let sample = try SampleNote(language: language)
@@ -93,30 +95,6 @@ struct PagedPDFTests {
       }
     } else {
       #expect(missing.isEmpty, "\(text)")
-    }
-  }
-
-  /// Measures how a PDF can name the Armenian question sign, which stands over a letter:
-  /// "\u{53B}\u{55E}" comes back as one unknown sign. Prints what each rule gives.
-  @Test(
-    "Armenian question words in a PDF",
-    arguments: [
-      "", "-webkit-locale:auto", "font-variant-ligatures:none", "font-kerning:none",
-      "text-rendering:optimizeSpeed", "letter-spacing:0.01px",
-      #"font-feature-settings:"liga" 0,"clig" 0,"calt" 0,"rlig" 0"#,
-      #"font-feature-settings:"ccmp" 0"#, #"font-feature-settings:"mark" 0"#,
-      "font-family:Mshtakan", #"font-family:"Noto Sans Armenian""#, "font-family:Helvetica",
-    ])
-  func armenianQuestionWords(rule: String) async throws {
-    let words = "\u{53B}\u{55E}\u{576}\u{579}\u{576} \u{578}\u{55E}\u{580}\u{576}"
-    let html = """
-      <!DOCTYPE html><html lang="hy"><head><style>body{font-family:-apple-system}p{\(rule)}
-      </style></head><body><p>\(words)</p></body></html>
-      """
-    let pdf = try await pagedPDF(SandboxPreparer.prepare(html))
-    let page = plain(PDFDocument(data: pdf)?.page(at: 0)?.string ?? "")
-    withKnownIssue("measured, not decided", isIntermittent: true) {
-      #expect(page.contains(plain(words)), "rule '\(rule)' gives \(page)")
     }
   }
 
