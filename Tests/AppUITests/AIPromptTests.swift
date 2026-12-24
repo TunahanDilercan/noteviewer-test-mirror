@@ -88,6 +88,9 @@ final class AIPromptTests: XCTestCase {
     item.tap()
     XCTAssertTrue(app.staticTexts["aiPrompt.text"].waitForExistence(timeout: 30))
     try AccessibilityAudit.run(on: app, overSheet: true)
+    // The prompt continues below the sheet's edge: audit its end too.
+    scrollUntilHittable(app.buttons["aiPrompt.pasteReply"], in: app)
+    try AccessibilityAudit.run(on: app, overSheet: true)
     XCUIDevice.shared.orientation = .portrait
   }
 

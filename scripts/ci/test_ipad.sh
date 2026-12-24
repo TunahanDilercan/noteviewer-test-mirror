@@ -1,7 +1,10 @@
 #!/usr/bin/env bash
 # UI tests on the newest iPad simulator, with the build `test_iphone.sh` made.
-# IPAD_ONLY (optional): one test identifier; default: all UI tests.
+# IPAD_ONLY (optional): test identifiers separated by spaces; default: all UI tests.
 set -uo pipefail
+
+selected=()
+for name in ${IPAD_ONLY:-HTMLAIViewerUITests}; do selected+=("-only-testing:$name"); done
 
 if ! scripts/ci/ipad_ready.sh; then
   echo "| UI tests (iPad): no test products | 0 | 1 |" >>build/timings.md
@@ -13,4 +16,4 @@ scripts/ci/timed.sh "UI tests (iPad)" scripts/ci/run_tests.sh "${UI_LIMIT:-40}" 
   xcodebuild test-without-building \
   -project "${PROJECT:-HTMLAIViewer.xcodeproj}" -scheme "${SCHEME:-HTMLAIViewer}" \
   -destination "$DEST" -derivedDataPath build/DerivedData \
-  "-only-testing:${IPAD_ONLY:-HTMLAIViewerUITests}" CODE_SIGNING_ALLOWED=NO
+  "${selected[@]}" CODE_SIGNING_ALLOWED=NO

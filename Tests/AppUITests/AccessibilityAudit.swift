@@ -22,6 +22,13 @@ enum AccessibilityAudit {
         // pixels it cannot see. Fully visible text is always checked.
         return true
       }
+      if issue.auditType == .textClipped, let element = issue.element,
+        continuesBelowOrAbove(element.frame, visible)
+      {
+        // Cut by the scroll view, not by its own frame: scrolling shows the rest. Text
+        // that is too wide is never accepted, and a test scrolls to audit it in full.
+        return true
+      }
       if overSheet, issue.element == nil,
         issue.compactDescription.localizedCaseInsensitiveContains("inaccessible text")
       {
@@ -67,6 +74,11 @@ enum AccessibilityAudit {
     }
     area.size.height -= bottomEdge
     return area
+  }
+
+  private static func continuesBelowOrAbove(_ frame: CGRect, _ visible: CGRect) -> Bool {
+    let fitsAcross = frame.minX >= visible.minX && frame.maxX <= visible.maxX
+    return fitsAcross && (frame.minY < visible.minY || frame.maxY > visible.maxY)
   }
 
   /// The iOS 26 scroll edge effect fades content near the bottom edge.
