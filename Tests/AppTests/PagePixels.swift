@@ -9,6 +9,8 @@ struct PagePixels {
 
   static let red: Colour = { $0 > 200 && $1 < 80 && $2 < 80 }
   static let blue: Colour = { $0 < 80 && $1 < 80 && $2 > 200 }
+  static let green: Colour = { $0 < 80 && $1 > 170 && $2 < 130 }
+  static let dark: Colour = { $0 < 80 && $1 < 80 && $2 < 80 }
 
   let width: Int
   let height: Int

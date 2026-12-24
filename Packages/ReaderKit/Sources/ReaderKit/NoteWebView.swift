@@ -71,6 +71,7 @@ public final class ReaderController {
   public func pagedPDF(paper: PaperSize = .preferred()) async -> Data? {
     guard let webView, await webView.responds(), !webView.isLoading else { return nil }
     await webView.settles()
+    await webView.keepsColoursOnPaper()
     // The wait can end because the page is stuck or was left.
     guard await webView.responds(), !webView.isLoading else { return nil }
     return PagedPDFRenderer.render(webView, paper: paper)

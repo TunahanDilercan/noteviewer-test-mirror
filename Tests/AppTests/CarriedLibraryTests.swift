@@ -125,7 +125,42 @@ struct CarriedLibraryTests {
     #expect(page.rows(with: PagePixels.red) > 40)
   }
 
-  /// A game or a clock never stops; its page is taken as it is, without a long wait.
+  /// Drawings without a canvas, and content a script adds a moment later.
+  @Test(
+    "What a script draws or adds after loading is on paper",
+    arguments: [
+      """
+      <svg width="300" height="300"><rect width="100" height="0" fill="#ff0000"/></svg><script>
+      const bar = document.querySelector('rect');
+      let start;
+      requestAnimationFrame(function grow(time) {
+        start ??= time;
+        const height = Math.min(300, (time - start) / 5);
+        bar.setAttribute('height', height);
+        if (height < 300) requestAnimationFrame(grow);
+      });
+      </script>
+      """,
+      """
+      <div style="width: 100px; background: #ff0000"></div><script>
+      setTimeout(() => { document.querySelector('div').style.height = '300px'; }, 300);
+      </script>
+      """,
+    ])
+  func scriptedContentIsOnThePage(body: String) async throws {
+    let still = """
+      <!DOCTYPE html><html><head><title>Still</title></head><body>
+      <div style="width: 100px; height: 300px; background: #ff0000"></div></body></html>
+      """
+    let scripted =
+      "<!DOCTYPE html><html><head><title>Late</title></head><body>\(body)</body></html>"
+    let height = try await firstPage(of: still).rows(with: PagePixels.red)
+    let page = try await firstPage(of: scripted)
+    #expect(height > 100)
+    #expect(abs(page.rows(with: PagePixels.red) - height) <= 2)
+  }
+
+  /// A game never stops; its page is taken as it is, without a long wait.
   @Test("A page that never stops moving still becomes a page")
   func restlessPageIsTaken() async throws {
     let start = ContinuousClock.now

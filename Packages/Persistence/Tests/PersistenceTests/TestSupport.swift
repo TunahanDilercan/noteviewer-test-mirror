@@ -39,7 +39,7 @@ enum Samples {
     """
 
   static let cdn = """
-    <!doctype html><html><head><script src="https://cdn.tailwindcss.com"></script></head>
+    <!doctype html><html><head><script src="https://cdn.jsdelivr.net/npm/mermaid@11"></script></head>
     <body><p>x</p></body></html>
     """
 }

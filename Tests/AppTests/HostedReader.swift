@@ -16,7 +16,7 @@ final class HostedReader {
   private let window: UIWindow
   private let folder: URL
 
-  init(html: String) async throws {
+  init(html: String, style: UIUserInterfaceStyle = .light) async throws {
     folder = FileManager.default.temporaryDirectory.appending(path: "Malicious-\(UUID())")
     try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
     let render = folder.appending(path: "render.html")
@@ -25,6 +25,7 @@ final class HostedReader {
     let scene = try #require(
       UIApplication.shared.connectedScenes.compactMap { $0 as? UIWindowScene }.first)
     window = UIWindow(windowScene: scene)
+    window.overrideUserInterfaceStyle = style
     let rules = try await ContentRules.offline()
     let reader = NoteWebView(
       noteID: noteID, pageZoom: 1, contentRules: rules,
