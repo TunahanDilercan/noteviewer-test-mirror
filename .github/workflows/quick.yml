@@ -34,11 +34,18 @@ jobs:
           - name: tour-ipad
             only: none
             ipad: true
+          - name: languages-1
+            only: HTMLAIViewerUITests/LanguageTourTests
+            languages: he ur fa fi my km si
+          - name: languages-2
+            only: HTMLAIViewerUITests/LanguageTourTests
+            languages: hi th ja ka am lo ta
     defaults:
       run:
         shell: bash
     env:
       ONLY_TESTING: ${{ matrix.only }}
+      TEST_RUNNER_TOUR_LANGUAGES: ${{ matrix.languages }}
       IPAD_ONLY: HTMLAIViewerUITests/ScreenTourTests
       UI_LIMIT: 40
       SETTLE_MINUTES: 12
