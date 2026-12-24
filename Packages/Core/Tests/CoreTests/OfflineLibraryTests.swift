@@ -122,18 +122,22 @@ struct OfflineLibraryTests {
     }
   }
 
+  /// The pieces are named, not the finished note: a test writes its arguments to the log,
+  /// and one line of 2 MB held a GitHub job for almost two hours.
   @Test(
     "A large note is scanned in linear time",
     arguments: [
-      "katex <img src='data:image/png;base64," + String(repeating: "QUJD", count: 500_000) + "'>",
-      "katex " + String(repeating: "<a ", count: 100_000),
-      "katex " + String(repeating: "<!-", count: 100_000),
-      String(repeating: "<script></scripture>", count: 50_000) + "katex",
+      ("katex <img src='data:image/png;base64,", "QUJD", 500_000, "'>"),
+      ("katex ", "<a ", 100_000, ""),
+      ("katex ", "<!-", 100_000, ""),
+      ("", "<script></scripture>", 50_000, "katex"),
     ])
-  func largeNote(html: String) {
-    let start = ContinuousClock.now
-    #expect(OfflineLibrary.localize(html) == html)
-    #expect(ContinuousClock.now - start < .seconds(5))
+  func largeNote(start: String, piece: String, count: Int, end: String) {
+    let html = start + String(repeating: piece, count: count) + end
+    let began = ContinuousClock.now
+    let isUnchanged = OfflineLibrary.localize(html) == html
+    #expect(isUnchanged)
+    #expect(ContinuousClock.now - began < .seconds(5))
   }
 
   // MARK: - The files themselves (carried by ReaderKit)
