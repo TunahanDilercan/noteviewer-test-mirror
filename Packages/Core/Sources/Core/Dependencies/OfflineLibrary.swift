@@ -2,8 +2,9 @@
 /// network (docs/09 §5.4, docs/12 step 3.2). Only the render copy is changed; the
 /// original keeps its CDN address and still works in the browser it is sent to.
 ///
-/// KaTeX is the only one: formulas in study notes. One fixed version stands in for
-/// every version a note may ask for (see `OfflineLibraries/katex/README.md`).
+/// KaTeX (formulas), Chart.js (charts) and Tailwind (the whole look of a page): without
+/// them an AI-made note loses content or falls apart. One fixed version stands in for the
+/// versions it can draw; the README beside each library says which and why.
 public enum OfflineLibrary {
   /// Bundled files live under this path on every note's own origin.
   static let root = "/_lib/"
@@ -25,13 +26,18 @@ public enum OfflineLibrary {
   /// at the bundled files. Everything else stays byte for byte.
   static func localize(_ html: String) -> String {
     let source = Array(html.utf8)
-    guard source.offset(before: "katex", from: 0) < source.count else { return html }
+    // Most notes load none of them and are not read tag by tag.
+    let isMentioned = ["katex", "chart.js", "tailwindcss"].contains {
+      source.offset(before: $0, from: 0) < source.count
+    }
+    guard isMentioned else { return html }
     var result: [UInt8] = []
     var copied = 0
     for tag in StartTag.scan(source) {
       guard let address = tag.attribute(tag.name == "script" ? "src" : "href"),
         ["script", "link"].contains(tag.name), let value = address.value,
-        let path = localPath(for: String(decoding: source[value], as: UTF8.self))
+        let path = localPath(for: String(decoding: source[value], as: UTF8.self)),
+        path.hasSuffix(".js") ? tag.loadsScript(in: source) : true
       else { continue }
       // `integrity` is the checksum of the CDN's file and would block ours;
       // `crossorigin` has no meaning on the note's own origin.
@@ -52,24 +58,49 @@ public enum OfflineLibrary {
   /// Hosts differ (jsDelivr, unpkg, cdnjs and its mirrors), the end of the path does
   /// not: `…/katex@0.16.11/dist/katex.min.js`, `…/KaTeX/0.16.9/katex.min.js`.
   static func localPath(for address: String) -> String? {
-    let trimmed = address.trimmingPrefix(while: \.isWhitespace)
-    guard let scheme = trimmed.prefixMatch(of: /(?:https?:)?\/\//.ignoresCase()) else { return nil }
-    let path = trimmed[scheme.range.upperBound...].prefix { !"?#".contains($0) && !$0.isWhitespace }
-    var parts = path.split(separator: "/").dropFirst()
-    guard
-      let library = parts.lastIndex(where: {
-        $0.lowercased() == "katex" || $0.lowercased().hasPrefix("katex@")
-      })
+    guard let address = CDNAddress(address),
+      let name = katex(address) ?? chartJS(address) ?? tailwind(address),
+      fileNames.contains(name)
     else { return nil }
-    parts = parts[(library + 1)...]
-    if parts.first?.first?.isNumber == true { parts = parts.dropFirst() }
-    if parts.first == "dist" { parts = parts.dropFirst() }
-    var name = "katex/" + parts.joined(separator: "/")
+    return root + name
+  }
+
+  private static func katex(_ address: CDNAddress) -> String? {
+    guard let file = address.file(ofPackage: "katex") else { return nil }
+    var name = "katex/" + file.path
     // The readable and the minified file do the same.
     for kind in [".js", ".css"] where name.hasSuffix(kind) && !name.hasSuffix(".min" + kind) {
       name = name.dropLast(kind.count) + ".min" + kind
     }
-    return fileNames.contains(name) ? root + name : nil
+    return name
+  }
+
+  /// Versions 3 and 4 only: 2 writes its options differently and would draw a wrong chart.
+  private static func chartJS(_ address: CDNAddress) -> String? {
+    guard let file = address.file(ofPackage: "chart.js"),
+      file.isOpen || [3, 4].contains(file.major),
+      // Every name one of the two gave its browser build. `+esm` and `chart.esm.js` are
+      // modules and need another file.
+      ["", "chart.js", "chart.min.js", "chart.umd.js", "chart.umd.min.js"]
+        .contains(file.path.lowercased())
+    else { return nil }
+    return "chartjs/chart.umd.min.js"
+  }
+
+  /// The builds that make the styles in the page. The finished style sheets of version 2
+  /// (`tailwind.min.css`) are something else.
+  private static func tailwind(_ address: CDNAddress) -> String? {
+    if address.host == "cdn.tailwindcss.com" {
+      let isVersion3 = address.parts.isEmpty || address.parts[0].split(separator: ".").first == "3"
+      guard isVersion3, address.parts.count < 2 else { return nil }
+      let hasPlugins = address.query.contains(/(?:^|&)plugins=[^&]/)
+      return hasPlugins ? "tailwindcss/play-3-plugins.js" : "tailwindcss/play-3.js"
+    }
+    guard let file = address.file(ofPackage: "browser", scope: "@tailwindcss"),
+      file.isOpen || file.major == 4,
+      ["", "index.global.js", "index.global.min.js"].contains(file.path)
+    else { return nil }
+    return "tailwindcss/browser-4.js"
   }
 
   /// The bundled files (ReaderKit's `OfflineLibraries` folder; a test compares them).
@@ -84,6 +115,20 @@ public enum OfflineLibrary {
     let files =
       ["katex.min.js", "katex.min.css", "contrib/auto-render.min.js", "contrib/mhchem.min.js"]
       + fonts.map { "fonts/KaTeX_\($0).woff2" }
-    return Set(files.map { "katex/" + $0 })
+    return Set(
+      files.map { "katex/" + $0 } + [
+        "chartjs/chart.umd.min.js", "tailwindcss/play-3.js", "tailwindcss/play-3-plugins.js",
+        "tailwindcss/browser-4.js",
+      ])
   }()
+}
+
+extension StartTag {
+  /// Whether the tag's address is used as a script. `<link rel="preconnect">` to a script's
+  /// host is not, and a style sheet link would read the script as styles.
+  fileprivate func loadsScript(in source: [UInt8]) -> Bool {
+    guard name == "link" else { return true }
+    guard let rel = attribute("rel")?.value else { return false }
+    return String(decoding: source[rel], as: UTF8.self).lowercased().contains("preload")
+  }
 }

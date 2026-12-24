@@ -55,6 +55,9 @@ struct ReaderScreen: View {
     content
       .navigationTitle(title)
       .navigationBarTitleDisplayMode(.inline)
+      // Beside undo and redo a narrow bar has room for a letter or two of the title; the
+      // More menu starts with the whole name.
+      .toolbar(removing: isCompact && isWriting ? .title : nil)
       .toolbar { toolbarContent }
       .task(id: note.id) { await prepare() }
       .onChange(of: pageZoom) { _, zoom in saveReadingState(zoom: zoom) }

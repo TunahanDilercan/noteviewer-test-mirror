@@ -86,6 +86,7 @@ jobs:
           xcrun swift-format lint --strict --recursive App ShareExtension Packages Tests
           swiftlint lint --strict
           python3 scripts/l10n_check.py
+          python3 scripts/libraries_check.py
           scripts/ci/verify_identifiers.sh
       - name: Build and test (iPhone)
         if: ${{ !matrix.packages }}

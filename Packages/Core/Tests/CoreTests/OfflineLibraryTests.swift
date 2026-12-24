@@ -3,7 +3,8 @@ import Testing
 
 @testable import Core
 
-/// Notes that load KaTeX from a CDN get the bundled copy in their render copy.
+/// Notes that load KaTeX, Chart.js or Tailwind from a CDN get the bundled copy in their
+/// render copy.
 @Suite("Offline libraries")
 struct OfflineLibraryTests {
   @Test(
@@ -33,13 +34,88 @@ struct OfflineLibraryTests {
   }
 
   @Test(
+    "Chart.js 3, 4 and addresses without a version map to the bundled file",
+    arguments: [
+      "https://cdn.jsdelivr.net/npm/chart.js",
+      "https://cdn.jsdelivr.net/npm/chart.js/",
+      "https://cdn.jsdelivr.net/npm/chart.js@4",
+      "https://cdn.jsdelivr.net/npm/chart.js@^4.4.0",
+      "https://cdn.jsdelivr.net/npm/chart.js@latest/dist/chart.umd.min.js",
+      "https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.js",
+      "https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js",
+      "https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.js",
+      "https://cdn.jsdelivr.net/gh/chartjs/Chart.js@4.4.0/dist/chart.umd.js",
+      "https://unpkg.com/chart.js",
+      "//unpkg.com/chart.js@4.4.0/dist/chart.umd.js?module=0#x",
+      "https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.9.1/chart.min.js",
+      "HTTPS://CDNJS.CLOUDFLARE.COM/ajax/libs/Chart.js/3.9.1/Chart.min.js",
+    ])
+  func mapsChartJS(address: String) {
+    #expect(OfflineLibrary.localPath(for: address) == "/_lib/chartjs/chart.umd.min.js")
+  }
+
+  @Test(
+    "Every Tailwind address gets the version it asks for",
+    arguments: [
+      ("https://cdn.tailwindcss.com", "play-3.js"),
+      ("https://cdn.tailwindcss.com/", "play-3.js"),
+      ("//cdn.tailwindcss.com/3.4.17", "play-3.js"),
+      ("https://cdn.tailwindcss.com/3.3.0?plugins=", "play-3.js"),
+      ("https://cdn.tailwindcss.com?plugins=typography", "play-3-plugins.js"),
+      ("https://cdn.tailwindcss.com/?plugins=forms,container-queries", "play-3-plugins.js"),
+      ("https://cdn.tailwindcss.com/3.4.1?x=1&plugins=forms@0.5.7", "play-3-plugins.js"),
+      ("https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4", "browser-4.js"),
+      ("https://unpkg.com/@tailwindcss/browser@4.1.11", "browser-4.js"),
+      ("https://cdn.jsdelivr.net/npm/@tailwindcss/browser", "browser-4.js"),
+      (
+        "https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1/dist/index.global.min.js",
+        "browser-4.js"
+      ),
+    ])
+  func mapsTailwind(address: String, file: String) {
+    #expect(OfflineLibrary.localPath(for: address) == "/_lib/tailwindcss/" + file)
+  }
+
+  /// A wrong version draws a wrong chart or look; the note then says what is missing.
+  @Test(
+    "Versions and builds the app does not carry are left alone",
+    arguments: [
+      "https://cdn.jsdelivr.net/npm/chart.js@2.9.4/dist/Chart.min.js",
+      "https://cdn.jsdelivr.net/npm/chart.js@2",
+      "https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.bundle.min.js",
+      "https://cdn.jsdelivr.net/npm/chart.js@5",
+      "https://cdn.jsdelivr.net/npm/chart.js@40.1",
+      "https://cdn.jsdelivr.net/npm/chart.js@next",
+      "https://cdn.jsdelivr.net/npm/chart.js/+esm",
+      "https://cdn.jsdelivr.net/npm/chart.js@4.4.0/auto/+esm",
+      "https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.esm.min.js",
+      "https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/helpers.js",
+      "https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2",
+      "https://esm.sh/chart.js",
+      "https://example.com/js/chart.js",
+      "https://cdn.tailwindcss.com/2.2.19",
+      "https://cdn.tailwindcss.com/30",
+      "https://cdn.tailwindcss.com/3.4.17/other.js",
+      "https://cdn.tailwindcss.com.example.com",
+      "https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css",
+      "https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css",
+      "https://cdn.jsdelivr.net/npm/@tailwindcss/browser@5",
+      "https://cdn.jsdelivr.net/npm/@other/browser@4",
+      "https://cdn.jsdelivr.net/npm/browser@4",
+    ])
+  func leavesOtherVersions(address: String) {
+    #expect(OfflineLibrary.localPath(for: address) == nil)
+  }
+
+  @Test(
     "Other addresses are left alone",
     arguments: [
-      "https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.js",
+      "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js",
       "https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.mjs",
       "https://cdn.jsdelivr.net/npm/react-katex@3/dist/katex.min.js",
       "https://example.com/katex.min.js",
-      "https://katex/dist",
+      "https://katex/dist", "https://", "https:///npm/chart.js", "//", "chart.js",
       "katex/katex.min.js",
       "",
     ])
@@ -54,6 +130,7 @@ struct OfflineLibraryTests {
       "/_lib/katex/LICENSE", "/_lib/katex/../../Info.plist",
       "/_lib/katex/fonts/../katex.min.js", "/_lib/katex/fonts/KaTeX_Main-Regular.ttf",
       "/_lib/katex/fonts/KaTeX_Missing-Regular.woff2",
+      "/_lib/chartjs/README.md", "/_lib/tailwindcss/LICENSE", "/_lib/tailwindcss/browser-3.js",
     ])
   func servesNothingElse(path: String) {
     #expect(OfflineLibrary.file(atPath: path) == nil)
@@ -68,7 +145,7 @@ struct OfflineLibraryTests {
       <script defer src=\(base)/katex.min.js crossorigin integrity='sha384-b'></script>
       <script defer src="\(base)/contrib/auto-render.min.js"
         onload="[1].map(x => renderMathInElement(document.body))"></script>
-      <script src="https://cdn.tailwindcss.com" integrity="sha384-c"></script>
+      <script src="https://unpkg.com/mermaid@11" integrity="sha384-c"></script>
       </head><body><p>Formül \\( a > b \\) – 光</p></body></html>
       """
     let expected = """
@@ -77,10 +154,32 @@ struct OfflineLibraryTests {
       <script defer src="/_lib/katex/katex.min.js"  ></script>
       <script defer src="/_lib/katex/contrib/auto-render.min.js"
         onload="[1].map(x => renderMathInElement(document.body))"></script>
-      <script src="https://cdn.tailwindcss.com" integrity="sha384-c"></script>
+      <script src="https://unpkg.com/mermaid@11" integrity="sha384-c"></script>
       </head><body><p>Formül \\( a > b \\) – 光</p></body></html>
       """
     #expect(OfflineLibrary.localize(html) == expected)
+  }
+
+  @Test("Charts and styles are pointed at the bundled files, the note's own setup stays")
+  func rewritesChartAndTailwindTags() {
+    let html = """
+      <link rel="preconnect" href="https://cdn.tailwindcss.com">
+      <link rel="stylesheet" href="https://cdn.tailwindcss.com">
+      <link rel="preload" as="script" href="https://cdn.jsdelivr.net/npm/chart.js">
+      <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+      <script>tailwind.config = { theme: {} }; const s = "https://cdn.tailwindcss.com";</script>
+      <script type="text/javascript" SRC='https://cdn.jsdelivr.net/npm/chart.js' async></script>
+      """
+    let expected = """
+      <link rel="preconnect" href="https://cdn.tailwindcss.com">
+      <link rel="stylesheet" href="https://cdn.tailwindcss.com">
+      <link rel="preload" as="script" href="/_lib/chartjs/chart.umd.min.js">
+      <script src="/_lib/tailwindcss/play-3-plugins.js"></script>
+      <script>tailwind.config = { theme: {} }; const s = "https://cdn.tailwindcss.com";</script>
+      <script type="text/javascript" src="/_lib/chartjs/chart.umd.min.js" async></script>
+      """
+    #expect(OfflineLibrary.localize(html) == expected)
+    #expect(OfflineLibrary.localize(expected) == expected, "a second pass changes nothing")
   }
 
   @Test(
@@ -100,6 +199,21 @@ struct OfflineLibraryTests {
     #expect(OfflineLibrary.localize(html) == html)
   }
 
+  @Test(
+    "A note that loads a carried library needs no network; its original stays as it was",
+    arguments: [
+      "https://cdn.jsdelivr.net/npm/chart.js", "https://cdn.tailwindcss.com",
+      "https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4",
+    ])
+  func carriedLibraryWorksOffline(address: String) throws {
+    let page =
+      "<!DOCTYPE html><html><head><title>Not</title><script src=\"\(address)\"></script></head></html>"
+    let note = try DocumentPreparer.prepare(.file(Data(page.utf8), filename: nil))
+    #expect(!note.requiresNetwork)
+    #expect(!note.render.contains(address))
+    #expect(note.original == Data(page.utf8))
+  }
+
   @Test("A KaTeX note needs no network any more; its original keeps the CDN address")
   func noteWorksOffline() throws {
     let page = """
@@ -114,7 +228,7 @@ struct OfflineLibraryTests {
 
     // Something the app does not carry still says so, also next to KaTeX.
     for other in [
-      "<script src=\"https://cdn.tailwindcss.com\"></script>",
+      "<script src=\"https://cdn.jsdelivr.net/npm/chart.js@2.9.4\"></script>",
       "<style>@import url(https://unpkg.com/katex@0.16.11/dist/katex.min.css);</style>",
     ] {
       let mixed = page.replacingOccurrences(of: "</head>", with: other + "</head>")
@@ -131,6 +245,7 @@ struct OfflineLibraryTests {
       ("katex ", "<a ", 100_000, ""),
       ("katex ", "<!-", 100_000, ""),
       ("", "<script></scripture>", 50_000, "katex"),
+      ("<script src='https://cdn.jsdelivr.net/npm/chart.js@2", "/chart.js", 50_000, "'></script>"),
     ])
   func largeNote(start: String, piece: String, count: Int, end: String) {
     let html = start + String(repeating: piece, count: count) + end

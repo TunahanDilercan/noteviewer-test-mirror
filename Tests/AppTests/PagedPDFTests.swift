@@ -45,8 +45,8 @@ struct PagedPDFTests {
     // The render copy the reader loads, with the sandbox prefix and its print rule.
     let pdf = try await pagedPDF(SandboxPreparer.prepare(html))
     let document = try #require(PDFDocument(data: pdf))
-    let first = try redRows(in: try #require(document.page(at: 0)))
-    let second = try redRows(in: try #require(document.page(at: 1)))
+    let first = try PagePixels(try #require(document.page(at: 0))).rows(with: PagePixels.red)
+    let second = try PagePixels(try #require(document.page(at: 1))).rows(with: PagePixels.red)
     #expect(second > 0, "\(name): the diagram is on page 2")
     if expectCut {
       #expect(first > 0, "\(name): a plain block is cut (else the layout missed the break)")
@@ -192,40 +192,5 @@ struct PagedPDFTests {
       try await Task.sleep(for: .milliseconds(100))
     }
     Issue.record("web view did not finish loading")
-  }
-
-  /// Rows of the page (1 px per point) that contain clearly red pixels.
-  private func redRows(in page: PDFPage) throws -> Int {
-    let size = page.bounds(for: .mediaBox).size
-    let width = Int(size.width)
-    let height = Int(size.height)
-    var pixels = [UInt8](repeating: 0, count: width * height * 4)
-    let drawn: Bool = pixels.withUnsafeMutableBytes { buffer in
-      guard
-        let context = CGContext(
-          data: buffer.baseAddress, width: width, height: height, bitsPerComponent: 8,
-          bytesPerRow: width * 4, space: CGColorSpaceCreateDeviceRGB(),
-          bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)
-      else { return false }
-      context.setFillColor(UIColor.white.cgColor)
-      context.fill(CGRect(x: 0, y: 0, width: width, height: height))
-      page.draw(with: .mediaBox, to: context)
-      return true
-    }
-    try #require(drawn, "bitmap context")
-    var rows = 0
-    for row in 0..<height {
-      let start = row * width * 4
-      for column in stride(from: 0, to: width * 4, by: 4) {
-        let red = pixels[start + column]
-        let green = pixels[start + column + 1]
-        let blue = pixels[start + column + 2]
-        if red > 200, green < 80, blue < 80 {
-          rows += 1
-          break
-        }
-      }
-    }
-    return rows
   }
 }

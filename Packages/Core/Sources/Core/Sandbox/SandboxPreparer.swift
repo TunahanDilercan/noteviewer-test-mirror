@@ -9,8 +9,8 @@ public enum SandboxPreparer {
   /// Bump when the prefix changes, so stored render copies are regenerated
   /// (`isCurrent`). 2: print rule for diagrams and the version marker. 3: bundled
   /// libraries (`OfflineLibrary`). 4: Turkish text in a PDF can be searched and copied.
-  /// 5: Bulgarian text too. 6: Serbian.
-  public static let version = 6
+  /// 5: Bulgarian text too. 6: Serbian. 7: bundled Chart.js and Tailwind.
+  public static let version = 7
 
   /// Names the prefix version inside the render copy.
   public static var marker: String { "<meta name=\"note-sandbox\" content=\"\(version)\">" }

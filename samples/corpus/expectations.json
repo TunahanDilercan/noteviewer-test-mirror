@@ -35,6 +35,27 @@
       "file": "en-chart-chartjs-cdn.html",
       "title": "Population Growth",
       "language": "en",
+      "requiresNetwork": false,
+      "addsViewport": false,
+      "pasted": false,
+      "legacyEncoding": false,
+      "origin": "hand-written look-alike"
+    },
+    {
+      "file": "tr-quiz-tailwind-cdn.html",
+      "title": "Hücre Testi",
+      "language": "tr",
+      "requiresNetwork": false,
+      "addsViewport": false,
+      "contains": "src=\"/_lib/tailwindcss/play-3.js\"",
+      "pasted": false,
+      "legacyEncoding": false,
+      "origin": "hand-written look-alike"
+    },
+    {
+      "file": "en-diagram-mermaid-cdn.html",
+      "title": "Water Cycle",
+      "language": "en",
       "requiresNetwork": true,
       "addsViewport": false,
       "pasted": false,

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hücre Testi</title>
+<!-- Hand-written look-alike of a quiz styled with the Tailwind Play CDN (not a real
+     export). Without the library the page has no layout and no colours. -->
+<link rel="preconnect" href="https://cdn.tailwindcss.com">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { theme: { extend: { colors: { marka: "#0b6e63" } } } };
+</script>
+</head>
+<body class="bg-slate-100 p-6">
+<main class="max-w-xl mx-auto bg-white rounded-2xl shadow p-6">
+  <h1 class="text-2xl font-bold text-marka">Hücre Testi</h1>
+  <p class="mt-4">Enerji üretiminden sorumlu organel hangisidir?</p>
+  <div class="mt-4 grid grid-cols-2 gap-4">
+    <button class="rounded-lg border p-4" data-right>Mitokondri</button>
+    <button class="rounded-lg border p-4">Ribozom</button>
+  </div>
+  <p id="result" class="hidden mt-4 font-semibold"></p>
+</main>
+<script>
+  document.querySelectorAll("button").forEach(button => button.addEventListener("click", () => {
+    const right = "right" in button.dataset;
+    button.classList.add(right ? "bg-green-500" : "bg-red-500", "text-white");
+    const result = document.getElementById("result");
+    result.textContent = right ? "Doğru!" : "Tekrar dene.";
+    result.classList.remove("hidden");
+  }));
+</script>
+</body>
+</html>
