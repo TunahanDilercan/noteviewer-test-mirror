@@ -7,6 +7,11 @@
 	<string>$(APP_GROUP_ID)</string>
 	<key>ProStoreEnabled</key>
 	<string>$(PRO_STORE_ENABLED)</string>
+	<!-- Read by SupportContacts; empty means the row is not shown. -->
+	<key>PrivacyPolicyURL</key>
+	<string>$(PRIVACY_POLICY_URL)</string>
+	<key>SupportEmail</key>
+	<string>$(SUPPORT_EMAIL)</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
 	<key>CFBundleDisplayName</key>

@@ -84,6 +84,7 @@ struct LibraryScreen: View {
     .sheet(isPresented: $router.isWelcomePresented, onDismiss: welcomeEnded) {
       WelcomeSheet { router.firstNotePlace = $0 }
     }
+    .supportSheet(isPresented: $router.isSupportPresented)
     .linkHelpAlert(isPresented: $isLinkHelpPresented, router: router)
     .userFacingErrorAlert($router.presentedError)
     .reminderPermissionAlert(isPresented: $router.isReminderPermissionMissing)

@@ -97,6 +97,16 @@ struct LibraryToolbar: ToolbarContent {
         }
       }
       .accessibilityIdentifier("library.menuLinkHelp")
+      Button {
+        router.isSupportPresented = true
+      } label: {
+        Label {
+          Text(.Support.title)
+        } icon: {
+          Image(systemName: "hand.raised")
+        }
+      }
+      .accessibilityIdentifier("library.menuSupport")
       if offersPro {
         Button {
           router.isProSheetPresented = true

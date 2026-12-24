@@ -15,6 +15,7 @@ final class AppRouter {
   /// because SwiftUI presents only one sheet at a time.
   var opensPasteAfterAIPrompt = false
   var isProSheetPresented = false
+  var isSupportPresented = false
   var isWelcomePresented = false
   /// A reminder was wanted but notifications are off for the app.
   var isReminderPermissionMissing = false
@@ -42,7 +43,8 @@ final class AppRouter {
   /// Something is shown over the library or the note.
   var isPresenting: Bool {
     isFileImporterPresented || isPasteSheetPresented || isAIPromptSheetPresented
-      || isProSheetPresented || isWelcomePresented || isReminderPermissionMissing
+      || isProSheetPresented || isSupportPresented || isWelcomePresented
+      || isReminderPermissionMissing
       || movingNote != nil || deletingNote != nil || presentedError != nil
   }
 
@@ -52,6 +54,7 @@ final class AppRouter {
     isPasteSheetPresented = false
     isAIPromptSheetPresented = false
     isProSheetPresented = false
+    isSupportPresented = false
     isWelcomePresented = false
     movingNote = nil
     selectedNoteID = noteID

@@ -37,6 +37,11 @@ expect "deployment target" "$(setting HTMLAIViewer IPHONEOS_DEPLOYMENT_TARGET)" 
 expect "pro store (Debug)" "$(setting HTMLAIViewer PRO_STORE_ENABLED Debug)" "YES"
 expect "pro store (Release)" "$(setting HTMLAIViewer PRO_STORE_ENABLED Release)" "NO"
 
+# Not needed for internal TestFlight, required for the App Store (guideline 5.1.1).
+for key in PRIVACY_POLICY_URL SUPPORT_EMAIL; do
+  [[ -n "$(read_setting Config/Identifiers.xcconfig "$key")" ]] || echo "WARN $key is not set"
+done
+
 if [[ $# -ge 1 ]]; then
   WORK="$(mktemp -d)"
   unzip -q "$1" -d "$WORK"

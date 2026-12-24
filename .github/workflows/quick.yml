@@ -23,7 +23,7 @@ jobs:
       matrix:
         include:
           - name: tour-iphone
-            only: HTMLAIViewerUITests/ScreenTourTests
+            only: HTMLAIViewerUITests/ScreenTourTests HTMLAIViewerUITests/SupportTests
           - name: pages
             only: >-
               HTMLAIViewerTests/FormulaNoteTests HTMLAIViewerTests/WritingPlaceTests HTMLAIViewerTests/PagedPDFTests
@@ -46,7 +46,7 @@ jobs:
     env:
       ONLY_TESTING: ${{ matrix.only }}
       TEST_RUNNER_TOUR_LANGUAGES: ${{ matrix.languages }}
-      IPAD_ONLY: HTMLAIViewerUITests/ScreenTourTests
+      IPAD_ONLY: HTMLAIViewerUITests/ScreenTourTests HTMLAIViewerUITests/SupportTests
       UI_LIMIT: 40
       SETTLE_MINUTES: 12
     steps:

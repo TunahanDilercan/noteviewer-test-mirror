@@ -17,6 +17,16 @@ enum UITestSupport {
   /// Tips cover other controls, so tests see them only with `-UITestTips`.
   static var allowsTips: Bool { !isInMemory || arguments.contains("-UITestTips") }
 
+  /// `-UITestContacts` and `-UITestNoContacts`: Privacy & Feedback with example addresses
+  /// or with none, whatever this build is configured with. Nil outside these tests.
+  static var contacts: (policy: String, address: String)? {
+    guard isInMemory else { return nil }
+    if arguments.contains("-UITestContacts") {
+      return ("https://example.com/privacy", "help@example.com")
+    }
+    return arguments.contains("-UITestNoContacts") ? ("", "") : nil
+  }
+
   /// `-UITestImportHTML <base64>`: a document to import on launch, so reader tests do
   /// not have to type HTML into the paste sheet.
   static var importHTML: String? {

@@ -4,3 +4,8 @@
 BUNDLE_ID_PREFIX = com.example.noteviewer
 APP_GROUP_ID = group.com.example.noteviewer
 DEVELOPMENT_TEAM = 
+
+// Shown in Privacy & Feedback; both are required before the App Store submission.
+// Two slashes start a comment here, so write the address as https:/$()/example.com/privacy
+PRIVACY_POLICY_URL =
+SUPPORT_EMAIL =
