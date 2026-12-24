@@ -9,8 +9,8 @@ public enum SandboxPreparer {
   /// Bump when the prefix changes, so stored render copies are regenerated
   /// (`isCurrent`). 2: print rule for diagrams and the version marker. 3: bundled
   /// libraries (`OfflineLibrary`). 4: Turkish text in a PDF can be searched and copied.
-  /// 5: Bulgarian text too.
-  public static let version = 5
+  /// 5: Bulgarian text too. 6: Serbian.
+  public static let version = 6
 
   /// Names the prefix version inside the render copy.
   public static var marker: String { "<meta name=\"note-sandbox\" content=\"\(version)\">" }
@@ -28,10 +28,11 @@ public enum SandboxPreparer {
   /// (22 variants measured in the simulator, run 51417845150).
   ///
   /// In Bulgarian the font has shapes of its own for many Cyrillic letters, and the whole
-  /// text came out as signs. A PDF shows the general shapes instead and can be read back.
+  /// text came out as signs. In Serbian it is one letter, "\u{431}". A PDF shows the general
+  /// shapes instead and can be read back.
   public static let printRule =
     "<style media=\"print\">svg,img,canvas,video,figure,table,pre,blockquote"
-    + "{break-inside:avoid}:lang(tr),:lang(az),:lang(bg){-webkit-locale:auto}</style>"
+    + "{break-inside:avoid}:lang(tr),:lang(az),:lang(bg),:lang(sr){-webkit-locale:auto}</style>"
 
   /// Whether a render copy was made by this version. `head` is the start of the file;
   /// the prefix sits within the first few hundred bytes.

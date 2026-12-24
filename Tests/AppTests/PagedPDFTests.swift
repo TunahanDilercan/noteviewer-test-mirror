@@ -87,9 +87,7 @@ struct PagedPDFTests {
     let document = try #require(PDFDocument(data: pdf))
     let text = plain((0..<document.pageCount).compactMap { document.page(at: $0)?.string }.joined())
     let missing = try sample.texts.filter { !text.contains(plain($0)) }
-    if ["ar", "he", "ur", "fa", "hi", "mr", "bn", "gu", "pa", "or", "ta", "te", "kn", "ml", "th"]
-      .contains(language)
-    {
+    if Self.shapedScripts.contains(language) {
       withKnownIssue("\(language): shaped scripts", isIntermittent: true) {
         #expect(missing.isEmpty, "\(text)")
       }
@@ -139,14 +137,21 @@ struct PagedPDFTests {
 
   // MARK: - Helpers
 
+  private static let shapedScripts: Set<String> = [
+    "ar", "ur", "fa", "hi", "mr", "ne", "bn", "gu", "pa", "or", "ta", "te", "kn", "ml",
+    "si", "th", "lo", "km", "my",
+  ]
+
   /// Text without spaces, line breaks and HTML escapes, to compare a page with its source.
   /// The system font draws some letters of two alphabets with one shape, and the PDF names
   /// only one of them: Cyrillic "\u{43A}" comes back as "\u{138}", Vietnamese "\u{110}" as
-  /// "\u{D0}", Azerbaijani "\u{259}" as "\u{1DD}". The page looks right.
+  /// "\u{D0}", Azerbaijani "\u{259}" as "\u{1DD}", Kazakh "\u{4D9}" as Latin "\u{259}".
+  /// The page looks right.
   private func plain(_ text: String) -> String {
     let shared: [Character: Character] = [
       "\u{138}": "\u{43A}", "\u{1A9}": "\u{3A3}", "\u{2EDB}": "\u{98CE}",
       "\u{D0}": "\u{110}", "\u{1DD}": "\u{259}", "\u{18E}": "\u{18F}",
+      "\u{4D9}": "\u{259}", "\u{4D8}": "\u{18F}",
     ]
     return String(
       text.replacing("&#x27;", with: "'").replacing("&quot;", with: "\"")

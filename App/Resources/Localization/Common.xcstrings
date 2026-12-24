@@ -5,6 +5,18 @@
       "comment" : "Product name shown as the navigation title. Brand name: keep identical in every language.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
@@ -167,6 +179,12 @@
             "value" : "HTML AI&Viewer"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -191,7 +209,19 @@
             "value" : "HTML AI&Viewer"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
         "kk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "km" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTML AI&Viewer"
@@ -204,6 +234,12 @@
           }
         },
         "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "lo" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTML AI&Viewer"
@@ -233,6 +269,12 @@
             "value" : "HTML AI&Viewer"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "translated",
@@ -245,7 +287,19 @@
             "value" : "HTML AI&Viewer"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
         "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "ne" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTML AI&Viewer"
@@ -294,6 +348,12 @@
           }
         },
         "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "HTML AI&Viewer"
+          }
+        },
+        "si" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "HTML AI&Viewer"

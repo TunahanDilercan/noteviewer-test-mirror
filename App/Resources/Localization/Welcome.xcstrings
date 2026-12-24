@@ -5,6 +5,18 @@
       "comment" : "Returns to the previous first-launch question. Short button.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Terug"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ተመለስ"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -167,6 +179,12 @@
             "value" : "Vissza"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Հետ"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -191,10 +209,22 @@
             "value" : "戻る"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "უკან"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Артқа"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ថយក្រោយ"
           }
         },
         "kn" : {
@@ -207,6 +237,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "뒤로"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ກັບຄືນ"
           }
         },
         "lt" : {
@@ -233,6 +269,12 @@
             "value" : "പിന്നിലേക്ക്"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Буцах"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -245,10 +287,22 @@
             "value" : "Balik"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "နောက်သို့"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Tilbake"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "पछाडि"
           }
         },
         "nl" : {
@@ -297,6 +351,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Назад"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ආපසු"
           }
         },
         "sk" : {
@@ -401,6 +461,18 @@
       "comment" : "Answer: notes are for classes. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Klasse en lesings"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "የክፍል ትምህርቶችና ሌክቸሮች"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -563,6 +635,12 @@
             "value" : "Órák és előadások"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Դասեր և դասախոսություններ"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -587,10 +665,22 @@
             "value" : "授業や講義"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "გაკვეთილები და ლექციები"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Сабақтар мен дәрістер"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ថ្នាក់រៀន និងបាឋកថា"
           }
         },
         "kn" : {
@@ -603,6 +693,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "수업과 강의"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ການຮຽນໃນຫ້ອງ ແລະ ການຟັງບັນຍາຍ"
           }
         },
         "lt" : {
@@ -629,6 +725,12 @@
             "value" : "ക്ലാസുകളും ലെക്ചറുകളും"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Хичээл ба лекц"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -641,10 +743,22 @@
             "value" : "Kelas dan kuliah"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "အတန်းများနှင့် ဟောပြောပို့ချချက်များ"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Timer og forelesninger"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "कक्षा र व्याख्यान"
           }
         },
         "nl" : {
@@ -693,6 +807,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Уроки и лекции"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "පන්ති සහ දේශන"
           }
         },
         "sk" : {
@@ -797,6 +917,18 @@
       "comment" : "What the classes answer changes in the AI prompt.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Duidelike verduidelikings en diagramme"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ግልጽ ማብራሪያዎችና ሥዕላዊ መግለጫዎች"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -959,6 +1091,12 @@
             "value" : "Világos magyarázatok és ábrák"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Հստակ բացատրություններ և սխեմաներ"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -983,10 +1121,22 @@
             "value" : "わかりやすい説明と図"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "გასაგები ახსნა და სქემები"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Қарапайым тілдегі түсіндірмелер мен сызбалар"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ការពន្យល់ច្បាស់លាស់ និងដ្យាក្រាម"
           }
         },
         "kn" : {
@@ -999,6 +1149,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "이해하기 쉬운 설명과 그림"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ຄຳອະທິບາຍທີ່ຊັດເຈນ ແລະ ແຜນວາດ"
           }
         },
         "lt" : {
@@ -1025,6 +1181,12 @@
             "value" : "വ്യക്തമായ വിശദീകരണങ്ങളും ഡയഗ്രമുകളും"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Тодорхой тайлбар ба бүдүүвч зураг"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1037,10 +1199,22 @@
             "value" : "Penerangan dan rajah yang jelas"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ရှင်းလင်းသော ရှင်းပြချက်များနှင့် ပုံကြမ်းများ"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Tydelige forklaringer og diagrammer"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "स्पष्ट व्याख्या र रेखाचित्र"
           }
         },
         "nl" : {
@@ -1089,6 +1263,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Понятные объяснения и схемы"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "පැහැදිලි විස්තර සහ රූප සටහන්"
           }
         },
         "sk" : {
@@ -1193,6 +1373,18 @@
       "comment" : "Answer: notes are for exams. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Eksamens en vasvrae"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ፈተናዎችና አጫጭር ፈተናዎች"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1355,6 +1547,12 @@
             "value" : "Vizsgák és dolgozatok"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Քննություններ և թեստեր"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1379,10 +1577,22 @@
             "value" : "試験や小テスト"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "გამოცდები და ქვიზები"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Емтихандар мен тесттер"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ការប្រឡង និងកម្រងសំណួរ"
           }
         },
         "kn" : {
@@ -1395,6 +1605,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "시험과 퀴즈"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ການສອບເສັງ ແລະ ແບບທົດສອບ"
           }
         },
         "lt" : {
@@ -1421,6 +1637,12 @@
             "value" : "പരീക്ഷകളും ക്വിസുകളും"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Шалгалт ба сорил"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1433,10 +1655,22 @@
             "value" : "Peperiksaan dan ujian"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "စာမေးပွဲများနှင့် ဉာဏ်စမ်းများ"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Eksamener og prøver"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "परीक्षा र क्विज"
           }
         },
         "nl" : {
@@ -1485,6 +1719,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Экзамены и тесты"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "විභාග සහ ප්‍රශ්නාවලි"
           }
         },
         "sk" : {
@@ -1589,6 +1829,18 @@
       "comment" : "What the exams answer changes in the AI prompt.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Meer oefenvrae, elk met ’n verduideliking"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ተጨማሪ የመለማመጃ ጥያቄዎች፣ እያንዳንዱ ከማብራሪያ ጋር"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1751,6 +2003,12 @@
             "value" : "Több gyakorlókérdés, mind magyarázattal"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ավելի շատ հարցեր՝ ինքնաստուգման համար, յուրաքանչյուրին կից՝ բացատրություն"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1775,10 +2033,22 @@
             "value" : "解説付きの練習問題を増やします"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "მეტი სავარჯიშო კითხვა და თითოეული კითხვის ახსნა"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Жаттығуға арналған сұрақтар көбірек, әр сұрақтың түсіндірмесі бар"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "សំណួរហាត់បន្ថែម ដែលមានការពន្យល់គ្រប់សំណួរ"
           }
         },
         "kn" : {
@@ -1791,6 +2061,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "해설이 있는 연습 문제를 더 많이"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ຄຳຖາມຝຶກຫັດຫຼາຍຂຶ້ນ, ແຕ່ລະຂໍ້ມີຄຳອະທິບາຍ"
           }
         },
         "lt" : {
@@ -1817,6 +2093,12 @@
             "value" : "കൂടുതൽ പരിശീലന ചോദ്യങ്ങൾ, ഓരോന്നിനും വിശദീകരണത്തോടെ"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Тус бүрдээ тайлбартай, шалгалтад бэлтгэх илүү олон асуулт"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -1829,10 +2111,22 @@
             "value" : "Lebih banyak soalan latihan, semuanya dengan penjelasan"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "လေ့ကျင့်ရန် မေးခွန်းများ ပိုမိုပါဝင်ပြီး မေးခွန်းတစ်ခုစီအတွက် ရှင်းပြချက် ပါရှိသည်"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Flere øvingsspørsmål, alle med forklaring"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "अभ्यासका थप प्रश्न, हरेकको व्याख्यासहित"
           }
         },
         "nl" : {
@@ -1881,6 +2175,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Больше вопросов для тренировки, все с объяснением"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "තවත් පුහුණු ප්‍රශ්න, සෑම එකකටම පැහැදිලි කිරීමක් සමඟ"
           }
         },
         "sk" : {
@@ -1985,6 +2285,18 @@
       "comment" : "Under the first question: what the answer changes.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ons kies ’n KI-opdrag wat pas. Jy kan dit enige tyd verander."
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "የሚስማማ የAI መመሪያ እንመርጣለን። በማንኛውም ጊዜ ሊቀይሩት ይችላሉ።"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2147,6 +2459,12 @@
             "value" : "Kiválasztunk egy megfelelő MI-promptot. Bármikor módosíthatja."
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Կընտրենք ձեր նպատակին համապատասխան ԱԲ-ի հարցում։ Կարող եք ցանկացած ժամանակ փոխել այն։"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2171,10 +2489,22 @@
             "value" : "回答に合ったAIプロンプトを用意します。いつでも変更できます。"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "შეგირჩევთ შესაფერის მოთხოვნას AI-სთვის. მისი შეცვლა ნებისმიერ დროს შეგიძლიათ."
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Сізге сай ЖИ сұрауын таңдап береміз. Оны кез келген уақытта өзгерте аласыз."
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "យើងនឹងជ្រើសរើសពាក្យបញ្ជា AI ដែលសមស្រប។ អ្នកអាចប្ដូរវាបានគ្រប់ពេល។"
           }
         },
         "kn" : {
@@ -2187,6 +2517,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "답변에 맞는 AI 프롬프트를 골라 드립니다. 언제든지 바꿀 수 있습니다."
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ພວກເຮົາຈະເລືອກຄຳສັ່ງ AI ທີ່ເໝາະສົມໃຫ້. ທ່ານປ່ຽນໄດ້ທຸກເວລາ."
           }
         },
         "lt" : {
@@ -2213,6 +2549,12 @@
             "value" : "യോജിച്ച AI പ്രോംപ്റ്റ് ഞങ്ങൾ തിരഞ്ഞെടുക്കും. അത് നിങ്ങൾക്ക് എപ്പോൾ വേണമെങ്കിലും മാറ്റാം."
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Бид тохирох AI зааврыг сонгож өгнө. Та хүссэн үедээ өөрчилж болно."
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2225,10 +2567,22 @@
             "value" : "Kami akan memilih gesaan AI yang sesuai. Anda boleh menukarnya pada bila-bila masa."
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "သင့်လျော်သော AI ညွှန်ကြားချက်ကို ရွေးပေးပါမည်။ အချိန်မရွေး ပြောင်းနိုင်သည်။"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Vi velger en KI-ledetekst som passer. Du kan endre den når som helst."
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "हामी मिल्दो AI प्रम्प्ट छानिदिन्छौँ। तपाईं यसलाई जुनसुकै बेला बदल्न सक्नुहुन्छ।"
           }
         },
         "nl" : {
@@ -2277,6 +2631,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Мы подберём подходящий промпт для ИИ. Его можно изменить в любой момент."
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "අපි ගැළපෙන AI විධානයක් තෝරා දෙන්නෙමු. ඔබට එය ඕනෑම වේලාවක වෙනස් කළ හැකිය."
           }
         },
         "sk" : {
@@ -2381,6 +2741,18 @@
       "comment" : "First question on first launch, also the heading above the choice in Make a Note with AI.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Waarvoor is jou notas?"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ማስታወሻዎችዎን ለምን ይጠቀሙባቸዋል?"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2543,6 +2915,12 @@
             "value" : "Mire használja a jegyzeteit?"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ինչի՞ համար են ձեր նշումները"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2567,10 +2945,22 @@
             "value" : "何のためのノートですか？"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "რისთვის გჭირდებათ ჩანაწერები?"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Жазбаларыңыз не үшін керек?"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "តើកំណត់ចំណាំរបស់អ្នកសម្រាប់ធ្វើអ្វី?"
           }
         },
         "kn" : {
@@ -2583,6 +2973,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "노트를 어디에 쓰나요?"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ບັນທຶກຂອງທ່ານໃຊ້ເຮັດຫຍັງ?"
           }
         },
         "lt" : {
@@ -2609,6 +3005,12 @@
             "value" : "നിങ്ങളുടെ കുറിപ്പുകൾ എന്തിനാണ്?"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Таны тэмдэглэл юунд хэрэгтэй вэ?"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2621,10 +3023,22 @@
             "value" : "Untuk apakah nota anda?"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "သင့်မှတ်စုများသည် ဘာအတွက်လဲ။"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Hva skal du bruke notatene til?"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "तपाईंका नोटहरू केका लागि हुन्?"
           }
         },
         "nl" : {
@@ -2673,6 +3087,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Для чего вам заметки?"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ඔබේ සටහන් කුමක් සඳහාද?"
           }
         },
         "sk" : {
@@ -2777,6 +3197,18 @@
       "comment" : "Answer: notes are for work. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Werk en projekte"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ሥራና ፕሮጀክቶች"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2939,6 +3371,12 @@
             "value" : "Munka és projektek"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Աշխատանք և նախագծեր"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -2963,10 +3401,22 @@
             "value" : "仕事やプロジェクト"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "სამუშაო და პროექტები"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Жұмыс пен жобалар"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ការងារ និងគម្រោង"
           }
         },
         "kn" : {
@@ -2979,6 +3429,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "업무와 프로젝트"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ວຽກ ແລະ ໂຄງການ"
           }
         },
         "lt" : {
@@ -3005,6 +3461,12 @@
             "value" : "ജോലിയും പ്രോജക്റ്റുകളും"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ажил ба төсөл"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3017,10 +3479,22 @@
             "value" : "Kerja dan projek"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "အလုပ်နှင့် ပရောဂျက်များ"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Arbeid og prosjekter"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "काम र परियोजना"
           }
         },
         "nl" : {
@@ -3069,6 +3543,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Работа и проекты"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "රැකියාව සහ ව්‍යාපෘති"
           }
         },
         "sk" : {
@@ -3173,6 +3653,18 @@
       "comment" : "What the work answer changes in the AI prompt.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hoofpunte, besluite en volgende stappe"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ዋና ነጥቦች፣ ውሳኔዎችና ቀጣይ እርምጃዎች"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3335,6 +3827,12 @@
             "value" : "Fő pontok, döntések és következő lépések"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Հիմնական կետեր, որոշումներ և հաջորդ քայլեր"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3359,10 +3857,22 @@
             "value" : "要点、決定事項、次のステップ"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "მთავარი პუნქტები, გადაწყვეტილებები და შემდეგი ნაბიჯები"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Негізгі ойлар, шешімдер және келесі қадамдар"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ចំណុចសំខាន់ ការសម្រេចចិត្ត និងជំហានបន្ទាប់"
           }
         },
         "kn" : {
@@ -3375,6 +3885,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "핵심, 결정 사항, 다음 할 일"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ຈຸດສຳຄັນ, ການຕັດສິນໃຈ ແລະ ຂັ້ນຕອນຕໍ່ໄປ"
           }
         },
         "lt" : {
@@ -3401,6 +3917,12 @@
             "value" : "പ്രധാന കാര്യങ്ങൾ, തീരുമാനങ്ങൾ, അടുത്ത ഘട്ടങ്ങൾ"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Гол санаа, шийдвэр, дараагийн алхам"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3413,10 +3935,22 @@
             "value" : "Perkara utama, keputusan dan langkah seterusnya"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "အဓိကအချက်များ၊ ဆုံးဖြတ်ချက်များနှင့် နောက်အဆင့်များ"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Hovedpunkter, beslutninger og neste trinn"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "मुख्य बुँदा, निर्णय र आगामी कदमहरू"
           }
         },
         "nl" : {
@@ -3465,6 +3999,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Главное, решения и следующие шаги"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ප්‍රධාන කරුණු, තීරණ සහ ඊළඟ පියවර"
           }
         },
         "sk" : {
@@ -3569,6 +4109,18 @@
       "comment" : "Answer: the note is in an AI chat. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "In ’n KI-klets"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "በAI ውይይት ውስጥ"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3731,6 +4283,12 @@
             "value" : "Egy MI-csevegésben"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ԱԲ-ի հետ զրույցում"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3755,10 +4313,22 @@
             "value" : "AIとのチャットの中"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI-სთან ჩატში"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "ЖИ-мен чатта"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ក្នុងការជជែកជាមួយ AI"
           }
         },
         "kn" : {
@@ -3771,6 +4341,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "AI 채팅에"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ໃນແຊັດກັບ AI"
           }
         },
         "lt" : {
@@ -3797,6 +4373,12 @@
             "value" : "AI ചാറ്റിൽ"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI-тай хийсэн чатад"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -3809,10 +4391,22 @@
             "value" : "Dalam sembang AI"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI နှင့် စကားပြောထားသည့် ချတ်ထဲတွင်"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "I en KI-chat"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI च्याटमा"
           }
         },
         "nl" : {
@@ -3861,6 +4455,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "В чате с ИИ"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "AI කතාබහක"
           }
         },
         "sk" : {
@@ -3965,6 +4565,18 @@
       "comment" : "What happens after choosing In an AI chat.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kry ’n klaargemaakte opdrag en plak dan die antwoord"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ዝግጁ መመሪያ ይውሰዱ፣ ከዚያም መልሱን ይለጥፉ"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4127,6 +4739,12 @@
             "value" : "Használjon kész promptot, majd illessze be a választ"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Վերցրեք պատրաստի հարցում, ապա տեղադրեք պատասխանը"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4151,10 +4769,22 @@
             "value" : "用意されたプロンプトを使い、返答をペーストします"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "აიღეთ მზა მოთხოვნა, შემდეგ კი პასუხი ჩასვით"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Дайын сұрауды алып, содан кейін жауабын қойыңыз"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "យកពាក្យបញ្ជាដែលត្រៀមរួច បន្ទាប់មកបិទភ្ជាប់ចម្លើយ"
           }
         },
         "kn" : {
@@ -4167,6 +4797,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "준비된 프롬프트를 쓰고 답변 붙여넣기"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ເອົາຄຳສັ່ງສຳເລັດຮູບ, ແລ້ວວາງຄຳຕອບ"
           }
         },
         "lt" : {
@@ -4193,6 +4829,12 @@
             "value" : "തയ്യാറാക്കിയ പ്രോംപ്റ്റ് നേടൂ, തുടർന്ന് AI-യുടെ മറുപടി പേസ്റ്റ് ചെയ്യൂ"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Бэлэн заавар аваад дараа нь хариултыг буулгана уу"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4205,10 +4847,22 @@
             "value" : "Gunakan gesaan sedia ada, kemudian tampal jawapannya"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "အသင့်ပြင်ထားသော ညွှန်ကြားချက်ကို ယူပြီး အဖြေကို ကူးထည့်ပါ"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Bruk en ferdig ledetekst og lim inn svaret"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "तयार प्रम्प्ट लिनुहोस्, अनि जवाफ पेस्ट गर्नुहोस्"
           }
         },
         "nl" : {
@@ -4257,6 +4911,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Возьмите готовый промпт и вставьте ответ"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "කලින් සකස් කළ විධානයක් ලබාගෙන පසුව පිළිතුර අලවන්න"
           }
         },
         "sk" : {
@@ -4361,6 +5021,18 @@
       "comment" : "Answer: the note is a file on this device. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "In Files"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "በFiles ውስጥ"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4523,6 +5195,12 @@
             "value" : "A Fájlokban"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Files հավելվածում"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4547,10 +5225,22 @@
             "value" : "「ファイル」の中"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "აპში Files"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "«Файлдар» қолданбасында"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ក្នុង Files"
           }
         },
         "kn" : {
@@ -4563,6 +5253,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "파일 앱에"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ໃນ Files"
           }
         },
         "lt" : {
@@ -4589,6 +5285,12 @@
             "value" : "ഫയൽസ് ആപ്പിൽ"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Files дотор"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4601,10 +5303,22 @@
             "value" : "Dalam Fail"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Files ထဲတွင်"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "I Filer"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Files मा"
           }
         },
         "nl" : {
@@ -4653,6 +5367,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "В Файлах"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Files තුළ"
           }
         },
         "sk" : {
@@ -4757,6 +5477,18 @@
       "comment" : "What happens after choosing In Files.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kies ’n .html-lêer"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "የ.html ፋይል ይምረጡ"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4919,6 +5651,12 @@
             "value" : "Válasszon egy .html-fájlt"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ընտրեք .html ֆայլ"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4943,10 +5681,22 @@
             "value" : ".htmlファイルを選びます"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "აირჩიეთ .html ფაილი"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : ".html файлын таңдаңыз"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ជ្រើសរើសឯកសារ .html"
           }
         },
         "kn" : {
@@ -4959,6 +5709,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : ".html 파일 선택"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ເລືອກໄຟລ໌ .html"
           }
         },
         "lt" : {
@@ -4985,6 +5741,12 @@
             "value" : ".html ഫയൽ തിരഞ്ഞെടുക്കൂ"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : ".html файл сонгоно уу"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -4997,10 +5759,22 @@
             "value" : "Pilih fail .html"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : ".html ဖိုင်ကို ရွေးပါ"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Velg en .html-fil"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : ".html फाइल छान्नुहोस्"
           }
         },
         "nl" : {
@@ -5049,6 +5823,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Выберите файл .html"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : ".html ගොනුවක් තෝරන්න"
           }
         },
         "sk" : {
@@ -5153,6 +5933,18 @@
       "comment" : "Answer: no note yet. Short.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ek het nog nie een nie"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "እስካሁን ማስታወሻ የለኝም"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5315,6 +6107,12 @@
             "value" : "Még nincs jegyzetem"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ես դեռ նշում չունեմ"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5339,10 +6137,22 @@
             "value" : "まだありません"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ჩანაწერი ჯერ არ მაქვს"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Менде әлі жазба жоқ"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ខ្ញុំមិនទាន់មានទេ"
           }
         },
         "kn" : {
@@ -5355,6 +6165,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "아직 없음"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ຂ້ອຍຍັງບໍ່ມີບັນທຶກ"
           }
         },
         "lt" : {
@@ -5381,6 +6197,12 @@
             "value" : "എന്റെ പക്കൽ ഇതുവരെ ഒന്നുമില്ല"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Надад тэмдэглэл хараахан алга"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5393,10 +6215,22 @@
             "value" : "Saya belum ada nota"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ကျွန်ုပ်တွင် မှတ်စု မရှိသေးပါ"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Jeg har ingen ennå"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "मसँग अझै नोट छैन"
           }
         },
         "nl" : {
@@ -5445,6 +6279,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Пока ни одной нет"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "මා ළඟ තවම සටහනක් නැත"
           }
         },
         "sk" : {
@@ -5549,6 +6389,18 @@
       "comment" : "What happens after choosing I don’t have one yet.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Probeer op ’n voorbeeldnota skryf"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "በናሙና ማስታወሻ ላይ መጻፍ ይሞክሩ"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5711,6 +6563,12 @@
             "value" : "Próbálja ki az írást egy mintajegyzeten"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Փորձեք գրել նշման նմուշի վրա"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5735,10 +6593,22 @@
             "value" : "サンプルノートに書き込んでみましょう"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "სცადეთ წერა ჩანაწერის ნიმუშზე"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Үлгі жазбаға қолмен жазып көріңіз"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "សាកសរសេរលើកំណត់ចំណាំគំរូ"
           }
         },
         "kn" : {
@@ -5751,6 +6621,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "샘플 노트에 써 보기"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ລອງຂຽນໃສ່ບັນທຶກຕົວຢ່າງ"
           }
         },
         "lt" : {
@@ -5777,6 +6653,12 @@
             "value" : "സാമ്പിൾ കുറിപ്പിൽ എഴുതി നോക്കൂ"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Жишээ тэмдэглэл дээр бичиж үзнэ үү"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -5789,10 +6671,22 @@
             "value" : "Cuba menulis pada nota contoh"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "နမူနာမှတ်စုပေါ်တွင် ရေးကြည့်ပါ"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Prøv å skrive på et eksempelnotat"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "नमुना नोटमा लेखेर हेर्नुहोस्"
           }
         },
         "nl" : {
@@ -5841,6 +6735,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Попробуйте сделать пометки в примере заметки"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "නියැදි සටහනක ලියා බලන්න"
           }
         },
         "sk" : {
@@ -5945,6 +6845,18 @@
       "comment" : "Under the answers: how to bring a note from WhatsApp or another app.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Is dit in WhatsApp of ’n ander toep? Maak die lêer daar oop, tik op “Share” en kies hierdie toep."
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "በWhatsApp ወይም በሌላ መተግበሪያ ውስጥ ነው? ፋይሉን እዚያ ይክፈቱ፣ “Share” የሚለውን ይንኩና ይህን መተግበሪያ ይምረጡ።"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6107,6 +7019,12 @@
             "value" : "A WhatsAppban vagy egy másik appban van? Nyissa meg ott a fájlt, koppintson a „Megosztás” gombra, és válassza ezt az appot."
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "WhatsApp-ո՞ւմ է կամ մեկ այլ հավելվածում։ Բացեք ֆայլն այնտեղ, հպեք «Share» կոճակին և ընտրեք այս հավելվածը։"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6131,10 +7049,22 @@
             "value" : "WhatsAppなど別のアプリにある場合は、そこでファイルを開き、「共有」をタップしてこのアプリを選んでください。"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "WhatsApp-ში ან სხვა აპშია? გახსენით ფაილი იქ, შეეხეთ ღილაკს „Share“ და აირჩიეთ ეს აპი."
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Жазба WhatsApp-та немесе басқа қолданбада ма? Файлды сол жерде ашып, «Бөлісу» түймесін түртіңіз де, осы қолданбаны таңдаңыз."
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "វានៅក្នុង WhatsApp ឬកម្មវិធីផ្សេងមែនទេ? បើកឯកសារនៅទីនោះ ប៉ះ “Share” រួចជ្រើសរើសកម្មវិធីនេះ។"
           }
         },
         "kn" : {
@@ -6147,6 +7077,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "WhatsApp이나 다른 앱에 있나요? 그 앱에서 파일을 열고 ‘공유’를 탭한 뒤 이 앱을 선택하세요."
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ຢູ່ໃນ WhatsApp ຫຼື ແອັບອື່ນບໍ? ເປີດໄຟລ໌ຢູ່ບ່ອນນັ້ນ, ແຕະ “Share” ແລ້ວເລືອກແອັບນີ້."
           }
         },
         "lt" : {
@@ -6173,6 +7109,12 @@
             "value" : "WhatsApp-ലോ മറ്റൊരു ആപ്പിലോ ആണോ? അവിടെ ഫയൽ തുറന്ന്, “പങ്കിടൂ” ടാപ്പ് ചെയ്ത്, ഈ ആപ്പ് തിരഞ്ഞെടുക്കൂ."
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "WhatsApp эсвэл өөр апп дотор байна уу? Файлыг тэндээ нээж, «Share» дээр товшоод энэ аппыг сонгоно уу."
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6185,10 +7127,22 @@
             "value" : "Dalam WhatsApp atau app lain? Buka fail di sana, ketik “Kongsi” dan pilih app ini."
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "WhatsApp သို့မဟုတ် အခြားအက်ပ်ထဲတွင် ရှိသလား။ ဖိုင်ကို ထိုနေရာတွင် ဖွင့်ပါ၊ “Share” ကို တို့ပြီး ဤအက်ပ်ကို ရွေးပါ။"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "I WhatsApp eller en annen app? Åpne filen der, trykk på «Del» og velg denne appen."
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "WhatsApp वा अर्को एपमा छ? फाइल त्यहीँ खोल्नुहोस्, “Share” मा ट्याप गर्नुहोस् र यो एप छान्नुहोस्।"
           }
         },
         "nl" : {
@@ -6237,6 +7191,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "В WhatsApp или другом приложении? Откройте файл там, коснитесь «Поделиться» и выберите это приложение."
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "එය WhatsApp හෝ වෙනත් යෙදුමක තිබේද? ගොනුව එහිදී විවෘත කර, “Share” බොත්තමට තට්ටු කර, මෙම යෙදුම තෝරන්න."
           }
         },
         "sk" : {
@@ -6341,6 +7301,18 @@
       "comment" : "Second question on first launch.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Waar is jou eerste nota?"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "የመጀመሪያ ማስታወሻዎ የት ነው?"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6503,6 +7475,12 @@
             "value" : "Hol van az első jegyzete?"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Որտե՞ղ է ձեր առաջին նշումը"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6527,10 +7505,22 @@
             "value" : "最初のノートはどこにありますか？"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "სად არის თქვენი პირველი ჩანაწერი?"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Алғашқы жазбаңыз қайда?"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "តើកំណត់ចំណាំដំបូងរបស់អ្នកនៅឯណា?"
           }
         },
         "kn" : {
@@ -6543,6 +7533,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "첫 노트는 어디에 있나요?"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ບັນທຶກທຳອິດຂອງທ່ານຢູ່ໃສ?"
           }
         },
         "lt" : {
@@ -6569,6 +7565,12 @@
             "value" : "നിങ്ങളുടെ ആദ്യ കുറിപ്പ് എവിടെയാണ്?"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Таны анхны тэмдэглэл хаана байна вэ?"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6581,10 +7583,22 @@
             "value" : "Di manakah nota pertama anda?"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "သင့်ပထမဆုံး မှတ်စု ဘယ်မှာလဲ။"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Hvor er det første notatet ditt?"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "तपाईंको पहिलो नोट कहाँ छ?"
           }
         },
         "nl" : {
@@ -6633,6 +7647,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Где ваша первая заметка?"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ඔබේ පළමු සටහන කොහේද?"
           }
         },
         "sk" : {
@@ -6737,6 +7757,18 @@
       "comment" : "Which question this is. First number: current question, second: how many there are.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld van %2$lld"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld ከ%2$lld"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6899,6 +7931,12 @@
             "value" : "%1$lld/%2$lld"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld / %2$lld"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6923,10 +7961,22 @@
             "value" : "%1$lld / %2$lld"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld / %2$lld"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "%1$lld/%2$lld"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld នៃ %2$lld"
           }
         },
         "kn" : {
@@ -6939,6 +7989,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "%1$lld/%2$lld"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld ຈາກ %2$lld"
           }
         },
         "lt" : {
@@ -6965,6 +8021,12 @@
             "value" : "%2$lld-ൽ %1$lld"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld / %2$lld"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -6977,10 +8039,22 @@
             "value" : "%1$lld daripada %2$lld"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%1$lld / %2$lld"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "%1$lld av %2$lld"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%2$lld मध्ये %1$lld"
           }
         },
         "nl" : {
@@ -7029,6 +8103,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "%1$lld из %2$lld"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "%2$lld න් %1$lld"
           }
         },
         "sk" : {
@@ -7133,6 +8213,18 @@
       "comment" : "Closes the first-launch questions. Short button.",
       "extractionState" : "manual",
       "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Slaan oor"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ዝለል"
+          }
+        },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -7295,6 +8387,12 @@
             "value" : "Kihagyás"
           }
         },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Բաց թողնել"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -7319,10 +8417,22 @@
             "value" : "スキップ"
           }
         },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "გამოტოვება"
+          }
+        },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Өткізіп жіберу"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "រំលង"
           }
         },
         "kn" : {
@@ -7335,6 +8445,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "건너뛰기"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ຂ້າມ"
           }
         },
         "lt" : {
@@ -7361,6 +8477,12 @@
             "value" : "ഒഴിവാക്കൂ"
           }
         },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Алгасах"
+          }
+        },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
@@ -7373,10 +8495,22 @@
             "value" : "Langkau"
           }
         },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ကျော်ရန်"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Hopp over"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "छोड्नुहोस्"
           }
         },
         "nl" : {
@@ -7425,6 +8559,12 @@
           "stringUnit" : {
             "state" : "needs_review",
             "value" : "Пропустить"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "මඟ හරින්න"
           }
         },
         "sk" : {
