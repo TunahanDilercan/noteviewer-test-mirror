@@ -15,6 +15,7 @@ final class AIPromptTests: XCTestCase {
     let prompt = app.staticTexts["aiPrompt.text"]
     XCTAssertTrue(prompt.waitForExistence(timeout: 30))
     XCTAssertTrue(prompt.label.contains("self-contained HTML file"), "shared Import.aiPrompt")
+    XCTAssertTrue(app.staticTexts["aiPrompt.focus"].exists, "the sentence for the study goal")
 
     app.buttons["aiPrompt.copy"].tap()
     let copied = NSPredicate(format: "label == %@", "Prompt Copied")

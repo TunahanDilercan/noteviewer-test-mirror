@@ -17,7 +17,11 @@ struct AIPromptSheet: View {
   /// The shared prompt, then one sentence that fits what the notes are for. A new
   /// paragraph, not a space: not every language puts a space between sentences.
   private var prompt: String {
-    String(localized: .Import.aiPrompt) + "\n\n" + String(localized: goal.promptFocus)
+    promptParagraphs.joined(separator: "\n\n")
+  }
+
+  private var promptParagraphs: [String] {
+    [String(localized: .Import.aiPrompt), String(localized: goal.promptFocus)]
   }
 
   private var copyTitle: LocalizedStringResource {
@@ -91,17 +95,23 @@ struct AIPromptSheet: View {
       Text(.Import.aiPromptHeading)
         .font(.headline)
         .accessibilityAddTraits(.isHeader)
-      Text(verbatim: prompt)
-        .font(.body)
-        .textSelection(.enabled)
-        .fixedSize(horizontal: false, vertical: true)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(Spacing.m)
-        .background(
-          Color(uiColor: .secondarySystemBackground),
-          in: RoundedRectangle(cornerRadius: Radius.box)
-        )
-        .accessibilityIdentifier("aiPrompt.text")
+      // One text per paragraph: VoiceOver reads them one by one, and the accessibility
+      // audit reports a text with an empty line inside as clipped. Not selectable: a long
+      // press would copy half of the prompt, the button below copies all of it.
+      VStack(alignment: .leading, spacing: Spacing.m) {
+        ForEach(Array(promptParagraphs.enumerated()), id: \.offset) { index, paragraph in
+          Text(verbatim: paragraph)
+            .fixedSize(horizontal: false, vertical: true)
+            .accessibilityIdentifier(index == 0 ? "aiPrompt.text" : "aiPrompt.focus")
+        }
+      }
+      .font(.body)
+      .frame(maxWidth: .infinity, alignment: .leading)
+      .padding(Spacing.m)
+      .background(
+        Color(uiColor: .secondarySystemBackground),
+        in: RoundedRectangle(cornerRadius: Radius.box)
+      )
     }
   }
 
