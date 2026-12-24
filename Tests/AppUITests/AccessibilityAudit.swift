@@ -75,6 +75,7 @@ enum AccessibilityAudit {
   /// The system secondary label color (ContentUnavailableView description, captions)
   /// is reported as "Contrast nearly passed". We accept Apple's own semantic colors;
   /// every other contrast failure and every other audit type still fails.
+  @MainActor
   private static func isAccepted(_ issue: XCUIAccessibilityAuditIssue) -> Bool {
     if issue.auditType == .contrast
       && issue.compactDescription.localizedCaseInsensitiveContains("nearly passed")
@@ -83,8 +84,8 @@ enum AccessibilityAudit {
     }
     // The support address is an email address: VoiceOver reads it, and no wording could
     // replace it. Only that one element.
-    if issue.auditType == .sufficientElementDescription
-      && issue.element?.identifier == "support.address"
+    if issue.auditType == .sufficientElementDescription,
+      issue.element?.identifier == "support.address"
     {
       return true
     }
