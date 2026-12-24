@@ -9,12 +9,12 @@
       "localizations": [
         {
           "description": "Export notes as PDF and create unlimited folders.",
-          "displayName": "HTML AI&Viewer Pro",
+          "displayName": "Noteviewer Pro",
           "locale": "en_US"
         }
       ],
       "productID": "com.example.noteviewer.pro",
-      "referenceName": "HTML AI&Viewer Pro",
+      "referenceName": "Noteviewer Pro",
       "type": "NonConsumable"
     }
   ],

@@ -920,451 +920,451 @@
         "af" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Kan nie by jou notas uitkom nie. Maak AI Viewer een keer oop en probeer dan weer."
+            "value" : "Kan nie by jou notas uitkom nie. Maak Noteviewer een keer oop en probeer dan weer."
           }
         },
         "am" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ማስታወሻዎችዎን ማግኘት አልተቻለም። AI Viewerን አንዴ ይክፈቱና እንደገና ይሞክሩ።"
+            "value" : "ማስታወሻዎችዎን ማግኘት አልተቻለም። Noteviewerን አንዴ ይክፈቱና እንደገና ይሞክሩ።"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "لا يمكن الوصول إلى ملاحظاتك. افتح AI Viewer مرة واحدة، ثم حاول مرة أخرى."
+            "value" : "لا يمكن الوصول إلى ملاحظاتك. افتح Noteviewer مرة واحدة، ثم حاول مرة أخرى."
           }
         },
         "az" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Qeydlərinizə daxil olmaq mümkün deyil. AI Viewer tətbiqini bir dəfə açın, sonra yenidən cəhd edin."
+            "value" : "Qeydlərinizə daxil olmaq mümkün deyil. Noteviewer tətbiqini bir dəfə açın, sonra yenidən cəhd edin."
           }
         },
         "be" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Няма доступу да вашых нататак. Адкрыйце AI Viewer адзін раз, а потым паспрабуйце зноў."
+            "value" : "Няма доступу да вашых нататак. Адкрыйце Noteviewer адзін раз, а потым паспрабуйце зноў."
           }
         },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Няма достъп до бележките ви. Отворете AI Viewer веднъж и опитайте отново."
+            "value" : "Няма достъп до бележките ви. Отворете Noteviewer веднъж и опитайте отново."
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "আপনার নোটগুলো অ্যাক্সেস করা যাচ্ছে না। AI Viewer একবার খুলুন, তারপর আবার চেষ্টা করুন।"
+            "value" : "আপনার নোটগুলো অ্যাক্সেস করা যাচ্ছে না। Noteviewer একবার খুলুন, তারপর আবার চেষ্টা করুন।"
           }
         },
         "bs" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Nije moguće pristupiti vašim bilješkama. Jednom otvorite AI Viewer, pa pokušajte ponovo."
+            "value" : "Nije moguće pristupiti vašim bilješkama. Jednom otvorite Noteviewer, pa pokušajte ponovo."
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "No es pot accedir a les teves notes. Obre AI Viewer una vegada i torna-ho a provar."
+            "value" : "No es pot accedir a les teves notes. Obre Noteviewer una vegada i torna-ho a provar."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "K poznámkám se nelze dostat. Otevřete jednou AI Viewer a zkuste to znovu."
+            "value" : "K poznámkám se nelze dostat. Otevřete jednou Noteviewer a zkuste to znovu."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Der er ikke adgang til dine noter. Åbn AI Viewer én gang, og prøv igen."
+            "value" : "Der er ikke adgang til dine noter. Åbn Noteviewer én gang, og prøv igen."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Deine Notizen sind nicht erreichbar. Öffne AI Viewer einmal und versuche es erneut."
+            "value" : "Deine Notizen sind nicht erreichbar. Öffne Noteviewer einmal und versuche es erneut."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Δεν είναι δυνατή η πρόσβαση στις σημειώσεις σας. Ανοίξτε μία φορά το AI Viewer και δοκιμάστε ξανά."
+            "value" : "Δεν είναι δυνατή η πρόσβαση στις σημειώσεις σας. Ανοίξτε μία φορά το Noteviewer και δοκιμάστε ξανά."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Can’t reach your notes. Open AI Viewer once, then try again."
+            "value" : "Can’t reach your notes. Open Noteviewer once, then try again."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "No se puede acceder a tus notas. Abre AI Viewer una vez y vuelve a intentarlo."
+            "value" : "No se puede acceder a tus notas. Abre Noteviewer una vez y vuelve a intentarlo."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "No se puede acceder a tus notas. Abre AI Viewer una vez y vuelve a intentarlo."
+            "value" : "No se puede acceder a tus notas. Abre Noteviewer una vez y vuelve a intentarlo."
           }
         },
         "et" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Sinu märkmetele ei pääse ligi. Ava korra AI Viewer ja proovi siis uuesti."
+            "value" : "Sinu märkmetele ei pääse ligi. Ava korra Noteviewer ja proovi siis uuesti."
           }
         },
         "eu" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ezin da zure oharretara iritsi. Ireki AI Viewer behin, eta saiatu berriro."
+            "value" : "Ezin da zure oharretara iritsi. Ireki Noteviewer behin, eta saiatu berriro."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "دسترسی به یادداشت‌های شما ممکن نیست. یک بار AI Viewer را باز کنید، سپس دوباره امتحان کنید."
+            "value" : "دسترسی به یادداشت‌های شما ممکن نیست. یک بار Noteviewer را باز کنید، سپس دوباره امتحان کنید."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Muistiinpanoihin ei saada yhteyttä. Avaa AI Viewer kerran ja yritä uudelleen."
+            "value" : "Muistiinpanoihin ei saada yhteyttä. Avaa Noteviewer kerran ja yritä uudelleen."
           }
         },
         "fil" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Hindi ma-access ang mga note mo. Buksan nang isang beses ang AI Viewer, saka subukan ulit."
+            "value" : "Hindi ma-access ang mga note mo. Buksan nang isang beses ang Noteviewer, saka subukan ulit."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Impossible d’accéder à vos notes. Ouvrez AI Viewer une fois, puis réessayez."
+            "value" : "Impossible d’accéder à vos notes. Ouvrez Noteviewer une fois, puis réessayez."
           }
         },
         "fr-CA" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Impossible d’accéder à vos notes. Ouvrez AI Viewer une fois, puis réessayez."
+            "value" : "Impossible d’accéder à vos notes. Ouvrez Noteviewer une fois, puis réessayez."
           }
         },
         "gl" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Non se pode acceder ás túas notas. Abre AI Viewer unha vez e téntao de novo."
+            "value" : "Non se pode acceder ás túas notas. Abre Noteviewer unha vez e téntao de novo."
           }
         },
         "gu" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "તમારી નોટ્સ સુધી પહોંચી શકાતું નથી. AI Viewer એક વાર ખોલો, પછી ફરી પ્રયત્ન કરો."
+            "value" : "તમારી નોટ્સ સુધી પહોંચી શકાતું નથી. Noteviewer એક વાર ખોલો, પછી ફરી પ્રયત્ન કરો."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "לא ניתן לגשת לפתקים שלך. יש לפתוח את AI Viewer פעם אחת ואז לנסות שוב."
+            "value" : "לא ניתן לגשת לפתקים שלך. יש לפתוח את Noteviewer פעם אחת ואז לנסות שוב."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "आपके नोट्स तक पहुँचा नहीं जा सका। AI Viewer को एक बार खोलें, फिर दोबारा कोशिश करें।"
+            "value" : "आपके नोट्स तक पहुँचा नहीं जा सका। Noteviewer को एक बार खोलें, फिर दोबारा कोशिश करें।"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Nije moguće pristupiti vašim bilješkama. Jednom otvorite AI Viewer pa pokušajte ponovno."
+            "value" : "Nije moguće pristupiti vašim bilješkama. Jednom otvorite Noteviewer pa pokušajte ponovno."
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "A jegyzetei nem érhetők el. Nyissa meg egyszer az AI Viewer appot, majd próbálja újra."
+            "value" : "A jegyzetei nem érhetők el. Nyissa meg egyszer a Noteviewer appot, majd próbálja újra."
           }
         },
         "hy" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ձեր նշումները հասանելի չեն։ Մեկ անգամ բացեք AI Viewer-ը, ապա նորից փորձեք։"
+            "value" : "Ձեր նշումները հասանելի չեն։ Մեկ անգամ բացեք Noteviewer-ը, ապա նորից փորձեք։"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Catatanmu tidak dapat diakses. Buka AI Viewer sekali, lalu coba lagi."
+            "value" : "Catatanmu tidak dapat diakses. Buka Noteviewer sekali, lalu coba lagi."
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ekki næst í glósurnar þínar. Opnaðu AI Viewer einu sinni og reyndu svo aftur."
+            "value" : "Ekki næst í glósurnar þínar. Opnaðu Noteviewer einu sinni og reyndu svo aftur."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Impossibile accedere alle tue note. Apri AI Viewer una volta e riprova."
+            "value" : "Impossibile accedere alle tue note. Apri Noteviewer una volta e riprova."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ノートにアクセスできません。AI Viewerを一度開いてから、もう一度お試しください。"
+            "value" : "ノートにアクセスできません。Noteviewerを一度開いてから、もう一度お試しください。"
           }
         },
         "ka" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "თქვენს ჩანაწერებზე წვდომა ვერ ხერხდება. ერთხელ გახსენით AI Viewer და შემდეგ კიდევ სცადეთ."
+            "value" : "თქვენს ჩანაწერებზე წვდომა ვერ ხერხდება. ერთხელ გახსენით Noteviewer და შემდეგ კიდევ სცადეთ."
           }
         },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Жазбаларыңызға қол жеткізу мүмкін емес. AI Viewer қолданбасын бір рет ашып, қайталап көріңіз."
+            "value" : "Жазбаларыңызға қол жеткізу мүмкін емес. Noteviewer қолданбасын бір рет ашып, қайталап көріңіз."
           }
         },
         "km" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "មិនអាចចូលទៅកាន់កំណត់ចំណាំរបស់អ្នកបានទេ។ បើក AI Viewer ម្ដង រួចព្យាយាមម្ដងទៀត។"
+            "value" : "មិនអាចចូលទៅកាន់កំណត់ចំណាំរបស់អ្នកបានទេ។ បើក Noteviewer ម្ដង រួចព្យាយាមម្ដងទៀត។"
           }
         },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ನಿಮ್ಮ ಟಿಪ್ಪಣಿಗಳನ್ನು ಪ್ರವೇಶಿಸಲು ಆಗುತ್ತಿಲ್ಲ. AI Viewer ಅನ್ನು ಒಮ್ಮೆ ತೆರೆದು, ಪುನಃ ಪ್ರಯತ್ನಿಸಿ."
+            "value" : "ನಿಮ್ಮ ಟಿಪ್ಪಣಿಗಳನ್ನು ಪ್ರವೇಶಿಸಲು ಆಗುತ್ತಿಲ್ಲ. Noteviewer ಅನ್ನು ಒಮ್ಮೆ ತೆರೆದು, ಪುನಃ ಪ್ರಯತ್ನಿಸಿ."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "노트에 접근할 수 없습니다. AI Viewer를 한 번 연 뒤 다시 시도하세요."
+            "value" : "노트에 접근할 수 없습니다. Noteviewer를 한 번 연 뒤 다시 시도하세요."
           }
         },
         "lo" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ເຂົ້າເຖິງບັນທຶກຂອງທ່ານບໍ່ໄດ້. ເປີດ AI Viewer ເທື່ອໜຶ່ງ, ແລ້ວລອງໃໝ່."
+            "value" : "ເຂົ້າເຖິງບັນທຶກຂອງທ່ານບໍ່ໄດ້. ເປີດ Noteviewer ເທື່ອໜຶ່ງ, ແລ້ວລອງໃໝ່."
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Nepavyksta pasiekti jūsų užrašų. Vieną kartą atidarykite „AI Viewer“, tada bandykite dar kartą."
+            "value" : "Nepavyksta pasiekti jūsų užrašų. Vieną kartą atidarykite „Noteviewer“, tada bandykite dar kartą."
           }
         },
         "lv" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Nevar piekļūt jūsu piezīmēm. Vienreiz atveriet AI Viewer un pēc tam mēģiniet vēlreiz."
+            "value" : "Nevar piekļūt jūsu piezīmēm. Vienreiz atveriet Noteviewer un pēc tam mēģiniet vēlreiz."
           }
         },
         "mk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Нема пристап до вашите белешки. Отворете ја AI Viewer еднаш, па обидете се повторно."
+            "value" : "Нема пристап до вашите белешки. Отворете ја Noteviewer еднаш, па обидете се повторно."
           }
         },
         "ml" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "നിങ്ങളുടെ കുറിപ്പുകൾ ആക്സസ് ചെയ്യാനാവുന്നില്ല. AI Viewer ഒരു തവണ തുറന്ന ശേഷം വീണ്ടും ശ്രമിക്കൂ."
+            "value" : "നിങ്ങളുടെ കുറിപ്പുകൾ ആക്സസ് ചെയ്യാനാവുന്നില്ല. Noteviewer ഒരു തവണ തുറന്ന ശേഷം വീണ്ടും ശ്രമിക്കൂ."
           }
         },
         "mn" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Таны тэмдэглэлүүдэд хандаж чадсангүй. AI Viewer-ийг нэг удаа нээгээд дахин оролдоно уу."
+            "value" : "Таны тэмдэглэлүүдэд хандаж чадсангүй. Noteviewer-ийг нэг удаа нээгээд дахин оролдоно уу."
           }
         },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "तुमच्या नोट्सपर्यंत पोहोचता येत नाही. AI Viewer एकदा उघडा, मग पुन्हा प्रयत्न करा."
+            "value" : "तुमच्या नोट्सपर्यंत पोहोचता येत नाही. Noteviewer एकदा उघडा, मग पुन्हा प्रयत्न करा."
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Nota anda tidak dapat dicapai. Buka AI Viewer sekali, kemudian cuba lagi."
+            "value" : "Nota anda tidak dapat dicapai. Buka Noteviewer sekali, kemudian cuba lagi."
           }
         },
         "my" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "သင့်မှတ်စုများကို ဝင်ကြည့်၍မရပါ။ AI Viewer ကို တစ်ကြိမ်ဖွင့်ပြီး ထပ်စမ်းကြည့်ပါ။"
+            "value" : "သင့်မှတ်စုများကို ဝင်ကြည့်၍မရပါ။ Noteviewer ကို တစ်ကြိမ်ဖွင့်ပြီး ထပ်စမ်းကြည့်ပါ။"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Får ikke tilgang til notatene dine. Åpne AI Viewer én gang, og prøv igjen."
+            "value" : "Får ikke tilgang til notatene dine. Åpne Noteviewer én gang, og prøv igjen."
           }
         },
         "ne" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "तपाईंका नोटहरूसम्म पुग्न सकिएन। AI Viewer एक पटक खोल्नुहोस्, अनि फेरि प्रयास गर्नुहोस्।"
+            "value" : "तपाईंका नोटहरूसम्म पुग्न सकिएन। Noteviewer एक पटक खोल्नुहोस्, अनि फेरि प्रयास गर्नुहोस्।"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Je notities zijn niet bereikbaar. Open AI Viewer een keer en probeer het opnieuw."
+            "value" : "Je notities zijn niet bereikbaar. Open Noteviewer een keer en probeer het opnieuw."
           }
         },
         "or" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ଆପଣଙ୍କ ନୋଟ୍‌ଗୁଡ଼ିକ ଆକ୍ସେସ୍ କରାଯାଇପାରୁନାହିଁ। AI Viewer ଥରେ ଖୋଲନ୍ତୁ, ତା’ପରେ ପୁନଃ ଚେଷ୍ଟା କରନ୍ତୁ।"
+            "value" : "ଆପଣଙ୍କ ନୋଟ୍‌ଗୁଡ଼ିକ ଆକ୍ସେସ୍ କରାଯାଇପାରୁନାହିଁ। Noteviewer ଥରେ ଖୋଲନ୍ତୁ, ତା’ପରେ ପୁନଃ ଚେଷ୍ଟା କରନ୍ତୁ।"
           }
         },
         "pa" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ਤੁਹਾਡੇ ਨੋਟਸ ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਹੋ ਰਹੀ। AI Viewer ਨੂੰ ਇੱਕ ਵਾਰ ਖੋਲ੍ਹੋ, ਫਿਰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+            "value" : "ਤੁਹਾਡੇ ਨੋਟਸ ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਹੋ ਰਹੀ। Noteviewer ਨੂੰ ਇੱਕ ਵਾਰ ਖੋਲ੍ਹੋ, ਫਿਰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Nie można uzyskać dostępu do notatek. Otwórz raz AI Viewer i spróbuj ponownie."
+            "value" : "Nie można uzyskać dostępu do notatek. Otwórz raz Noteviewer i spróbuj ponownie."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Não foi possível acessar suas notas. Abra o AI Viewer uma vez e tente novamente."
+            "value" : "Não foi possível acessar suas notas. Abra o Noteviewer uma vez e tente novamente."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Não é possível aceder às suas notas. Abra o AI Viewer uma vez e volte a tentar."
+            "value" : "Não é possível aceder às suas notas. Abra o Noteviewer uma vez e volte a tentar."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Notițele nu pot fi accesate. Deschideți o dată AI Viewer, apoi reîncercați."
+            "value" : "Notițele nu pot fi accesate. Deschideți o dată Noteviewer, apoi reîncercați."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Нет доступа к вашим заметкам. Откройте AI Viewer один раз и повторите попытку."
+            "value" : "Нет доступа к вашим заметкам. Откройте Noteviewer один раз и повторите попытку."
           }
         },
         "si" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ඔබේ සටහන් වෙත ප්‍රවේශ විය නොහැකිය. AI Viewer එක් වරක් විවෘත කර නැවත උත්සාහ කරන්න."
+            "value" : "ඔබේ සටහන් වෙත ප්‍රවේශ විය නොහැකිය. Noteviewer එක් වරක් විවෘත කර නැවත උත්සාහ කරන්න."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "K poznámkam sa nedá dostať. Otvorte raz AI Viewer a skúste to znova."
+            "value" : "K poznámkam sa nedá dostať. Otvorte raz Noteviewer a skúste to znova."
           }
         },
         "sl" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Do vaših zapiskov ni mogoče dostopati. Enkrat odprite AI Viewer in poskusite znova."
+            "value" : "Do vaših zapiskov ni mogoče dostopati. Enkrat odprite Noteviewer in poskusite znova."
           }
         },
         "sq" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Nuk ka qasje te shënimet e tua. Hape një herë AI Viewer, pastaj provo përsëri."
+            "value" : "Nuk ka qasje te shënimet e tua. Hape një herë Noteviewer, pastaj provo përsëri."
           }
         },
         "sr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Није могуће приступити вашим белешкама. Једном отворите AI Viewer, па покушајте поново."
+            "value" : "Није могуће приступити вашим белешкама. Једном отворите Noteviewer, па покушајте поново."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Dina anteckningar går inte att nå. Öppna AI Viewer en gång och försök igen."
+            "value" : "Dina anteckningar går inte att nå. Öppna Noteviewer en gång och försök igen."
           }
         },
         "sw" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Haiwezi kufikia madokezo yako. Fungua AI Viewer mara moja, kisha ujaribu tena."
+            "value" : "Haiwezi kufikia madokezo yako. Fungua Noteviewer mara moja, kisha ujaribu tena."
           }
         },
         "ta" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "உங்கள் குறிப்புகளை அணுக முடியவில்லை. AI Viewer-ஐ ஒருமுறை திறந்துவிட்டு, மீண்டும் முயலவும்."
+            "value" : "உங்கள் குறிப்புகளை அணுக முடியவில்லை. Noteviewer-ஐ ஒருமுறை திறந்துவிட்டு, மீண்டும் முயலவும்."
           }
         },
         "te" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "మీ నోట్స్‌ను యాక్సెస్ చేయడం సాధ్యం కాదు. AI Viewerను ఒకసారి తెరిచి, మళ్ళీ ప్రయత్నించండి."
+            "value" : "మీ నోట్స్‌ను యాక్సెస్ చేయడం సాధ్యం కాదు. Noteviewerను ఒకసారి తెరిచి, మళ్ళీ ప్రయత్నించండి."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ไม่สามารถเข้าถึงโน้ตของคุณได้ เปิด AI Viewer หนึ่งครั้งแล้วลองอีกครั้ง"
+            "value" : "ไม่สามารถเข้าถึงโน้ตของคุณได้ เปิด Noteviewer หนึ่งครั้งแล้วลองอีกครั้ง"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Notlarına ulaşılamıyor. AI Viewer’ı bir kez açıp tekrar dene."
+            "value" : "Notlarına ulaşılamıyor. Noteviewer’i bir kez açıp tekrar dene."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Немає доступу до ваших нотаток. Відкрийте AI Viewer один раз і повторіть спробу."
+            "value" : "Немає доступу до ваших нотаток. Відкрийте Noteviewer один раз і повторіть спробу."
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "آپ کے نوٹس تک رسائی نہیں ہو رہی۔ AI Viewer کو ایک بار کھولیں، پھر دوبارہ کوشش کریں۔"
+            "value" : "آپ کے نوٹس تک رسائی نہیں ہو رہی۔ Noteviewer کو ایک بار کھولیں، پھر دوبارہ کوشش کریں۔"
           }
         },
         "uz" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Qaydlaringizga kirib bo‘lmadi. AI Viewer ilovasini bir marta oching, so‘ng qayta urinib ko‘ring."
+            "value" : "Qaydlaringizga kirib bo‘lmadi. Noteviewer ilovasini bir marta oching, so‘ng qayta urinib ko‘ring."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Không thể truy cập ghi chú của bạn. Hãy mở AI Viewer một lần rồi thử lại."
+            "value" : "Không thể truy cập ghi chú của bạn. Hãy mở Noteviewer một lần rồi thử lại."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "无法访问你的笔记。请先打开一次 AI Viewer，然后重试。"
+            "value" : "无法访问你的笔记。请先打开一次 Noteviewer，然后重试。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "無法取用你的筆記。請先打開一次 AI Viewer，然後再試一次。"
+            "value" : "無法取用你的筆記。請先打開一次 Noteviewer，然後再試一次。"
           }
         }
       }
@@ -5018,457 +5018,457 @@
       }
     },
     "savedMessage" : {
-      "comment" : "Explains that the note is added to the library when the app is opened. 'AI Viewer' is the app name; keep it.",
+      "comment" : "Explains that the note is added to the library when the app is opened. 'Noteviewer' is the app name; keep it.",
       "extractionState" : "manual",
       "localizations" : {
         "af" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Maak AI Viewer oop om dit by jou notas te voeg."
+            "value" : "Maak Noteviewer oop om dit by jou notas te voeg."
           }
         },
         "am" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ወደ ማስታወሻዎችዎ ለማከል AI Viewerን ይክፈቱ።"
+            "value" : "ወደ ማስታወሻዎችዎ ለማከል Noteviewerን ይክፈቱ።"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "افتح AI Viewer لإضافتها إلى ملاحظاتك."
+            "value" : "افتح Noteviewer لإضافتها إلى ملاحظاتك."
           }
         },
         "az" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Onu qeydlərinizə əlavə etmək üçün AI Viewer tətbiqini açın."
+            "value" : "Onu qeydlərinizə əlavə etmək üçün Noteviewer tətbiqini açın."
           }
         },
         "be" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Адкрыйце AI Viewer, каб дадаць нататку да сваіх нататак."
+            "value" : "Адкрыйце Noteviewer, каб дадаць нататку да сваіх нататак."
           }
         },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Отворете AI Viewer, за да се добави към бележките ви."
+            "value" : "Отворете Noteviewer, за да се добави към бележките ви."
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "আপনার নোটে এটি যোগ করতে AI Viewer খুলুন।"
+            "value" : "আপনার নোটে এটি যোগ করতে Noteviewer খুলুন।"
           }
         },
         "bs" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Otvorite AI Viewer da bi se bilješka dodala u vaše bilješke."
+            "value" : "Otvorite Noteviewer da bi se bilješka dodala u vaše bilješke."
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Obre AI Viewer per afegir-la a les teves notes."
+            "value" : "Obre Noteviewer per afegir-la a les teves notes."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Otevřete AI Viewer a přidejte si ji mezi poznámky."
+            "value" : "Otevřete Noteviewer a přidejte si ji mezi poznámky."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Åbn AI Viewer for at føje den til dine noter."
+            "value" : "Åbn Noteviewer for at føje den til dine noter."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Öffne AI Viewer, um sie zu deinen Notizen hinzuzufügen."
+            "value" : "Öffne Noteviewer, um sie zu deinen Notizen hinzuzufügen."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ανοίξτε το AI Viewer για να την προσθέσετε στις σημειώσεις σας."
+            "value" : "Ανοίξτε το Noteviewer για να την προσθέσετε στις σημειώσεις σας."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open AI Viewer to add it to your notes."
+            "value" : "Open Noteviewer to add it to your notes."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Abre AI Viewer para añadirla a tus notas."
+            "value" : "Abre Noteviewer para añadirla a tus notas."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Abre AI Viewer para agregarla a tus notas."
+            "value" : "Abre Noteviewer para agregarla a tus notas."
           }
         },
         "et" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ava AI Viewer, et märge lisataks sinu märkmete sekka."
+            "value" : "Ava Noteviewer, et märge lisataks sinu märkmete sekka."
           }
         },
         "eu" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ireki AI Viewer oharra zure oharrei gehitzeko."
+            "value" : "Ireki Noteviewer oharra zure oharrei gehitzeko."
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "برای افزودن به یادداشت‌هایتان، AI Viewer را باز کنید."
+            "value" : "برای افزودن به یادداشت‌هایتان، Noteviewer را باز کنید."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Lisää se muistiinpanoihisi avaamalla AI Viewer."
+            "value" : "Lisää se muistiinpanoihisi avaamalla Noteviewer."
           }
         },
         "fil" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Buksan ang AI Viewer para maidagdag ito sa mga note mo."
+            "value" : "Buksan ang Noteviewer para maidagdag ito sa mga note mo."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ouvrez AI Viewer pour l’ajouter à vos notes."
+            "value" : "Ouvrez Noteviewer pour l’ajouter à vos notes."
           }
         },
         "fr-CA" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ouvrez AI Viewer pour l’ajouter à vos notes."
+            "value" : "Ouvrez Noteviewer pour l’ajouter à vos notes."
           }
         },
         "gl" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Abre AI Viewer para engadila ás túas notas."
+            "value" : "Abre Noteviewer para engadila ás túas notas."
           }
         },
         "gu" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "આને તમારી નોટ્સમાં ઉમેરવા માટે AI Viewer ખોલો."
+            "value" : "આને તમારી નોટ્સમાં ઉમેરવા માટે Noteviewer ખોલો."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "יש לפתוח את AI Viewer כדי להוסיף אותו לפתקים שלך."
+            "value" : "יש לפתוח את Noteviewer כדי להוסיף אותו לפתקים שלך."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "इसे अपने नोट्स में जोड़ने के लिए AI Viewer खोलें।"
+            "value" : "इसे अपने नोट्स में जोड़ने के लिए Noteviewer खोलें।"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Otvorite AI Viewer da biste je dodali u svoje bilješke."
+            "value" : "Otvorite Noteviewer da biste je dodali u svoje bilješke."
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Nyissa meg az AI Viewer appot, hogy a jegyzetei közé kerüljön."
+            "value" : "Nyissa meg a Noteviewer appot, hogy a jegyzetei közé kerüljön."
           }
         },
         "hy" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Բացեք AI Viewer-ը՝ նշումը ձեր նշումներին ավելացնելու համար։"
+            "value" : "Բացեք Noteviewer-ը՝ նշումը ձեր նշումներին ավելացնելու համար։"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Buka AI Viewer untuk menambahkannya ke catatanmu."
+            "value" : "Buka Noteviewer untuk menambahkannya ke catatanmu."
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Opnaðu AI Viewer til að bæta glósunni við glósurnar þínar."
+            "value" : "Opnaðu Noteviewer til að bæta glósunni við glósurnar þínar."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Apri AI Viewer per aggiungerla alle tue note."
+            "value" : "Apri Noteviewer per aggiungerla alle tue note."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewerを開くと、ノートに追加されます。"
+            "value" : "Noteviewerを開くと、ノートに追加されます。"
           }
         },
         "ka" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "გახსენით AI Viewer, რომ ის თქვენს ჩანაწერებს დაემატოს."
+            "value" : "გახსენით Noteviewer, რომ ის თქვენს ჩანაწერებს დაემატოს."
           }
         },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Оны жазбаларыңызға қосу үшін AI Viewer қолданбасын ашыңыз."
+            "value" : "Оны жазбаларыңызға қосу үшін Noteviewer қолданбасын ашыңыз."
           }
         },
         "km" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "បើក AI Viewer ដើម្បីបន្ថែមវាទៅកំណត់ចំណាំរបស់អ្នក។"
+            "value" : "បើក Noteviewer ដើម្បីបន្ថែមវាទៅកំណត់ចំណាំរបស់អ្នក។"
           }
         },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ಇದನ್ನು ನಿಮ್ಮ ಟಿಪ್ಪಣಿಗಳಿಗೆ ಸೇರಿಸಲು AI Viewer ತೆರೆಯಿರಿ."
+            "value" : "ಇದನ್ನು ನಿಮ್ಮ ಟಿಪ್ಪಣಿಗಳಿಗೆ ಸೇರಿಸಲು Noteviewer ತೆರೆಯಿರಿ."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer를 열면 내 노트에 추가됩니다."
+            "value" : "Noteviewer를 열면 내 노트에 추가됩니다."
           }
         },
         "lo" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ເປີດ AI Viewer ເພື່ອເພີ່ມໃສ່ບັນທຶກຂອງທ່ານ."
+            "value" : "ເປີດ Noteviewer ເພື່ອເພີ່ມໃສ່ບັນທຶກຂອງທ່ານ."
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Atidarykite „AI Viewer“, kad bendrintas užrašas būtų įtrauktas į jūsų užrašus."
+            "value" : "Atidarykite „Noteviewer“, kad bendrintas užrašas būtų įtrauktas į jūsų užrašus."
           }
         },
         "lv" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Atveriet AI Viewer, lai piezīmi pievienotu savām piezīmēm."
+            "value" : "Atveriet Noteviewer, lai piezīmi pievienotu savām piezīmēm."
           }
         },
         "mk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Отворете ја AI Viewer за белешката да се додаде во вашите белешки."
+            "value" : "Отворете ја Noteviewer за белешката да се додаде во вашите белешки."
           }
         },
         "ml" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ഇത് നിങ്ങളുടെ കുറിപ്പുകളിൽ ചേർക്കാൻ AI Viewer തുറക്കൂ."
+            "value" : "ഇത് നിങ്ങളുടെ കുറിപ്പുകളിൽ ചേർക്കാൻ Noteviewer തുറക്കൂ."
           }
         },
         "mn" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Тэмдэглэлүүддээ нэмэхийн тулд AI Viewer-ийг нээнэ үү."
+            "value" : "Тэмдэглэлүүддээ нэмэхийн тулд Noteviewer-ийг нээнэ үү."
           }
         },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ती तुमच्या नोट्समध्ये समाविष्ट करण्यासाठी AI Viewer उघडा."
+            "value" : "ती तुमच्या नोट्समध्ये समाविष्ट करण्यासाठी Noteviewer उघडा."
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Buka AI Viewer untuk menambahkannya ke nota anda."
+            "value" : "Buka Noteviewer untuk menambahkannya ke nota anda."
           }
         },
         "my" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "သင့်မှတ်စုများထဲသို့ ထည့်ရန် AI Viewer ကို ဖွင့်ပါ။"
+            "value" : "သင့်မှတ်စုများထဲသို့ ထည့်ရန် Noteviewer ကို ဖွင့်ပါ။"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Åpne AI Viewer for å legge det til blant notatene dine."
+            "value" : "Åpne Noteviewer for å legge det til blant notatene dine."
           }
         },
         "ne" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "यसलाई आफ्ना नोटहरूमा थप्न AI Viewer खोल्नुहोस्।"
+            "value" : "यसलाई आफ्ना नोटहरूमा थप्न Noteviewer खोल्नुहोस्।"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Open AI Viewer om de notitie aan je notities toe te voegen."
+            "value" : "Open Noteviewer om de notitie aan je notities toe te voegen."
           }
         },
         "or" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ଏହାକୁ ଆପଣଙ୍କ ନୋଟ୍‌ଗୁଡ଼ିକରେ ଯୋଡ଼ିବାକୁ AI Viewer ଖୋଲନ୍ତୁ।"
+            "value" : "ଏହାକୁ ଆପଣଙ୍କ ନୋଟ୍‌ଗୁଡ଼ିକରେ ଯୋଡ଼ିବାକୁ Noteviewer ଖୋଲନ୍ତୁ।"
           }
         },
         "pa" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ਇਸਨੂੰ ਆਪਣੇ ਨੋਟਸ ਵਿੱਚ ਜੋੜਨ ਲਈ AI Viewer ਖੋਲ੍ਹੋ।"
+            "value" : "ਇਸਨੂੰ ਆਪਣੇ ਨੋਟਸ ਵਿੱਚ ਜੋੜਨ ਲਈ Noteviewer ਖੋਲ੍ਹੋ।"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Otwórz AI Viewer, aby dodać ją do swoich notatek."
+            "value" : "Otwórz Noteviewer, aby dodać ją do swoich notatek."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Abra o AI Viewer para adicioná-la às suas notas."
+            "value" : "Abra o Noteviewer para adicioná-la às suas notas."
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Abra o AI Viewer para a adicionar às suas notas."
+            "value" : "Abra o Noteviewer para a adicionar às suas notas."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Deschideți AI Viewer pentru a o adăuga la notițele dvs."
+            "value" : "Deschideți Noteviewer pentru a o adăuga la notițele dvs."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Откройте AI Viewer, чтобы добавить её к своим заметкам."
+            "value" : "Откройте Noteviewer, чтобы добавить её к своим заметкам."
           }
         },
         "si" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "එය ඔබේ සටහන්වලට එක් කිරීමට AI Viewer විවෘත කරන්න."
+            "value" : "එය ඔබේ සටහන්වලට එක් කිරීමට Noteviewer විවෘත කරන්න."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Otvorte AI Viewer a pridajte si ju medzi poznámky."
+            "value" : "Otvorte Noteviewer a pridajte si ju medzi poznámky."
           }
         },
         "sl" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Odprite AI Viewer, da ga dodate med svoje zapiske."
+            "value" : "Odprite Noteviewer, da ga dodate med svoje zapiske."
           }
         },
         "sq" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Hap AI Viewer që shënimi të shtohet te shënimet e tua."
+            "value" : "Hap Noteviewer që shënimi të shtohet te shënimet e tua."
           }
         },
         "sr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Отворите AI Viewer да би се белешка додала у ваше белешке."
+            "value" : "Отворите Noteviewer да би се белешка додала у ваше белешке."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Öppna AI Viewer för att lägga till den bland dina anteckningar."
+            "value" : "Öppna Noteviewer för att lägga till den bland dina anteckningar."
           }
         },
         "sw" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Fungua AI Viewer ili dokezo liongezwe kwenye madokezo yako."
+            "value" : "Fungua Noteviewer ili dokezo liongezwe kwenye madokezo yako."
           }
         },
         "ta" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "இதை உங்கள் குறிப்புகளில் சேர்க்க AI Viewer-ஐத் திறக்கவும்."
+            "value" : "இதை உங்கள் குறிப்புகளில் சேர்க்க Noteviewer-ஐத் திறக்கவும்."
           }
         },
         "te" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "దీన్ని మీ నోట్స్‌కు జోడించడానికి AI Viewerను తెరవండి."
+            "value" : "దీన్ని మీ నోట్స్‌కు జోడించడానికి Noteviewerను తెరవండి."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "เปิด AI Viewer เพื่อเพิ่มลงในโน้ตของคุณ"
+            "value" : "เปิด Noteviewer เพื่อเพิ่มลงในโน้ตของคุณ"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer’ı açınca notlarına eklenir."
+            "value" : "Noteviewer’i açınca notlarına eklenir."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Відкрийте AI Viewer, щоб додати її до своїх нотаток."
+            "value" : "Відкрийте Noteviewer, щоб додати її до своїх нотаток."
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "اسے اپنے نوٹس میں شامل کرنے کے لیے AI Viewer کھولیں۔"
+            "value" : "اسے اپنے نوٹس میں شامل کرنے کے لیے Noteviewer کھولیں۔"
           }
         },
         "uz" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Uni qaydlaringizga qo‘shish uchun AI Viewer ilovasini oching."
+            "value" : "Uni qaydlaringizga qo‘shish uchun Noteviewer ilovasini oching."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Mở AI Viewer để thêm vào ghi chú của bạn."
+            "value" : "Mở Noteviewer để thêm vào ghi chú của bạn."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "打开 AI Viewer 即可添加到你的笔记。"
+            "value" : "打开 Noteviewer 即可添加到你的笔记。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "打開 AI Viewer 即可將它加入你的筆記。"
+            "value" : "打開 Noteviewer 即可將它加入你的筆記。"
           }
         }
       }
@@ -5480,451 +5480,451 @@
         "af" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Na AI Viewer gestuur"
+            "value" : "Na Noteviewer gestuur"
           }
         },
         "am" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ወደ AI Viewer ተልኳል"
+            "value" : "ወደ Noteviewer ተልኳል"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "تم الإرسال إلى AI Viewer"
+            "value" : "تم الإرسال إلى Noteviewer"
           }
         },
         "az" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer tətbiqinə göndərildi"
+            "value" : "Noteviewer tətbiqinə göndərildi"
           }
         },
         "be" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Адпраўлена ў AI Viewer"
+            "value" : "Адпраўлена ў Noteviewer"
           }
         },
         "bg" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Изпратено до AI Viewer"
+            "value" : "Изпратено до Noteviewer"
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer-এ পাঠানো হয়েছে"
+            "value" : "Noteviewer-এ পাঠানো হয়েছে"
           }
         },
         "bs" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Poslano u AI Viewer"
+            "value" : "Poslano u Noteviewer"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "S’ha enviat a AI Viewer"
+            "value" : "S’ha enviat a Noteviewer"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Odesláno do AI Vieweru"
+            "value" : "Odesláno do Notevieweru"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Sendt til AI Viewer"
+            "value" : "Sendt til Noteviewer"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "An AI Viewer gesendet"
+            "value" : "An Noteviewer gesendet"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Στάλθηκε στο AI Viewer"
+            "value" : "Στάλθηκε στο Noteviewer"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sent to AI Viewer"
+            "value" : "Sent to Noteviewer"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Enviado a AI Viewer"
+            "value" : "Enviado a Noteviewer"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Enviado a AI Viewer"
+            "value" : "Enviado a Noteviewer"
           }
         },
         "et" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Saadetud rakendusse AI Viewer"
+            "value" : "Saadetud rakendusse Noteviewer"
           }
         },
         "eu" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer aplikaziora bidali da"
+            "value" : "Noteviewer aplikaziora bidali da"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "به AI Viewer فرستاده شد"
+            "value" : "به Noteviewer فرستاده شد"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Lähetetty AI Vieweriin"
+            "value" : "Lähetetty Notevieweriin"
           }
         },
         "fil" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Naipadala sa AI Viewer"
+            "value" : "Naipadala sa Noteviewer"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Envoyé à AI Viewer"
+            "value" : "Envoyé à Noteviewer"
           }
         },
         "fr-CA" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Envoyé à AI Viewer"
+            "value" : "Envoyé à Noteviewer"
           }
         },
         "gl" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Enviada a AI Viewer"
+            "value" : "Enviada a Noteviewer"
           }
         },
         "gu" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewerને મોકલ્યું"
+            "value" : "Noteviewerને મોકલ્યું"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "נשלח אל AI Viewer"
+            "value" : "נשלח אל Noteviewer"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer को भेजा गया"
+            "value" : "Noteviewer को भेजा गया"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Poslano u AI Viewer"
+            "value" : "Poslano u Noteviewer"
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Elküldve az AI Viewernek"
+            "value" : "Elküldve a Noteviewernek"
           }
         },
         "hy" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Ուղարկվեց AI Viewer"
+            "value" : "Ուղարկվեց Noteviewer"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Dikirim ke AI Viewer"
+            "value" : "Dikirim ke Noteviewer"
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Sent í AI Viewer"
+            "value" : "Sent í Noteviewer"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Inviato ad AI Viewer"
+            "value" : "Inviato a Noteviewer"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewerに送信しました"
+            "value" : "Noteviewerに送信しました"
           }
         },
         "ka" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "გაიგზავნა AI Viewer-ში"
+            "value" : "გაიგზავნა Noteviewer-ში"
           }
         },
         "kk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer қолданбасына жіберілді"
+            "value" : "Noteviewer қолданбасына жіберілді"
           }
         },
         "km" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "បានផ្ញើទៅ AI Viewer"
+            "value" : "បានផ្ញើទៅ Noteviewer"
           }
         },
         "kn" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ"
+            "value" : "Noteviewer ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer로 보냈습니다"
+            "value" : "Noteviewer로 보냈습니다"
           }
         },
         "lo" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ສົ່ງໄປ AI Viewer ແລ້ວ"
+            "value" : "ສົ່ງໄປ Noteviewer ແລ້ວ"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Išsiųsta į „AI Viewer“"
+            "value" : "Išsiųsta į „Noteviewer“"
           }
         },
         "lv" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Nosūtīts uz AI Viewer"
+            "value" : "Nosūtīts uz Noteviewer"
           }
         },
         "mk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Испратено во AI Viewer"
+            "value" : "Испратено во Noteviewer"
           }
         },
         "ml" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer-ലേക്ക് അയച്ചു"
+            "value" : "Noteviewer-ലേക്ക് അയച്ചു"
           }
         },
         "mn" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer руу илгээлээ"
+            "value" : "Noteviewer руу илгээлээ"
           }
         },
         "mr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer कडे पाठवली"
+            "value" : "Noteviewer कडे पाठवली"
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Dihantar ke AI Viewer"
+            "value" : "Dihantar ke Noteviewer"
           }
         },
         "my" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer သို့ ပို့ပြီးပါပြီ"
+            "value" : "Noteviewer သို့ ပို့ပြီးပါပြီ"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Sendt til AI Viewer"
+            "value" : "Sendt til Noteviewer"
           }
         },
         "ne" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer मा पठाइयो"
+            "value" : "Noteviewer मा पठाइयो"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Verstuurd naar AI Viewer"
+            "value" : "Verstuurd naar Noteviewer"
           }
         },
         "or" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewerକୁ ପଠାଗଲା"
+            "value" : "Noteviewerକୁ ପଠାଗଲା"
           }
         },
         "pa" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer ਨੂੰ ਭੇਜਿਆ ਗਿਆ"
+            "value" : "Noteviewer ਨੂੰ ਭੇਜਿਆ ਗਿਆ"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Wysłano do AI Viewer"
+            "value" : "Wysłano do Noteviewer"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Enviado ao AI Viewer"
+            "value" : "Enviado ao Noteviewer"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Enviado para o AI Viewer"
+            "value" : "Enviado para o Noteviewer"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Trimisă la AI Viewer"
+            "value" : "Trimisă la Noteviewer"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Отправлено в AI Viewer"
+            "value" : "Отправлено в Noteviewer"
           }
         },
         "si" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer වෙත යවන ලදී"
+            "value" : "Noteviewer වෙත යවන ලදී"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Odoslané do AI Viewera"
+            "value" : "Odoslané do Notevieweru"
           }
         },
         "sl" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Poslano v AI Viewer"
+            "value" : "Poslano v Noteviewer"
           }
         },
         "sq" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "U dërgua te AI Viewer"
+            "value" : "U dërgua te Noteviewer"
           }
         },
         "sr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Послато у AI Viewer"
+            "value" : "Послато у Noteviewer"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Skickad till AI Viewer"
+            "value" : "Skickad till Noteviewer"
           }
         },
         "sw" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Limetumwa kwa AI Viewer"
+            "value" : "Limetumwa kwa Noteviewer"
           }
         },
         "ta" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer-க்கு அனுப்பப்பட்டது"
+            "value" : "Noteviewer-க்கு அனுப்பப்பட்டது"
           }
         },
         "te" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewerకు పంపబడింది"
+            "value" : "Noteviewerకు పంపబడింది"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ส่งไปยัง AI Viewer แล้ว"
+            "value" : "ส่งไปยัง Noteviewer แล้ว"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer’a gönderildi"
+            "value" : "Noteviewer’e gönderildi"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Надіслано до AI Viewer"
+            "value" : "Надіслано до Noteviewer"
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "‏AI Viewer کو بھیج دیا گیا"
+            "value" : "‏Noteviewer کو بھیج دیا گیا"
           }
         },
         "uz" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "AI Viewer ilovasiga yuborildi"
+            "value" : "Noteviewer ilovasiga yuborildi"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "Đã gửi đến AI Viewer"
+            "value" : "Đã gửi đến Noteviewer"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "已发送到 AI Viewer"
+            "value" : "已发送到 Noteviewer"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "已傳送到 AI Viewer"
+            "value" : "已傳送到 Noteviewer"
           }
         }
       }
@@ -6392,451 +6392,451 @@
         "af" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "am" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "az" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "be" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "bg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "bs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "et" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "eu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "fa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "fil" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "fr-CA" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "gl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "gu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "hy" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "is" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "ka" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "kk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "km" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "kn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "lo" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "lv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "mk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "ml" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "mn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "mr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "my" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "ne" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "or" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "pa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "si" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "sq" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "sr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "sw" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "ta" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "te" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "uz" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "AI Viewer"
+            "value" : "Noteviewer"
           }
         }
       }

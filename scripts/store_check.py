@@ -2,8 +2,8 @@
 """Checks the App Store texts in docs/magaza: limits, missing parts, other brands (docs/22 M1, M2).
 
 Each file is one localization: `## name`, `## subtitle`, `## promo`, `## keywords`,
-`## description`, `## captions` (five lines). `{brand}` stands for the name the owner has
-not chosen yet; BRAND_ROOM characters are kept free for it.
+`## description`, `## captions` (five lines). The name says what people search
+for and ends with the brand.
 Apple names two limits for the keywords: 100 characters (developer.apple.com/app-store/search)
 and 100 bytes (App Store Connect help). The files use characters, the most important words
 first; the output says how many words fit if App Store Connect counts bytes.
@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent / "docs" / "magaza"
-BRAND_ROOM = 7
+BRAND = "Noteviewer"
 LIMITS = {"name": 30, "subtitle": 30, "promo": 170, "keywords": 100, "description": 4000}
 CAPTIONS = 5
 CAPTION_LIMIT = 40
@@ -48,20 +48,20 @@ def check(path):
     if errors:
         return errors, page
     for key, limit in LIMITS.items():
-        length = len(page[key].replace("{brand}", "x" * BRAND_ROOM))
+        length = len(page[key])
         if length > limit:
             errors.append(f"{key}: {length} of {limit}")
-    if "{brand}" not in page["name"]:
-        errors.append("name: no {brand}")
-    if "{brand}" in page["subtitle"] + page["keywords"]:
-        errors.append("{brand} belongs in the name, it is searched anyway")
+    if not page["name"].endswith(BRAND):
+        errors.append(f"name: does not end with {BRAND}")
+    if BRAND.lower() in (page["subtitle"] + page["keywords"]).lower():
+        errors.append(f"{BRAND} belongs in the name, it is searched anyway")
     everything = "\n".join(page.values()).lower()
     errors += [f"other brand: {brand}" for brand in BRANDS if brand in everything]
     keywords = page["keywords"].split(",")
     errors += [f"keyword with a space at its edge: '{k}'" for k in keywords if k != k.strip()]
     errors += [f"keyword too short: '{k}'" for k in keywords if len(k) < 3 and k.isascii()]
     errors += [f"keyword twice: {k}" for k in set(keywords) if keywords.count(k) > 1]
-    used = words(page["name"].replace("{brand}", "") + " " + page["subtitle"])
+    used = words(page["name"].replace(BRAND, "") + " " + page["subtitle"])
     errors += [f"keyword already in the name or subtitle: {k}" for k in keywords if k.lower() in used]
     if "HTML" not in page["name"]:
         errors.append("name: HTML is what people search")

@@ -89,7 +89,7 @@ final class ScreenTourTests: ScreenTourCase {
     let home = XCUIApplication(bundleIdentifier: "com.apple.springboard")
     XCUIDevice.shared.press(.home)
     // An iPad also shows it in the Dock or the App Library, so there can be several.
-    let icons = home.icons.matching(identifier: "AI Viewer")
+    let icons = home.icons.matching(identifier: "Noteviewer")
     XCTAssertTrue(icons.firstMatch.waitForExistence(timeout: 30))
     // New apps land on the last page. Each page gets time to come to rest: a look during the
     // animation misses the icon and ends in the App Library.

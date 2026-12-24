@@ -7,7 +7,7 @@ import Testing
 struct FeedbackMailTests {
   private func mail(to address: String) -> FeedbackMail {
     FeedbackMail(
-      address: address, app: "HTML AI&Viewer 0.1.0 (7)", system: "iPadOS 26.1",
+      address: address, app: "Noteviewer 0.1.0 (7)", system: "iPadOS 26.1",
       device: "iPad16,3")
   }
 
@@ -19,10 +19,10 @@ struct FeedbackMailTests {
     #expect(parts.scheme == "mailto")
     #expect(parts.path == "help@example.com")
     #expect(items.map(\.name) == ["subject", "body"])
-    #expect(items.first?.value == "HTML AI&Viewer 0.1.0 (7)")
+    #expect(items.first?.value == "Noteviewer 0.1.0 (7)")
     #expect(
       items.last?.value
-        == "\r\n\r\n\r\nHTML AI&Viewer 0.1.0 (7)\r\niPadOS 26.1\r\niPad16,3")
+        == "\r\n\r\n\r\nNoteviewer 0.1.0 (7)\r\niPadOS 26.1\r\niPad16,3")
   }
 
   @Test("A plus in the address stays a plus")

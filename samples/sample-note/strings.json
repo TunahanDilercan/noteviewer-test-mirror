@@ -23,7 +23,7 @@
     "wrong": "Not quite.",
     "score": "Score",
     "retry": "Try again",
-    "footer": "A sample note from AI Viewer. Notes you get from ChatGPT, Claude or Gemini open the same way."
+    "footer": "A sample note from Noteviewer. Notes you get from ChatGPT, Claude or Gemini open the same way."
   },
   "es": {
     "title": "El ciclo del agua",
@@ -49,7 +49,7 @@
     "wrong": "No exactamente.",
     "score": "Puntuación",
     "retry": "Volver a intentarlo",
-    "footer": "Una nota de ejemplo de AI Viewer. Las notas que recibes de ChatGPT, Claude o Gemini se abren igual."
+    "footer": "Una nota de ejemplo de Noteviewer. Las notas que recibes de ChatGPT, Claude o Gemini se abren igual."
   },
   "pt-BR": {
     "title": "O ciclo da água",
@@ -75,7 +75,7 @@
     "wrong": "Não é bem isso.",
     "score": "Pontuação",
     "retry": "Tentar de novo",
-    "footer": "Uma nota de exemplo do AI Viewer. Notas que você recebe do ChatGPT, Claude ou Gemini abrem do mesmo jeito."
+    "footer": "Uma nota de exemplo do Noteviewer. Notas que você recebe do ChatGPT, Claude ou Gemini abrem do mesmo jeito."
   },
   "de": {
     "title": "Der Wasserkreislauf",
@@ -101,7 +101,7 @@
     "wrong": "Nicht ganz.",
     "score": "Punkte",
     "retry": "Noch einmal",
-    "footer": "Eine Beispielnotiz von AI Viewer. Notizen aus ChatGPT, Claude oder Gemini öffnen sich genauso."
+    "footer": "Eine Beispielnotiz von Noteviewer. Notizen aus ChatGPT, Claude oder Gemini öffnen sich genauso."
   },
   "fr": {
     "title": "Le cycle de l’eau",
@@ -127,7 +127,7 @@
     "wrong": "Pas tout à fait.",
     "score": "Score",
     "retry": "Réessayer",
-    "footer": "Une note d’exemple d’AI Viewer. Les notes reçues de ChatGPT, Claude ou Gemini s’ouvrent de la même façon."
+    "footer": "Une note d’exemple de Noteviewer. Les notes reçues de ChatGPT, Claude ou Gemini s’ouvrent de la même façon."
   },
   "it": {
     "title": "Il ciclo dell’acqua",
@@ -153,7 +153,7 @@
     "wrong": "Non proprio.",
     "score": "Punteggio",
     "retry": "Riprova",
-    "footer": "Una nota di esempio di AI Viewer. Le note che ricevi da ChatGPT, Claude o Gemini si aprono allo stesso modo."
+    "footer": "Una nota di esempio di Noteviewer. Le note che ricevi da ChatGPT, Claude o Gemini si aprono allo stesso modo."
   },
   "ja": {
     "title": "水の循環",
@@ -179,7 +179,7 @@
     "wrong": "おしい！",
     "score": "スコア",
     "retry": "もう一度",
-    "footer": "AI Viewerのサンプルノートです。ChatGPT、Claude、Geminiから届いたノートも同じように開けます。"
+    "footer": "Noteviewerのサンプルノートです。ChatGPT、Claude、Geminiから届いたノートも同じように開けます。"
   },
   "ko": {
     "title": "물의 순환",
@@ -205,7 +205,7 @@
     "wrong": "아쉬워요.",
     "score": "점수",
     "retry": "다시 풀기",
-    "footer": "AI Viewer 예시 노트입니다. ChatGPT, Claude, Gemini에서 받은 노트도 똑같이 열립니다."
+    "footer": "Noteviewer 예시 노트입니다. ChatGPT, Claude, Gemini에서 받은 노트도 똑같이 열립니다."
   },
   "zh-Hans": {
     "title": "水循环",
@@ -231,7 +231,7 @@
     "wrong": "差一点。",
     "score": "得分",
     "retry": "再试一次",
-    "footer": "这是 AI Viewer 的示例笔记。来自 ChatGPT、Claude 或 Gemini 的笔记也会这样打开。"
+    "footer": "这是 Noteviewer 的示例笔记。来自 ChatGPT、Claude 或 Gemini 的笔记也会这样打开。"
   },
   "tr": {
     "title": "Su Döngüsü",
@@ -257,7 +257,7 @@
     "wrong": "Doğru değil.",
     "score": "Puan",
     "retry": "Tekrar dene",
-    "footer": "AI Viewer’dan örnek bir not. ChatGPT, Claude ya da Gemini’den gelen notlar da aynı şekilde açılır."
+    "footer": "Noteviewer’ten örnek bir not. ChatGPT, Claude ya da Gemini’den gelen notlar da aynı şekilde açılır."
   },
   "id": {
     "title": "Siklus Air",
@@ -283,7 +283,7 @@
     "wrong": "Belum tepat.",
     "score": "Skor",
     "retry": "Coba lagi",
-    "footer": "Contoh catatan dari AI Viewer. Catatan dari ChatGPT, Claude, atau Gemini terbuka dengan cara yang sama."
+    "footer": "Contoh catatan dari Noteviewer. Catatan dari ChatGPT, Claude, atau Gemini terbuka dengan cara yang sama."
   },
   "nl": {
     "title": "De waterkringloop",
@@ -309,7 +309,7 @@
     "wrong": "Niet helemaal.",
     "score": "Score",
     "retry": "Probeer opnieuw",
-    "footer": "Een voorbeeldnotitie van AI Viewer. Notities van ChatGPT, Claude of Gemini open je op dezelfde manier."
+    "footer": "Een voorbeeldnotitie van Noteviewer. Notities van ChatGPT, Claude of Gemini open je op dezelfde manier."
   },
   "pl": {
     "title": "Obieg wody",
@@ -335,7 +335,7 @@
     "wrong": "Nie całkiem.",
     "score": "Wynik",
     "retry": "Spróbuj ponownie",
-    "footer": "Przykładowa notatka z AI Viewer. Notatki z ChatGPT, Claude lub Gemini otwierają się tak samo."
+    "footer": "Przykładowa notatka z Noteviewer. Notatki z ChatGPT, Claude lub Gemini otwierają się tak samo."
   },
   "ru": {
     "title": "Круговорот воды",
@@ -361,7 +361,7 @@
     "wrong": "Не совсем.",
     "score": "Счёт",
     "retry": "Ещё раз",
-    "footer": "Пример заметки из AI Viewer. Заметки из ChatGPT, Claude и Gemini открываются так же."
+    "footer": "Пример заметки из Noteviewer. Заметки из ChatGPT, Claude и Gemini открываются так же."
   },
   "uk": {
     "title": "Колообіг води",
@@ -387,7 +387,7 @@
     "wrong": "Не зовсім.",
     "score": "Бали",
     "retry": "Ще раз",
-    "footer": "Зразок нотатки з AI Viewer. Нотатки з ChatGPT, Claude чи Gemini відкриваються так само."
+    "footer": "Зразок нотатки з Noteviewer. Нотатки з ChatGPT, Claude чи Gemini відкриваються так само."
   },
   "sv": {
     "title": "Vattnets kretslopp",
@@ -413,7 +413,7 @@
     "wrong": "Inte riktigt.",
     "score": "Poäng",
     "retry": "Försök igen",
-    "footer": "En exempelanteckning från AI Viewer. Anteckningar från ChatGPT, Claude eller Gemini öppnas på samma sätt."
+    "footer": "En exempelanteckning från Noteviewer. Anteckningar från ChatGPT, Claude eller Gemini öppnas på samma sätt."
   },
   "da": {
     "title": "Vandets kredsløb",
@@ -439,7 +439,7 @@
     "wrong": "Ikke helt.",
     "score": "Point",
     "retry": "Prøv igen",
-    "footer": "En eksempelnote fra AI Viewer. Noter fra ChatGPT, Claude eller Gemini åbnes på samme måde."
+    "footer": "En eksempelnote fra Noteviewer. Noter fra ChatGPT, Claude eller Gemini åbnes på samme måde."
   },
   "nb": {
     "title": "Vannets kretsløp",
@@ -465,7 +465,7 @@
     "wrong": "Ikke helt.",
     "score": "Poeng",
     "retry": "Prøv igjen",
-    "footer": "Et eksempelnotat fra AI Viewer. Notater fra ChatGPT, Claude eller Gemini åpnes på samme måte."
+    "footer": "Et eksempelnotat fra Noteviewer. Notater fra ChatGPT, Claude eller Gemini åpnes på samme måte."
   },
   "cs": {
     "title": "Koloběh vody",
@@ -491,7 +491,7 @@
     "wrong": "Tak úplně ne.",
     "score": "Skóre",
     "retry": "Zkusit znovu",
-    "footer": "Ukázková poznámka z AI Vieweru. Poznámky z ChatGPT, Claude nebo Gemini se otevírají stejně."
+    "footer": "Ukázková poznámka z Notevieweru. Poznámky z ChatGPT, Claude nebo Gemini se otevírají stejně."
   },
   "sk": {
     "title": "Kolobeh vody",
@@ -517,7 +517,7 @@
     "wrong": "Nie celkom.",
     "score": "Skóre",
     "retry": "Skúsiť znova",
-    "footer": "Ukážková poznámka z AI Viewera. Poznámky z ChatGPT, Claude alebo Gemini sa otvárajú rovnako."
+    "footer": "Ukážková poznámka z Notevieweru. Poznámky z ChatGPT, Claude alebo Gemini sa otvárajú rovnako."
   },
   "fi": {
     "title": "Veden kiertokulku",
@@ -543,7 +543,7 @@
     "wrong": "Ei aivan.",
     "score": "Pisteet",
     "retry": "Yritä uudelleen",
-    "footer": "Esimerkkimuistiinpano AI Vieweristä. ChatGPT:n, Clauden ja Geminin muistiinpanot avautuvat samalla tavalla."
+    "footer": "Esimerkkimuistiinpano Noteviewerista. ChatGPT:n, Clauden ja Geminin muistiinpanot avautuvat samalla tavalla."
   },
   "hu": {
     "title": "A víz körforgása",
@@ -569,7 +569,7 @@
     "wrong": "Nem egészen.",
     "score": "Pontszám",
     "retry": "Újra",
-    "footer": "Mintajegyzet az AI Viewertől. A ChatGPT, a Claude és a Gemini jegyzetei ugyanígy nyílnak meg."
+    "footer": "Mintajegyzet a Noteviewertől. A ChatGPT, a Claude és a Gemini jegyzetei ugyanígy nyílnak meg."
   },
   "ro": {
     "title": "Circuitul apei",
@@ -595,7 +595,7 @@
     "wrong": "Nu chiar.",
     "score": "Scor",
     "retry": "Reîncercați",
-    "footer": "O notiță demonstrativă de la AI Viewer. Notițele de la ChatGPT, Claude sau Gemini se deschid la fel."
+    "footer": "O notiță demonstrativă de la Noteviewer. Notițele de la ChatGPT, Claude sau Gemini se deschid la fel."
   },
   "el": {
     "title": "Ο κύκλος του νερού",
@@ -621,7 +621,7 @@
     "wrong": "Όχι ακριβώς.",
     "score": "Βαθμολογία",
     "retry": "Νέα δοκιμή",
-    "footer": "Ένα δείγμα σημείωσης από το AI Viewer. Οι σημειώσεις από το ChatGPT, το Claude ή το Gemini ανοίγουν με τον ίδιο τρόπο."
+    "footer": "Ένα δείγμα σημείωσης από το Noteviewer. Οι σημειώσεις από το ChatGPT, το Claude ή το Gemini ανοίγουν με τον ίδιο τρόπο."
   },
   "ca": {
     "title": "El cicle de l’aigua",
@@ -647,7 +647,7 @@
     "wrong": "No ben bé.",
     "score": "Puntuació",
     "retry": "Torna-ho a provar",
-    "footer": "Una nota d’exemple d’AI Viewer. Les notes de ChatGPT, Claude o Gemini s’obren de la mateixa manera."
+    "footer": "Una nota d’exemple de Noteviewer. Les notes de ChatGPT, Claude o Gemini s’obren de la mateixa manera."
   },
   "hr": {
     "title": "Kruženje vode",
@@ -673,7 +673,7 @@
     "wrong": "Nije sasvim točno.",
     "score": "Rezultat",
     "retry": "Pokušaj ponovno",
-    "footer": "Primjer bilješke iz AI Viewera. Bilješke iz ChatGPT-ja, Claudea ili Geminija otvaraju se na isti način."
+    "footer": "Primjer bilješke iz Noteviewera. Bilješke iz ChatGPT-ja, Claudea ili Geminija otvaraju se na isti način."
   },
   "sl": {
     "title": "Kroženje vode",
@@ -699,7 +699,7 @@
     "wrong": "Ne povsem.",
     "score": "Rezultat",
     "retry": "Poskusi znova",
-    "footer": "Vzorčni zapisek iz AI Viewerja. Zapiski iz ChatGPT-ja, Clauda ali Geminija se odprejo na enak način."
+    "footer": "Vzorčni zapisek iz Noteviewera. Zapiski iz ChatGPT-ja, Clauda ali Geminija se odprejo na enak način."
   },
   "es-419": {
     "title": "El ciclo del agua",
@@ -725,7 +725,7 @@
     "wrong": "No exactamente.",
     "score": "Puntaje",
     "retry": "Volver a intentarlo",
-    "footer": "Una nota de ejemplo de AI Viewer. Las notas que recibes de ChatGPT, Claude o Gemini se abren igual."
+    "footer": "Una nota de ejemplo de Noteviewer. Las notas que recibes de ChatGPT, Claude o Gemini se abren igual."
   },
   "pt-PT": {
     "title": "O ciclo da água",
@@ -751,7 +751,7 @@
     "wrong": "Não é bem isso.",
     "score": "Pontuação",
     "retry": "Voltar a tentar",
-    "footer": "Uma nota de exemplo do AI Viewer. As notas do ChatGPT, do Claude ou do Gemini abrem da mesma forma."
+    "footer": "Uma nota de exemplo do Noteviewer. As notas do ChatGPT, do Claude ou do Gemini abrem da mesma forma."
   },
   "fr-CA": {
     "title": "Le cycle de l’eau",
@@ -777,7 +777,7 @@
     "wrong": "Pas tout à fait.",
     "score": "Score",
     "retry": "Réessayer",
-    "footer": "Une note d’exemple d’AI Viewer. Les notes reçues de ChatGPT, Claude ou Gemini s’ouvrent de la même façon."
+    "footer": "Une note d’exemple de Noteviewer. Les notes reçues de ChatGPT, Claude ou Gemini s’ouvrent de la même façon."
   },
   "zh-Hant": {
     "title": "水循環",
@@ -803,7 +803,7 @@
     "wrong": "不太對。",
     "score": "分數",
     "retry": "再試一次",
-    "footer": "這是 AI Viewer 的範例筆記。來自 ChatGPT、Claude 或 Gemini 的筆記也會以同樣方式打開。"
+    "footer": "這是 Noteviewer 的範例筆記。來自 ChatGPT、Claude 或 Gemini 的筆記也會以同樣方式打開。"
   },
   "vi": {
     "title": "Vòng tuần hoàn của nước",
@@ -829,7 +829,7 @@
     "wrong": "Chưa đúng lắm.",
     "score": "Điểm",
     "retry": "Thử lại",
-    "footer": "Ghi chú mẫu của AI Viewer. Ghi chú từ ChatGPT, Claude hoặc Gemini cũng mở theo cách tương tự."
+    "footer": "Ghi chú mẫu của Noteviewer. Ghi chú từ ChatGPT, Claude hoặc Gemini cũng mở theo cách tương tự."
   },
   "th": {
     "title": "วัฏจักรน้ำ",
@@ -855,7 +855,7 @@
     "wrong": "ยังไม่ถูกต้อง",
     "score": "คะแนน",
     "retry": "ลองอีกครั้ง",
-    "footer": "โน้ตตัวอย่างจาก AI Viewer โน้ตจาก ChatGPT, Claude หรือ Gemini ก็เปิดได้แบบเดียวกัน"
+    "footer": "โน้ตตัวอย่างจาก Noteviewer โน้ตจาก ChatGPT, Claude หรือ Gemini ก็เปิดได้แบบเดียวกัน"
   },
   "ms": {
     "title": "Kitaran Air",
@@ -881,7 +881,7 @@
     "wrong": "Kurang tepat.",
     "score": "Markah",
     "retry": "Cuba Lagi",
-    "footer": "Nota contoh daripada AI Viewer. Nota daripada ChatGPT, Claude atau Gemini dibuka dengan cara yang sama."
+    "footer": "Nota contoh daripada Noteviewer. Nota daripada ChatGPT, Claude atau Gemini dibuka dengan cara yang sama."
   },
   "hi": {
     "title": "जल चक्र",
@@ -907,7 +907,7 @@
     "wrong": "यह जवाब सही नहीं है।",
     "score": "स्कोर",
     "retry": "फिर कोशिश करें",
-    "footer": "AI Viewer का एक नमूना नोट। ChatGPT, Claude या Gemini से मिले नोट भी इसी तरह खुलते हैं।"
+    "footer": "Noteviewer का एक नमूना नोट। ChatGPT, Claude या Gemini से मिले नोट भी इसी तरह खुलते हैं।"
   },
   "ar": {
     "title": "دورة الماء",
@@ -933,7 +933,7 @@
     "wrong": "ليس تمامًا.",
     "score": "النتيجة",
     "retry": "حاول مرة أخرى",
-    "footer": "ملاحظة تجريبية من AI Viewer. تُفتح الملاحظات من ChatGPT أو Claude أو Gemini بالطريقة نفسها."
+    "footer": "ملاحظة تجريبية من Noteviewer. تُفتح الملاحظات من ChatGPT أو Claude أو Gemini بالطريقة نفسها."
   },
   "he": {
     "title": "מחזור המים",
@@ -959,7 +959,7 @@
     "wrong": "לא בדיוק.",
     "score": "ניקוד",
     "retry": "ניסיון נוסף",
-    "footer": "פתק לדוגמה מ-AI Viewer. פתקים מ-ChatGPT, מ-Claude או מ-Gemini נפתחים באותו אופן."
+    "footer": "פתק לדוגמה מ-Noteviewer. פתקים מ-ChatGPT, מ-Claude או מ-Gemini נפתחים באותו אופן."
   },
   "bn": {
     "title": "জলচক্র",
@@ -985,7 +985,7 @@
     "wrong": "পুরোপুরি ঠিক হয়নি।",
     "score": "স্কোর",
     "retry": "আবার চেষ্টা করুন",
-    "footer": "AI Viewer-এর একটি নমুনা নোট। ChatGPT, Claude বা Gemini থেকে পাওয়া নোটও একইভাবে খোলে।"
+    "footer": "Noteviewer-এর একটি নমুনা নোট। ChatGPT, Claude বা Gemini থেকে পাওয়া নোটও একইভাবে খোলে।"
   },
   "mr": {
     "title": "जलचक्र",
@@ -1011,7 +1011,7 @@
     "wrong": "अगदी बरोबर नाही.",
     "score": "गुण",
     "retry": "पुन्हा प्रयत्न करा",
-    "footer": "AI Viewer ची एक नमुना नोट. ChatGPT, Claude किंवा Gemini कडून मिळालेल्या नोट्सही अशाच उघडतात."
+    "footer": "Noteviewer ची एक नमुना नोट. ChatGPT, Claude किंवा Gemini कडून मिळालेल्या नोट्सही अशाच उघडतात."
   },
   "ta": {
     "title": "நீர் சுழற்சி",
@@ -1037,7 +1037,7 @@
     "wrong": "முழுமையாகச் சரியில்லை.",
     "score": "மதிப்பெண்",
     "retry": "மீண்டும் முயலவும்",
-    "footer": "AI Viewer வழங்கும் மாதிரிக் குறிப்பு. ChatGPT, Claude அல்லது Gemini தரும் குறிப்புகளும் இதேபோல் திறக்கும்."
+    "footer": "Noteviewer வழங்கும் மாதிரிக் குறிப்பு. ChatGPT, Claude அல்லது Gemini தரும் குறிப்புகளும் இதேபோல் திறக்கும்."
   },
   "te": {
     "title": "నీటి చక్రం",
@@ -1063,7 +1063,7 @@
     "wrong": "పూర్తిగా సరికాదు.",
     "score": "స్కోర్",
     "retry": "మళ్ళీ ప్రయత్నించండి",
-    "footer": "AI Viewer నుండి ఒక నమూనా నోట్. ChatGPT, Claude లేదా Gemini నుండి వచ్చే నోట్స్ కూడా ఇలాగే తెరుచుకుంటాయి."
+    "footer": "Noteviewer నుండి ఒక నమూనా నోట్. ChatGPT, Claude లేదా Gemini నుండి వచ్చే నోట్స్ కూడా ఇలాగే తెరుచుకుంటాయి."
   },
   "kn": {
     "title": "ಜಲಚಕ್ರ",
@@ -1089,7 +1089,7 @@
     "wrong": "ಪೂರ್ತಿ ಸರಿಯಿಲ್ಲ.",
     "score": "ಅಂಕಗಳು",
     "retry": "ಪುನಃ ಪ್ರಯತ್ನಿಸಿ",
-    "footer": "AI Viewer ನ ಮಾದರಿ ಟಿಪ್ಪಣಿ. ChatGPT, Claude ಅಥವಾ Gemini ನಿಂದ ಬರುವ ಟಿಪ್ಪಣಿಗಳೂ ಹೀಗೆಯೇ ತೆರೆಯುತ್ತವೆ."
+    "footer": "Noteviewer ನ ಮಾದರಿ ಟಿಪ್ಪಣಿ. ChatGPT, Claude ಅಥವಾ Gemini ನಿಂದ ಬರುವ ಟಿಪ್ಪಣಿಗಳೂ ಹೀಗೆಯೇ ತೆರೆಯುತ್ತವೆ."
   },
   "ml": {
     "title": "ജലചക്രം",
@@ -1115,7 +1115,7 @@
     "wrong": "പൂർണമായും ശരിയല്ല.",
     "score": "സ്കോർ",
     "retry": "വീണ്ടും ശ്രമിക്കൂ",
-    "footer": "AI Viewer-ൽ നിന്നുള്ള സാമ്പിൾ കുറിപ്പ്. ChatGPT, Claude, Gemini എന്നിവയിൽ നിന്നുള്ള കുറിപ്പുകളും ഇതുപോലെ തുറക്കും."
+    "footer": "Noteviewer-ൽ നിന്നുള്ള സാമ്പിൾ കുറിപ്പ്. ChatGPT, Claude, Gemini എന്നിവയിൽ നിന്നുള്ള കുറിപ്പുകളും ഇതുപോലെ തുറക്കും."
   },
   "gu": {
     "title": "જળચક્ર",
@@ -1141,7 +1141,7 @@
     "wrong": "પૂરેપૂરું સાચું નથી.",
     "score": "સ્કોર",
     "retry": "ફરી પ્રયત્ન કરો",
-    "footer": "AI Viewerની સૅમ્પલ નોટ. ChatGPT, Claude કે Geminiની નોટ્સ પણ આ જ રીતે ખૂલે છે."
+    "footer": "Noteviewerની સૅમ્પલ નોટ. ChatGPT, Claude કે Geminiની નોટ્સ પણ આ જ રીતે ખૂલે છે."
   },
   "pa": {
     "title": "ਜਲ ਚੱਕਰ",
@@ -1167,7 +1167,7 @@
     "wrong": "ਪੂਰੀ ਤਰ੍ਹਾਂ ਸਹੀ ਨਹੀਂ।",
     "score": "ਸਕੋਰ",
     "retry": "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
-    "footer": "AI Viewer ਦਾ ਨਮੂਨਾ ਨੋਟ। ChatGPT, Claude ਜਾਂ Gemini ਦੇ ਨੋਟਸ ਵੀ ਇਸੇ ਤਰ੍ਹਾਂ ਖੁੱਲ੍ਹਦੇ ਹਨ।"
+    "footer": "Noteviewer ਦਾ ਨਮੂਨਾ ਨੋਟ। ChatGPT, Claude ਜਾਂ Gemini ਦੇ ਨੋਟਸ ਵੀ ਇਸੇ ਤਰ੍ਹਾਂ ਖੁੱਲ੍ਹਦੇ ਹਨ।"
   },
   "or": {
     "title": "ଜଳଚକ୍ର",
@@ -1193,7 +1193,7 @@
     "wrong": "ପୂରା ଠିକ୍ ନୁହେଁ।",
     "score": "ସ୍କୋର୍",
     "retry": "ପୁନଃ ଚେଷ୍ଟା କରନ୍ତୁ",
-    "footer": "AI Viewerର ଏକ ସାମ୍ପଲ୍ ନୋଟ୍। ChatGPT, Claude କିମ୍ବା Geminiର ନୋଟ୍ ମଧ୍ୟ ଏହିପରି ଖୋଲେ।"
+    "footer": "Noteviewerର ଏକ ସାମ୍ପଲ୍ ନୋଟ୍। ChatGPT, Claude କିମ୍ବା Geminiର ନୋଟ୍ ମଧ୍ୟ ଏହିପରି ଖୋଲେ।"
   },
   "ur": {
     "title": "آبی چکر",
@@ -1219,7 +1219,7 @@
     "wrong": "پوری طرح درست نہیں۔",
     "score": "اسکور",
     "retry": "دوبارہ کوشش کریں",
-    "footer": "‏AI Viewer کی طرف سے ایک نمونہ نوٹ۔ ChatGPT، Claude یا Gemini سے ملنے والے نوٹ بھی اسی طرح کھلتے ہیں۔"
+    "footer": "‏Noteviewer کی طرف سے ایک نمونہ نوٹ۔ ChatGPT، Claude یا Gemini سے ملنے والے نوٹ بھی اسی طرح کھلتے ہیں۔"
   },
   "bg": {
     "title": "Кръговратът на водата",
@@ -1245,7 +1245,7 @@
     "wrong": "Не съвсем.",
     "score": "Резултат",
     "retry": "Опитай отново",
-    "footer": "Примерна бележка от AI Viewer. Бележките от ChatGPT, Claude или Gemini се отварят по същия начин."
+    "footer": "Примерна бележка от Noteviewer. Бележките от ChatGPT, Claude или Gemini се отварят по същия начин."
   },
   "az": {
     "title": "Su dövranı",
@@ -1271,7 +1271,7 @@
     "wrong": "Tam düz deyil.",
     "score": "Nəticə",
     "retry": "Yenidən cəhd et",
-    "footer": "AI Viewer tətbiqindən nümunə qeyd. ChatGPT, Claude və ya Gemini-dən aldığınız qeydlər də eyni şəkildə açılır."
+    "footer": "Noteviewer tətbiqindən nümunə qeyd. ChatGPT, Claude və ya Gemini-dən aldığınız qeydlər də eyni şəkildə açılır."
   },
   "fa": {
     "title": "چرخهٔ آب",
@@ -1297,7 +1297,7 @@
     "wrong": "کاملاً درست نیست.",
     "score": "امتیاز",
     "retry": "تلاش دوباره",
-    "footer": "یادداشت نمونه از AI Viewer. یادداشت‌هایی که از ChatGPT، Claude یا Gemini می‌گیرید هم همین‌طور باز می‌شوند."
+    "footer": "یادداشت نمونه از Noteviewer. یادداشت‌هایی که از ChatGPT، Claude یا Gemini می‌گیرید هم همین‌طور باز می‌شوند."
   },
   "fil": {
     "title": "Ang Siklo ng Tubig",
@@ -1323,7 +1323,7 @@
     "wrong": "Hindi pa tama.",
     "score": "Score",
     "retry": "Subukan ulit",
-    "footer": "Sample na note mula sa AI Viewer. Ganito rin bubukas ang mga note na galing sa ChatGPT, Claude, o Gemini."
+    "footer": "Sample na note mula sa Noteviewer. Ganito rin bubukas ang mga note na galing sa ChatGPT, Claude, o Gemini."
   },
   "lt": {
     "title": "Vandens apytaka",
@@ -1349,7 +1349,7 @@
     "wrong": "Ne visai.",
     "score": "Rezultatas",
     "retry": "Bandyti dar kartą",
-    "footer": "Pavyzdinis užrašas iš „AI Viewer“. Iš „ChatGPT“, „Claude“ ar „Gemini“ gauti užrašai atidaromi taip pat."
+    "footer": "Pavyzdinis užrašas iš „Noteviewer“. Iš „ChatGPT“, „Claude“ ar „Gemini“ gauti užrašai atidaromi taip pat."
   },
   "kk": {
     "title": "Су айналымы",
@@ -1375,7 +1375,7 @@
     "wrong": "Дәл емес.",
     "score": "Ұпай",
     "retry": "Қайталап көру",
-    "footer": "AI Viewer қолданбасының үлгі жазбасы. ChatGPT, Claude немесе Gemini берген жазбалар да дәл осылай ашылады."
+    "footer": "Noteviewer қолданбасының үлгі жазбасы. ChatGPT, Claude немесе Gemini берген жазбалар да дәл осылай ашылады."
   },
   "sw": {
     "title": "Mzunguko wa Maji",
@@ -1401,7 +1401,7 @@
     "wrong": "Bado hujapatia.",
     "score": "Alama",
     "retry": "Jaribu tena",
-    "footer": "Dokezo la mfano kutoka AI Viewer. Madokezo unayopata kutoka ChatGPT, Claude au Gemini hufunguka kwa njia hiyo hiyo."
+    "footer": "Dokezo la mfano kutoka Noteviewer. Madokezo unayopata kutoka ChatGPT, Claude au Gemini hufunguka kwa njia hiyo hiyo."
   },
   "sr": {
     "title": "Кружење воде",
@@ -1427,7 +1427,7 @@
     "wrong": "Није сасвим тачно.",
     "score": "Резултат",
     "retry": "Покушај поново",
-    "footer": "Пример белешке из апликације AI Viewer. Белешке које добијете од ChatGPT-а, Claude-а или Gemini-ја отварају се на исти начин."
+    "footer": "Пример белешке из апликације Noteviewer. Белешке које добијете од ChatGPT-а, Claude-а или Gemini-ја отварају се на исти начин."
   },
   "bs": {
     "title": "Kruženje vode",
@@ -1453,7 +1453,7 @@
     "wrong": "Nije sasvim tačno.",
     "score": "Rezultat",
     "retry": "Pokušaj ponovo",
-    "footer": "Primjer bilješke iz aplikacije AI Viewer. Bilješke koje dobijete od ChatGPT-a, Claudea ili Geminija otvaraju se na isti način."
+    "footer": "Primjer bilješke iz aplikacije Noteviewer. Bilješke koje dobijete od ChatGPT-a, Claudea ili Geminija otvaraju se na isti način."
   },
   "sq": {
     "title": "Cikli i ujit",
@@ -1479,7 +1479,7 @@
     "wrong": "Jo tamam.",
     "score": "Rezultati",
     "retry": "Provo përsëri",
-    "footer": "Shënim shembull nga AI Viewer. Shënimet që merr nga ChatGPT, Claude ose Gemini hapen në të njëjtën mënyrë."
+    "footer": "Shënim shembull nga Noteviewer. Shënimet që merr nga ChatGPT, Claude ose Gemini hapen në të njëjtën mënyrë."
   },
   "lv": {
     "title": "Ūdens aprite",
@@ -1505,7 +1505,7 @@
     "wrong": "Ne gluži.",
     "score": "Rezultāts",
     "retry": "Mēģināt vēlreiz",
-    "footer": "Parauga piezīme no AI Viewer. Piezīmes, ko saņemat no ChatGPT, Claude vai Gemini, atveras tāpat."
+    "footer": "Parauga piezīme no Noteviewer. Piezīmes, ko saņemat no ChatGPT, Claude vai Gemini, atveras tāpat."
   },
   "et": {
     "title": "Veeringe",
@@ -1531,7 +1531,7 @@
     "wrong": "Mitte päris.",
     "score": "Tulemus",
     "retry": "Proovi uuesti",
-    "footer": "Näidismärge rakendusest AI Viewer. ChatGPT-lt, Claude’ilt või Geminilt saadud märkmed avanevad samamoodi."
+    "footer": "Näidismärge rakendusest Noteviewer. ChatGPT-lt, Claude’ilt või Geminilt saadud märkmed avanevad samamoodi."
   },
   "mk": {
     "title": "Кружење на водата",
@@ -1557,7 +1557,7 @@
     "wrong": "Не сосема.",
     "score": "Резултат",
     "retry": "Обиди се повторно",
-    "footer": "Пример-белешка од AI Viewer. Белешките што ги добивате од ChatGPT, Claude или Gemini се отвораат на ист начин."
+    "footer": "Пример-белешка од Noteviewer. Белешките што ги добивате од ChatGPT, Claude или Gemini се отвораат на ист начин."
   },
   "is": {
     "title": "Hringrás vatns",
@@ -1583,7 +1583,7 @@
     "wrong": "Ekki alveg.",
     "score": "Stig",
     "retry": "Reyna aftur",
-    "footer": "Sýnisglósa frá AI Viewer. Glósur sem þú færð frá ChatGPT, Claude eða Gemini opnast á sama hátt."
+    "footer": "Sýnisglósa frá Noteviewer. Glósur sem þú færð frá ChatGPT, Claude eða Gemini opnast á sama hátt."
   },
   "eu": {
     "title": "Uraren zikloa",
@@ -1609,7 +1609,7 @@
     "wrong": "Ez da guztiz zuzena.",
     "score": "Puntuazioa",
     "retry": "Saiatu berriro",
-    "footer": "AI Viewer aplikazioko adibideko oharra. ChatGPT, Claude edo Gemini aplikazioetatik jasotako oharrak modu berean irekitzen dira."
+    "footer": "Noteviewer aplikazioko adibideko oharra. ChatGPT, Claude edo Gemini aplikazioetatik jasotako oharrak modu berean irekitzen dira."
   },
   "gl": {
     "title": "O ciclo da auga",
@@ -1635,7 +1635,7 @@
     "wrong": "Non exactamente.",
     "score": "Puntuación",
     "retry": "Tentar de novo",
-    "footer": "Unha nota de exemplo de AI Viewer. As notas que recibas de ChatGPT, Claude ou Gemini ábrense do mesmo xeito."
+    "footer": "Unha nota de exemplo de Noteviewer. As notas que recibas de ChatGPT, Claude ou Gemini ábrense do mesmo xeito."
   },
   "uz": {
     "title": "Suvning aylanishi",
@@ -1661,7 +1661,7 @@
     "wrong": "Bu javob to‘g‘ri emas.",
     "score": "Natija",
     "retry": "Qayta urinish",
-    "footer": "AI Viewer ilovasidagi namunaviy qayd. ChatGPT, Claude yoki Geminidan olgan qaydlaringiz ham xuddi shunday ochiladi."
+    "footer": "Noteviewer ilovasidagi namunaviy qayd. ChatGPT, Claude yoki Geminidan olgan qaydlaringiz ham xuddi shunday ochiladi."
   },
   "be": {
     "title": "Кругаварот вады",
@@ -1687,7 +1687,7 @@
     "wrong": "Не зусім.",
     "score": "Вынік",
     "retry": "Паўтарыць спробу",
-    "footer": "Прыклад нататкі з AI Viewer. Нататкі, атрыманыя з ChatGPT, Claude або Gemini, адкрываюцца гэтак жа."
+    "footer": "Прыклад нататкі з Noteviewer. Нататкі, атрыманыя з ChatGPT, Claude або Gemini, адкрываюцца гэтак жа."
   },
   "ka": {
     "title": "წყლის წრებრუნვა",
@@ -1713,7 +1713,7 @@
     "wrong": "მთლად ასე არ არის.",
     "score": "შედეგი",
     "retry": "ხელახლა ცდა",
-    "footer": "ნიმუში AI Viewer-იდან. ChatGPT-დან, Claude-იდან ან Gemini-დან მიღებული ჩანაწერებიც ასევე იხსნება."
+    "footer": "ნიმუში Noteviewer-იდან. ChatGPT-დან, Claude-იდან ან Gemini-დან მიღებული ჩანაწერებიც ასევე იხსნება."
   },
   "hy": {
     "title": "Ջրի շրջապտույտը",
@@ -1739,7 +1739,7 @@
     "wrong": "Այնքան էլ ճիշտ չէ։",
     "score": "Արդյունք",
     "retry": "Նորից փորձել",
-    "footer": "Նշման նմուշ AI Viewer-ից։ ChatGPT-ից, Claude-ից կամ Gemini-ից ստացած նշումները բացվում են նույն կերպ։"
+    "footer": "Նշման նմուշ Noteviewer-ից։ ChatGPT-ից, Claude-ից կամ Gemini-ից ստացած նշումները բացվում են նույն կերպ։"
   },
   "af": {
     "title": "Die watersiklus",
@@ -1765,7 +1765,7 @@
     "wrong": "Nie heeltemal nie.",
     "score": "Telling",
     "retry": "Probeer weer",
-    "footer": "’n Voorbeeldnota van AI Viewer. Notas wat jy van ChatGPT, Claude of Gemini kry, maak op dieselfde manier oop."
+    "footer": "’n Voorbeeldnota van Noteviewer. Notas wat jy van ChatGPT, Claude of Gemini kry, maak op dieselfde manier oop."
   },
   "am": {
     "title": "የውኃ ዑደት",
@@ -1791,7 +1791,7 @@
     "wrong": "ሙሉ በሙሉ ትክክል አይደለም።",
     "score": "ውጤት",
     "retry": "እንደገና ሞክር",
-    "footer": "ከAI Viewer የቀረበ ናሙና ማስታወሻ። ከChatGPT፣ ከClaude ወይም ከGemini የሚያገኟቸው ማስታወሻዎችም በተመሳሳይ መንገድ ይከፈታሉ።"
+    "footer": "ከNoteviewer የቀረበ ናሙና ማስታወሻ። ከChatGPT፣ ከClaude ወይም ከGemini የሚያገኟቸው ማስታወሻዎችም በተመሳሳይ መንገድ ይከፈታሉ።"
   },
   "ne": {
     "title": "पानीको चक्र",
@@ -1817,7 +1817,7 @@
     "wrong": "ठ्याक्कै होइन।",
     "score": "अङ्क",
     "retry": "फेरि प्रयास गर्नुहोस्",
-    "footer": "AI Viewer को नमुना नोट। ChatGPT, Claude वा Gemini बाट पाएका नोटहरू पनि यसरी नै खुल्छन्।"
+    "footer": "Noteviewer को नमुना नोट। ChatGPT, Claude वा Gemini बाट पाएका नोटहरू पनि यसरी नै खुल्छन्।"
   },
   "si": {
     "title": "ජල චක්‍රය",
@@ -1843,7 +1843,7 @@
     "wrong": "පිළිතුර නිවැරදි නැහැ.",
     "score": "ලකුණු",
     "retry": "නැවත උත්සාහ කරන්න",
-    "footer": "AI Viewer වෙතින් නියැදි සටහනක්. ChatGPT, Claude හෝ Gemini වෙතින් ලැබෙන සටහන්ද මේ ආකාරයටම විවෘත වේ."
+    "footer": "Noteviewer වෙතින් නියැදි සටහනක්. ChatGPT, Claude හෝ Gemini වෙතින් ලැබෙන සටහන්ද මේ ආකාරයටම විවෘත වේ."
   },
   "km": {
     "title": "វដ្ដទឹក",
@@ -1869,7 +1869,7 @@
     "wrong": "មិនទាន់ត្រូវទេ។",
     "score": "ពិន្ទុ",
     "retry": "ព្យាយាមម្ដងទៀត",
-    "footer": "កំណត់ចំណាំគំរូពី AI Viewer។ កំណត់ចំណាំដែលអ្នកទទួលបានពី ChatGPT, Claude ឬ Gemini ក៏បើកតាមរបៀបដូចគ្នាដែរ។"
+    "footer": "កំណត់ចំណាំគំរូពី Noteviewer។ កំណត់ចំណាំដែលអ្នកទទួលបានពី ChatGPT, Claude ឬ Gemini ក៏បើកតាមរបៀបដូចគ្នាដែរ។"
   },
   "lo": {
     "title": "ວົງຈອນນ້ຳ",
@@ -1895,7 +1895,7 @@
     "wrong": "ຍັງບໍ່ຖືກ.",
     "score": "ຄະແນນ",
     "retry": "ລອງໃໝ່",
-    "footer": "ບັນທຶກຕົວຢ່າງຈາກ AI Viewer. ບັນທຶກທີ່ທ່ານໄດ້ຈາກ ChatGPT, Claude ຫຼື Gemini ກໍເປີດແບບດຽວກັນ."
+    "footer": "ບັນທຶກຕົວຢ່າງຈາກ Noteviewer. ບັນທຶກທີ່ທ່ານໄດ້ຈາກ ChatGPT, Claude ຫຼື Gemini ກໍເປີດແບບດຽວກັນ."
   },
   "my": {
     "title": "ရေသံသရာ",
@@ -1921,7 +1921,7 @@
     "wrong": "မမှန်သေးပါ။",
     "score": "ရမှတ်",
     "retry": "ထပ်စမ်းရန်",
-    "footer": "AI Viewer မှ နမူနာမှတ်စု။ ChatGPT၊ Claude သို့မဟုတ် Gemini မှ ရသော မှတ်စုများလည်း ထိုနည်းအတိုင်း ပွင့်သည်။"
+    "footer": "Noteviewer မှ နမူနာမှတ်စု။ ChatGPT၊ Claude သို့မဟုတ် Gemini မှ ရသော မှတ်စုများလည်း ထိုနည်းအတိုင်း ပွင့်သည်။"
   },
   "mn": {
     "title": "Усны эргэлт",
@@ -1947,6 +1947,6 @@
     "wrong": "Яг тийм биш.",
     "score": "Оноо",
     "retry": "Дахин оролдох",
-    "footer": "AI Viewer-ийн жишээ тэмдэглэл. ChatGPT, Claude эсвэл Gemini-ээс авсан тэмдэглэлүүд мөн адил нээгдэнэ."
+    "footer": "Noteviewer-ийн жишээ тэмдэглэл. ChatGPT, Claude эсвэл Gemini-ээс авсан тэмдэглэлүүд мөн адил нээгдэнэ."
   }
 }

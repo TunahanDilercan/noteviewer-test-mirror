@@ -51,8 +51,10 @@ checked by Core's `CorpusTests` on Linux and macOS (a file without an expectatio
 |---|---|---|
 | `en-quiz-inline.html` | Claude-style quiz, inline CSS/JS, `alert` feedback, `localStorage` score | Opens offline; answered quickly, every feedback dialog still shows while the student taps OK (`SecurityTests.testQuizAnsweredQuicklyKeepsEveryFeedback`) |
 | `ja-table-no-viewport.html` | Japanese, table, `<details>`, no viewport | Viewport added once |
-| `de-formulas-katex-cdn.html` | ChatGPT-style formulas with KaTeX from a CDN | `requiresNetwork`; offline the TeX source stays readable |
-| `en-chart-chartjs-cdn.html` | Gemini-style Chart.js from a CDN | `requiresNetwork`; offline the chart is empty, the text reads |
+| `de-formulas-katex-cdn.html` | ChatGPT-style formulas with KaTeX from a CDN | Drawn offline with the carried KaTeX |
+| `en-chart-chartjs-cdn.html` | Gemini-style Chart.js from a CDN | Drawn offline with the carried Chart.js |
+| `tr-quiz-tailwind-cdn.html` | Quiz styled with the Tailwind Play CDN | Styled offline with the carried Tailwind |
+| `en-diagram-mermaid-cdn.html` | Mermaid diagram from a CDN | `requiresNetwork`; the diagram shows as its source text |
 | `tr-windows-1254-no-charset.html` | Turkish, Windows-1254 bytes, no charset | Decoded with the Turkish fallback. Own test, "Imports with a legacy encoding": runs where Foundation has Windows-1254 (macOS; Linux with Swift 6.3), otherwise reported as skipped |
 | `pasted-reply-with-code-fence.txt` | A pasted AI answer with prose around a fenced page | Only the page becomes the note |
 

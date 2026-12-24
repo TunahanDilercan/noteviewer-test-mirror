@@ -44,7 +44,7 @@ QUOTES = {
     "Reader.writeTipMessage": ["Reader.modeWrite"],
 }
 KEEP = re.compile(
-    r"HTML AI&Viewer|AI Viewer|ChatGPT|Claude|Gemini|WhatsApp|Apple Pencil|App Store|Markdown|React"
+    r"Noteviewer|ChatGPT|Claude|Gemini|WhatsApp|Apple Pencil|App Store|Markdown|React"
     r"|JavaScript|\.html|HTML|CSS|SVG|prefers-color-scheme|break-inside: avoid|\bPDF\b|\bPro\b|\b360\b"
 )
 RIGHT_TO_LEFT = {"ar", "fa", "he", "ur"}
