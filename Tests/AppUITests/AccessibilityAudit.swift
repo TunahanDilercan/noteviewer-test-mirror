@@ -81,6 +81,13 @@ enum AccessibilityAudit {
     {
       return true
     }
+    // The support address is an email address: VoiceOver reads it, and no wording could
+    // replace it. Only that one element.
+    if issue.auditType == .sufficientElementDescription
+      && issue.element?.identifier == "support.address"
+    {
+      return true
+    }
     // UIKit navigation-bar titles (UILabel) truncate by design at large sizes and offer
     // the Large Content Viewer; our own SwiftUI text is never accepted here.
     return issue.auditType == .textClipped

@@ -2,8 +2,10 @@ import XCTest
 
 /// Dialog limits, end to end (`DialogLimiter`). Two cases that timing alone cannot tell
 /// apart, so the user decides:
-/// - `samples/malicious/alert-loop.html` reopens an alert as soon as it is closed. By
-///   the third dialog a "Stop Dialogs from This Note" button appears; one tap ends it.
+/// - `samples/malicious/alert-loop.html` reopens an alert as soon as it is closed. After a
+///   few dialogs a "Stop Dialogs from This Note" button appears; one tap ends it. Which
+///   dialog offers it depends on how fast the machine is (a gap over a second starts the
+///   count again), so "by the third" is checked in Core with a fixed clock.
 /// - `samples/corpus/en-quiz-inline.html` shows feedback after each answer. A student
 ///   who taps OK gets every feedback dialog, however fast they answer.
 /// Network, forms and scripted navigation are checked in `MaliciousSampleTests`.
@@ -21,16 +23,18 @@ final class SecurityTests: XCTestCase {
 
     XCTAssertTrue(app.alerts.firstMatch.waitForExistence(timeout: 30), "the loop started")
     var shown = 0
+    var isStopped = false
     while shown < 10, app.alerts.firstMatch.waitForExistence(timeout: 10) {
       shown += 1
       let stop = app.alerts.firstMatch.buttons[Self.stopDialogs]
       if stop.exists {
         stop.tap()
+        isStopped = true
         break
       }
       app.alerts.firstMatch.buttons["OK"].tap()
     }
-    XCTAssertLessThanOrEqual(shown, 3, "Stop is offered by the third dialog")
+    XCTAssertTrue(isStopped, "Stop was offered within \(shown) dialogs")
     XCTAssertFalse(app.alerts.firstMatch.waitForExistence(timeout: 3), "no more dialogs")
     XCTAssertTrue(app.navigationBars["Alert Loop Probe"].exists, "the note is still open")
 

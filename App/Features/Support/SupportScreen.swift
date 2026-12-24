@@ -8,38 +8,20 @@ struct SupportScreen: View {
 
   var body: some View {
     NavigationStack {
-      Form {
-        Section {
-          Text(.Support.privacyMessage)
-            .fixedSize(horizontal: false, vertical: true)
-            .accessibilityIdentifier("support.privacyMessage")
-          if let policy = contacts.privacyPolicy {
-            Link(destination: policy) {
-              row(.Support.privacyPolicy, systemImage: "hand.raised")
-            }
-            .accessibilityIdentifier("support.privacyPolicy")
-          }
-        }
-        if let mail = contacts.mail, let url = mail.url {
-          Section {
-            Link(destination: url) {
-              row(.Support.sendFeedback, systemImage: "envelope")
-            }
-            .accessibilityIdentifier("support.sendFeedback")
-            // Shown and selectable: without a mail app the link opens nothing.
-            Text(verbatim: mail.address)
-              .textSelection(.enabled)
-              .accessibilityIdentifier("support.address")
-            Text(.Support.feedbackMessage)
-              .font(.footnote)
-              .fixedSize(horizontal: false, vertical: true)
-          }
-        }
-        Section {
+      // A plain scroll view, not a Form: in a Form the accessibility audit finds text that
+      // does not grow or is cut off at large sizes.
+      ScrollView {
+        VStack(alignment: .leading, spacing: Spacing.xl) {
+          privacy
+          feedback
           Text(.Support.version(contacts.version))
-            .textSelection(.enabled)
+            .font(.footnote)
+            .fixedSize(horizontal: false, vertical: true)
             .accessibilityIdentifier("support.version")
         }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .padding(Spacing.l)
+        .readableContentWidth()
       }
       .navigationTitle(Text(.Support.title))
       .navigationBarTitleDisplayMode(.inline)
@@ -61,14 +43,50 @@ struct SupportScreen: View {
     }
   }
 
-  private func row(_ title: LocalizedStringResource, systemImage: String) -> some View {
+  private var privacy: some View {
+    VStack(alignment: .leading, spacing: Spacing.m) {
+      Text(.Support.privacyMessage)
+        .fixedSize(horizontal: false, vertical: true)
+        .accessibilityIdentifier("support.privacyMessage")
+      if let policy = contacts.privacyPolicy {
+        Link(destination: policy) {
+          actionLabel(.Support.privacyPolicy, symbol: "hand.raised")
+        }
+        .buttonStyle(.bordered)
+        .accessibilityIdentifier("support.privacyPolicy")
+      }
+    }
+  }
+
+  @ViewBuilder
+  private var feedback: some View {
+    if let mail = contacts.mail, let url = mail.url {
+      VStack(alignment: .leading, spacing: Spacing.m) {
+        Link(destination: url) {
+          actionLabel(.Support.sendFeedback, symbol: "envelope")
+        }
+        .buttonStyle(.bordered)
+        .accessibilityIdentifier("support.sendFeedback")
+        // Shown and selectable: without a mail app the link opens nothing.
+        Text(verbatim: mail.address)
+          .fixedSize(horizontal: false, vertical: true)
+          .textSelection(.enabled)
+          .accessibilityIdentifier("support.address")
+        Text(.Support.feedbackMessage)
+          .font(.footnote)
+          .fixedSize(horizontal: false, vertical: true)
+      }
+    }
+  }
+
+  private func actionLabel(_ title: LocalizedStringResource, symbol: String) -> some View {
     Label {
       Text(title)
         .fixedSize(horizontal: false, vertical: true)
     } icon: {
-      Image(systemName: systemImage)
+      Image(systemName: symbol)
     }
-    .frame(minHeight: Metrics.minTapTarget)
+    .frame(maxWidth: .infinity, minHeight: Metrics.minTapTarget)
   }
 }
 

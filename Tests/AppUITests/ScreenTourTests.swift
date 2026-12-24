@@ -53,9 +53,9 @@ final class ScreenTourTests: ScreenTourCase {
     let prompt = app.buttons["library.emptyAIPrompt"]
     XCTAssertTrue(prompt.waitForExistence(timeout: 30))
     prompt.tap()
-    let text = app.staticTexts["aiPrompt.text"]
-    XCTAssertTrue(text.waitForExistence(timeout: 30))
-    XCTAssertTrue(text.label.contains("at least 15 questions"), "the prompt fits the goal")
+    let focus = app.staticTexts["aiPrompt.focus"]
+    XCTAssertTrue(focus.waitForExistence(timeout: 30))
+    XCTAssertTrue(focus.label.contains("at least 15 questions"), "the prompt fits the goal")
   }
 
   /// Resetting a quiz asks first, beside the button it was asked from; the page comes back.
