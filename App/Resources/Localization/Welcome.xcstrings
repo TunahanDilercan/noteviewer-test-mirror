@@ -5714,7 +5714,7 @@
         "lo" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ເລືອກໄຟລ໌ .html"
+            "value" : "ເລືອກໄຟລ .html"
           }
         },
         "lt" : {
@@ -7082,7 +7082,7 @@
         "lo" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "ຢູ່ໃນ WhatsApp ຫຼື ແອັບອື່ນບໍ? ເປີດໄຟລ໌ຢູ່ບ່ອນນັ້ນ, ແຕະ “Share” ແລ້ວເລືອກແອັບນີ້."
+            "value" : "ຢູ່ໃນ WhatsApp ຫຼື ແອັບອື່ນບໍ? ເປີດໄຟລຢູ່ບ່ອນນັ້ນ, ແຕະ “Share” ແລ້ວເລືອກແອັບນີ້."
           }
         },
         "lt" : {
@@ -7772,7 +7772,7 @@
         "ar" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%1$lld من %2$lld"
+            "value" : "‏%1$lld من %2$lld"
           }
         },
         "az" : {
@@ -7868,7 +7868,7 @@
         "fa" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%1$lld از %2$lld"
+            "value" : "‏%1$lld از %2$lld"
           }
         },
         "fi" : {
@@ -7910,7 +7910,7 @@
         "he" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%1$lld מתוך %2$lld"
+            "value" : "‏%1$lld מתוך %2$lld"
           }
         },
         "hi" : {
@@ -8180,7 +8180,7 @@
         "ur" : {
           "stringUnit" : {
             "state" : "needs_review",
-            "value" : "%2$lld میں سے %1$lld"
+            "value" : "‏%2$lld میں سے %1$lld"
           }
         },
         "uz" : {

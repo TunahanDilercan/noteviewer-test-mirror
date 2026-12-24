@@ -6,6 +6,8 @@ Checks, per key:
   * every language in Config/languages.json has a non-empty value
   * format placeholders (%@, %lld, %1$@ ...) match the development language
   * no "stale" entries
+  * a right-to-left text that starts with a Latin word or a filled-in value starts with
+    U+200F, else the whole sentence is laid out from the left
   * a text that names a button uses that button's own translation (QUOTES)
   * product names and code words are kept as they are (KEEP)
 And once: both Info.plist files list exactly the languages of Config/languages.json.
@@ -22,6 +24,7 @@ import json
 import plistlib
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -44,6 +47,10 @@ KEEP = re.compile(
     r"HTML AI&Viewer|AI Viewer|ChatGPT|Claude|Gemini|WhatsApp|Apple Pencil|App Store|Markdown|React"
     r"|JavaScript|\.html|HTML|CSS|SVG|prefers-color-scheme|break-inside: avoid|\bPDF\b|\bPro\b|\b360\b"
 )
+RIGHT_TO_LEFT = {"ar", "fa", "he", "ur"}
+MARK = "\u200f"
+# Becomes a file name, where an invisible sign would be in the way.
+UNMARKED = {"inkMarkedFilename"}
 PLISTS = ["App/Info.plist", "ShareExtension/Info.plist"]
 
 
@@ -74,6 +81,13 @@ def string_units(localization: dict, path: str = "") -> list[tuple[str, dict]]:
 
 def placeholders(value: str) -> list[str]:
     return sorted(PLACEHOLDER.findall(value.replace("%%", "")))
+
+
+def needs_direction_mark(value: str) -> bool:
+    """The first letter decides the direction, and a value put in may be a Latin title."""
+    letters = [unicodedata.bidirectional(c) for c in PLACEHOLDER.sub("A", value)]
+    strong = [letter for letter in letters if letter in ("L", "R", "AL")]
+    return strong[:1] == ["L"] and len(set(strong)) > 1
 
 
 def check_catalog(path: Path, dev: str, languages: list[str], strict: bool) -> tuple[int, int]:
@@ -134,6 +148,8 @@ def check_catalog(path: Path, dev: str, languages: list[str], strict: bool) -> t
                         error(f"{where} needs review")
                     else:
                         warnings += 1
+                if lang in RIGHT_TO_LEFT and key not in UNMARKED and needs_direction_mark(value):
+                    error(f"{where} starts from the left, put U+200F in front")
                 if placeholders(value) != expected:
                     error(f"{where} placeholders {placeholders(value)} != {expected}")
     return errors, warnings
@@ -157,7 +173,7 @@ def check_words(files: list[Path], dev: str, languages: list[str]) -> list[str]:
             for word in sorted(word for word in kept if word not in value):
                 problems.append(f"{name} [{lang}] lost '{word}'")
             for button in QUOTES.get(name, []):
-                if texts[button].get(lang, "") not in value:
+                if texts[button].get(lang, "").lstrip(MARK) not in value:
                     problems.append(f"{name} [{lang}] does not name '{texts[button].get(lang)}'")
     for plist in PLISTS:
         listed = plistlib.loads((ROOT / plist).read_bytes()).get("CFBundleLocalizations", [])

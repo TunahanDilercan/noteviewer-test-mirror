@@ -9,7 +9,7 @@ extension XCUIApplication {
 
   @MainActor
   private func modeSegment(_ index: Int) -> XCUIElement {
-    let isMirrored = launchArguments.contains("(ar)")
+    let isMirrored = ["(ar)", "(fa)", "(he)", "(ur)"].contains(where: launchArguments.contains)
     return segmentedControls["reader.mode"].buttons
       .element(boundBy: isMirrored ? 1 - index : index)
   }

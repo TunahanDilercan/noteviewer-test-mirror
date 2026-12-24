@@ -36,10 +36,10 @@ jobs:
             ipad: true
           - name: languages-1
             only: HTMLAIViewerUITests/LanguageTourTests
-            languages: he ur fa fi my km si
+            languages: he ur fa lo bn te ml
           - name: languages-2
             only: HTMLAIViewerUITests/LanguageTourTests
-            languages: hi th ja ka am lo ta
+            languages: hy el ru vi ko kn zh-Hans
     defaults:
       run:
         shell: bash

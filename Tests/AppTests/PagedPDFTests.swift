@@ -96,6 +96,30 @@ struct PagedPDFTests {
     }
   }
 
+  /// Measures how a PDF can name the Armenian question sign, which stands over a letter:
+  /// "\u{53B}\u{55E}" comes back as one unknown sign. Prints what each rule gives.
+  @Test(
+    "Armenian question words in a PDF",
+    arguments: [
+      "", "-webkit-locale:auto", "font-variant-ligatures:none", "font-kerning:none",
+      "text-rendering:optimizeSpeed", "letter-spacing:0.01px",
+      #"font-feature-settings:"liga" 0,"clig" 0,"calt" 0,"rlig" 0"#,
+      #"font-feature-settings:"ccmp" 0"#, #"font-feature-settings:"mark" 0"#,
+      "font-family:Mshtakan", #"font-family:"Noto Sans Armenian""#, "font-family:Helvetica",
+    ])
+  func armenianQuestionWords(rule: String) async throws {
+    let words = "\u{53B}\u{55E}\u{576}\u{579}\u{576} \u{578}\u{55E}\u{580}\u{576}"
+    let html = """
+      <!DOCTYPE html><html lang="hy"><head><style>body{font-family:-apple-system}p{\(rule)}
+      </style></head><body><p>\(words)</p></body></html>
+      """
+    let pdf = try await pagedPDF(SandboxPreparer.prepare(html))
+    let page = plain(PDFDocument(data: pdf)?.page(at: 0)?.string ?? "")
+    withKnownIssue("measured, not decided", isIntermittent: true) {
+      #expect(page.contains(plain(words)), "rule '\(rule)' gives \(page)")
+    }
+  }
+
   @Test("The samples of all languages are in the app, so the tests above run for each")
   func samplesAreBundled() {
     #expect(Set(["en", "de", "tr"]).isSubset(of: SampleNote.languages))
@@ -139,7 +163,7 @@ struct PagedPDFTests {
 
   private static let shapedScripts: Set<String> = [
     "ar", "ur", "fa", "hi", "mr", "ne", "bn", "gu", "pa", "or", "ta", "te", "kn", "ml",
-    "si", "th", "lo", "km", "my",
+    "si", "th", "lo", "km", "my", "hy",
   ]
 
   /// Text without spaces, line breaks and HTML escapes, to compare a page with its source.
