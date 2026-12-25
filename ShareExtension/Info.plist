@@ -106,11 +106,10 @@
 	<dict>
 		<key>NSExtensionAttributes</key>
 		<dict>
-			<!-- K1/Faz 0: accept any text-conforming attachment (public.html and
-			     public.plain-text both conform to public.text) so we can record what
-			     WhatsApp really sends. Narrow this in K9 using the Faz 0 results. -->
+			<!-- Exactly what ShareIntake reads. The wider public.text also offered the app for
+			     contacts, tables and rich text, which it then had to refuse. -->
 			<key>NSExtensionActivationRule</key>
-			<string>SUBQUERY(extensionItems, $item, SUBQUERY($item.attachments, $attachment, ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.text").@count &gt;= 1).@count &gt;= 1</string>
+			<string>SUBQUERY(extensionItems, $item, SUBQUERY($item.attachments, $attachment, ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.html" || ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.plain-text").@count &gt;= 1).@count &gt;= 1</string>
 		</dict>
 		<key>NSExtensionPointIdentifier</key>
 		<string>com.apple.share-services</string>

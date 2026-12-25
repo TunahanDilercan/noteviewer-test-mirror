@@ -9,8 +9,11 @@ set -uo pipefail
 
 mkdir -p build
 DEST="$(scripts/ci/sim_destination.sh 2>>build/destinations.txt)"
+# Signed for the simulator only (no account needed): without a signature the app has no App
+# Group folder, and what the share extension writes cannot reach it.
 COMMON=(-project "${PROJECT:-HTMLAIViewer.xcodeproj}" -scheme "${SCHEME:-HTMLAIViewer}"
-  -destination "$DEST" -derivedDataPath build/DerivedData CODE_SIGNING_ALLOWED=NO)
+  -destination "$DEST" -derivedDataPath build/DerivedData
+  CODE_SIGNING_ALLOWED=YES CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM=)
 
 APP=()
 UI=()

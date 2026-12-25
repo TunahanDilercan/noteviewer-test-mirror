@@ -1,9 +1,16 @@
 import Foundation
 import Persistence
 
-/// Launch arguments used only by UI tests (always together with `-UITestInMemory`).
+/// Launch arguments used only by UI tests (always together with `-UITestInMemory`). The
+/// store build reads none of them: it has no hidden switches (App Review 2.3.1).
 enum UITestSupport {
-  private static var arguments: [String] { ProcessInfo.processInfo.arguments }
+  private static var arguments: [String] {
+    #if DEBUG
+    ProcessInfo.processInfo.arguments
+    #else
+    []
+    #endif
+  }
 
   static var isInMemory: Bool { arguments.contains("-UITestInMemory") }
 

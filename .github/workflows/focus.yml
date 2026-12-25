@@ -23,17 +23,16 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: poster-iphone
+          - name: share-iphone
             only: >-
-              HTMLAIViewerTests/PosterNoteTests HTMLAIViewerTests/HeartNoteTests
-              HTMLAIViewerTests/InkZoomTests HTMLAIViewerTests/MarkedPDFTests
-              HTMLAIViewerTests/InkPageOverlayTests HTMLAIViewerTests/PagedPDFTests
-              HTMLAIViewerTests/ReaderEdgeTests HTMLAIViewerUITests/ReadAndShareTests
-          - name: poster-ipad
+              HTMLAIViewerTests/ShareIntakeTests HTMLAIViewerTests/InboxAndLaunchTests
+              HTMLAIViewerTests/WaitingSharesTests HTMLAIViewerUITests/ShareExtensionTests
+              HTMLAIViewerUITests/LaunchTests
+          - name: share-ipad
             only: none
             ipad: >-
-              HTMLAIViewerTests/PosterNoteTests HTMLAIViewerTests/HeartNoteTests
-              HTMLAIViewerTests/ReaderEdgeTests HTMLAIViewerUITests/ReadAndShareTests
+              HTMLAIViewerUITests/ShareExtensionTests HTMLAIViewerUITests/ReadAndShareTests
+              HTMLAIViewerUITests/LaunchTests
     defaults:
       run:
         shell: bash
@@ -66,6 +65,8 @@ jobs:
               --output-path "build/attachments/$bundle" || true
             xcrun xcresulttool get test-results summary --path "build/$bundle.xcresult" \
               > "build/$bundle.summary.json" || true
+            python3 scripts/ci/coverage.py shrink "build/$bundle.xcresult" \
+              "build/$bundle.coverage.json" || true
           done
       - uses: actions/upload-artifact@v4
         if: always()
@@ -78,6 +79,7 @@ jobs:
             build/*.txt
             build/*.log
             build/*.summary.json
+            build/*.coverage.json
             build/attachments/**/*.png
             build/attachments/**/*.txt
             build/attachments/**/manifest.json

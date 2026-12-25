@@ -13,8 +13,6 @@ struct LibraryScreen: View {
   @State private var router: AppRouter
   @State private var model: LibraryModel
   @State private var isLinkHelpPresented = false
-  @State private var columns: NavigationSplitViewVisibility =
-    UITestSupport.hidesSidebar ? .detailOnly : .automatic
   /// The system finds and restores a window made by Open in New Window by this note. It
   /// follows what the window shows; the first window has none and starts in the library.
   @Binding private var windowNoteID: UUID?
@@ -37,115 +35,133 @@ struct LibraryScreen: View {
     _model = State(initialValue: LibraryModel(dependencies: dependencies, router: router))
   }
 
+  /// The library stays visible beside or over the note on an upright iPad only while nothing
+  /// is bound to the columns: even a binding to `.automatic` starts with them hidden there.
+  @ViewBuilder private var columns: some View {
+    if UITestSupport.hidesSidebar {
+      NavigationSplitView(columnVisibility: .constant(.detailOnly)) {
+        sidebar
+      } detail: {
+        detail
+      }
+    } else {
+      NavigationSplitView {
+        sidebar
+      } detail: {
+        detail
+      }
+    }
+  }
+
+  @ViewBuilder private var detail: some View {
+    if let note = model.note(id: router.selectedNoteID) {
+      // One reader per note: switching notes side by side on iPad saves the old
+      // note's place (onDisappear) and starts the new one with its own zoom and place.
+      ReaderScreen(note: note, dependencies: dependencies, actions: actions(for: note))
+        .id(note.id)
+    } else {
+      CenteredScrollView {
+        if model.hasLoaded {
+          LibraryStartView(
+            router: router, model: model, isLinkHelpPresented: $isLinkHelpPresented)
+        }
+      }
+      .acceptsDroppedNotes(importDropped)
+    }
+  }
+
   var body: some View {
-    NavigationSplitView(columnVisibility: $columns) {
-      sidebar
-    } detail: {
-      if let note = model.note(id: router.selectedNoteID) {
-        // One reader per note: switching notes side by side on iPad saves the old
-        // note's place (onDisappear) and starts the new one with its own zoom and place.
-        ReaderScreen(note: note, dependencies: dependencies, actions: actions(for: note))
-          .id(note.id)
-      } else {
-        CenteredScrollView {
-          if model.hasLoaded {
-            LibraryStartView(
-              router: router, model: model, isLinkHelpPresented: $isLinkHelpPresented)
+    columns
+      .fileImporter(
+        isPresented: $router.isFileImporterPresented,
+        allowedContentTypes: [.html, .plainText]
+      ) { result in
+        if case .success(let url) = result {
+          Task { await model.importFile(at: url, source: .filePicker) }
+        }
+      }
+      .sheet(item: $router.movingNote) { note in
+        FolderPickerSheet(
+          current: note.folder, folders: model.folders, pro: dependencies.pro
+        ) { folder in
+          try await model.move(note, to: folder)
+        }
+      }
+      .sheet(
+        isPresented: $router.isPasteSheetPresented,
+        onDismiss: { router.pastesOwnPromptReply = false }
+      ) {
+        PasteImportSheet { text in
+          await model.importPasted(text, from: router.pastesOwnPromptReply ? .ownPrompt : .pasted)
+        }
+      }
+      .sheet(
+        isPresented: $router.isAIPromptSheetPresented,
+        onDismiss: { router.aiPromptSheetDismissed() }
+      ) {
+        AIPromptSheet { router.opensPasteAfterAIPrompt = true }
+      }
+      .sheet(isPresented: $router.isProSheetPresented) {
+        ProScreen(store: dependencies.pro)
+      }
+      .sheet(isPresented: $router.isWelcomePresented, onDismiss: welcomeEnded) {
+        WelcomeSheet { router.firstNotePlace = $0 }
+      }
+      .supportSheet(isPresented: $router.isSupportPresented, usage: dependencies.usage)
+      .sheet(isPresented: $router.isBackupPresented) {
+        BackupScreen(dependencies: dependencies) { await model.reload() }
+      }
+      .linkHelpAlert(isPresented: $isLinkHelpPresented, router: router)
+      .userFacingErrorAlert($router.presentedError)
+      .reminderPermissionAlert(isPresented: $router.isReminderPermissionMissing)
+      .modifier(RatingPrompt(router: router, model: model, dependencies: dependencies))
+      .modifier(NoteAlerts(router: router, model: model))
+      .modifier(QuizPromptPresenter(router: router, files: dependencies.files))
+      .onChange(of: dependencies.deletedNotes.latest) { _, signal in leave(signal) }
+      .onChange(of: dependencies.completedNotes.latest) { _, signal in leave(signal) }
+      .onChange(of: opener?.arrivals ?? 0) { importOpenedFiles() }
+      // A reminder, a search result or the shortcut, also the one that launched the app.
+      .onChange(of: NoteRequests.shared.waiting, initial: true) { openRequestedNote() }
+      .onChange(of: model.hasLoaded) { openRequestedNote() }
+      // A note arrived from another app meanwhile: it comes first, not the questions.
+      .onChange(of: model.notes.isEmpty) { _, isEmpty in
+        if !isEmpty { router.isWelcomePresented = false }
+      }
+      // The note just left is the newest one now.
+      .onChange(of: router.selectedNoteID) { _, selected in
+        if isNoteWindow { windowNoteID = selected }
+        Task { await model.reload() }
+      }
+      // An error came first (a shared file that is no note): the questions waited for it.
+      .onChange(of: router.presentedError == nil) { _, isGone in
+        if isGone, model.hasLoaded { askWelcomeQuestions() }
+      }
+      .task {
+        await dependencies.pro.refresh()
+      }
+      .task {
+        await model.start()
+        importOpenedFiles()
+        askWelcomeQuestions()
+        if let html = UITestSupport.importHTML {
+          _ = await model.importPasted(html)
+          if UITestSupport.breaksRender, let id = router.selectedNoteID {
+            try? FileManager.default.removeItem(at: dependencies.files.renderURL(for: id))
           }
         }
-        .acceptsDroppedNotes(importDropped)
       }
-    }
-    .fileImporter(
-      isPresented: $router.isFileImporterPresented,
-      allowedContentTypes: [.html, .plainText]
-    ) { result in
-      if case .success(let url) = result {
-        Task { await model.importFile(at: url, source: .filePicker) }
-      }
-    }
-    .sheet(item: $router.movingNote) { note in
-      FolderPickerSheet(
-        current: note.folder, folders: model.folders, pro: dependencies.pro
-      ) { folder in
-        try await model.move(note, to: folder)
-      }
-    }
-    .sheet(
-      isPresented: $router.isPasteSheetPresented,
-      onDismiss: { router.pastesOwnPromptReply = false }
-    ) {
-      PasteImportSheet { text in
-        await model.importPasted(text, from: router.pastesOwnPromptReply ? .ownPrompt : .pasted)
-      }
-    }
-    .sheet(
-      isPresented: $router.isAIPromptSheetPresented,
-      onDismiss: { router.aiPromptSheetDismissed() }
-    ) {
-      AIPromptSheet { router.opensPasteAfterAIPrompt = true }
-    }
-    .sheet(isPresented: $router.isProSheetPresented) {
-      ProScreen(store: dependencies.pro)
-    }
-    .sheet(isPresented: $router.isWelcomePresented, onDismiss: welcomeEnded) {
-      WelcomeSheet { router.firstNotePlace = $0 }
-    }
-    .supportSheet(isPresented: $router.isSupportPresented, usage: dependencies.usage)
-    .sheet(isPresented: $router.isBackupPresented) {
-      BackupScreen(dependencies: dependencies) { await model.reload() }
-    }
-    .linkHelpAlert(isPresented: $isLinkHelpPresented, router: router)
-    .userFacingErrorAlert($router.presentedError)
-    .reminderPermissionAlert(isPresented: $router.isReminderPermissionMissing)
-    .modifier(RatingPrompt(router: router, model: model, dependencies: dependencies))
-    .modifier(NoteAlerts(router: router, model: model))
-    .modifier(QuizPromptPresenter(router: router, files: dependencies.files))
-    .onChange(of: dependencies.deletedNotes.latest) { _, signal in leave(signal) }
-    .onChange(of: dependencies.completedNotes.latest) { _, signal in leave(signal) }
-    .onChange(of: opener?.arrivals ?? 0) { importOpenedFiles() }
-    // A reminder, a search result or the shortcut, also the one that launched the app.
-    .onChange(of: NoteRequests.shared.waiting, initial: true) { openRequestedNote() }
-    .onChange(of: model.hasLoaded) { openRequestedNote() }
-    // A note arrived from another app meanwhile: it comes first, not the questions.
-    .onChange(of: model.notes.isEmpty) { _, isEmpty in
-      if !isEmpty { router.isWelcomePresented = false }
-    }
-    // The note just left is the newest one now.
-    .onChange(of: router.selectedNoteID) { _, selected in
-      if isNoteWindow { windowNoteID = selected }
-      Task { await model.reload() }
-    }
-    // An error came first (a shared file that is no note): the questions waited for it.
-    .onChange(of: router.presentedError == nil) { _, isGone in
-      if isGone, model.hasLoaded { askWelcomeQuestions() }
-    }
-    .task {
-      await dependencies.pro.refresh()
-    }
-    .task {
-      await model.start()
-      importOpenedFiles()
-      askWelcomeQuestions()
-      if let html = UITestSupport.importHTML {
-        _ = await model.importPasted(html)
-        if UITestSupport.breaksRender, let id = router.selectedNoteID {
-          try? FileManager.default.removeItem(at: dependencies.files.renderURL(for: id))
+      .onChange(of: scenePhase) { _, phase in
+        if phase == .active {
+          if let request = router.unopenedRequest {
+            router.unopenedRequest = nil
+            NoteRequests.shared.waiting = request
+          }
+          openRequestedNote()
+          importOpenedFiles()
+          Task { await model.refresh() }
+          Task { await dependencies.pro.refresh() }
         }
       }
-    }
-    .onChange(of: scenePhase) { _, phase in
-      if phase == .active {
-        if let request = router.unopenedRequest {
-          router.unopenedRequest = nil
-          NoteRequests.shared.waiting = request
-        }
-        openRequestedNote()
-        importOpenedFiles()
-        Task { await model.refresh() }
-        Task { await dependencies.pro.refresh() }
-      }
-    }
   }
 
   /// What the window shows of these notes is no longer true.

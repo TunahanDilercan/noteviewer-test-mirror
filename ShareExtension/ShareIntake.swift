@@ -38,44 +38,73 @@ enum ShareIntakeError: Error, Equatable, Sendable {
   }
 }
 
-/// Reads the first usable attachment and hands it to the app through the App Group inbox.
+/// One thing to save. Usually one file; for shared text, every text that came along, because
+/// only one of them has to be the page.
+struct SharedItem {
+  let providers: [NSItemProvider]
+  /// Kept after a failed write, so that Try Again does not have to read it again.
+  var payload: SharedPayload?
+}
+
+/// Reads the shared attachments and hands them to the app through the App Group inbox.
 /// Decoding, checking and writing run off the main actor: a large page takes seconds, and
 /// the sheet must keep saying "Saving" meanwhile.
 enum ShareIntake {
   static let maxBytes = DocumentDecoder.defaultMaxBytes
+
+  /// The app's inbox, or `nil` when the App Group cannot be reached.
+  static var appInbox: InboxService? {
+    let groupID = Bundle.main.object(forInfoDictionaryKey: "AppGroupIdentifier") as? String
+    return groupID.flatMap(InboxService.appGroup)
+  }
 
   private static var fallbackEncodings: [String.Encoding] {
     DocumentDecoder.legacyFallbacks(
       forLanguageCode: Locale.current.language.languageCode?.identifier)
   }
 
-  /// Preference order: an HTML file, then plain text.
+  /// Every HTML file is a note of its own. A text sent along with files is a message about
+  /// them, so texts count only when there is no file.
   @MainActor
-  static func read(_ items: [NSExtensionItem]) async throws(ShareIntakeError) -> SharedPayload {
+  static func items(in items: [NSExtensionItem]) -> [SharedItem] {
     let providers = items.flatMap { $0.attachments ?? [] }
+    let files = providers.filter { $0.offers(.html) }
+    if !files.isEmpty { return files.map { SharedItem(providers: [$0]) } }
+    let texts = providers.filter { $0.offers(.plainText) }
+    return texts.isEmpty ? [] : [SharedItem(providers: texts)]
+  }
+
+  /// The first content of the item that can become a note. A selection shared as rich text
+  /// is a piece of HTML, while its plain text can be the whole page, so both are tried.
+  @MainActor
+  static func read(_ item: SharedItem) async throws(ShareIntakeError) -> SharedPayload {
+    var refusal: ShareIntakeError?
     var hasUnread = false
-    for provider in providers
-    where provider.hasItemConformingToTypeIdentifier(UTType.html.identifier) {
-      if let data = try? await loadData(provider, type: .html) {
-        return try checked(.file(data, filename: provider.suggestedName.map(htmlName)))
+    for provider in item.providers {
+      for type in [UTType.html, .plainText] where provider.offers(type) {
+        guard let data = try? await loadData(provider, type: type) else {
+          hasUnread = true
+          continue
+        }
+        do {
+          let payload = try await decoded(data, type: type, name: provider.suggestedName)
+          try await validate(payload)
+          return payload
+        } catch {
+          // The plain text knows better what a shared message is than its rich text does.
+          refusal = error
+        }
       }
-      hasUnread = true
     }
-    for provider in providers
-    where provider.hasItemConformingToTypeIdentifier(UTType.plainText.identifier) {
-      if let data = try? await loadData(provider, type: .plainText) {
-        return try checked(.text(try await text(from: data)))
-      }
-      hasUnread = true
-    }
-    throw hasUnread ? .readFailed : .nothingSupported
+    // What did not arrive may have been the page: trying again can still help.
+    throw hasUnread ? .readFailed : refusal ?? .nothingSupported
   }
 
   /// Applies the app's own import rules before anything is handed over, so a message
   /// or an AI answer without a page is refused here instead of being "saved" and then
   /// silently dropped by the app (review finding 1).
   @concurrent
-  static func validate(_ payload: SharedPayload) async throws(ShareIntakeError) {
+  private static func validate(_ payload: SharedPayload) async throws(ShareIntakeError) {
     let content: ImportPayload
     switch payload.kind {
     case .file(let data, let filename): content = .file(data, filename: filename)
@@ -90,9 +119,10 @@ enum ShareIntake {
   }
 
   @concurrent
-  static func deliver(_ payload: SharedPayload) async throws(ShareIntakeError) {
-    let groupID = Bundle.main.object(forInfoDictionaryKey: "AppGroupIdentifier") as? String
-    guard let inbox = groupID.flatMap(InboxService.appGroup) else { throw .inboxUnavailable }
+  static func deliver(
+    _ payload: SharedPayload, to inbox: InboxService?
+  ) async throws(ShareIntakeError) {
+    guard let inbox else { throw .inboxUnavailable }
     do {
       switch payload.kind {
       case .file(let data, let filename):
@@ -118,16 +148,14 @@ enum ShareIntake {
     }
   }
 
-  private static func checked(
-    _ kind: SharedPayload.Kind
-  ) throws(ShareIntakeError) -> SharedPayload {
-    let size: Int
-    switch kind {
-    case .file(let data, _): size = data.count
-    case .text(let text): size = text.utf8.count
+  private static func decoded(
+    _ data: Data, type: UTType, name: String?
+  ) async throws(ShareIntakeError) -> SharedPayload {
+    guard data.count <= maxBytes else { throw .tooLarge }
+    guard type == .plainText else {
+      return SharedPayload(kind: .file(data, filename: name.map(htmlName)))
     }
-    guard size <= maxBytes else { throw .tooLarge }
-    return SharedPayload(kind: kind)
+    return SharedPayload(kind: .text(try await text(from: data)))
   }
 
   private static func htmlName(_ name: String) -> String {
@@ -146,5 +174,11 @@ enum ShareIntake {
         }
       }
     }
+  }
+}
+
+extension NSItemProvider {
+  fileprivate func offers(_ type: UTType) -> Bool {
+    hasItemConformingToTypeIdentifier(type.identifier)
   }
 }

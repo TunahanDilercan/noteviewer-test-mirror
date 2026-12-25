@@ -1,71 +1,5 @@
 import Core
-import Observation
 import SwiftUI
-
-/// State of one share session.
-@Observable
-@MainActor
-final class ShareModel {
-  enum State {
-    case saving
-    case saved
-    case failed(ShareIntakeError)
-  }
-
-  private(set) var state: State = .saving
-  /// The note is being written for the app; closing now would cut that short.
-  private(set) var isHandingOver = false
-  private var isCancelled = false
-  private var items: [NSExtensionItem] = []
-  /// Kept so a temporary write failure can be retried without re-reading the item.
-  private var payload: SharedPayload?
-
-  func start(with items: [NSExtensionItem]) async {
-    self.items = items
-    state = .saving
-    do {
-      let payload = try await ShareIntake.read(items)
-      try await ShareIntake.validate(payload)
-      self.payload = payload
-      await deliver()
-    } catch {
-      state = .failed(error)
-    }
-  }
-
-  /// Try Again after a temporary failure. A second tap finds the first one saving.
-  func retry() async {
-    guard canRetry else { return }
-    if payload == nil { await start(with: items) } else { await deliver() }
-  }
-
-  /// Writes the validated item to the App Group inbox.
-  private func deliver() async {
-    guard let payload, !isCancelled else { return }
-    state = .saving
-    isHandingOver = true
-    defer { isHandingOver = false }
-    do {
-      try await ShareIntake.deliver(payload)
-      state = .saved
-    } catch {
-      state = .failed(error)
-    }
-  }
-
-  /// The user closed the sheet before anything was written: nothing is saved later.
-  func cancel() { isCancelled = true }
-
-  var isSaving: Bool {
-    if case .saving = state { return true }
-    return false
-  }
-
-  var canRetry: Bool {
-    if case .failed(let error) = state { return error.isRetryable }
-    return false
-  }
-}
 
 /// Share sheet UI: saves the item for the app (the extension cannot open the app,
 /// docs/04), then says where to find it.
@@ -116,7 +50,7 @@ struct ShareView: View {
       } icon: {
         ProgressView()
       }
-    case .saved:
+    case .saved(let problem):
       VStack(alignment: .leading, spacing: 6) {
         Label {
           Text(.ShareExtension.savedTitle)
@@ -129,24 +63,31 @@ struct ShareView: View {
           .font(.subheadline)
       }
       .accessibilityElement(children: .combine)
+      .accessibilityIdentifier("share.saved")
+      // One of several files did not make it: said beside the good news.
+      if let problem { failure(problem) }
     case .failed(let error):
-      VStack(alignment: .leading, spacing: 8) {
-        Label {
-          Text(Self.message(for: error))
-            .fixedSize(horizontal: false, vertical: true)
-        } icon: {
-          Image(systemName: "exclamationmark.triangle.fill")
-            .foregroundStyle(.orange)
+      failure(error)
+    }
+  }
+
+  private func failure(_ error: ShareIntakeError) -> some View {
+    VStack(alignment: .leading, spacing: 8) {
+      Label {
+        Text(Self.message(for: error))
+          .fixedSize(horizontal: false, vertical: true)
+      } icon: {
+        Image(systemName: "exclamationmark.triangle.fill")
+          .foregroundStyle(.orange)
+      }
+      .accessibilityIdentifier("share.error")
+      if model.canRetry {
+        Button {
+          Task { await model.retry() }
+        } label: {
+          Text(.ShareExtension.tryAgain)
         }
-        .accessibilityIdentifier("share.error")
-        if model.canRetry {
-          Button {
-            Task { await model.retry() }
-          } label: {
-            Text(.ShareExtension.tryAgain)
-          }
-          .accessibilityIdentifier("share.retry")
-        }
+        .accessibilityIdentifier("share.retry")
       }
     }
   }

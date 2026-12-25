@@ -89,6 +89,9 @@ targets:
         buildPhase: resources
       - path: samples/showcase/11-kalp-3b.html
         buildPhase: resources
+      # A test cannot load an extension: its files without a screen are compiled in here.
+      - path: ShareExtension/ShareIntake.swift
+      - path: ShareExtension/ShareModel.swift
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: $(BUNDLE_ID_PREFIX).tests
