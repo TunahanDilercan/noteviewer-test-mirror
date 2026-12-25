@@ -57,8 +57,9 @@ final class InkPageOverlay: UIView {
 
   /// Draws the ink at the size the page has on screen now. PDFKit may make the overlay
   /// larger or enlarge it as a picture; only the second needs the canvas's own transform.
+  /// Never under a pen that is down: that could cut the stroke. It is done when it lifts.
   func matchScreen() {
-    guard pageSize.width > 0, bounds.width > 0 else { return }
+    guard pageSize.width > 0, bounds.width > 0, !isWriting else { return }
     let laidOut = bounds.width / pageSize.width
     let onScreen = window == nil ? laidOut : convert(bounds, to: nil).width / pageSize.width
     guard onScreen > 0 else { return }
@@ -77,6 +78,11 @@ final class InkPageOverlay: UIView {
     }
     canvas.transform = fit
     canvas.center = center
+  }
+
+  private var isWriting: Bool {
+    let state = canvas.drawingGestureRecognizer.state
+    return state == .began || state == .changed
   }
 
   /// Shows stored data, e.g. when opening or from another window.

@@ -240,9 +240,10 @@ struct ReaderScreen: View {
     await session.load()
     // Coming right back (or a second window) while the first stroke is being saved.
     await session.flush()
-    if session.loadState == .failed {
+    let hasWriting = session.lastWrittenPage != nil
+    if session.loadState == .failed || (hasWriting && !session.canOpenPages) {
       isInkLoadFailed = true
-    } else if session.lastWrittenPage != nil {
+    } else if hasWriting {
       places.open(inkController, session: session, reading: nil)
       isWriting = true
     }
@@ -329,6 +330,10 @@ struct ReaderScreen: View {
     }
     guard await session.prepareWorkingCopy(from: controller, page: { livePage }) else {
       pdfError = PresentedError(error: .inkPrepareFailure)
+      return
+    }
+    guard session.canOpenPages else {
+      isInkLoadFailed = true
       return
     }
     places.open(inkController, session: session, reading: reading ?? readingPlace)

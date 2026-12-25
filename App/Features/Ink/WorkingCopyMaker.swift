@@ -40,6 +40,13 @@ extension InkSession {
       return false
     }
   }
+
+  /// Whether the pages can be read. A damaged file would show an empty screen, as if the
+  /// writing were gone.
+  var canOpenPages: Bool {
+    guard let documentURL, let document = PDFDocument(url: documentURL) else { return false }
+    return document.pageCount > 0
+  }
 }
 
 /// Says that Write was understood while the pages are being laid out. Most notes are

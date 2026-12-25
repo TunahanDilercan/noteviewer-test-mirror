@@ -189,6 +189,15 @@ struct MultiPageInkTests {
     #expect(dependencies.inkMarks.noteIDs == [written])
   }
 
+  @Test("Pages that cannot be read are noticed before an empty screen is shown")
+  func damagedPages() async throws {
+    let session = try await openSession(workingCopy: workingCopy(pages: 2))
+    #expect(session.canOpenPages)
+    let url = try #require(session.documentURL)
+    try Data("damaged".utf8).write(to: url)
+    #expect(!session.canOpenPages)
+  }
+
   @Test("The working copy opens on the page asked for, once")
   func opensOnThePage() throws {
     let window = UIWindow(windowScene: try #require(UIWindowScene.connected))

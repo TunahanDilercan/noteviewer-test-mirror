@@ -320,7 +320,11 @@ struct InkDocumentView: UIViewRepresentable {
       history.beginGesture(page: overlay.pageIndex)
     }
 
-    func canvasViewDidEndUsingTool(_ canvasView: PKCanvasView) { history.endGesture() }
+    func canvasViewDidEndUsingTool(_ canvasView: PKCanvasView) {
+      history.endGesture()
+      // The page was zoomed just before this stroke.
+      zoomChanged()
+    }
   }
 }
 

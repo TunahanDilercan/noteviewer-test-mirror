@@ -101,9 +101,13 @@ final class InkTests: XCTestCase {
     drawStroke(on: document, offset: 0.1)
     expectStrokes("2", in: app, "written close up")
     attachScreenshot(of: app, named: "ink-written-zoomed")
-    document.pinch(withScale: 0.2, velocity: -2)
-    expectStrokes("2", in: app)
-    attachScreenshot(of: app, named: "ink-fitted-again")
+    // Pinching in starts at the edges of the view. On iPhone the lower finger lands on the
+    // tool picker, so one finger is left on the page, and one finger writes.
+    if UIDevice.current.userInterfaceIdiom == .pad {
+      document.pinch(withScale: 0.2, velocity: -2)
+      expectStrokes("2", in: app, "pinching in draws nothing")
+      attachScreenshot(of: app, named: "ink-fitted-again")
+    }
 
     openNote(titled: "Other Note", in: app)
     openNote(titled: "The Water Cycle", in: app)
