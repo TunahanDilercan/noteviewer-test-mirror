@@ -23,9 +23,11 @@ struct NoteRow: View {
           .font(.headline)
           .lineLimit(3)
         HStack(spacing: Spacing.xs) {
-          Text(note.recency, format: .relative(presentation: .named))
+          Text(Self.shownDate(note.recency), format: .relative(presentation: .named))
             .font(.subheadline)
             .foregroundStyle(detail)
+            // A second line rather than a cut one, beside the badges at large text sizes.
+            .fixedSize(horizontal: false, vertical: true)
           if let folder = note.folder {
             // Not a Label: a list row gives its title its own color and wide spacing.
             HStack(spacing: Spacing.xxs) {
@@ -67,6 +69,12 @@ struct NoteRow: View {
     }
     .padding(.vertical, Spacing.xxs)
     .accessibilityElement(children: .combine)
+  }
+
+  /// "Now" for the first minute: seconds would change with every redraw and say nothing.
+  /// Also for a date ahead of the clock, after the user set it back.
+  static func shownDate(_ date: Date, now: Date = .now) -> Date {
+    now.timeIntervalSince(date) < 60 ? now : date
   }
 
   private var detail: Color { isSelected ? .primary : .secondary }
