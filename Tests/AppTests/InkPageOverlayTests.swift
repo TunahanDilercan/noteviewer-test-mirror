@@ -41,25 +41,27 @@ struct InkPageOverlayTests {
     #expect(PKDrawing.isBlank(PKDrawing().dataRepresentation()))
   }
 
-  @Test("Ink is stored in page points and shown scaled: content and ink move together")
+  @Test("Ink is in page points at any size; only the canvas's zoom follows the page")
   func inkFollowsThePageScale() throws {
     let overlay = InkPageOverlay(pageIndex: 0, pageSize: page)
     overlay.frame = CGRect(origin: .zero, size: CGSize(width: 300, height: 400))  // half size
     overlay.layoutIfNeeded()
 
-    // The user circles something at (50…100, 50) on the half-size page.
+    #expect(overlay.canvas.zoomScale == 0.5)
+    #expect(overlay.canvas.frame == overlay.bounds, "covers the page")
     overlay.canvas.drawing = PKDrawing(strokes: [
-      stroke(from: CGPoint(x: 50, y: 50), to: CGPoint(x: 100, y: 50))
+      stroke(from: CGPoint(x: 100, y: 100), to: CGPoint(x: 200, y: 100))
     ])
     let stored = try PKDrawing(data: try #require(overlay.storedDrawingIfUserChanged()))
-    #expect(abs(stored.bounds.midX - 150) < 5, "stored at page point 150, not screen point 75")
+    #expect(abs(stored.bounds.midX - 150) < 5)
 
     // Same page, now shown twice as wide (rotation, wider window, zoom).
     let wide = InkPageOverlay(pageIndex: 0, pageSize: page)
     wide.frame = CGRect(origin: .zero, size: page)
     wide.show(storedDrawing: stored.dataRepresentation())
     wide.layoutIfNeeded()
-    #expect(abs(wide.canvas.drawing.bounds.midX - 150) < 5)
+    #expect(wide.canvas.zoomScale == 1)
+    #expect(wide.canvas.drawing == stored, "not recalculated, so it never drifts or thins")
     #expect(wide.storedDrawingIfUserChanged() == nil, "showing stored ink is not a new stroke")
   }
 }

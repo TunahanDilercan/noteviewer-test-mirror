@@ -4561,6 +4561,462 @@
         }
       }
     },
+    "openFailedMessage" : {
+      "comment" : "Alert message under “Can’t read this file”: the file another app handed over could not be opened, or is gone.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die lêer kon nie oopgemaak word nie. Maak dit weer oop vanuit die app waarvandaan dit kom."
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ፋይሉ ሊከፈት አልቻለም። ከመጣበት መተግበሪያ እንደገና ይክፈቱት።"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تعذر فتح الملف. افتحه مرة أخرى من التطبيق الذي جاء منه."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fayl açıla bilmədi. Onu gəldiyi tətbiqdən yenidən aç."
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Не ўдалося адкрыць файл. Адкрыйце яго зноў з праграмы, з якой ён прыйшоў."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Файлът не можа да се отвори. Отворете го отново от приложението, от което идва."
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ফাইলটি খোলা যায়নি। যে অ্যাপ থেকে এসেছে সেখান থেকে আবার খুলুন।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fajl se nije mogao otvoriti. Otvorite ga ponovo iz aplikacije iz koje je došao."
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "No s’ha pogut obrir el fitxer. Torna’l a obrir des de l’app d’on ve."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Soubor nešlo otevřít. Otevřete ho znovu z aplikace, ze které pochází."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Arkivet kunne ikke åbnes. Åbn det igen fra den app, det kom fra."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die Datei konnte nicht geöffnet werden. Öffne sie noch einmal in der App, aus der sie kommt."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Δεν ήταν δυνατό το άνοιγμα του αρχείου. Ανοίξτε το ξανά από την εφαρμογή από την οποία προήλθε."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The file couldn’t be opened. Open it again from the app it came from."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "No se pudo abrir el archivo. Ábrelo de nuevo desde la app de la que procede."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "No se pudo abrir el archivo. Ábrelo de nuevo desde la app de donde viene."
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Faili ei saanud avada. Ava see uuesti rakendusest, kust see tuli."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ezin izan da fitxategia ireki. Ireki berriro jatorrizko aplikaziotik."
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "فایل باز نشد. آن را دوباره از برنامه‌ای که از آن آمده باز کنید."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tiedostoa ei voitu avata. Avaa se uudelleen apista, josta se tuli."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hindi mabuksan ang file. Buksan itong muli mula sa app na pinanggalingan nito."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Le fichier n’a pas pu être ouvert. Ouvrez-le à nouveau depuis l’app d’où il provient."
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Le fichier n’a pas pu être ouvert. Ouvrez-le à nouveau depuis l’app d’où il provient."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Non se puido abrir o ficheiro. Ábreo de novo desde a app da que procede."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ફાઇલ ખોલી શકાઈ નહીં. તે જે ઍપમાંથી આવી છે ત્યાંથી ફરી ખોલો."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "לא ניתן היה לפתוח את הקובץ. יש לפתוח אותו שוב מהאפליקציה שממנה הגיע."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "फ़ाइल नहीं खोली जा सकी। जिस ऐप से यह आई है, वहाँ से इसे फिर से खोलें।"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Datoteka se nije mogla otvoriti. Otvorite je ponovno iz aplikacije iz koje je došla."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "A fájlt nem sikerült megnyitni. Nyisd meg újra abból az appból, ahonnan érkezett."
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Չհաջողվեց բացել ֆայլը։ Նորից բացեք այն այն հավելվածից, որից եկել է։"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "File tidak dapat dibuka. Buka lagi dari app asalnya."
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ekki tókst að opna skrána. Opnaðu hana aftur úr appinu sem hún kom frá."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Impossibile aprire il file. Aprilo di nuovo dall’app da cui proviene."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ファイルを開けませんでした。送信元のアプリからもう一度開いてください。"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ფაილი ვერ გაიხსნა. გახსენით ის ხელახლა იმ აპიდან, საიდანაც მოვიდა."
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Файлды ашу мүмкін болмады. Оны келген қолданбасынан қайта ашыңыз."
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "មិនអាចបើកឯកសារបានទេ។ សូមបើកវាម្ដងទៀតពីកម្មវិធីដែលវាមកពី។"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಫೈಲ್ ತೆರೆಯಲಾಗಲಿಲ್ಲ. ಅದು ಬಂದ ಆ್ಯಪ್‌ನಿಂದ ಮತ್ತೆ ತೆರೆಯಿರಿ."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "파일을 열 수 없습니다. 파일을 보낸 앱에서 다시 여세요."
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ເປີດໄຟລ໌ບໍ່ໄດ້. ເປີດມັນອີກຄັ້ງຈາກແອັບທີ່ມັນມາ."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Failo atidaryti nepavyko. Atidarykite jį dar kartą iš programos, iš kurios jis gautas."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Failu nevarēja atvērt. Atveriet to vēlreiz no lietotnes, no kuras tas nāca."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Датотеката не можеше да се отвори. Отворете ја повторно од апликацијата од која дојде."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഫയൽ തുറക്കാനായില്ല. അത് വന്ന ആപ്പിൽ നിന്ന് വീണ്ടും തുറക്കുക."
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Файлыг нээж чадсангүй. Ирсэн аппаас нь дахин нээнэ үү."
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "फाइल उघडता आली नाही. ती ज्या ॲपमधून आली तिथून पुन्हा उघडा."
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fail tidak dapat dibuka. Buka semula daripada app asalnya."
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ဖိုင်ကို ဖွင့်၍မရပါ။ ၎င်းလာသည့် အက်ပ်မှ ထပ်မံဖွင့်ပါ။"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Filen kunne ikke åpnes. Åpne den igjen fra appen den kom fra."
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "फाइल खोल्न सकिएन। यो जुन एपबाट आएको हो, त्यहीँबाट फेरि खोल्नुहोस्।"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Het bestand kon niet worden geopend. Open het opnieuw vanuit de app waar het vandaan komt."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଫାଇଲ୍ ଖୋଲାଯାଇପାରିଲା ନାହିଁ। ଏହା ଯେଉଁ ଆପ୍‌ରୁ ଆସିଛି, ସେଠାରୁ ପୁଣି ଖୋଲନ୍ତୁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਫ਼ਾਈਲ ਖੋਲ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ। ਜਿਸ ਐਪ ਤੋਂ ਇਹ ਆਈ ਹੈ, ਉੱਥੋਂ ਇਸਨੂੰ ਦੁਬਾਰਾ ਖੋਲ੍ਹੋ।"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie udało się otworzyć pliku. Otwórz go ponownie z aplikacji, z której pochodzi."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Não foi possível abrir o arquivo. Abra-o novamente no app de onde ele veio."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Não foi possível abrir o ficheiro. Abra-o novamente a partir da app de onde veio."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fișierul nu a putut fi deschis. Deschide-l din nou din aplicația din care provine."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Не удалось открыть файл. Откройте его ещё раз из приложения, из которого он пришёл."
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ගොනුව විවෘත කළ නොහැකි විය. එය පැමිණි යෙදුමෙන් නැවත විවෘත කරන්න."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Súbor sa nepodarilo otvoriť. Otvorte ho znova z aplikácie, z ktorej pochádza."
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Datoteke ni bilo mogoče odpreti. Znova jo odprite iz aplikacije, iz katere je prišla."
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Skedari nuk u hap dot. Hapeni përsëri nga aplikacioni prej nga erdhi."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Датотека није могла да се отвори. Отворите је поново из апликације из које је дошла."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Filen kunde inte öppnas. Öppna den igen från appen den kom från."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Faili haikuweza kufunguliwa. Ifungue tena kutoka kwenye programu ilikotoka."
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "கோப்பைத் திறக்க முடியவில்லை. அது வந்த செயலியிலிருந்து மீண்டும் திறக்கவும்."
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ఫైల్‌ను తెరవలేకపోయాం. అది వచ్చిన యాప్ నుండి మళ్లీ తెరవండి."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "เปิดไฟล์ไม่ได้ เปิดอีกครั้งจากแอปที่ส่งไฟล์มา"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dosya açılamadı. Geldiği uygulamadan yeniden aç."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Не вдалося відкрити файл. Відкрийте його ще раз із програми, з якої він надійшов."
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "فائل نہیں کھل سکی۔ جس ایپ سے یہ آئی ہے، وہیں سے اسے دوبارہ کھولیں۔"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Faylni ochib bo‘lmadi. Uni kelgan ilovasidan qayta oching."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Không mở được tệp. Hãy mở lại từ ứng dụng đã gửi tệp."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "无法打开文件。请从文件来源的 App 中重新打开。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "無法打開檔案。請從檔案來源的 App 重新打開。"
+          }
+        }
+      }
+    },
     "plainTextMessage" : {
       "comment" : "No HTML page was found in the pasted or shared text.",
       "extractionState" : "manual",

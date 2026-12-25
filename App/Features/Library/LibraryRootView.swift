@@ -33,6 +33,7 @@ struct LibraryRootView: View {
     }
     .task {
       if let url = UITestSupport.takeOpenedFile() { opener.receive(file: url) }
+      await opener.receiveLeftovers { await FileLoader.leftovers() }
       await opener.tryOpening()
     }
   }

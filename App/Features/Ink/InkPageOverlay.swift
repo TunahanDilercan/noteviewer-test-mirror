@@ -1,21 +1,26 @@
 import PencilKit
 import UIKit
 
-/// One page's canvas. Keeps the drawing in page points and shows it scaled to the
-/// overlay's current width, so the same strokes land on the same spot at any size.
+/// One page's canvas. The drawing always is in page points, on the canvas and on disk; the
+/// canvas's zoom scale brings it to the size of the page on screen. So a stroke lands on
+/// the same spot at any size, a pen is as thick on an iPhone as on an iPad, and nothing is
+/// recalculated when the page is zoomed or turned.
 final class InkPageOverlay: UIView {
+  /// Ink is drawn anew up to this many screen points per page point. Closer than that it
+  /// is enlarged: a whole page at such a size would take too much memory.
+  static let sharpestScale: CGFloat = 4
+
   let pageIndex: Int
   let canvas = InkCanvasView()
   /// The overlay was put on screen.
   var onMoveToWindow: (() -> Void)?
   private let pageSize: CGSize
-  /// The drawing in page points (what is stored).
+  /// The drawing as stored.
   private(set) var stored = PKDrawing()
-  private var appliedWidth: CGFloat = 0
-  /// What `apply()` put on the canvas. A delegate callback for exactly this drawing
+  /// What `show` put on the canvas. A delegate callback for exactly this drawing
   /// (sync or later) is not a user change, so it is never saved or sent back to
   /// another window (no ping-pong between two windows on the same note).
-  private var appliedDrawing = PKDrawing()
+  private var shownDrawing = PKDrawing()
 
   init(pageIndex: Int, pageSize: CGSize) {
     self.pageIndex = pageIndex
@@ -26,11 +31,12 @@ final class InkPageOverlay: UIView {
     canvas.isOpaque = false
     // Ink is drawn on white paper in Dark Mode too (same as `MarkedPDF`).
     canvas.overrideUserInterfaceStyle = .light
-    // The PDF view scrolls; the canvas only draws.
+    // The PDF view scrolls and zooms; the canvas only draws.
     canvas.isScrollEnabled = false
-    canvas.frame = bounds
-    canvas.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+    canvas.pinchGestureRecognizer?.isEnabled = false
+    canvas.contentInsetAdjustmentBehavior = .never
     addSubview(canvas)
+    matchScreen()
   }
 
   @available(*, unavailable)
@@ -38,24 +44,42 @@ final class InkPageOverlay: UIView {
 
   override func didMoveToWindow() {
     super.didMoveToWindow()
-    if window != nil { onMoveToWindow?() }
-  }
-
-  private var scale: CGFloat {
-    pageSize.width > 0 && bounds.width > 0 ? bounds.width / pageSize.width : 1
+    guard window != nil else { return }
+    matchScreen()
+    onMoveToWindow?()
   }
 
   override func layoutSubviews() {
     super.layoutSubviews()
-    canvas.contentSize = bounds.size
-    if bounds.width != appliedWidth { apply() }
-    if UITestSupport.isInMemory {
-      // Lets UI tests check that ink came back after reopening (not shown to users).
-      canvas.accessibilityValue = String(stored.strokes.count)
-    }
+    matchScreen()
+    reportStrokes()
   }
 
-  /// Shows stored data (page points), e.g. when opening or from another window.
+  /// Draws the ink at the size the page has on screen now. PDFKit may make the overlay
+  /// larger or enlarge it as a picture; only the second needs the canvas's own transform.
+  func matchScreen() {
+    guard pageSize.width > 0, bounds.width > 0 else { return }
+    let laidOut = bounds.width / pageSize.width
+    let onScreen = window == nil ? laidOut : convert(bounds, to: nil).width / pageSize.width
+    guard onScreen > 0 else { return }
+    let sharp = min(onScreen, Self.sharpestScale)
+    let size = CGSize(width: pageSize.width * sharp, height: pageSize.height * sharp)
+    let fit = CGAffineTransform(scaleX: laidOut / sharp, y: laidOut / sharp)
+    let center = CGPoint(x: bounds.midX, y: bounds.midY)
+    if abs(canvas.zoomScale - sharp) > 0.001 || canvas.bounds.size != size {
+      canvas.transform = .identity
+      canvas.bounds = CGRect(origin: .zero, size: size)
+      canvas.minimumZoomScale = sharp
+      canvas.maximumZoomScale = sharp
+      canvas.zoomScale = sharp
+      canvas.contentSize = size
+      canvas.contentOffset = .zero
+    }
+    canvas.transform = fit
+    canvas.center = center
+  }
+
+  /// Shows stored data, e.g. when opening or from another window.
   func show(storedDrawing data: Data) {
     guard let drawing = try? PKDrawing(data: data) else {
       // Not shown, so not writable either: a new stroke would replace what is stored.
@@ -66,26 +90,24 @@ final class InkPageOverlay: UIView {
     show(drawing)
   }
 
-  /// Shows a drawing in page points.
   func show(_ drawing: PKDrawing) {
     stored = drawing
-    apply()
+    shownDrawing = drawing
+    canvas.drawing = drawing
   }
 
-  /// After the user drew or erased: the new drawing in page points, or nil if the
-  /// change came from `show` (nothing to save).
+  /// After the user drew or erased: the new drawing, or nil if the change came from
+  /// `show` (nothing to save).
   func storedDrawingIfUserChanged() -> Data? {
-    guard canvas.drawing != appliedDrawing else { return nil }
-    let inverse = 1 / scale
-    stored = canvas.drawing.transformed(using: CGAffineTransform(scaleX: inverse, y: inverse))
-    appliedDrawing = canvas.drawing
-    if UITestSupport.isInMemory { canvas.accessibilityValue = String(stored.strokes.count) }
+    guard canvas.drawing != shownDrawing else { return nil }
+    stored = canvas.drawing
+    shownDrawing = stored
+    reportStrokes()
     return stored.dataRepresentation()
   }
 
-  private func apply() {
-    appliedWidth = bounds.width
-    appliedDrawing = stored.transformed(using: CGAffineTransform(scaleX: scale, y: scale))
-    canvas.drawing = appliedDrawing
+  /// Lets UI tests check that ink came back after reopening (not shown to users).
+  private func reportStrokes() {
+    if UITestSupport.isInMemory { canvas.accessibilityValue = String(stored.strokes.count) }
   }
 }

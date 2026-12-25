@@ -144,9 +144,12 @@ final class LibraryModel {
   /// Once it is done, the copy "Open in" left in `Documents/Inbox` is removed; a file
   /// that will be tried again keeps it.
   @discardableResult
-  func importFile(at url: URL, source: SourceKind) async -> OpenedFileOutcome {
-    let outcome = await loadAndSave(url, source: source)
-    if outcome != .retryLater, source == .openIn {
+  func importFile(
+    at url: URL, source: SourceKind, isLastTry: Bool = false
+  ) async -> OpenedFileOutcome {
+    var outcome = await loadAndSave(url, source: source)
+    if outcome == .unreadable, isLastTry { outcome = .rejected }
+    if outcome == .saved || outcome == .rejected, source == .openIn {
       await FileLoader.removeInboxCopy(url)
     }
     return outcome
@@ -161,14 +164,10 @@ final class LibraryModel {
       router.present(UserFacingError(error))
       return .rejected
     } catch {
-      // A file that is gone stays gone; one that exists but could not be read now is
-      // tried again, so a missing file never blocks the queue.
-      guard FileManager.default.fileExists(atPath: url.path(percentEncoded: false)) else {
-        router.present(UserFacingError(CoreError.undecodable))
-        return .rejected
-      }
-      router.present(.storageFailure)
-      return .retryLater
+      // The file itself, not the space on the device and not its encoding.
+      Logger.app.error("Opened file: \(error.logCode, privacy: .public)")
+      router.present(.openFailure)
+      return OpenedFileSource.readFailure(error)
     }
     return await save(
       ImportRequest(

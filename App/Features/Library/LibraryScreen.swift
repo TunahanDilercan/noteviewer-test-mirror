@@ -101,7 +101,7 @@ struct LibraryScreen: View {
     .modifier(QuizPromptPresenter(router: router, files: dependencies.files))
     .onChange(of: dependencies.deletedNotes.latest) { _, signal in leave(signal) }
     .onChange(of: dependencies.completedNotes.latest) { _, signal in leave(signal) }
-    .onChange(of: opener?.pendingFiles.count ?? 0) { importOpenedFiles() }
+    .onChange(of: opener?.arrivals ?? 0) { importOpenedFiles() }
     // A reminder, a search result or the shortcut, also the one that launched the app.
     .onChange(of: NoteRequests.shared.waiting, initial: true) { openRequestedNote() }
     .onChange(of: model.hasLoaded) { openRequestedNote() }
@@ -159,8 +159,8 @@ struct LibraryScreen: View {
     // Not into a window that is not on screen; becoming active runs this again.
     guard scenePhase == .active, let opener, !opener.pendingFiles.isEmpty else { return }
     Task {
-      await opener.importPendingFiles { url in
-        await model.importFile(at: url, source: .openIn)
+      await opener.importPendingFiles { url, isLastTry in
+        await model.importFile(at: url, source: .openIn, isLastTry: isLastTry)
       }
     }
   }

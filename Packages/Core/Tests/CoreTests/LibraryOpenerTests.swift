@@ -48,8 +48,11 @@ struct LibraryOpenerTests {
     /// Runs during the first attempt (a file arriving while another one is saved).
     var duringFirstAttempt: (() -> Void)?
 
-    func importFile(_ url: URL) async -> OpenedFileOutcome {
+    var lastTries: [URL] = []
+
+    func importFile(_ url: URL, isLastTry: Bool) async -> OpenedFileOutcome {
       attempts.append(url)
+      if isLastTry { lastTries.append(url) }
       if attempts.count == 1 { duringFirstAttempt?() }
       await Task.yield()
       var queued = answers[url] ?? []
@@ -57,7 +60,7 @@ struct LibraryOpenerTests {
       answers[url] = queued
       switch outcome {
       case .saved: saved.append(url)
-      case .rejected: shownErrors.append(url)
+      case .rejected, .unreadable: shownErrors.append(url)
       case .retryLater: break
       }
       return outcome
@@ -175,6 +178,87 @@ struct LibraryOpenerTests {
     #expect(importer.shownErrors == [broken])
     #expect(importer.saved == [file1])
     #expect(opener.pendingFiles.isEmpty)
+  }
+
+  @Test("A file that cannot be read never holds up the others and is given up in the end")
+  func unreadableFilePassesOthers() async {
+    let opener = await openLibrary()
+    let importer = Importer()
+    importer.answers[broken] = Array(repeating: .unreadable, count: 9)
+    opener.receive(file: broken)
+    opener.receive(file: file1)
+
+    await opener.importPendingFiles(using: importer.importFile)
+    #expect(importer.saved == [file1], "the next one opens in the same pass")
+    #expect(opener.pendingFiles == [broken], "it may be readable later")
+    #expect(opener.arrivals == 2, "a file that leaves starts no pass")
+
+    opener.receive(file: file2)
+    await opener.importPendingFiles(using: importer.importFile)
+    #expect(importer.saved == [file1, file2])
+    #expect(importer.lastTries.isEmpty)
+
+    for _ in 0..<5 { await opener.importPendingFiles(using: importer.importFile) }
+    #expect(opener.pendingFiles.isEmpty)
+    #expect(importer.lastTries == [broken])
+    #expect(importer.shownErrors.count == OpenedFileSource.maxReads, "no endless alerts")
+  }
+
+  @Test("A file that can be read later is saved once")
+  func readableLater() async {
+    let opener = await openLibrary()
+    let importer = Importer()
+    importer.answers[file1] = [.unreadable]
+    opener.receive(file: file1)
+    for _ in 0..<3 { await opener.importPendingFiles(using: importer.importFile) }
+    #expect(importer.saved == [file1])
+    #expect(opener.pendingFiles.isEmpty)
+  }
+
+  @Test("A file too big for the space left lets smaller ones through, and is kept")
+  func fileThatCannotBeStoredGoesToTheEnd() async {
+    let opener = await openLibrary()
+    let importer = Importer()
+    importer.answers[file1] = Array(repeating: .retryLater, count: 4)
+    opener.receive(file: file1)
+    opener.receive(file: file2)
+    for _ in 0..<2 { await opener.importPendingFiles(using: importer.importFile) }
+    #expect(opener.pendingFiles == [file2, file1])
+    await opener.importPendingFiles(using: importer.importFile)
+    #expect(importer.saved == [file2])
+    #expect(opener.pendingFiles == [file1])
+    for _ in 0..<2 { await opener.importPendingFiles(using: importer.importFile) }
+    #expect(importer.saved == [file2, file1], "saved once there is room")
+  }
+
+  @Test("What an earlier run did not finish is taken in once; the launching file is no second one")
+  func leftoversOfAnEarlierRun() async throws {
+    let folder = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
+    try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+    defer { try? FileManager.default.removeItem(at: folder) }
+    let old = folder.appending(path: "old.html")
+    let launching = folder.appending(path: "launching.html")
+    for url in [old, launching] { try Data("x".utf8).write(to: url) }
+    let gone = folder.appending(path: "gone.html")
+
+    let opener = LibraryOpener { Library() }
+    await opener.receiveLeftovers { [launching, old, gone] }
+    opener.receive(file: launching)
+    await opener.receiveLeftovers { [old] }
+    #expect(opener.pendingFiles == [launching, old], "each once, none that is gone")
+
+    await opener.tryOpening()
+    let importer = Importer()
+    await opener.importPendingFiles(using: importer.importFile)
+    #expect(importer.saved == [launching, old])
+
+    // Announced only after it was imported and removed: still the same file.
+    try FileManager.default.removeItem(at: old)
+    opener.receive(file: old)
+    #expect(opener.pendingFiles.isEmpty)
+    // The same name again, now a new file.
+    opener.receive(file: old)
+    #expect(opener.pendingFiles == [old])
   }
 
   @Test("A second pass while one runs does nothing; files arriving join the running pass")

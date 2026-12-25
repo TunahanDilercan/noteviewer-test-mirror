@@ -83,6 +83,35 @@ final class InkTests: XCTestCase {
     XCTAssertFalse(app.alerts.firstMatch.exists, "no PDF error")
   }
 
+  /// Writing close up: a pinch draws nothing, a stroke made while zoomed is kept, and both
+  /// are there after the note is opened again. Whether the ink sits on the diagram and is
+  /// sharp is measured by `InkZoomTests` and seen on the screenshots.
+  @MainActor
+  func testWritingWhileZoomedIsKept() throws {
+    let app = launch()
+    openSample(in: app)
+    let document = startWriting(in: app)
+    drawStroke(on: document)
+    expectStrokes("1", in: app)
+    attachScreenshot(of: app, named: "ink-fitted")
+
+    document.pinch(withScale: 2.5, velocity: 2)
+    expectStrokes("1", in: app, "a pinch draws nothing")
+    attachScreenshot(of: app, named: "ink-zoomed")
+    drawStroke(on: document, offset: 0.1)
+    expectStrokes("2", in: app, "written close up")
+    attachScreenshot(of: app, named: "ink-written-zoomed")
+    document.pinch(withScale: 0.2, velocity: -2)
+    expectStrokes("2", in: app)
+    attachScreenshot(of: app, named: "ink-fitted-again")
+
+    openNote(titled: "Other Note", in: app)
+    openNote(titled: "The Water Cycle", in: app)
+    _ = writingScreen(in: app)
+    expectStrokes("2", in: app, "kept")
+    attachScreenshot(of: app, named: "ink-reopened")
+  }
+
   /// iPad: rotating keeps the same page with its ink (the working copy has a fixed
   /// layout). Exact alignment over the diagram is checked by eye on the screenshots.
   @MainActor

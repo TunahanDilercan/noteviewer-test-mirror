@@ -1,0 +1,81 @@
+# One subject at a time: only the tests named here, for work that is measured, changed and
+# measured again. Started by `sync.sh --focus`. The full run (macos.yml) still decides what
+# is green.
+name: focus
+
+on:
+  push:
+    branches: [focus]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: focus
+  cancel-in-progress: true
+
+jobs:
+  focus:
+    name: ${{ matrix.name }}
+    runs-on: macos-26
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: ink-iphone
+            only: >-
+              HTMLAIViewerTests/InkZoomTests HTMLAIViewerTests/InkPageOverlayTests
+              HTMLAIViewerTests/MultiPageInkTests HTMLAIViewerTests/MarkedPDFTests
+              HTMLAIViewerTests/WritingPlaceTests HTMLAIViewerTests/OpenedFileTests
+              HTMLAIViewerUITests/InkTests
+          - name: ink-ipad
+            only: none
+            ipad: HTMLAIViewerUITests/InkTests
+    defaults:
+      run:
+        shell: bash
+    env:
+      ONLY_TESTING: ${{ matrix.only }}
+      IPAD_ONLY: ${{ matrix.ipad }}
+      UI_LIMIT: 40
+      SETTLE_MINUTES: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare
+        run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -n 1)"
+          HOMEBREW_NO_AUTO_UPDATE=1 brew install xcodegen
+          chmod +x scripts/ci/*.sh
+          xcodegen generate
+          python3 scripts/patch_known_regions.py HTMLAIViewer.xcodeproj/project.pbxproj
+      - name: Build and test (iPhone)
+        run: scripts/ci/test_iphone.sh
+      - name: UI tests (iPad)
+        if: matrix.ipad
+        run: scripts/ci/test_ipad.sh
+      - name: Export pictures
+        if: ${{ !cancelled() }}
+        run: |
+          for bundle in AppTests UITests iPadTests; do
+            [ -d "build/$bundle.xcresult" ] || continue
+            mkdir -p "build/attachments/$bundle"
+            xcrun xcresulttool export attachments --path "build/$bundle.xcresult" \
+              --output-path "build/attachments/$bundle" || true
+            xcrun xcresulttool get test-results summary --path "build/$bundle.xcresult" \
+              > "build/$bundle.summary.json" || true
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: report-${{ matrix.name }}
+          retention-days: 7
+          if-no-files-found: ignore
+          path: |
+            build/*.md
+            build/*.txt
+            build/*.log
+            build/*.summary.json
+            build/attachments/**/*.png
+            build/attachments/**/*.txt
+            build/attachments/**/manifest.json

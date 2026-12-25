@@ -51,17 +51,42 @@ final class InkController {
 
 /// Opens on a given page. `go(to:)` has no effect before the view has a size, so the
 /// page is shown at the first layout, once: later layouts (rotation) keep the user's place.
+///
+/// The page can be zoomed from the width of the view up to `closestZoom` times that. When
+/// the view gets another width, a page that filled it fills it again, and a zoomed one
+/// stays as close as it was.
 final class InkPDFView: PDFView {
+  static let closestZoom: CGFloat = 5
+
   var initialPage: Int?
+  private var fittedWidth: CGFloat = 0
 
   /// Only the canvases take the focus (`InkCanvasView`).
   override var canBecomeFirstResponder: Bool { false }
 
   override func layoutSubviews() {
     super.layoutSubviews()
+    fitZoomToWidth()
     guard let index = initialPage, bounds.width > 0, bounds.height > 0 else { return }
     initialPage = nil
     if index > 0, let page = document?.existingPage(at: index) { go(to: page) }
+  }
+
+  private func fitZoomToWidth() {
+    guard bounds.width > 0, bounds.width != fittedWidth, document != nil else { return }
+    let fit = scaleFactorForSizeToFit
+    guard fit > 0 else { return }
+    // Until the user zooms, the view itself follows its width.
+    let zoom = autoScales || fittedWidth == 0 ? 1 : scaleFactor / minScaleFactor
+    fittedWidth = bounds.width
+    maxScaleFactor = fit * Self.closestZoom
+    minScaleFactor = fit
+    if zoom > 1.01 {
+      scaleFactor = fit * min(zoom, Self.closestZoom)
+    } else {
+      scaleFactor = fit
+      autoScales = true
+    }
   }
 }
 
@@ -74,10 +99,9 @@ extension PDFDocument {
 
 /// The working copy (a fixed-layout PDF) with one PencilKit canvas over each page.
 ///
-/// PDFKit moves, zooms and re-scales each page overlay together with its page, so
-/// rotating, zooming or narrowing the window keeps ink on the same diagram. Drawings
-/// are stored in page points (independent of the on-screen scale) and scaled to the
-/// overlay when shown. What draws and what scrolls: see `InkInput`.
+/// PDFKit moves and zooms each page overlay together with its page, so rotating, zooming
+/// or narrowing the window keeps ink on the same diagram; `InkPageOverlay` draws the ink
+/// anew at the size that results. What draws and what scrolls: see `InkInput`.
 struct InkDocumentView: UIViewRepresentable {
   let documentURL: URL
   let session: InkSession
@@ -136,6 +160,8 @@ struct InkDocumentView: UIViewRepresentable {
     private let undoManager = InkUndoManager()
     /// Writing ended: no page may bring the tool picker back.
     private var isStopped = false
+    private var zoomObserver: (any NSObjectProtocol)?
+    private var zoomEnd: Task<Void, Never>?
 
     init(
       session: InkSession, allowsFingerDrawing: Bool,
@@ -150,6 +176,8 @@ struct InkDocumentView: UIViewRepresentable {
       // The page is always white paper, also in Dark Mode: without this PencilKit would
       // show black ink as white on it. Colors in the picker match what is drawn.
       toolPicker.colorUserInterfaceStyle = .light
+      // The pen, its colour and width are the same in the next note and after a relaunch.
+      if !UITestSupport.isInMemory { toolPicker.stateAutosaveName = "ink" }
       undoManager.canUndoStep = { [weak self] in self?.history.canUndo ?? false }
       undoManager.canRedoStep = { [weak self] in self?.history.canRedo ?? false }
       undoManager.undoStep = { [weak self] in self?.undo() }
@@ -171,6 +199,20 @@ struct InkDocumentView: UIViewRepresentable {
         self?.historyDidChange()
       }
       historyDidChange()
+      zoomObserver = NotificationCenter.default.addObserver(
+        forName: .PDFViewScaleChanged, object: nil, queue: .main
+      ) { [weak self] _ in
+        MainActor.assumeIsolated { self?.zoomChanged() }
+      }
+    }
+
+    /// Comes many times during a pinch. The ink is drawn anew once it has ended.
+    private func zoomChanged() {
+      zoomEnd?.cancel()
+      zoomEnd = Task { [weak self] in
+        guard (try? await Task.sleep(for: .milliseconds(120))) != nil, let self else { return }
+        for overlay in overlays.values { overlay.matchScreen() }
+      }
     }
 
     func undo() { show(history.undo()) }
@@ -199,6 +241,9 @@ struct InkDocumentView: UIViewRepresentable {
     func stop() {
       isStopped = true
       session.removeListener(origin)
+      zoomEnd?.cancel()
+      if let zoomObserver { NotificationCenter.default.removeObserver(zoomObserver) }
+      zoomObserver = nil
       for overlay in overlays.values { release(overlay) }
     }
 
@@ -207,6 +252,9 @@ struct InkDocumentView: UIViewRepresentable {
       let covered = toolPicker.frameObscured(in: view)
       return covered.isNull ? 0 : max(0, view.bounds.maxY - covered.minY)
     }
+
+    /// The page's canvas, while the page is on screen.
+    func shownOverlay(page: Int) -> InkPageOverlay? { overlays[page] }
 
     /// Whether the tool picker is on screen.
     var isToolPickerVisible: Bool { toolPicker.isVisible }

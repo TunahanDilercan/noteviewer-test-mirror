@@ -58,6 +58,10 @@ extension UserFacingError {
   static let resetFailure = UserFacingError(
     title: .Reader.resetFailedTitle, message: .Reader.resetFailedMessage, recovery: .dismiss)
 
+  /// A file could not be read from where it lies, or is gone.
+  static let openFailure = UserFacingError(
+    title: .Errors.unreadableTitle, message: .Errors.openFailedMessage, recovery: .dismiss)
+
   /// Writing the note's files or record failed.
   static let storageFailure = UserFacingError(
     title: .Errors.storageTitle, message: .Errors.storageMessage, recovery: .dismiss)

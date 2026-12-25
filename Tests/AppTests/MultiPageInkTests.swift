@@ -62,14 +62,14 @@ struct MultiPageInkTests {
     coordinator.start()
     defer { coordinator.stop() }
 
-    // Page 3 shown at half size; the user draws across (50…100, 50).
+    // Page 3 shown at half size; the user draws across (100…200, 100) on the page.
     let page3 = try #require(document.page(at: 2))
     let shown = try overlay(coordinator, view, page: page3, width: a4.width / 2)
     #expect(shown.pageIndex == 2)
     #expect(shown.canvas.accessibilityLabel == "3/3")
     #expect(shown.canvas.accessibilityHint == "finger", "this test draws with any input")
     shown.canvas.drawing = PKDrawing(strokes: [
-      stroke(from: CGPoint(x: 50, y: 50), to: CGPoint(x: 100, y: 50))
+      stroke(from: CGPoint(x: 100, y: 100), to: CGPoint(x: 200, y: 100))
     ])
     coordinator.canvasViewDrawingDidChange(shown.canvas)
     #expect(session.drawing(page: 2) != nil)
@@ -117,8 +117,8 @@ struct MultiPageInkTests {
       session: session, allowsFingerDrawing: true, pageLabel: { "\($0)/\($1)" }, hint: { _ in "" })
     coordinator.start()
     defer { coordinator.stop() }
-    let first = stroke(from: CGPoint(x: 50, y: 50), to: CGPoint(x: 100, y: 50))
-    let second = stroke(from: CGPoint(x: 50, y: 90), to: CGPoint(x: 100, y: 90))
+    let first = stroke(from: CGPoint(x: 100, y: 100), to: CGPoint(x: 200, y: 100))
+    let second = stroke(from: CGPoint(x: 100, y: 180), to: CGPoint(x: 200, y: 180))
 
     // Written on, scrolled away and back at another size, written on again.
     let old = try overlay(coordinator, view, page: page, width: a4.width / 2)
@@ -137,7 +137,7 @@ struct MultiPageInkTests {
     let current = try #require(shown.canvas.undoManager)
     current.undo()
     #expect(shown.canvas.drawing.strokes.count == 1)
-    #expect(abs(shown.canvas.drawing.bounds.midX - 150) < 5, "the first stroke, at this size")
+    #expect(abs(shown.canvas.drawing.bounds.midX - 150) < 5, "the first stroke")
     #expect(try strokes(in: session) == 1)
     current.undo()
     #expect(shown.canvas.drawing.strokes.isEmpty)

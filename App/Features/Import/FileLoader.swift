@@ -20,10 +20,15 @@ enum FileLoader {
     return LoadedFile(data: data, name: url.lastPathComponent)
   }
 
-  /// "Open in" hands us a copy in `Documents/Inbox`; remove it once it is imported.
+  /// Remove the system's inbox copy after the import is saved or rejected.
   @concurrent
   static func removeInboxCopy(_ url: URL) async {
-    guard url.pathComponents.contains("Inbox") else { return }
-    try? FileManager.default.removeItem(at: url)
+    OpenedFileSource.removeInboxCopy(at: url, documentsDirectory: .documentsDirectory)
+  }
+
+  /// Inbox copies an earlier run did not finish.
+  @concurrent
+  static func leftovers() async -> [URL] {
+    OpenedFileSource.leftovers(documentsDirectory: .documentsDirectory)
   }
 }
