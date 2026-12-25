@@ -59,6 +59,7 @@ struct ReaderOnlineNotice: View {
         .accessibilityHidden(true)
     }
     .font(.footnote)
+    .accessibilityIdentifier("reader.onlineNotice")
   }
 
   private var copyTitle: LocalizedStringResource {

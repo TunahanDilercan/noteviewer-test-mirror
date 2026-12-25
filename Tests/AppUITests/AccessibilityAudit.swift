@@ -107,6 +107,14 @@ enum AccessibilityAudit {
     {
       return true
     }
+    // The shadow of the glass toolbar falls behind this text, and the audit takes the
+    // shadow for the background. It is measured here instead.
+    if issue.auditType == .contrast, let element = issue.element,
+      element.identifier == "reader.onlineNotice",
+      let contrast = PixelContrast.lowest(in: element.screenshot().image)
+    {
+      return contrast >= 4.5
+    }
     // An email address and library names such as "Chart.js": VoiceOver reads them, and no
     // wording could replace them. Only those elements.
     if issue.auditType == .sufficientElementDescription,
