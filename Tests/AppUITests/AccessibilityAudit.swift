@@ -13,14 +13,17 @@ enum AccessibilityAudit {
   ) throws {
     var problems = try Self.problems(on: app, for: .all, overSheet: overSheet)
     // The full audit changes the text size and measures while things move: it reported text
-    // that had grown (run 51645305583), and black on light gray in the middle of a scrolled
-    // page as poor contrast (run 51819134302). Both are measured again, each on its own.
-    // What is really wrong is reported every time.
-    for type in [XCUIAccessibilityAuditType.dynamicType, .contrast]
-    where problems.contains(where: { $0.type == type }) {
-      let again = try Self.problems(on: app, for: type, overSheet: overSheet)
-      problems.removeAll { problem in
-        problem.type == type && !again.contains { $0.message == problem.message }
+    // that had grown (run 51645305583), black on light gray in the middle of a scrolled page
+    // as poor contrast (run 51819134302), and a whole sheet it had passed half a minute
+    // before (run 51826076590). Both are measured again, each on its own, on a screen that
+    // had time to come to rest. What is really wrong is reported every time.
+    for type in [XCUIAccessibilityAuditType.dynamicType, .contrast] {
+      for pause in [0.0, 2, 4] where problems.contains(where: { $0.type == type }) {
+        if pause > 0 { Thread.sleep(forTimeInterval: pause) }
+        let again = try Self.problems(on: app, for: type, overSheet: overSheet)
+        problems.removeAll { problem in
+          problem.type == type && !again.contains { $0.message == problem.message }
+        }
       }
     }
     if !problems.isEmpty {

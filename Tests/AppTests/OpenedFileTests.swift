@@ -30,7 +30,7 @@ struct OpenedFileTests {
 
     let first = await model.importFile(at: locked, source: .openIn)
     #expect(first == .unreadable)
-    #expect(router.presentedError?.message == UserFacingError.openFailure.message)
+    #expect(router.presentedError?.error.message == UserFacingError.openFailure.message)
 
     let last = await model.importFile(at: locked, source: .openIn, isLastTry: true)
     #expect(last == .rejected)
