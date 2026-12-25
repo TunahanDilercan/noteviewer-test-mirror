@@ -1,0 +1,70 @@
+Il cuore
+Giralo con il dito. Tocca una parte.
+Cuore tridimensionale
+Un cuore che puoi girare. L’elenco delle parti è più in basso.
+Apri la sezione
+Mostra i nomi
+Flusso del sangue
+Fai il quiz sul cuore
+Mostra
+Elenco delle parti e pulsanti per girare
+Gira a sinistra
+Gira a destra
+Il percorso del sangue
+Il sangue che torna dal corpo entra a destra, va ai polmoni, ritorna ed esce a sinistra verso tutto il corpo. Il lato destro del cuore è alla tua sinistra perché hai la persona di fronte.
+La domanda tipica dell’esame
+L’arteria polmonare porta sangue povero di ossigeno, le vene polmonari sangue ricco di ossigeno. Un vaso prende il nome dalla direzione, non dal sangue: le arterie partono dal cuore, le vene vi ritornano.
+Per imparare, non per fare diagnosi. Nella sezione i due ventricoli sono aperti su piani diversi, così si vedono insieme tutte e quattro le cavità. Le pareti dei ventricoli sono state ricostruite in base alla grandezza delle cavità.
+Modello 3D: {model}. Modificato per questa nota: parti scelte, levigate, sezionate e colorate.
+Muscoli papillari
+Atrio destro | Raccoglie il sangue povero di ossigeno che torna dal corpo. Vi sboccano le due vene cave e la vena principale del cuore stesso.
+Valvola tricuspide | Si trova tra l’atrio destro e il ventricolo destro e di solito ha tre lembi. Si chiude quando il ventricolo si contrae e impedisce al sangue di tornare nell’atrio.
+Ventricolo destro | Pompa il sangue ai polmoni. Il percorso è breve e la pressione bassa, perciò la sua parete è più sottile di quella del ventricolo sinistro. Forma gran parte della faccia anteriore del cuore.
+Valvola polmonare | Ha tre cuspidi a mezzaluna. Impedisce al sangue inviato ai polmoni di tornare nel ventricolo destro.
+Arteria polmonare | Porta ai polmoni il sangue povero di ossigeno e si divide in un ramo destro e uno sinistro. È un’arteria perché parte dal cuore.
+Vene polmonari | Di solito sono quattro. Portano all’atrio sinistro il sangue che ha preso ossigeno nei polmoni.
+Atrio sinistro | Si riempie del sangue ricco di ossigeno che arriva dai polmoni. Forma gran parte della faccia posteriore del cuore, perciò di fronte si vede appena.
+Valvola mitrale | Si trova tra l’atrio sinistro e il ventricolo sinistro e ha due lembi. Si chiama anche valvola bicuspide.
+Ventricolo sinistro | Invia il sangue a tutto il corpo attraverso l’aorta. Produce la pressione più alta, perciò ha la parete più spessa. La punta del cuore gli appartiene.
+Valvola aortica | Ha tre cuspidi a mezzaluna. Impedisce al sangue inviato nell’aorta di tornare nel ventricolo sinistro.
+Aorta | L’arteria più larga del corpo. Distribuisce a tutto il corpo il sangue ricco di ossigeno del ventricolo sinistro.
+Setto interventricolare | Separa il ventricolo destro dal sinistro, così il sangue povero e quello ricco di ossigeno non si mescolano.
+Muscoli papillari (destra) | Sono uniti ai lembi della valvola da corde sottili. Si tendono quando il ventricolo si contrae e impediscono alla valvola di rovesciarsi nell’atrio.
+Muscoli papillari (sinistra) | Sono uniti alla valvola mitrale da corde sottili. Si tendono quando il ventricolo si contrae e impediscono alla valvola di rovesciarsi nell’atrio.
+Vena cava superiore | Porta all’atrio destro il sangue della testa, delle braccia e della parte alta del torace.
+Vena cava inferiore | Porta all’atrio destro il sangue dell’addome e delle gambe.
+Arterie coronarie | Nutrono il muscolo del cuore stesso. Nascono all’inizio dell’aorta, appena sopra la valvola aortica.
+Vene cardiache | Raccolgono il sangue che ha nutrito il muscolo del cuore. La maggior parte arriva all’atrio destro attraverso il seno coronario, sul retro del cuore.
+Il sangue torna dal corpo attraverso due grandi vene.
+Qui si raccoglie il sangue che ritorna.
+La valvola si apre e il sangue passa nel ventricolo.
+Si contrae e spinge il sangue verso i polmoni.
+Il sangue va ai polmoni e prende ossigeno.
+Il sangue ricco di ossigeno torna al cuore.
+Qui si raccoglie il sangue che arriva dai polmoni.
+La valvola si apre e il sangue passa nel ventricolo.
+Qui avviene la contrazione più forte.
+Il sangue si distribuisce in tutto il corpo.
+Tocca la cavità che invia il sangue a tutto il corpo. | Il ventricolo sinistro invia il sangue sul percorso più lungo, perciò la sua parete è la più spessa.
+Tocca la valvola tra l’atrio destro e il ventricolo destro. | Tricuspide significa «a tre punte»: di solito la valvola ha tre lembi.
+Tocca il vaso che porta ai polmoni il sangue povero di ossigeno. | Il suo sangue ha poco ossigeno, ma parte dal cuore, quindi è un’arteria.
+Tocca uno dei vasi che nutrono il muscolo del cuore. | Se un’arteria coronaria si ostruisce, una parte del muscolo del cuore resta senza ossigeno. Così avviene la maggior parte degli infarti.
+Tocca la parete che separa i due ventricoli. | Questa parete impedisce al sangue povero e a quello ricco di ossigeno di mescolarsi.
+Quale cavità riempie per prima il sangue che arriva dai polmoni? Trovala e toccala. | L’atrio sinistro è sul retro. Vi sboccano le vene polmonari.
+Tocca uno dei muscoli che trattengono i lembi con le corde. | I muscoli papillari non aprono la valvola. Impediscono ai lembi di rovesciarsi mentre il ventricolo si contrae.
+Tocca l’arteria più larga del corpo. | L’aorta parte dal ventricolo sinistro, forma un arco e scende.
+Suggerimento: gira il cuore e guarda il retro.
+Sangue povero di ossigeno
+Sangue ricco di ossigeno
+Non sei sicuro? Puoi girare il cuore e guardare.
+Esatto
+Questo è: %@
+Risposta corretta: %@
+Eccola
+Domanda successiva
+Vedi il risultato
+%1 risposte corrette su %2
+Le hai trovate tutte.
+Cerca sul cuore quelle che hai sbagliato, poi rifai il quiz.
+Tocca una parte
+Qui compaiono il nome, la funzione e il nome latino. Apri la sezione per vedere le quattro cavità e le valvole.

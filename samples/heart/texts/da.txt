@@ -1,0 +1,70 @@
+Hjertet
+Drej med fingeren. Tryk på en del.
+Tredimensionelt hjerte
+Et hjerte, du kan dreje. Listen over delene står længere nede.
+Åbn snittet
+Vis navne
+Blodstrøm
+Tag quizzen på hjertet
+Vis mig
+Liste over dele og knapper til at dreje
+Drej til venstre
+Drej til højre
+Blodets vej
+Blodet fra kroppen kommer ind i højre side, løber til lungerne og tilbage og forlader hjertet i venstre side, ud i hele kroppen. Hjertets højre side er til venstre for dig, fordi du står over for personen.
+Det spørger de tit om til prøven
+Lungearterien fører iltfattigt blod, lungevenerne fører iltrigt blod. Et kar får navn efter retningen, ikke efter blodet: Arterier fører væk fra hjertet, vener fører hen til det.
+Til læring, ikke til diagnose. I snittet er de to hjertekamre åbnet i forskellige planer, så alle fire hulrum ses på én gang. Kamrenes vægge er genskabt ud fra hulrummenes størrelse.
+3D-model: {model}. Ændret til denne note: dele er udvalgt, udglattet, skåret og farvelagt.
+Papillarmuskler
+Højre forkammer | Samler det iltfattige blod fra kroppen. De to hulvener og hjertets egen store vene munder ud her.
+Trikuspidalklappen | Sidder mellem højre forkammer og højre hjertekammer og har som regel tre flige. Den lukker, når kammeret trækker sig sammen, så blodet ikke løber tilbage til forkammeret.
+Højre hjertekammer | Pumper blod til lungerne. Vejen er kort og trykket lavt, så væggen er tyndere end i venstre hjertekammer. Det danner det meste af hjertets forside.
+Pulmonalklappen | Har tre halvmåneformede flige. Den hindrer blod på vej til lungerne i at løbe tilbage til højre hjertekammer.
+Lungearterien | Fører iltfattigt blod til lungerne og deler sig i en højre og en venstre gren. Den er en arterie, fordi den fører væk fra hjertet.
+Lungevenerne | Som regel fire. De fører blod, der har optaget ilt i lungerne, til venstre forkammer.
+Venstre forkammer | Fyldes med iltrigt blod fra lungerne. Det danner det meste af hjertets bagside og ses derfor næsten ikke forfra.
+Mitralklappen | Sidder mellem venstre forkammer og venstre hjertekammer og har to flige. Den kaldes også bikuspidalklappen.
+Venstre hjertekammer | Sender blod gennem aorta til hele kroppen. Her er trykket højest, så væggen er tykkest. Hjertespidsen hører til det.
+Aortaklappen | Har tre halvmåneformede flige. Den hindrer blod i aorta i at løbe tilbage til venstre hjertekammer.
+Aorta | Kroppens bredeste arterie. Den fordeler iltrigt blod fra venstre hjertekammer til hele kroppen.
+Kammerskillevæggen | Adskiller højre og venstre hjertekammer, så iltfattigt og iltrigt blod ikke blandes.
+Papillarmuskler (højre) | Er forbundet med klappens flige med tynde senetråde. De spændes, når kammeret trækker sig sammen, og hindrer klappen i at vende sig ind i forkammeret.
+Papillarmuskler (venstre) | Er forbundet med mitralklappen med tynde senetråde. De spændes, når kammeret trækker sig sammen, og hindrer klappen i at vende sig ind i forkammeret.
+Øvre hulvene | Fører blod fra hovedet, armene og den øverste del af brystet til højre forkammer.
+Nedre hulvene | Fører blod fra maven og benene til højre forkammer.
+Kranspulsårerne | Forsyner selve hjertemusklen. De udspringer helt i begyndelsen af aorta, lige over aortaklappen.
+Hjertevenerne | Samler det blod, der har forsynet hjertemusklen. Det meste når højre forkammer gennem sinus coronarius på hjertets bagside.
+Blodet kommer tilbage fra kroppen gennem to store vener.
+Her samles det blod, der vender tilbage.
+Klappen åbner, og blodet løber ind i hjertekammeret.
+Det trækker sig sammen og presser blodet til lungerne.
+Blodet løber til lungerne og optager ilt.
+Iltrigt blod vender tilbage til hjertet.
+Her samles blodet fra lungerne.
+Klappen åbner, og blodet løber ind i hjertekammeret.
+Her er sammentrækningen kraftigst.
+Blodet fordeles i hele kroppen.
+Tryk på det hulrum, der sender blod til hele kroppen. | Venstre hjertekammer sender blodet den længste vej, så dets væg er tykkest.
+Tryk på klappen mellem højre forkammer og højre hjertekammer. | Trikuspidal betyder ”med tre spidser”: Klappen har som regel tre flige.
+Tryk på det kar, der fører iltfattigt blod til lungerne. | Blodet indeholder kun lidt ilt, men karret fører væk fra hjertet. Derfor er det en arterie.
+Tryk på et af de kar, der forsyner selve hjertemusklen. | Når en kranspulsåre er blokeret, får en del af hjertemusklen ingen ilt. Sådan opstår de fleste blodpropper i hjertet.
+Tryk på væggen mellem de to hjertekamre. | Væggen hindrer iltfattigt og iltrigt blod i at blive blandet.
+Hvilket hulrum fylder blodet fra lungerne først? Find det, og tryk på det. | Venstre forkammer ligger på bagsiden. Lungevenerne munder ud i det.
+Tryk på en af de muskler, der holder klappens flige med tråde. | Papillarmuskler åbner ikke klappen. De hindrer fligene i at vende sig, mens kammeret trækker sig sammen.
+Tryk på kroppens bredeste arterie. | Aorta udspringer fra venstre hjertekammer, danner en bue og løber nedad.
+Tip: Drej hjertet, og se på bagsiden.
+Iltfattigt blod
+Iltrigt blod
+I tvivl? Du kan dreje hjertet og se efter.
+Rigtigt
+Det er: %@
+Rigtigt svar: %@
+Her er det
+Næste spørgsmål
+Se resultatet
+%1 ud af %2 rigtige
+Du fandt dem alle sammen.
+Find dem, du missede, på hjertet, og tag quizzen igen.
+Tryk på en del
+Navnet, opgaven og det latinske navn vises her. Åbn snittet for at se de fire hulrum og klapperne.

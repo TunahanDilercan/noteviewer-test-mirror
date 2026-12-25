@@ -1,0 +1,70 @@
+Srce
+Okreći prstom. Dodirni neki dio.
+Trodimenzionalno srce
+Srce koje možeš okretati. Popis dijelova je niže.
+Otvori presjek
+Prikaži nazive
+Tok krvi
+Riješi kviz na srcu
+Pokaži mi
+Popis dijelova i gumbi za okretanje
+Okreni ulijevo
+Okreni udesno
+Put krvi
+Krv iz tijela ulazi s desne strane, odlazi u pluća i vraća se te izlazi s lijeve strane u cijelo tijelo. Desna strana srca tebi je slijeva jer osobu gledaš sprijeda.
+Ovo se često pita na ispitu
+Plućna arterija nosi krv siromašnu kisikom, a plućne vene krv bogatu kisikom. Žila se zove prema smjeru, a ne prema krvi: arterije vode od srca, vene prema srcu.
+Za učenje, a ne za dijagnozu. Na presjeku su klijetke otvorene u različitim ravninama kako bi se odjednom vidjele sve četiri šupljine. Stijenke klijetki izrađene su prema veličini šupljina.
+3D model: {model}. Izmijenjeno za ovu bilješku: dijelovi su odabrani, zaglađeni, prerezani i obojeni.
+Papilarni mišići
+Desna pretklijetka | Skuplja krv siromašnu kisikom koja se vraća iz tijela. U nju se ulijevaju dvije šuplje vene i glavna vena samog srca.
+Trikuspidalni zalistak | Nalazi se između desne pretklijetke i desne klijetke i obično ima tri listića. Zatvara se kad se klijetka stegne pa se krv ne vraća u pretklijetku.
+Desna klijetka | Pumpa krv u pluća. Put je kratak, a tlak nizak, pa joj je stijenka tanja nego u lijeve klijetke. Čini veći dio prednje strane srca.
+Plućni zalistak | Ima tri polumjesečasta listića. Ne dopušta da se krv poslana u pluća vrati u desnu klijetku.
+Plućna arterija | Nosi krv siromašnu kisikom u pluća i dijeli se na desnu i lijevu granu. Arterija je jer vodi od srca.
+Plućne vene | Obično ih je četiri. Nose u lijevu pretklijetku krv koja je u plućima primila kisik.
+Lijeva pretklijetka | Puni se krvlju iz pluća bogatom kisikom. Čini veći dio stražnje strane srca pa se sprijeda jedva vidi.
+Mitralni zalistak | Nalazi se između lijeve pretklijetke i lijeve klijetke i ima dva listića. Zove se i bikuspidalni zalistak.
+Lijeva klijetka | Šalje krv aortom u cijelo tijelo. Stvara najviši tlak pa ima najdeblju stijenku. Njoj pripada vrh srca.
+Aortni zalistak | Ima tri polumjesečasta listića. Ne dopušta da se krv poslana u aortu vrati u lijevu klijetku.
+Aorta | Najšira arterija u tijelu. Raznosi krv bogatu kisikom iz lijeve klijetke po cijelom tijelu.
+Međuklijetna pregrada | Odvaja desnu i lijevu klijetku da se krv siromašna i krv bogata kisikom ne miješaju.
+Papilarni mišići (desno) | S listićima su povezani tankim tetivnim nitima. Napinju se kad se klijetka stegne i ne daju da se zalistak izvrne u pretklijetku.
+Papilarni mišići (lijevo) | S mitralnim zaliskom povezani su tankim tetivnim nitima. Napinju se kad se klijetka stegne i ne daju da se zalistak izvrne u pretklijetku.
+Gornja šuplja vena | Nosi u desnu pretklijetku krv iz glave, ruku i gornjeg dijela prsa.
+Donja šuplja vena | Nosi u desnu pretklijetku krv iz trbuha i nogu.
+Koronarne arterije | Hrane sam srčani mišić. Izlaze na samom početku aorte, odmah iznad aortnog zaliska.
+Srčane vene | Skupljaju krv koja je hranila srčani mišić. Većina dolazi u desnu pretklijetku kroz koronarni sinus na stražnjoj strani srca.
+Krv se iz tijela vraća dvjema velikim venama.
+Ovdje se skuplja krv koja se vraća.
+Zalistak se otvori i krv prelazi u klijetku.
+Stegne se i potisne krv u pluća.
+Krv odlazi u pluća i prima kisik.
+Krv bogata kisikom vraća se u srce.
+Ovdje se skuplja krv iz pluća.
+Zalistak se otvori i krv prelazi u klijetku.
+Ovdje je stezanje najjače.
+Krv se širi po cijelom tijelu.
+Dodirni šupljinu koja šalje krv u cijelo tijelo. | Lijeva klijetka šalje krv na najduži put pa joj je stijenka najdeblja.
+Dodirni zalistak između desne pretklijetke i desne klijetke. | Trikuspidalni znači „s tri vrha”: zalistak obično ima tri listića.
+Dodirni žilu koja nosi krv siromašnu kisikom u pluća. | Njezina krv ima malo kisika, ali vodi od srca, pa je arterija.
+Dodirni jednu od žila koje hrane sam srčani mišić. | Kad se koronarna arterija začepi, dio srčanog mišića ostaje bez kisika. Tako nastaje većina srčanih udara.
+Dodirni stijenku koja odvaja dvije klijetke. | Ta stijenka ne da da se krv siromašna i krv bogata kisikom miješaju.
+Koju šupljinu prvo puni krv iz pluća? Pronađi je i dodirni. | Lijeva pretklijetka je straga. U nju se ulijevaju plućne vene.
+Dodirni jedan od mišića koji nitima drže listiće zaliska. | Papilarni mišići ne otvaraju zalistak. Ne daju da se listići izvrnu dok se klijetka steže.
+Dodirni najširu arteriju u tijelu. | Aorta izlazi iz lijeve klijetke, čini luk i spušta se.
+Savjet: okreni srce i pogledaj stražnju stranu.
+Krv siromašna kisikom
+Krv bogata kisikom
+Dvojiš? Možeš okrenuti srce i pogledati.
+Točno
+To je: %@
+Točan odgovor: %@
+Ovdje je
+Sljedeće pitanje
+Pogledaj rezultat
+Točno %1 od %2
+Sve je pronađeno.
+Potraži na srcu ono što je bilo krivo pa ponovi kviz.
+Dodirni neki dio
+Ovdje se prikazuju naziv, zadaća i latinski naziv. Otvori presjek da vidiš četiri šupljine i zaliske.

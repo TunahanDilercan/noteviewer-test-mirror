@@ -63,7 +63,7 @@ checked by Core's `CorpusTests` on Linux and macOS (a file without an expectatio
 Turkish study notes for demos, store pictures and tests, each with its own look: canvas,
 SVG, sound, speech, dragging, `dialog`, animation, saved answers, print rules. All work
 without a network. 01–07 were written with Claude, 08–10 with Gemini; facts and code were
-reviewed afterwards. 11 is a heart that turns, drawn in Blender (`docs/magaza/kalp/`, model credit in
+reviewed afterwards. 11 is a heart that turns, drawn in Blender (`samples/heart/`, model credit in
 the note); `HeartNoteTests` opens it in the reader and on the writing pages. `ShowcaseTests` sends each one through the real import path.
 
 ## Still missing (docs/12 step 0.7)

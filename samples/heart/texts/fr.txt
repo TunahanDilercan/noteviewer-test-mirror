@@ -1,0 +1,70 @@
+Le cœur
+Tourne-le du doigt. Touche une partie.
+Cœur en trois dimensions
+Un cœur que tu peux tourner. La liste des parties se trouve plus bas.
+Voir la coupe
+Voir les noms
+Flux sanguin
+Faire le quiz sur le cœur
+Montrer
+Liste des parties et boutons pour tourner
+Tourner à gauche
+Tourner à droite
+Le trajet du sang
+Le sang qui revient du corps entre à droite, va aux poumons, revient, puis repart à gauche vers tout le corps. Le côté droit du cœur est à ta gauche, car tu fais face à la personne.
+Le piège classique aux examens
+L’artère pulmonaire transporte du sang pauvre en oxygène, les veines pulmonaires du sang riche en oxygène. Un vaisseau est nommé selon son sens, pas selon son sang : les artères partent du cœur, les veines y reviennent.
+Pour apprendre, pas pour poser un diagnostic. Dans la coupe, les deux ventricules sont ouverts sur des plans différents afin de montrer les quatre cavités ensemble. Les parois des ventricules ont été reconstruites d’après la taille des cavités.
+Modèle 3D : {model}. Modifié pour cette note : parties choisies, lissées, coupées et colorées.
+Muscles papillaires
+Oreillette droite | Elle recueille le sang pauvre en oxygène qui revient du corps. Les deux veines caves et la grande veine du cœur lui-même s’y ouvrent.
+Valve tricuspide | Elle se trouve entre l’oreillette droite et le ventricule droit et a le plus souvent trois feuillets. Elle se ferme quand le ventricule se contracte et empêche le sang de revenir dans l’oreillette.
+Ventricule droit | Il envoie le sang aux poumons. Le trajet est court et la pression faible, sa paroi est donc plus mince que celle du ventricule gauche. Il forme la plus grande partie de la face avant du cœur.
+Valve pulmonaire | Elle a trois valvules en demi-lune. Elle empêche le sang envoyé aux poumons de revenir dans le ventricule droit.
+Artère pulmonaire | Elle porte le sang pauvre en oxygène aux poumons et se divise en une branche droite et une branche gauche. C’est une artère parce qu’elle part du cœur.
+Veines pulmonaires | Il y en a le plus souvent quatre. Elles amènent à l’oreillette gauche le sang chargé d’oxygène dans les poumons.
+Oreillette gauche | Elle se remplit du sang riche en oxygène venu des poumons. Elle forme la plus grande partie de l’arrière du cœur, on la voit donc mal de face.
+Valve mitrale | Elle se trouve entre l’oreillette gauche et le ventricule gauche et a deux feuillets. On l’appelle aussi valve bicuspide.
+Ventricule gauche | Il envoie le sang à tout le corps par l’aorte. Il produit la pression la plus forte, sa paroi est donc la plus épaisse. La pointe du cœur lui appartient.
+Valve aortique | Elle a trois valvules en demi-lune. Elle empêche le sang envoyé dans l’aorte de revenir dans le ventricule gauche.
+Aorte | La plus large artère du corps. Elle distribue à tout le corps le sang riche en oxygène du ventricule gauche.
+Cloison interventriculaire | Elle sépare les ventricules droit et gauche. Le sang pauvre et le sang riche en oxygène ne se mélangent donc pas.
+Muscles papillaires (droite) | Ils sont reliés aux feuillets par de fins cordages. Ils se tendent quand le ventricule se contracte et empêchent la valve de se retourner dans l’oreillette.
+Muscles papillaires (gauche) | Ils sont reliés à la valve mitrale par de fins cordages. Ils se tendent quand le ventricule se contracte et empêchent la valve de se retourner dans l’oreillette.
+Veine cave supérieure | Elle amène à l’oreillette droite le sang de la tête, des bras et du haut de la poitrine.
+Veine cave inférieure | Elle amène à l’oreillette droite le sang de l’abdomen et des jambes.
+Artères coronaires | Elles nourrissent le muscle du cœur lui-même. Elles naissent au tout début de l’aorte, juste au-dessus de la valve aortique.
+Veines cardiaques | Elles recueillent le sang qui a nourri le muscle du cœur. La plus grande partie rejoint l’oreillette droite par le sinus coronaire, à l’arrière du cœur.
+Le sang revient du corps par deux grandes veines.
+Le sang qui revient se rassemble ici.
+La valve s’ouvre et le sang passe dans le ventricule.
+Il se contracte et pousse le sang vers les poumons.
+Le sang va aux poumons et se charge d’oxygène.
+Le sang riche en oxygène revient au cœur.
+Le sang venu des poumons se rassemble ici.
+La valve s’ouvre et le sang passe dans le ventricule.
+La contraction la plus forte a lieu ici.
+Le sang se répand dans tout le corps.
+Touche la cavité qui envoie le sang à tout le corps. | Le ventricule gauche envoie le sang sur le plus long trajet, sa paroi est donc la plus épaisse.
+Touche la valve située entre l’oreillette droite et le ventricule droit. | Tricuspide signifie « à trois pointes » : la valve a le plus souvent trois feuillets.
+Touche le vaisseau qui porte le sang pauvre en oxygène aux poumons. | Son sang contient peu d’oxygène, mais il part du cœur : c’est donc une artère.
+Touche l’un des vaisseaux qui nourrissent le muscle du cœur. | Quand une artère coronaire se bouche, une partie du muscle du cœur manque d’oxygène. C’est ainsi que surviennent la plupart des infarctus.
+Touche la paroi qui sépare les deux ventricules. | Cette paroi empêche le sang pauvre et le sang riche en oxygène de se mélanger.
+Quelle cavité le sang venu des poumons remplit-il en premier ? Trouve-la et touche-la. | L’oreillette gauche est à l’arrière. Les veines pulmonaires s’y ouvrent.
+Touche l’un des muscles qui retiennent les feuillets par des cordages. | Les muscles papillaires n’ouvrent pas la valve. Ils empêchent les feuillets de se retourner pendant que le ventricule se contracte.
+Touche la plus large artère du corps. | L’aorte part du ventricule gauche, forme un arc puis descend.
+Indice : tourne le cœur et regarde l’arrière.
+Sang pauvre en oxygène
+Sang riche en oxygène
+Un doute ? Tu peux tourner le cœur et regarder.
+Exact
+C’est : %@
+Bonne réponse : %@
+C’est ici
+Question suivante
+Voir le résultat
+%1 bonnes réponses sur %2
+Tu les as toutes trouvées.
+Cherche sur le cœur celles que tu as manquées, puis refais le quiz.
+Touche une partie
+Son nom, son rôle et son nom latin s’affichent ici. Ouvre la coupe pour voir les quatre cavités et les valves.

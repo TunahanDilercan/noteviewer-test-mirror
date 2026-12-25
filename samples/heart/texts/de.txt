@@ -1,0 +1,70 @@
+Das Herz
+Mit dem Finger drehen, eine Stelle antippen.
+Dreidimensionales Herz
+Ein drehbares Herz. Die Liste der Teile steht unten.
+Aufschneiden
+Namen zeigen
+Blutfluss
+Quiz am Herzen starten
+Stelle zeigen
+Liste der Teile und Tasten zum Drehen
+Nach links drehen
+Nach rechts drehen
+Der Weg des Blutes
+Das Blut aus dem Körper kommt rechts an, fließt zur Lunge und zurück und verlässt das Herz links in den ganzen Körper. Die rechte Herzseite liegt für dich links, weil du der Person gegenüberstehst.
+Das wird in Prüfungen gern gefragt
+Die Lungenarterie führt sauerstoffarmes, die Lungenvenen führen sauerstoffreiches Blut. Der Name richtet sich nach der Richtung, nicht nach dem Blut: Arterien führen vom Herzen weg, Venen zum Herzen hin.
+Zum Lernen, nicht für Diagnosen. Im Schnitt sind die beiden Kammern auf verschiedenen Ebenen geöffnet, damit alle vier Hohlräume zugleich zu sehen sind. Die Kammerwände wurden aus der Größe der Hohlräume nachgebaut.
+3D-Modell: {model}. Für diese Notiz verändert: Teile ausgewählt, geglättet, geschnitten und eingefärbt.
+Papillarmuskeln
+Rechter Vorhof | Hier sammelt sich das sauerstoffarme Blut aus dem Körper. Obere und untere Hohlvene und die große Vene des Herzens münden hier.
+Trikuspidalklappe | Liegt zwischen rechtem Vorhof und rechter Kammer und hat meist drei Segel. Sie schließt, wenn die Kammer sich zusammenzieht, damit kein Blut in den Vorhof zurückfließt.
+Rechte Kammer | Pumpt Blut in die Lunge. Der Weg ist kurz und der Druck niedrig, deshalb ist ihre Wand dünner als die der linken Kammer. Sie bildet den größten Teil der Vorderseite.
+Pulmonalklappe | Besteht aus drei halbmondförmigen Taschen. Sie verhindert, dass Blut in die rechte Kammer zurückfließt.
+Lungenarterie | Führt sauerstoffarmes Blut zur Lunge und teilt sich in einen rechten und einen linken Ast. Sie ist eine Arterie, weil sie vom Herzen wegführt.
+Lungenvenen | Meist sind es vier. Sie bringen das in der Lunge mit Sauerstoff beladene Blut in den linken Vorhof.
+Linker Vorhof | Füllt sich mit sauerstoffreichem Blut aus der Lunge. Er bildet den größten Teil der Rückseite und ist deshalb von vorn kaum zu sehen.
+Mitralklappe | Liegt zwischen linkem Vorhof und linker Kammer und hat zwei Segel. Sie heißt auch Bikuspidalklappe.
+Linke Kammer | Schickt Blut durch die Aorta in den ganzen Körper. Sie erzeugt den höchsten Druck und hat deshalb die dickste Wand. Die Herzspitze gehört zu ihr.
+Aortenklappe | Besteht aus drei halbmondförmigen Taschen. Sie verhindert, dass Blut in die linke Kammer zurückfließt.
+Aorta | Die weiteste Arterie des Körpers. Sie verteilt sauerstoffreiches Blut aus der linken Kammer im ganzen Körper.
+Kammerscheidewand | Trennt die rechte und die linke Kammer. So vermischen sich sauerstoffarmes und sauerstoffreiches Blut nicht.
+Papillarmuskeln (rechts) | Durch Sehnenfäden mit den Segeln verbunden. Sie spannen sich an, wenn die Kammer sich zusammenzieht, damit die Klappe nicht in den Vorhof umschlägt.
+Papillarmuskeln (links) | Durch Sehnenfäden mit der Mitralklappe verbunden. Sie spannen sich an, wenn die Kammer sich zusammenzieht, damit die Klappe nicht in den Vorhof umschlägt.
+Obere Hohlvene | Bringt Blut aus Kopf, Armen und oberem Brustkorb in den rechten Vorhof.
+Untere Hohlvene | Bringt Blut aus Bauch und Beinen in den rechten Vorhof.
+Herzkranzarterien | Versorgen den Herzmuskel selbst. Sie entspringen ganz am Anfang der Aorta, gleich über der Aortenklappe.
+Herzvenen | Sammeln das Blut, das den Herzmuskel versorgt hat. Das meiste fließt durch den Sinus coronarius auf der Rückseite in den rechten Vorhof.
+Das Blut kommt durch zwei große Venen aus dem Körper zurück.
+Hier sammelt sich das zurückkehrende Blut.
+Die Klappe öffnet sich, das Blut fließt in die Kammer.
+Sie zieht sich zusammen und drückt das Blut in die Lunge.
+Das Blut fließt zur Lunge und nimmt dort Sauerstoff auf.
+Sauerstoffreiches Blut kehrt zum Herzen zurück.
+Hier sammelt sich das Blut aus der Lunge.
+Die Klappe öffnet sich, das Blut fließt in die Kammer.
+Hier zieht sich das Herz am kräftigsten zusammen.
+Das Blut verteilt sich im ganzen Körper.
+Tippe auf die Kammer, die Blut in den ganzen Körper schickt. | Die linke Kammer schickt das Blut auf den längsten Weg, deshalb ist ihre Wand am dicksten.
+Tippe auf die Klappe zwischen rechtem Vorhof und rechter Kammer. | Der Name bedeutet dreizipflig: Die Klappe hat meist drei Segel.
+Tippe auf das Gefäß, das sauerstoffarmes Blut zur Lunge führt. | Ihr Blut enthält wenig Sauerstoff, aber sie führt vom Herzen weg. Deshalb ist sie eine Arterie.
+Tippe auf eines der Gefäße, die den Herzmuskel selbst versorgen. | Ist eine Herzkranzarterie verstopft, bekommt ein Teil des Herzmuskels keinen Sauerstoff. So entstehen die meisten Herzinfarkte.
+Tippe auf die Wand zwischen den beiden Kammern. | Diese Wand verhindert, dass sich sauerstoffarmes und sauerstoffreiches Blut vermischen.
+Welchen Hohlraum füllt das Blut aus der Lunge zuerst? Suche ihn und tippe darauf. | Der linke Vorhof liegt hinten. Die Lungenvenen münden in ihn.
+Tippe auf einen der Muskeln, die die Segel an Sehnenfäden halten. | Papillarmuskeln öffnen die Klappe nicht. Sie verhindern, dass die Segel umschlagen, während die Kammer sich zusammenzieht.
+Tippe auf die weiteste Arterie des Körpers. | Die Aorta entspringt der linken Kammer, bildet einen Bogen und verläuft dann nach unten.
+Tipp: Drehe das Herz und sieh dir die Rückseite an.
+Sauerstoffarmes Blut
+Sauerstoffreiches Blut
+Nicht sicher? Du kannst das Herz drehen und nachsehen.
+Richtig
+Das ist: %@
+Richtig wäre: %@
+Hier ist es
+Nächste Frage
+Ergebnis ansehen
+%1 von %2 richtig
+Du hast alles gefunden.
+Suche die falschen Antworten noch einmal am Herzen und starte das Quiz dann neu.
+Tippe auf eine Stelle
+Name, Aufgabe und lateinischer Name erscheinen hier. Schneide das Herz auf, um die vier Hohlräume und die Klappen zu sehen.

@@ -13,6 +13,8 @@ struct LibraryScreen: View {
   @State private var router: AppRouter
   @State private var model: LibraryModel
   @State private var isLinkHelpPresented = false
+  @State private var columns: NavigationSplitViewVisibility =
+    UITestSupport.hidesSidebar ? .detailOnly : .automatic
   /// The system finds and restores a window made by Open in New Window by this note. It
   /// follows what the window shows; the first window has none and starts in the library.
   @Binding private var windowNoteID: UUID?
@@ -36,7 +38,7 @@ struct LibraryScreen: View {
   }
 
   var body: some View {
-    NavigationSplitView {
+    NavigationSplitView(columnVisibility: $columns) {
       sidebar
     } detail: {
       if let note = model.note(id: router.selectedNoteID) {

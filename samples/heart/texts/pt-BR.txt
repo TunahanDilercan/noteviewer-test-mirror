@@ -1,0 +1,70 @@
+O coração
+Gire com o dedo. Toque em uma parte.
+Coração em três dimensões
+Um coração que você pode girar. A lista das partes está abaixo.
+Abrir o corte
+Mostrar nomes
+Fluxo do sangue
+Fazer o quiz no coração
+Mostrar
+Lista das partes e botões para girar
+Girar para a esquerda
+Girar para a direita
+O caminho do sangue
+O sangue que volta do corpo entra pela direita, vai aos pulmões, retorna e sai pela esquerda para o corpo todo. O lado direito do coração fica à sua esquerda porque você está de frente para a pessoa.
+O que costuma cair na prova
+A artéria pulmonar leva sangue pobre em oxigênio, e as veias pulmonares levam sangue rico em oxigênio. O nome do vaso vem da direção, não do sangue: artérias saem do coração, veias chegam a ele.
+Para aprender, não para diagnosticar. No corte, os dois ventrículos são abertos em planos diferentes para mostrar as quatro cavidades ao mesmo tempo. As paredes dos ventrículos foram reconstruídas a partir do tamanho das cavidades.
+Modelo 3D: {model}. Modificado para esta nota: partes escolhidas, suavizadas, cortadas e coloridas.
+Músculos papilares
+Átrio direito | Recebe o sangue pobre em oxigênio que volta do corpo. Nele desembocam as duas veias cavas e a principal veia do próprio coração.
+Valva tricúspide | Fica entre o átrio direito e o ventrículo direito e geralmente tem três folhetos. Fecha quando o ventrículo se contrai e impede que o sangue volte ao átrio.
+Ventrículo direito | Bombeia sangue para os pulmões. O caminho é curto e a pressão é baixa, por isso sua parede é mais fina que a do ventrículo esquerdo. Forma a maior parte da frente do coração.
+Valva pulmonar | Tem três válvulas em forma de meia-lua. Impede que o sangue enviado aos pulmões volte ao ventrículo direito.
+Artéria pulmonar | Leva sangue pobre em oxigênio aos pulmões e se divide em um ramo direito e um esquerdo. É uma artéria porque sai do coração.
+Veias pulmonares | Geralmente são quatro. Levam ao átrio esquerdo o sangue que recebeu oxigênio nos pulmões.
+Átrio esquerdo | Enche-se de sangue rico em oxigênio vindo dos pulmões. Forma a maior parte de trás do coração, por isso quase não aparece de frente.
+Valva mitral | Fica entre o átrio esquerdo e o ventrículo esquerdo e tem dois folhetos. Também é chamada de valva bicúspide.
+Ventrículo esquerdo | Envia sangue para o corpo todo pela aorta. Gera a pressão mais alta, por isso tem a parede mais grossa. A ponta do coração pertence a ele.
+Valva aórtica | Tem três válvulas em forma de meia-lua. Impede que o sangue enviado à aorta volte ao ventrículo esquerdo.
+Aorta | A artéria mais larga do corpo. Distribui para o corpo todo o sangue rico em oxigênio do ventrículo esquerdo.
+Septo interventricular | Separa os ventrículos direito e esquerdo, para que o sangue pobre e o rico em oxigênio não se misturem.
+Músculos papilares (direita) | Ligam-se aos folhetos por cordas finas. Ficam tensos quando o ventrículo se contrai e impedem que a valva vire para dentro do átrio.
+Músculos papilares (esquerda) | Ligam-se à valva mitral por cordas finas. Ficam tensos quando o ventrículo se contrai e impedem que a valva vire para dentro do átrio.
+Veia cava superior | Leva ao átrio direito o sangue da cabeça, dos braços e da parte alta do peito.
+Veia cava inferior | Leva ao átrio direito o sangue do abdome e das pernas.
+Artérias coronárias | Alimentam o próprio músculo do coração. Saem bem do começo da aorta, logo acima da valva aórtica.
+Veias cardíacas | Recolhem o sangue que alimentou o músculo do coração. A maior parte chega ao átrio direito pelo seio coronário, na parte de trás do coração.
+O sangue volta do corpo por duas veias grandes.
+O sangue que volta se reúne aqui.
+A valva abre e o sangue passa para o ventrículo.
+Ele se contrai e empurra o sangue para os pulmões.
+O sangue vai aos pulmões e recebe oxigênio.
+O sangue rico em oxigênio volta ao coração.
+O sangue vindo dos pulmões se reúne aqui.
+A valva abre e o sangue passa para o ventrículo.
+A contração mais forte acontece aqui.
+O sangue se espalha pelo corpo todo.
+Toque na cavidade que envia sangue para o corpo todo. | O ventrículo esquerdo envia o sangue pelo caminho mais longo, por isso sua parede é a mais grossa.
+Toque na valva entre o átrio direito e o ventrículo direito. | Tricúspide significa “de três pontas”: a valva geralmente tem três folhetos.
+Toque no vaso que leva sangue pobre em oxigênio aos pulmões. | O sangue dela tem pouco oxigênio, mas ela sai do coração, por isso é uma artéria.
+Toque em um dos vasos que alimentam o próprio músculo do coração. | Quando uma artéria coronária entope, parte do músculo do coração fica sem oxigênio. É assim que acontece a maioria dos infartos.
+Toque na parede que separa os dois ventrículos. | Essa parede impede que o sangue pobre e o rico em oxigênio se misturem.
+Qual cavidade o sangue vindo dos pulmões enche primeiro? Encontre e toque nela. | O átrio esquerdo fica atrás. As veias pulmonares desembocam nele.
+Toque em um dos músculos que seguram os folhetos com cordas. | Os músculos papilares não abrem a valva. Eles impedem que os folhetos virem enquanto o ventrículo se contrai.
+Toque na artéria mais larga do corpo. | A aorta sai do ventrículo esquerdo, forma um arco e desce.
+Dica: gire o coração e olhe a parte de trás.
+Sangue pobre em oxigênio
+Sangue rico em oxigênio
+Em dúvida? Você pode girar o coração e olhar.
+Certo
+Isso é: %@
+Resposta certa: %@
+Está aqui
+Próxima pergunta
+Ver o resultado
+%1 de %2 certas
+Você encontrou todas.
+Procure no coração as que você errou e faça o quiz de novo.
+Toque em uma parte
+O nome, a função e o nome em latim aparecem aqui. Abra o corte para ver as quatro cavidades e as valvas.

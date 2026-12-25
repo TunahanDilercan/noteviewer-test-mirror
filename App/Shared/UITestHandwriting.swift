@@ -87,9 +87,10 @@ enum UITestHandwriting {
     let direction: CGFloat = isRightToLeft ? -1 : 1
     let points = stride(from: 0, through: 190, by: 10).map { (distance: CGFloat) -> CGPoint in
       let wave: CGFloat = sin(distance / 45)
-      return CGPoint(x: start + direction * distance, y: 463 + wave)
+      return CGPoint(x: start + direction * distance, y: 469 + wave)
     }
-    return stroke(points, ink: PKInk(.marker, color: .systemYellow), width: 17)
+    return stroke(
+      points, ink: PKInk(.marker, color: .systemYellow.withAlphaComponent(0.45)), width: 15)
   }
 
   /// A line in the diagram, bent sideways in the middle.
@@ -105,7 +106,7 @@ enum UITestHandwriting {
   }
 
   /// More points between the given ones; PencilKit rounds the corners.
-  private static func filled(_ points: [CGPoint], step: CGFloat) -> [CGPoint] {
+  static func filled(_ points: [CGPoint], step: CGFloat) -> [CGPoint] {
     var result: [CGPoint] = []
     for (from, to) in zip(points, points.dropFirst()) {
       for part in stride(from: 0, to: 1, by: step) {
@@ -117,11 +118,11 @@ enum UITestHandwriting {
     return result + points.suffix(1)
   }
 
-  private static func stroke(_ points: [CGPoint], color: UIColor, width: CGFloat) -> PKStroke {
+  static func stroke(_ points: [CGPoint], color: UIColor, width: CGFloat) -> PKStroke {
     stroke(points, ink: PKInk(.pen, color: color), width: width)
   }
 
-  private static func stroke(_ points: [CGPoint], ink: PKInk, width: CGFloat) -> PKStroke {
+  static func stroke(_ points: [CGPoint], ink: PKInk, width: CGFloat) -> PKStroke {
     let path = points.enumerated().map { index, location in
       // A hand presses a little more and less along the way.
       let pressure: CGFloat = 1 + 0.12 * sin(CGFloat(index) * 0.7)

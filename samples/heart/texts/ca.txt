@@ -1,0 +1,70 @@
+El cor
+Gira’l amb el dit. Toca una part.
+Cor en tres dimensions
+Un cor que pots girar. La llista de les parts és més avall.
+Obre el tall
+Mostra els noms
+Flux de la sang
+Fes el test sobre el cor
+Mostra-ho
+Llista de parts i botons per girar
+Gira a l’esquerra
+Gira a la dreta
+El camí de la sang
+La sang que torna del cos entra per la dreta, va als pulmons, torna i surt per l’esquerra cap a tot el cos. El costat dret del cor et queda a l’esquerra perquè tens la persona de cara.
+El que solen preguntar a l’examen
+L’artèria pulmonar porta sang pobra en oxigen i les venes pulmonars porten sang rica en oxigen. Un vas rep el nom per la direcció, no per la sang: les artèries surten del cor i les venes hi arriben.
+Per aprendre, no per diagnosticar. Al tall, els dos ventricles s’obren en plans diferents perquè es vegin alhora les quatre cavitats. Les parets dels ventricles es van reconstruir a partir de la mida de les cavitats.
+Model 3D: {model}. Modificat per a aquesta nota: parts triades, suavitzades, tallades i acolorides.
+Músculs papil·lars
+Aurícula dreta | Recull la sang pobra en oxigen que torna del cos. Hi desemboquen les dues venes caves i la vena principal del mateix cor.
+Vàlvula tricúspide | És entre l’aurícula dreta i el ventricle dret i sol tenir tres valves. Es tanca quan el ventricle es contreu i evita que la sang torni a l’aurícula.
+Ventricle dret | Bomba la sang cap als pulmons. El camí és curt i la pressió baixa, per això la paret és més prima que la del ventricle esquerre. Forma la major part de la cara anterior del cor.
+Vàlvula pulmonar | Té tres valves en forma de mitja lluna. Evita que la sang enviada als pulmons torni al ventricle dret.
+Artèria pulmonar | Porta sang pobra en oxigen als pulmons i es divideix en una branca dreta i una d’esquerra. És una artèria perquè surt del cor.
+Venes pulmonars | Solen ser quatre. Porten a l’aurícula esquerra la sang que ha pres oxigen als pulmons.
+Aurícula esquerra | S’omple de sang rica en oxigen que ve dels pulmons. Forma la major part de la cara posterior del cor, per això gairebé no es veu de cara.
+Vàlvula mitral | És entre l’aurícula esquerra i el ventricle esquerre i té dues valves. També s’anomena vàlvula bicúspide.
+Ventricle esquerre | Envia sang a tot el cos per l’aorta. Genera la pressió més alta, per això té la paret més gruixuda. La punta del cor és seva.
+Vàlvula aòrtica | Té tres valves en forma de mitja lluna. Evita que la sang enviada a l’aorta torni al ventricle esquerre.
+Aorta | L’artèria més ampla del cos. Reparteix per tot el cos la sang rica en oxigen del ventricle esquerre.
+Envà interventricular | Separa el ventricle dret de l’esquerre perquè no es barregin la sang pobra i la rica en oxigen.
+Músculs papil·lars (dreta) | S’uneixen a les valves amb cordes fines. Es tensen quan el ventricle es contreu i eviten que la vàlvula es giri cap a l’aurícula.
+Músculs papil·lars (esquerra) | S’uneixen a la vàlvula mitral amb cordes fines. Es tensen quan el ventricle es contreu i eviten que la vàlvula es giri cap a l’aurícula.
+Vena cava superior | Porta a l’aurícula dreta la sang del cap, dels braços i de la part alta del pit.
+Vena cava inferior | Porta a l’aurícula dreta la sang de l’abdomen i de les cames.
+Artèries coronàries | Alimenten el mateix múscul del cor. Neixen al començament de l’aorta, just per sobre de la vàlvula aòrtica.
+Venes cardíaques | Recullen la sang que ha alimentat el múscul del cor. La major part arriba a l’aurícula dreta pel si coronari, a la part posterior del cor.
+La sang torna del cos per dues venes grans.
+Aquí s’aplega la sang que torna.
+La vàlvula s’obre i la sang passa al ventricle.
+Es contreu i empeny la sang cap als pulmons.
+La sang va als pulmons i pren oxigen.
+La sang rica en oxigen torna al cor.
+Aquí s’aplega la sang que ve dels pulmons.
+La vàlvula s’obre i la sang passa al ventricle.
+Aquí es produeix la contracció més forta.
+La sang es reparteix per tot el cos.
+Toca la cavitat que envia sang a tot el cos. | El ventricle esquerre envia la sang pel camí més llarg, per això la seva paret és la més gruixuda.
+Toca la vàlvula entre l’aurícula dreta i el ventricle dret. | Tricúspide vol dir «de tres puntes»: la vàlvula sol tenir tres valves.
+Toca el vas que porta sang pobra en oxigen als pulmons. | La seva sang té poc oxigen, però surt del cor, per tant és una artèria.
+Toca un dels vasos que alimenten el mateix múscul del cor. | Si s’obstrueix una artèria coronària, una part del múscul del cor es queda sense oxigen. Així es produeixen la majoria dels infarts.
+Toca la paret que separa els dos ventricles. | Aquesta paret evita que es barregin la sang pobra i la rica en oxigen.
+Quina cavitat omple primer la sang que ve dels pulmons? Busca-la i toca-la. | L’aurícula esquerra és al darrere. Hi desemboquen les venes pulmonars.
+Toca un dels músculs que subjecten les valves amb cordes. | Els músculs papil·lars no obren la vàlvula. Eviten que les valves es girin mentre el ventricle es contreu.
+Toca l’artèria més ampla del cos. | L’aorta surt del ventricle esquerre, forma un arc i baixa.
+Pista: gira el cor i mira la part del darrere.
+Sang pobra en oxigen
+Sang rica en oxigen
+Dubtes? Pots girar el cor i mirar.
+Correcte
+Això és: %@
+Resposta correcta: %@
+És aquí
+Pregunta següent
+Mostra el resultat
+%1 de %2 correctes
+Les has trobades totes.
+Busca al cor les que has fallat i torna a fer el test.
+Toca una part
+Aquí surten el nom, la funció i el nom en llatí. Obre el tall per veure les quatre cavitats i les vàlvules.

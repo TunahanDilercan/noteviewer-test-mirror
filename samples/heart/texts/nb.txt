@@ -1,0 +1,70 @@
+Hjertet
+Vri med fingeren. Trykk på en del.
+Tredimensjonalt hjerte
+Et hjerte du kan vri på. Listen over delene står lenger ned.
+Åpne snittet
+Vis navn
+Blodstrøm
+Ta quizen på hjertet
+Vis meg
+Liste over deler og knapper for å vri
+Vri mot venstre
+Vri mot høyre
+Blodets vei
+Blodet fra kroppen kommer inn på høyre side, går til lungene og tilbake og forlater hjertet på venstre side, ut i hele kroppen. Hjertets høyre side er til venstre for deg fordi du står rett overfor personen.
+Dette spør de ofte om på prøven
+Lungearterien fører oksygenfattig blod, lungevenene fører oksygenrikt blod. En blodåre får navn etter retningen, ikke etter blodet: Arterier fører bort fra hjertet, vener fører inn til det.
+For læring, ikke for diagnose. I snittet er de to hjertekamrene åpnet i ulike plan, slik at alle fire hulrommene vises samtidig. Veggene i hjertekamrene er gjenskapt ut fra størrelsen på hulrommene.
+3D-modell: {model}. Endret for dette notatet: deler er valgt ut, glattet, snittet og fargelagt.
+Papillemuskler
+Høyre forkammer | Samler det oksygenfattige blodet fra kroppen. De to hulvenene og hjertets egen store vene munner ut her.
+Trikuspidalklaffen | Sitter mellom høyre forkammer og høyre hjertekammer og har som regel tre seil. Den lukker seg når kammeret trekker seg sammen, slik at blodet ikke renner tilbake til forkammeret.
+Høyre hjertekammer | Pumper blod til lungene. Veien er kort og trykket lavt, så veggen er tynnere enn i venstre hjertekammer. Det danner det meste av forsiden av hjertet.
+Pulmonalklaffen | Har tre halvmåneformede lommer. Den hindrer blod på vei til lungene i å renne tilbake til høyre hjertekammer.
+Lungearterien | Fører oksygenfattig blod til lungene og deler seg i en høyre og en venstre gren. Den er en arterie fordi den fører bort fra hjertet.
+Lungevenene | Som regel fire. De fører blod som har tatt opp oksygen i lungene, til venstre forkammer.
+Venstre forkammer | Fylles med oksygenrikt blod fra lungene. Det danner det meste av baksiden av hjertet og er derfor knapt synlig forfra.
+Mitralklaffen | Sitter mellom venstre forkammer og venstre hjertekammer og har to seil. Den kalles også bikuspidalklaffen.
+Venstre hjertekammer | Sender blod gjennom aorta til hele kroppen. Her er trykket høyest, så veggen er tykkest. Hjertespissen hører til det.
+Aortaklaffen | Har tre halvmåneformede lommer. Den hindrer blod i aorta i å renne tilbake til venstre hjertekammer.
+Aorta | Kroppens videste arterie. Den fordeler oksygenrikt blod fra venstre hjertekammer til hele kroppen.
+Kammerskilleveggen | Skiller høyre og venstre hjertekammer, slik at oksygenfattig og oksygenrikt blod ikke blandes.
+Papillemuskler (høyre) | Er festet til seilene med tynne senetråder. De strammes når kammeret trekker seg sammen, og hindrer klaffen i å vrenge seg inn i forkammeret.
+Papillemuskler (venstre) | Er festet til mitralklaffen med tynne senetråder. De strammes når kammeret trekker seg sammen, og hindrer klaffen i å vrenge seg inn i forkammeret.
+Øvre hulvene | Fører blod fra hodet, armene og øvre del av brystet til høyre forkammer.
+Nedre hulvene | Fører blod fra magen og beina til høyre forkammer.
+Kransarteriene | Forsyner selve hjertemuskelen. De springer ut helt i starten av aorta, rett over aortaklaffen.
+Hjertevenene | Samler blodet som har forsynt hjertemuskelen. Det meste når høyre forkammer gjennom sinus coronarius på baksiden av hjertet.
+Blodet kommer tilbake fra kroppen gjennom to store vener.
+Her samles blodet som kommer tilbake.
+Klaffen åpner seg, og blodet renner inn i hjertekammeret.
+Det trekker seg sammen og presser blodet til lungene.
+Blodet går til lungene og tar opp oksygen.
+Oksygenrikt blod kommer tilbake til hjertet.
+Her samles blodet fra lungene.
+Klaffen åpner seg, og blodet renner inn i hjertekammeret.
+Her er sammentrekningen kraftigst.
+Blodet sprer seg i hele kroppen.
+Trykk på hulrommet som sender blod til hele kroppen. | Venstre hjertekammer sender blodet den lengste veien, så veggen er tykkest der.
+Trykk på klaffen mellom høyre forkammer og høyre hjertekammer. | Trikuspidal betyr «med tre spisser»: Klaffen har som regel tre seil.
+Trykk på blodåren som fører oksygenfattig blod til lungene. | Blodet inneholder lite oksygen, men blodåren fører bort fra hjertet. Derfor er den en arterie.
+Trykk på en av blodårene som forsyner selve hjertemuskelen. | Når en kransarterie blir tett, får en del av hjertemuskelen ikke oksygen. Slik oppstår de fleste hjerteinfarkt.
+Trykk på veggen mellom de to hjertekamrene. | Denne veggen hindrer oksygenfattig og oksygenrikt blod i å blandes.
+Hvilket hulrom fyller blodet fra lungene først? Finn det og trykk på det. | Venstre forkammer ligger på baksiden. Lungevenene munner ut i det.
+Trykk på en av musklene som holder seilene med tråder. | Papillemuskler åpner ikke klaffen. De hindrer seilene i å vrenge seg mens kammeret trekker seg sammen.
+Trykk på kroppens videste arterie. | Aorta springer ut fra venstre hjertekammer, danner en bue og går nedover.
+Tips: Vri hjertet og se på baksiden.
+Oksygenfattig blod
+Oksygenrikt blod
+Usikker? Du kan vri på hjertet og se etter.
+Riktig
+Det er: %@
+Riktig svar: %@
+Her er det
+Neste spørsmål
+Se resultatet
+%1 av %2 riktige
+Du fant alle sammen.
+Finn dem du bommet på, på hjertet, og ta quizen på nytt.
+Trykk på en del
+Navnet, oppgaven og det latinske navnet vises her. Åpne snittet for å se de fire hulrommene og klaffene.

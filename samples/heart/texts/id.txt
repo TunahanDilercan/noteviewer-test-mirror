@@ -1,0 +1,70 @@
+Jantung
+Putar dengan jari. Ketuk bagian mana pun.
+Jantung tiga dimensi
+Jantung yang bisa diputar. Daftar bagiannya ada di bawah.
+Buka potongan
+Tampilkan nama
+Aliran darah
+Kerjakan kuis di jantung
+Tunjukkan
+Daftar bagian dan tombol putar
+Putar ke kiri
+Putar ke kanan
+Perjalanan darah
+Darah yang kembali dari tubuh masuk di sisi kanan, pergi ke paru-paru lalu kembali, kemudian keluar di sisi kiri ke seluruh tubuh. Sisi kanan jantung ada di sebelah kirimu karena kamu berhadapan dengan orangnya.
+Yang sering ditanyakan saat ujian
+Arteri pulmonalis membawa darah miskin oksigen, sedangkan vena pulmonalis membawa darah kaya oksigen. Nama pembuluh berasal dari arahnya, bukan dari darahnya: arteri keluar dari jantung, vena kembali ke jantung.
+Untuk belajar, bukan untuk diagnosis. Pada potongan ini kedua bilik dibuka di bidang yang berbeda agar keempat ruang terlihat sekaligus. Dinding bilik dibuat ulang berdasarkan ukuran ruangnya.
+Model 3D: {model}. Diubah untuk catatan ini: bagian dipilih, dihaluskan, dipotong, dan diwarnai.
+Otot papilaris
+Serambi kanan | Mengumpulkan darah miskin oksigen yang kembali dari tubuh. Kedua vena kava dan vena utama jantung sendiri bermuara di sini.
+Katup trikuspid | Terletak di antara serambi kanan dan bilik kanan, biasanya memiliki tiga daun katup. Katup ini menutup saat bilik berkontraksi sehingga darah tidak kembali ke serambi.
+Bilik kanan | Memompa darah ke paru-paru. Jaraknya pendek dan tekanannya rendah, jadi dindingnya lebih tipis daripada bilik kiri. Bagian ini membentuk sebagian besar sisi depan jantung.
+Katup pulmonal | Terdiri dari tiga daun berbentuk bulan sabit. Katup ini mencegah darah yang menuju paru-paru kembali ke bilik kanan.
+Arteri pulmonalis | Membawa darah miskin oksigen ke paru-paru dan bercabang ke kanan dan kiri. Disebut arteri karena keluar dari jantung.
+Vena pulmonalis | Biasanya ada empat. Membawa darah yang sudah mengambil oksigen di paru-paru ke serambi kiri.
+Serambi kiri | Terisi darah kaya oksigen dari paru-paru. Bagian ini membentuk sebagian besar sisi belakang jantung, jadi hampir tidak terlihat dari depan.
+Katup mitral | Terletak di antara serambi kiri dan bilik kiri, memiliki dua daun katup. Disebut juga katup bikuspid.
+Bilik kiri | Mengirim darah lewat aorta ke seluruh tubuh. Tekanannya paling tinggi, jadi dindingnya paling tebal. Ujung jantung termasuk bagian ini.
+Katup aorta | Terdiri dari tiga daun berbentuk bulan sabit. Katup ini mencegah darah yang masuk ke aorta kembali ke bilik kiri.
+Aorta | Arteri terlebar di tubuh. Menyebarkan darah kaya oksigen dari bilik kiri ke seluruh tubuh.
+Sekat antarbilik | Memisahkan bilik kanan dan bilik kiri agar darah miskin oksigen dan darah kaya oksigen tidak bercampur.
+Otot papilaris (kanan) | Terhubung ke daun katup lewat tali-tali tipis. Otot ini menegang saat bilik berkontraksi dan menjaga katup agar tidak terbalik ke serambi.
+Otot papilaris (kiri) | Terhubung ke katup mitral lewat tali-tali tipis. Otot ini menegang saat bilik berkontraksi dan menjaga katup agar tidak terbalik ke serambi.
+Vena kava superior | Membawa darah dari kepala, lengan, dan dada bagian atas ke serambi kanan.
+Vena kava inferior | Membawa darah dari perut dan kaki ke serambi kanan.
+Arteri koroner | Memberi makan otot jantung itu sendiri. Pangkalnya di awal aorta, tepat di atas katup aorta.
+Vena jantung | Mengumpulkan darah yang sudah memberi makan otot jantung. Sebagian besar masuk ke serambi kanan lewat sinus koronarius di belakang jantung.
+Darah kembali dari tubuh lewat dua vena besar.
+Darah yang kembali berkumpul di sini.
+Katup membuka dan darah masuk ke bilik.
+Bilik ini berkontraksi dan mendorong darah ke paru-paru.
+Darah pergi ke paru-paru dan mengambil oksigen.
+Darah kaya oksigen kembali ke jantung.
+Darah dari paru-paru berkumpul di sini.
+Katup membuka dan darah masuk ke bilik.
+Kontraksi terkuat terjadi di sini.
+Darah menyebar ke seluruh tubuh.
+Ketuk ruang yang mengirim darah ke seluruh tubuh. | Bilik kiri mengirim darah ke jalur terjauh, jadi dindingnya paling tebal.
+Ketuk katup di antara serambi kanan dan bilik kanan. | Trikuspid berarti berujung tiga: katup ini biasanya memiliki tiga daun.
+Ketuk pembuluh yang membawa darah miskin oksigen ke paru-paru. | Darahnya mengandung sedikit oksigen, tetapi pembuluh ini keluar dari jantung, jadi namanya arteri.
+Ketuk salah satu pembuluh yang memberi makan otot jantung itu sendiri. | Saat arteri koroner tersumbat, sebagian otot jantung tidak mendapat oksigen. Begitulah sebagian besar serangan jantung terjadi.
+Ketuk dinding yang memisahkan kedua bilik. | Dinding ini mencegah darah miskin oksigen dan darah kaya oksigen bercampur.
+Ruang mana yang pertama kali diisi darah dari paru-paru? Cari dan ketuk. | Serambi kiri ada di belakang. Vena pulmonalis bermuara di sana.
+Ketuk salah satu otot yang menahan daun katup dengan tali. | Otot papilaris tidak membuka katup. Otot ini menjaga daun katup agar tidak terbalik saat bilik berkontraksi.
+Ketuk arteri terlebar di tubuh. | Aorta keluar dari bilik kiri, membentuk lengkungan, lalu turun.
+Petunjuk: putar jantung dan lihat bagian belakangnya.
+Darah miskin oksigen
+Darah kaya oksigen
+Belum yakin? Kamu bisa memutar jantung dan melihatnya.
+Benar
+Itu adalah: %@
+Jawaban yang benar: %@
+Ini dia
+Pertanyaan berikutnya
+Lihat hasil
+%1 dari %2 benar
+Kamu menemukan semuanya.
+Cari bagian yang tadi salah di jantung, lalu ulangi kuisnya.
+Ketuk satu bagian
+Nama, tugas, dan nama Latinnya muncul di sini. Buka potongan untuk melihat keempat ruang dan katupnya.

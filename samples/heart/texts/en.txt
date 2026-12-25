@@ -1,0 +1,70 @@
+The heart
+Turn it with your finger. Tap any part.
+Three-dimensional heart
+A heart you can turn. The parts are listed below.
+Cut open
+Show names
+Blood flow
+Take the quiz on the heart
+Show me
+List of parts and turning buttons
+Turn left
+Turn right
+The path of the blood
+Blood returning from the body enters on the right, goes to the lungs and back, and leaves on the left for the whole body. The heart's right side is on your left, because you are facing the person whose heart it is.
+The point exams like to ask
+The pulmonary artery carries oxygen-poor blood, the pulmonary veins carry oxygen-rich blood. A vessel is named for its direction, not for its blood: arteries lead away from the heart, veins lead back to it.
+For learning, not for diagnosis. In the cut view the two ventricles are opened on different planes so that all four chambers show at once. The ventricle walls were rebuilt from the size of the chambers.
+3D model: {model}. Changed for this note: parts were selected, smoothed, cut and coloured.
+Papillary muscles
+Right atrium | Collects the oxygen-poor blood returning from the body. The two venae cavae and the heart's own main vein open into it.
+Tricuspid valve | Lies between the right atrium and the right ventricle and usually has three leaflets. It closes when the ventricle contracts, so no blood flows back into the atrium.
+Right ventricle | Pumps blood to the lungs. The way is short and the pressure low, so its wall is thinner than that of the left ventricle. It forms most of the front of the heart.
+Pulmonary valve | Made of three half-moon cusps. It keeps blood sent to the lungs from flowing back into the right ventricle.
+Pulmonary artery | Carries oxygen-poor blood to the lungs and divides into a right and a left branch. It is an artery because it leads away from the heart.
+Pulmonary veins | Usually four. They bring blood that has taken up oxygen in the lungs to the left atrium.
+Left atrium | Fills with oxygen-rich blood from the lungs. It forms most of the back of the heart, which is why it is hard to see from the front.
+Mitral valve | Lies between the left atrium and the left ventricle and has two leaflets. It is also called the bicuspid valve.
+Left ventricle | Sends blood through the aorta to the whole body. It produces the highest pressure, so it has the thickest wall. The tip of the heart belongs to it.
+Aortic valve | Made of three half-moon cusps. It keeps blood sent into the aorta from flowing back into the left ventricle.
+Aorta | The widest artery of the body. It distributes oxygen-rich blood from the left ventricle to the whole body.
+Interventricular septum | Separates the right and the left ventricle, so that oxygen-poor and oxygen-rich blood do not mix.
+Papillary muscles (right) | Joined to the valve leaflets by thin cords. They tighten when the ventricle contracts and keep the valve from turning inside out into the atrium.
+Papillary muscles (left) | Joined to the mitral valve by thin cords. They tighten when the ventricle contracts and keep the valve from turning inside out into the atrium.
+Superior vena cava | Brings blood from the head, the arms and the upper chest to the right atrium.
+Inferior vena cava | Brings blood from the abdomen and the legs to the right atrium.
+Coronary arteries | Feed the heart muscle itself. They leave the very beginning of the aorta, just above the aortic valve.
+Cardiac veins | Collect the blood that has fed the heart muscle. Most of it reaches the right atrium through the coronary sinus at the back of the heart.
+Blood returns from the body through two large veins.
+The returning blood collects here.
+The valve opens and blood passes into the ventricle.
+It contracts and pushes the blood to the lungs.
+The blood goes to the lungs and takes up oxygen.
+Oxygen-rich blood returns to the heart.
+The blood from the lungs collects here.
+The valve opens and blood passes into the ventricle.
+The strongest contraction happens here.
+The blood spreads through the whole body.
+Tap the chamber that sends blood to the whole body. | The left ventricle sends blood the longest way, so its wall is the thickest.
+Tap the valve between the right atrium and the right ventricle. | Tricuspid means three-pointed: the valve usually has three leaflets.
+Tap the vessel that carries oxygen-poor blood to the lungs. | Its blood is low in oxygen, but it leads away from the heart, so it is an artery.
+Tap one of the vessels that feed the heart muscle itself. | When a coronary artery is blocked, part of the heart muscle gets no oxygen. This is how most heart attacks happen.
+Tap the wall that separates the two ventricles. | This wall keeps oxygen-poor and oxygen-rich blood from mixing.
+Which chamber does blood from the lungs fill first? Find it and tap it. | The left atrium lies at the back. The pulmonary veins open into it.
+Tap one of the muscles that hold the valve leaflets by cords. | Papillary muscles do not open the valve. They keep its leaflets from turning inside out while the ventricle contracts.
+Tap the widest artery of the body. | The aorta leaves the left ventricle, forms an arch and runs downwards.
+Hint: turn the heart and look at its back.
+Oxygen-poor blood
+Oxygen-rich blood
+Not sure? You can turn the heart and look.
+Correct
+That is: %@
+Correct answer: %@
+Here it is
+Next question
+See the result
+%1 of %2 correct
+You found every one of them.
+Look for the ones you missed on the heart, then take the quiz again.
+Tap any part
+Its name, its job and its Latin name appear here. Cut the heart open to see the four chambers and the valves.

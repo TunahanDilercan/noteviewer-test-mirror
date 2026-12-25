@@ -1,0 +1,70 @@
+Inima
+Rotește-o cu degetul. Atinge o parte.
+Inimă tridimensională
+O inimă pe care o poți roti. Lista părților este mai jos.
+Vezi secțiunea
+Arată numele
+Fluxul sângelui
+Fă testul pe inimă
+Arată-mi
+Lista părților și butoane de rotire
+Rotește la stânga
+Rotește la dreapta
+Drumul sângelui
+Sângele care se întoarce din corp intră prin dreapta, merge la plămâni și înapoi, apoi iese prin stânga spre tot corpul. Partea dreaptă a inimii este la stânga ta, pentru că stai în fața persoanei.
+Ce se întreabă des la examen
+Artera pulmonară duce sânge sărac în oxigen, iar venele pulmonare duc sânge bogat în oxigen. Un vas își ia numele după direcție, nu după sânge: arterele pleacă de la inimă, venele vin spre ea.
+Pentru învățare, nu pentru diagnostic. În secțiune, cele două ventricule sunt deschise în planuri diferite, ca să se vadă deodată toate cele patru cavități. Pereții ventriculelor au fost refăcuți după mărimea cavităților.
+Model 3D: {model}. Modificat pentru această notă: părțile au fost alese, netezite, secționate și colorate.
+Mușchi papilari
+Atriul drept | Adună sângele sărac în oxigen care se întoarce din corp. Aici se deschid cele două vene cave și vena principală a inimii înseși.
+Valva tricuspidă | Se află între atriul drept și ventriculul drept și are de obicei trei foițe. Se închide când ventriculul se contractă, așa că sângele nu se întoarce în atriu.
+Ventriculul drept | Pompează sânge spre plămâni. Drumul e scurt și presiunea mică, de aceea peretele lui e mai subțire decât al ventriculului stâng. Formează cea mai mare parte a feței anterioare a inimii.
+Valva pulmonară | Are trei foițe în formă de semilună. Nu lasă sângele trimis spre plămâni să se întoarcă în ventriculul drept.
+Artera pulmonară | Duce sângele sărac în oxigen la plămâni și se împarte într-o ramură dreaptă și una stângă. Este arteră pentru că pleacă de la inimă.
+Venele pulmonare | De obicei sunt patru. Aduc în atriul stâng sângele care a luat oxigen în plămâni.
+Atriul stâng | Se umple cu sânge bogat în oxigen venit de la plămâni. Formează cea mai mare parte din spatele inimii, de aceea abia se vede din față.
+Valva mitrală | Se află între atriul stâng și ventriculul stâng și are două foițe. Se numește și valva bicuspidă.
+Ventriculul stâng | Trimite sângele prin aortă în tot corpul. Produce cea mai mare presiune, de aceea are peretele cel mai gros. Vârful inimii îi aparține.
+Valva aortică | Are trei foițe în formă de semilună. Nu lasă sângele trimis în aortă să se întoarcă în ventriculul stâng.
+Aorta | Cea mai largă arteră a corpului. Distribuie în tot corpul sângele bogat în oxigen din ventriculul stâng.
+Septul interventricular | Desparte ventriculul drept de cel stâng, ca sângele sărac și cel bogat în oxigen să nu se amestece.
+Mușchi papilari (dreapta) | Sunt legați de foițele valvei prin cordaje subțiri. Se încordează când ventriculul se contractă și nu lasă valva să se răsfrângă în atriu.
+Mușchi papilari (stânga) | Sunt legați de valva mitrală prin cordaje subțiri. Se încordează când ventriculul se contractă și nu lasă valva să se răsfrângă în atriu.
+Vena cavă superioară | Aduce în atriul drept sângele din cap, brațe și partea de sus a pieptului.
+Vena cavă inferioară | Aduce în atriul drept sângele din abdomen și picioare.
+Arterele coronare | Hrănesc chiar mușchiul inimii. Pornesc de la începutul aortei, imediat deasupra valvei aortice.
+Venele cardiace | Adună sângele care a hrănit mușchiul inimii. Cea mai mare parte ajunge în atriul drept prin sinusul coronar, din spatele inimii.
+Sângele se întoarce din corp prin două vene mari.
+Aici se adună sângele care se întoarce.
+Valva se deschide și sângele trece în ventricul.
+Se contractă și împinge sângele spre plămâni.
+Sângele merge la plămâni și ia oxigen.
+Sângele bogat în oxigen se întoarce la inimă.
+Aici se adună sângele venit de la plămâni.
+Valva se deschide și sângele trece în ventricul.
+Aici are loc cea mai puternică contracție.
+Sângele se răspândește în tot corpul.
+Atinge cavitatea care trimite sânge în tot corpul. | Ventriculul stâng trimite sângele pe drumul cel mai lung, de aceea peretele lui e cel mai gros.
+Atinge valva dintre atriul drept și ventriculul drept. | Tricuspidă înseamnă „cu trei vârfuri”: valva are de obicei trei foițe.
+Atinge vasul care duce sânge sărac în oxigen la plămâni. | Sângele ei are puțin oxigen, dar pleacă de la inimă, deci este arteră.
+Atinge unul dintre vasele care hrănesc chiar mușchiul inimii. | Când o arteră coronară se înfundă, o parte din mușchiul inimii rămâne fără oxigen. Așa apar cele mai multe infarcte.
+Atinge peretele care desparte cele două ventricule. | Acest perete nu lasă sângele sărac și cel bogat în oxigen să se amestece.
+Ce cavitate umple mai întâi sângele venit de la plămâni? Găsește-o și atinge-o. | Atriul stâng se află în spate. În el se deschid venele pulmonare.
+Atinge unul dintre mușchii care țin foițele valvei prin cordaje. | Mușchii papilari nu deschid valva. Ei nu lasă foițele să se răsfrângă în timp ce ventriculul se contractă.
+Atinge cea mai largă arteră a corpului. | Aorta pleacă din ventriculul stâng, formează un arc și coboară.
+Indiciu: rotește inima și privește spatele ei.
+Sânge sărac în oxigen
+Sânge bogat în oxigen
+Nu știi sigur? Poți roti inima și te poți uita.
+Corect
+Aceasta este: %@
+Răspuns corect: %@
+Aici este
+Următoarea întrebare
+Vezi rezultatul
+%1 din %2 corecte
+Le-ai găsit pe toate.
+Caută pe inimă ce ai greșit, apoi refă testul.
+Atinge o parte
+Aici apar numele, rolul și numele latin. Deschide secțiunea ca să vezi cele patru cavități și valvele.

@@ -1,0 +1,70 @@
+Srce
+Obračaj s prstom. Dotakni se dela.
+Tridimenzionalno srce
+Srce, ki ga lahko obračaš. Seznam delov je nižje.
+Odpri prerez
+Pokaži imena
+Pretok krvi
+Reši kviz na srcu
+Pokaži mi
+Seznam delov in gumbi za obračanje
+Obrni v levo
+Obrni v desno
+Pot krvi
+Kri iz telesa priteče na desni, gre v pljuča in nazaj ter na levi odteče v vse telo. Desna stran srca je zate na levi, ker gledaš osebo od spredaj.
+To radi vprašajo na izpitu
+Pljučna arterija vodi kri, revno s kisikom, pljučne vene pa kri, bogato s kisikom. Žila ima ime po smeri, ne po krvi: arterije vodijo iz srca, vene v srce.
+Za učenje, ne za diagnozo. V prerezu sta prekata odprta v različnih ravninah, da so hkrati vidne vse štiri votline. Stene prekatov so izdelane po velikosti votlin.
+3D-model: {model}. Spremenjeno za ta zapisek: deli so izbrani, zglajeni, prerezani in obarvani.
+Papilarne mišice
+Desni preddvor | Zbira kri, revno s kisikom, ki se vrača iz telesa. Vanj se izlivata obe votli veni in glavna vena samega srca.
+Trikuspidalna zaklopka | Leži med desnim preddvorom in desnim prekatom in ima običajno tri lističe. Zapre se, ko se prekat skrči, zato kri ne teče nazaj v preddvor.
+Desni prekat | Črpa kri v pljuča. Pot je kratka in tlak nizek, zato ima tanjšo steno kot levi prekat. Tvori večji del sprednje strani srca.
+Pljučna zaklopka | Ima tri polmesečaste žepke. Preprečuje, da bi se kri, poslana v pljuča, vrnila v desni prekat.
+Pljučna arterija | Vodi kri, revno s kisikom, v pljuča in se deli na desno in levo vejo. Arterija je zato, ker vodi iz srca.
+Pljučne vene | Običajno so štiri. V levi preddvor vodijo kri, ki je v pljučih sprejela kisik.
+Levi preddvor | Polni se s krvjo iz pljuč, bogato s kisikom. Tvori večji del zadnje strani srca, zato je od spredaj komaj viden.
+Mitralna zaklopka | Leži med levim preddvorom in levim prekatom in ima dva lističa. Imenuje se tudi bikuspidalna zaklopka.
+Levi prekat | Po aorti pošilja kri v vse telo. Ustvarja najvišji tlak, zato ima najdebelejšo steno. K njemu spada srčna konica.
+Aortna zaklopka | Ima tri polmesečaste žepke. Preprečuje, da bi se kri, poslana v aorto, vrnila v levi prekat.
+Aorta | Najširša arterija v telesu. Kri, bogato s kisikom, iz levega prekata razvaja po vsem telesu.
+Medprekatni pretin | Ločuje desni in levi prekat, da se kri, revna s kisikom, ne meša s krvjo, bogato s kisikom.
+Papilarne mišice (desno) | Z lističi zaklopke jih povezujejo tanke kitne niti. Napnejo se, ko se prekat skrči, in preprečijo, da bi se zaklopka izvihala v preddvor.
+Papilarne mišice (levo) | Z mitralno zaklopko jih povezujejo tanke kitne niti. Napnejo se, ko se prekat skrči, in preprečijo, da bi se zaklopka izvihala v preddvor.
+Zgornja votla vena | V desni preddvor vodi kri iz glave, rok in zgornjega dela prsnega koša.
+Spodnja votla vena | V desni preddvor vodi kri iz trebuha in nog.
+Koronarne arterije | Prehranjujejo samo srčno mišico. Izhajajo čisto na začetku aorte, tik nad aortno zaklopko.
+Srčne vene | Zbirajo kri, ki je prehranila srčno mišico. Večina priteče v desni preddvor skozi koronarni sinus na zadnji strani srca.
+Kri se iz telesa vrača po dveh velikih venah.
+Tu se zbira kri, ki se vrača.
+Zaklopka se odpre in kri steče v prekat.
+Skrči se in potisne kri v pljuča.
+Kri gre v pljuča in sprejme kisik.
+Kri, bogata s kisikom, se vrne v srce.
+Tu se zbira kri iz pljuč.
+Zaklopka se odpre in kri steče v prekat.
+Tu je krčenje najmočnejše.
+Kri se razlije po vsem telesu.
+Dotakni se votline, ki pošilja kri v vse telo. | Levi prekat pošilja kri na najdaljšo pot, zato ima najdebelejšo steno.
+Dotakni se zaklopke med desnim preddvorom in desnim prekatom. | Trikuspidalna pomeni »s tremi konicami«: zaklopka ima običajno tri lističe.
+Dotakni se žile, ki vodi kri, revno s kisikom, v pljuča. | Njena kri ima malo kisika, a vodi iz srca, zato je arterija.
+Dotakni se ene od žil, ki prehranjujejo samo srčno mišico. | Ko se koronarna arterija zamaši, del srčne mišice ostane brez kisika. Tako nastane večina srčnih infarktov.
+Dotakni se stene, ki ločuje prekata. | Ta stena preprečuje mešanje krvi, revne in bogate s kisikom.
+Katero votlino najprej napolni kri iz pljuč? Poišči jo in se je dotakni. | Levi preddvor leži zadaj. Vanj se izlivajo pljučne vene.
+Dotakni se ene od mišic, ki z nitmi držijo lističe zaklopke. | Papilarne mišice ne odpirajo zaklopke. Preprečujejo, da bi se lističi izvihali, ko se prekat krči.
+Dotakni se najširše arterije v telesu. | Aorta izhaja iz levega prekata, naredi lok in se spusti navzdol.
+Namig: obrni srce in poglej zadnjo stran.
+Kri, revna s kisikom
+Kri, bogata s kisikom
+Dvomiš? Srce lahko obrneš in pogledaš.
+Pravilno
+To je: %@
+Pravilen odgovor: %@
+Tukaj je
+Naslednje vprašanje
+Poglej rezultat
+Pravilno: %1 od %2
+Uspelo ti je najti vse.
+Na srcu poišči, kar ni bilo prav, in ponovi kviz.
+Dotakni se dela
+Tu se prikažejo ime, naloga in latinsko ime. Odpri prerez, da vidiš štiri votline in zaklopke.

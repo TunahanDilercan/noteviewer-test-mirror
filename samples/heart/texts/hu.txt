@@ -1,0 +1,70 @@
+A szív
+Forgasd az ujjaddal. Koppints egy részére.
+Háromdimenziós szív
+Forgatható szív. A részek listája lejjebb található.
+Metszet
+Nevek
+Véráramlás
+Kvíz indítása a szíven
+Mutasd meg
+Részek listája és forgatógombok
+Forgatás balra
+Forgatás jobbra
+A vér útja
+A testből visszatérő vér jobb oldalon érkezik, a tüdőbe megy, visszatér, majd bal oldalon indul az egész testbe. A szív jobb oldala tőled balra van, mert szemben állsz az emberrel.
+Ezt szokták kérdezni a vizsgán
+A tüdőartéria oxigénben szegény, a tüdővénák oxigénben gazdag vért szállítanak. Az ér a nevét az irányáról kapja, nem a véréről: az artériák a szívtől elfelé, a vénák a szív felé vezetnek.
+Tanuláshoz készült, nem diagnózishoz. A metszeten a két kamra más-más síkban van megnyitva, hogy mind a négy üreg egyszerre látszódjon. A kamrák falát az üregek mérete alapján építettük fel.
+3D modell: {model}. Ehhez a jegyzethez módosítva: a részeket kiválasztottuk, simítottuk, elvágtuk és színeztük.
+Szemölcsizmok
+Jobb pitvar | Összegyűjti a testből visszatérő, oxigénben szegény vért. Ide nyílik a két üres véna és a szív saját fő vénája.
+Háromhegyű billentyű | A jobb pitvar és a jobb kamra között van, általában három vitorlája van. Bezárul, amikor a kamra összehúzódik, így a vér nem folyik vissza a pitvarba.
+Jobb kamra | A tüdőbe pumpálja a vért. Az út rövid és a nyomás alacsony, ezért a fala vékonyabb, mint a bal kamráé. Ez alkotja a szív elülső felszínének nagy részét.
+Tüdőartéria-billentyű | Három félhold alakú tasakja van. Megakadályozza, hogy a tüdőbe küldött vér visszafolyjon a jobb kamrába.
+Tüdőartéria | Oxigénben szegény vért visz a tüdőbe, és jobb és bal ágra oszlik. Azért artéria, mert a szívtől elfelé vezet.
+Tüdővénák | Általában négy van belőlük. A tüdőben oxigént felvett vért a bal pitvarba viszik.
+Bal pitvar | A tüdőből érkező, oxigénben gazdag vérrel telik meg. Ez alkotja a szív hátsó felszínének nagy részét, ezért elölről alig látszik.
+Kéthegyű billentyű | A bal pitvar és a bal kamra között van, két vitorlája van. Mitrális billentyűnek is hívják.
+Bal kamra | Az aortán át az egész testbe küldi a vért. Itt a legnagyobb a nyomás, ezért ennek a legvastagabb a fala. Ehhez tartozik a szívcsúcs.
+Aortabillentyű | Három félhold alakú tasakja van. Megakadályozza, hogy az aortába küldött vér visszafolyjon a bal kamrába.
+Aorta | A test legtágabb artériája. A bal kamra oxigénben gazdag vérét osztja szét az egész testben.
+Kamrai válaszfal | Elválasztja a jobb és a bal kamrát, így az oxigénben szegény és gazdag vér nem keveredik.
+Szemölcsizmok (jobb) | Vékony ínhúrokkal kapcsolódnak a billentyű vitorláihoz. Megfeszülnek, amikor a kamra összehúzódik, és nem engedik, hogy a billentyű a pitvarba forduljon.
+Szemölcsizmok (bal) | Vékony ínhúrokkal kapcsolódnak a kéthegyű billentyűhöz. Megfeszülnek, amikor a kamra összehúzódik, és nem engedik, hogy a billentyű a pitvarba forduljon.
+Felső üres véna | A fej, a karok és a mellkas felső részének vérét viszi a jobb pitvarba.
+Alsó üres véna | A has és a lábak vérét viszi a jobb pitvarba.
+Koszorúartériák | Magát a szívizmot látják el vérrel. Az aorta legelején, közvetlenül az aortabillentyű fölött erednek.
+Szívvénák | Összegyűjtik a szívizmot ellátó vért. A nagy része a szív hátulján lévő sinus coronariuson át jut a jobb pitvarba.
+A vér két nagy vénán át tér vissza a testből.
+Itt gyűlik össze a visszatérő vér.
+A billentyű kinyílik, és a vér a kamrába folyik.
+Összehúzódik, és a tüdőbe nyomja a vért.
+A vér a tüdőbe megy, és oxigént vesz fel.
+Az oxigénben gazdag vér visszatér a szívbe.
+Itt gyűlik össze a tüdőből érkező vér.
+A billentyű kinyílik, és a vér a kamrába folyik.
+Itt a legerősebb az összehúzódás.
+A vér szétoszlik az egész testben.
+Koppints arra az üregre, amely az egész testbe küldi a vért. | A bal kamra a leghosszabb útra küldi a vért, ezért az ő fala a legvastagabb.
+Koppints a jobb pitvar és a jobb kamra közötti billentyűre. | A neve is erre utal: a háromhegyű billentyűnek általában három vitorlája van.
+Koppints arra az érre, amely oxigénben szegény vért visz a tüdőbe. | A vérében kevés az oxigén, de a szívtől elfelé vezet, ezért artéria.
+Koppints az egyik érre, amely magát a szívizmot látja el. | Ha egy koszorúartéria elzáródik, a szívizom egy része nem kap oxigént. Így alakul ki a legtöbb szívinfarktus.
+Koppints a két kamrát elválasztó falra. | Ez a fal nem engedi, hogy az oxigénben szegény és gazdag vér keveredjen.
+Melyik üreget tölti meg először a tüdőből érkező vér? Keresd meg, és koppints rá. | A bal pitvar hátul van. A tüdővénák ide nyílnak.
+Koppints az egyik izomra, amely húrokkal tartja a billentyű vitorláit. | A szemölcsizmok nem nyitják ki a billentyűt. Azt akadályozzák meg, hogy a vitorlák kiforduljanak, amikor a kamra összehúzódik.
+Koppints a test legtágabb artériájára. | Az aorta a bal kamrából ered, ívet alkot, majd lefelé halad.
+Tipp: fordítsd meg a szívet, és nézd meg hátulról.
+Oxigénben szegény vér
+Oxigénben gazdag vér
+Bizonytalan vagy? Forgasd meg a szívet, és nézd meg.
+Helyes
+Ez: %@
+A helyes válasz: %@
+Itt van
+Következő kérdés
+Eredmény megtekintése
+%2 kérdésből %1 helyes
+Mindet megtaláltad.
+Keresd meg a szíven, amit elhibáztál, majd csináld meg újra a kvízt.
+Koppints egy részére
+Itt jelenik meg a neve, a feladata és a latin neve. Nyisd meg a metszetet, és látni fogod a négy üreget és a billentyűket.

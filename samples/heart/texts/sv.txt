@@ -1,0 +1,70 @@
+Hjärtat
+Vrid med fingret. Tryck på en del.
+Tredimensionellt hjärta
+Ett hjärta som du kan vrida. Listan över delarna finns längre ner.
+Öppna snittet
+Visa namn
+Blodflöde
+Gör quizet på hjärtat
+Visa mig
+Lista över delar och knappar för att vrida
+Vrid åt vänster
+Vrid åt höger
+Blodets väg
+Blodet från kroppen kommer in till höger, går till lungorna och tillbaka och lämnar hjärtat till vänster, ut i hela kroppen. Hjärtats högra sida är till vänster för dig eftersom du står mitt emot personen.
+Det här brukar komma på provet
+Lungartären för syrefattigt blod, lungvenerna för syrerikt blod. Ett kärl får namn efter riktningen, inte efter blodet: artärer leder från hjärtat, vener leder till det.
+För att lära, inte för att ställa diagnos. I snittet är de två kamrarna öppnade i olika plan så att alla fyra hjärtrummen syns samtidigt. Kamrarnas väggar har byggts upp utifrån hjärtrummens storlek.
+3D-modell: {model}. Ändrad för den här anteckningen: delar har valts ut, jämnats till, snittats och färglagts.
+Papillarmuskler
+Höger förmak | Samlar det syrefattiga blodet från kroppen. De två hålvenerna och hjärtats egen stora ven mynnar här.
+Trikuspidalklaffen | Sitter mellan höger förmak och höger kammare och har oftast tre segel. Den stängs när kammaren drar ihop sig, så att inget blod rinner tillbaka till förmaket.
+Höger kammare | Pumpar blod till lungorna. Vägen är kort och trycket lågt, så väggen är tunnare än i vänster kammare. Den bildar det mesta av hjärtats framsida.
+Pulmonalisklaffen | Har tre halvmånformade fickor. Den hindrar blod på väg till lungorna från att rinna tillbaka till höger kammare.
+Lungartären | För syrefattigt blod till lungorna och delar sig i en höger och en vänster gren. Den är en artär eftersom den leder från hjärtat.
+Lungvenerna | Oftast fyra. De för blod som tagit upp syre i lungorna till vänster förmak.
+Vänster förmak | Fylls med syrerikt blod från lungorna. Det bildar det mesta av hjärtats baksida och syns därför knappt framifrån.
+Mitralisklaffen | Sitter mellan vänster förmak och vänster kammare och har två segel. Den kallas också bikuspidalklaffen.
+Vänster kammare | Skickar blod genom aortan till hela kroppen. Här är trycket högst, så väggen är tjockast. Hjärtspetsen hör till den.
+Aortaklaffen | Har tre halvmånformade fickor. Den hindrar blod i aortan från att rinna tillbaka till vänster kammare.
+Aortan | Kroppens vidaste artär. Den fördelar syrerikt blod från vänster kammare till hela kroppen.
+Kammarskiljeväggen | Skiljer höger och vänster kammare åt, så att syrefattigt och syrerikt blod inte blandas.
+Papillarmuskler (höger) | Sitter ihop med klaffens segel genom tunna senträdar. De spänns när kammaren drar ihop sig och hindrar klaffen från att vika sig in i förmaket.
+Papillarmuskler (vänster) | Sitter ihop med mitralisklaffen genom tunna senträdar. De spänns när kammaren drar ihop sig och hindrar klaffen från att vika sig in i förmaket.
+Övre hålvenen | För blod från huvudet, armarna och övre delen av bröstet till höger förmak.
+Nedre hålvenen | För blod från buken och benen till höger förmak.
+Kranskärlen | Ger själva hjärtmuskeln blod. De utgår från aortans allra första del, strax ovanför aortaklaffen.
+Hjärtvenerna | Samlar blodet som har försörjt hjärtmuskeln. Det mesta når höger förmak genom sinus coronarius på hjärtats baksida.
+Blodet kommer tillbaka från kroppen genom två stora vener.
+Här samlas blodet som kommer tillbaka.
+Klaffen öppnas och blodet rinner in i kammaren.
+Den drar ihop sig och trycker blodet till lungorna.
+Blodet går till lungorna och tar upp syre.
+Syrerikt blod kommer tillbaka till hjärtat.
+Här samlas blodet från lungorna.
+Klaffen öppnas och blodet rinner in i kammaren.
+Här är sammandragningen starkast.
+Blodet sprids i hela kroppen.
+Tryck på hjärtrummet som skickar blod till hela kroppen. | Vänster kammare skickar blodet den längsta vägen, så dess vägg är tjockast.
+Tryck på klaffen mellan höger förmak och höger kammare. | Trikuspidal betyder ”med tre spetsar”: klaffen har oftast tre segel.
+Tryck på kärlet som för syrefattigt blod till lungorna. | Blodet innehåller lite syre, men kärlet leder från hjärtat. Därför är det en artär.
+Tryck på ett av kärlen som ger själva hjärtmuskeln blod. | När ett kranskärl täpps till får en del av hjärtmuskeln inget syre. Så uppstår de flesta hjärtinfarkter.
+Tryck på väggen mellan de två kamrarna. | Väggen hindrar syrefattigt och syrerikt blod från att blandas.
+Vilket hjärtrum fyller blodet från lungorna först? Leta upp det och tryck på det. | Vänster förmak ligger på baksidan. Lungvenerna mynnar i det.
+Tryck på en av musklerna som håller klaffens segel med trådar. | Papillarmusklerna öppnar inte klaffen. De hindrar seglen från att vika sig medan kammaren drar ihop sig.
+Tryck på kroppens vidaste artär. | Aortan utgår från vänster kammare, bildar en båge och går sedan nedåt.
+Tips: vrid hjärtat och titta på baksidan.
+Syrefattigt blod
+Syrerikt blod
+Osäker? Du kan vrida hjärtat och titta.
+Rätt
+Det där är: %@
+Rätt svar: %@
+Här är det
+Nästa fråga
+Visa resultatet
+%1 av %2 rätt
+Du hittade allihop.
+Leta upp dem du missade på hjärtat och gör quizet igen.
+Tryck på en del
+Namnet, uppgiften och det latinska namnet visas här. Öppna snittet för att se de fyra hjärtrummen och klaffarna.

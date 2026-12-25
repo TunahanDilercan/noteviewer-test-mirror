@@ -101,17 +101,19 @@ enum UITestSupport {
     return true
   }
 
+  /// `-UITestHeart`: `-UITestHandwriting` draws on the heart note instead of the sample.
+  static var writesOnHeart: Bool { arguments.contains("-UITestHeart") }
+
+  /// `-UITestHideSidebar`: on iPad the note opened at launch gets the whole width.
+  static var hidesSidebar: Bool { isInMemory && arguments.contains("-UITestHideSidebar") }
+
   @MainActor private static var hasOpenedFile = false
 
   /// `-UITestOpenFile <base64 HTML>`: a real HTML file, written to a temporary folder at
   /// launch and handed to the library (once) the way "Open in" hands one over, so a
   /// test can open a file while the library is unavailable.
   @MainActor static func takeOpenedFile() -> URL? {
-    guard isInMemory, !hasOpenedFile,
-      let index = arguments.firstIndex(of: "-UITestOpenFile"),
-      arguments.indices.contains(index + 1),
-      let data = Data(base64Encoded: arguments[index + 1])
-    else { return nil }
+    guard isInMemory, !hasOpenedFile, let data = openedFileContents else { return nil }
     hasOpenedFile = true
     let folder = FileManager.default.temporaryDirectory
       .appending(path: "UITestOpen-\(UUID().uuidString)", directoryHint: .isDirectory)
@@ -123,6 +125,20 @@ enum UITestSupport {
       return nil
     }
     return url
+  }
+
+  /// `-UITestOpenPath <path>` does the same with a file of the Mac the simulator runs on, for
+  /// a note too big for an argument.
+  private static var openedFileContents: Data? {
+    if let index = arguments.firstIndex(of: "-UITestOpenFile"),
+      arguments.indices.contains(index + 1)
+    {
+      return Data(base64Encoded: arguments[index + 1])
+    }
+    guard let index = arguments.firstIndex(of: "-UITestOpenPath"),
+      arguments.indices.contains(index + 1)
+    else { return nil }
+    return try? Data(contentsOf: URL(filePath: arguments[index + 1]))
   }
 
   /// `-UITestSlowRestore`: the reader waits 3 s before scrolling back to the saved

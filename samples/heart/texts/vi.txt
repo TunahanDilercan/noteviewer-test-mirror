@@ -1,0 +1,70 @@
+Trái tim
+Xoay bằng ngón tay. Chạm vào bất kỳ phần nào.
+Trái tim ba chiều
+Trái tim có thể xoay. Danh sách các phần ở bên dưới.
+Mở mặt cắt
+Hiện tên
+Dòng máu
+Làm bài đố trên trái tim
+Chỉ cho tôi
+Danh sách các phần và nút xoay
+Xoay sang trái
+Xoay sang phải
+Đường đi của máu
+Máu từ cơ thể trở về đi vào bên phải, lên phổi rồi quay lại, sau đó rời tim ở bên trái để đi khắp cơ thể. Bên phải của tim nằm ở phía trái của bạn vì bạn đang nhìn người đó từ phía trước.
+Điểm hay hỏi khi thi
+Động mạch phổi chở máu nghèo oxy, tĩnh mạch phổi chở máu giàu oxy. Mạch máu được đặt tên theo hướng đi chứ không theo loại máu: động mạch đi ra khỏi tim, tĩnh mạch trở về tim.
+Dùng để học, không dùng để chẩn đoán. Trong mặt cắt, hai tâm thất được mở ở hai mặt phẳng khác nhau để thấy cả bốn buồng cùng lúc. Thành tâm thất được dựng lại từ kích thước các buồng.
+Mô hình 3D: {model}. Đã chỉnh sửa cho ghi chú này: các phần được chọn, làm mịn, cắt và tô màu.
+Cơ nhú
+Tâm nhĩ phải | Nhận máu nghèo oxy từ cơ thể trở về. Hai tĩnh mạch chủ và tĩnh mạch chính của chính trái tim đổ vào đây.
+Van ba lá | Nằm giữa tâm nhĩ phải và tâm thất phải, thường có ba lá. Van đóng khi tâm thất co để máu không chảy ngược về tâm nhĩ.
+Tâm thất phải | Bơm máu lên phổi. Quãng đường ngắn và áp lực thấp nên thành mỏng hơn tâm thất trái. Nó tạo nên phần lớn mặt trước của tim.
+Van động mạch phổi | Gồm ba lá hình bán nguyệt. Van ngăn máu đã lên phổi chảy ngược về tâm thất phải.
+Động mạch phổi | Chở máu nghèo oxy lên phổi và chia thành nhánh phải và nhánh trái. Nó là động mạch vì đi ra khỏi tim.
+Tĩnh mạch phổi | Thường có bốn. Chúng đưa máu đã nhận oxy ở phổi về tâm nhĩ trái.
+Tâm nhĩ trái | Chứa đầy máu giàu oxy từ phổi. Nó tạo nên phần lớn mặt sau của tim nên khó thấy từ phía trước.
+Van hai lá | Nằm giữa tâm nhĩ trái và tâm thất trái, có hai lá. Còn gọi là van mũ ni.
+Tâm thất trái | Đưa máu qua động mạch chủ đi khắp cơ thể. Nó tạo áp lực cao nhất nên có thành dày nhất. Mỏm tim thuộc về nó.
+Van động mạch chủ | Gồm ba lá hình bán nguyệt. Van ngăn máu đã vào động mạch chủ chảy ngược về tâm thất trái.
+Động mạch chủ | Động mạch rộng nhất cơ thể. Nó phân phối máu giàu oxy từ tâm thất trái đi khắp cơ thể.
+Vách liên thất | Ngăn tâm thất phải với tâm thất trái để máu nghèo oxy và máu giàu oxy không trộn lẫn.
+Cơ nhú (phải) | Nối với các lá van bằng những dây mảnh. Chúng căng lên khi tâm thất co và giữ cho van không lật vào tâm nhĩ.
+Cơ nhú (trái) | Nối với van hai lá bằng những dây mảnh. Chúng căng lên khi tâm thất co và giữ cho van không lật vào tâm nhĩ.
+Tĩnh mạch chủ trên | Đưa máu từ đầu, tay và phần trên của ngực về tâm nhĩ phải.
+Tĩnh mạch chủ dưới | Đưa máu từ bụng và chân về tâm nhĩ phải.
+Động mạch vành | Nuôi chính cơ tim. Chúng xuất phát ngay chỗ bắt đầu của động mạch chủ, sát phía trên van động mạch chủ.
+Tĩnh mạch tim | Gom máu đã nuôi cơ tim. Phần lớn về tâm nhĩ phải qua xoang vành ở phía sau tim.
+Máu từ cơ thể trở về qua hai tĩnh mạch lớn.
+Máu trở về tập trung ở đây.
+Van mở và máu đi vào tâm thất.
+Nó co lại và đẩy máu lên phổi.
+Máu lên phổi và nhận oxy.
+Máu giàu oxy trở về tim.
+Máu từ phổi tập trung ở đây.
+Van mở và máu đi vào tâm thất.
+Lần co mạnh nhất diễn ra ở đây.
+Máu lan đi khắp cơ thể.
+Chạm vào buồng tim đưa máu đi khắp cơ thể. | Tâm thất trái đưa máu đi quãng đường dài nhất nên thành của nó dày nhất.
+Chạm vào van giữa tâm nhĩ phải và tâm thất phải. | Tên gọi đã nói lên cấu tạo: van ba lá thường có ba lá.
+Chạm vào mạch máu chở máu nghèo oxy lên phổi. | Máu trong đó ít oxy, nhưng mạch này đi ra khỏi tim nên nó là động mạch.
+Chạm vào một trong các mạch máu nuôi chính cơ tim. | Khi một động mạch vành bị tắc, một phần cơ tim không nhận được oxy. Phần lớn các cơn nhồi máu cơ tim xảy ra như vậy.
+Chạm vào bức vách ngăn hai tâm thất. | Vách này giữ cho máu nghèo oxy và máu giàu oxy không trộn lẫn.
+Máu từ phổi đổ vào buồng nào đầu tiên? Hãy tìm và chạm vào đó. | Tâm nhĩ trái nằm ở phía sau. Các tĩnh mạch phổi đổ vào đây.
+Chạm vào một trong các cơ giữ lá van bằng dây. | Cơ nhú không mở van. Chúng giữ cho lá van không lật ra khi tâm thất co.
+Chạm vào động mạch rộng nhất cơ thể. | Động mạch chủ rời tâm thất trái, uốn thành cung rồi đi xuống.
+Gợi ý: xoay trái tim và nhìn phía sau.
+Máu nghèo oxy
+Máu giàu oxy
+Chưa chắc? Bạn có thể xoay trái tim để xem.
+Đúng
+Đó là: %@
+Đáp án đúng: %@
+Ở đây
+Câu tiếp theo
+Xem kết quả
+Đúng %1/%2 câu
+Bạn đã tìm ra tất cả.
+Tìm lại những phần bạn trả lời sai trên trái tim rồi làm lại bài đố.
+Chạm vào một phần
+Tên, nhiệm vụ và tên Latinh sẽ hiện ở đây. Mở mặt cắt để thấy bốn buồng tim và các van.

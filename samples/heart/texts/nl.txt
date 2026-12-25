@@ -1,0 +1,70 @@
+Het hart
+Draai het met je vinger. Tik op een deel.
+Driedimensionaal hart
+Een hart dat je kunt draaien. De lijst met delen staat eronder.
+Opensnijden
+Namen tonen
+Bloedstroom
+Doe de quiz op het hart
+Laat zien
+Lijst met delen en draaiknoppen
+Naar links draaien
+Naar rechts draaien
+De weg van het bloed
+Bloed uit het lichaam komt rechts binnen, gaat naar de longen en terug, en vertrekt links naar het hele lichaam. De rechterkant van het hart zit voor jou links, omdat je tegenover de persoon staat.
+Dit vragen ze graag op een toets
+De longslagader vervoert zuurstofarm bloed, de longaders vervoeren zuurstofrijk bloed. Een vat heet naar zijn richting, niet naar zijn bloed: slagaders gaan van het hart af, aders gaan ernaartoe.
+Om te leren, niet voor een diagnose. In de doorsnede zijn de twee kamers in verschillende vlakken geopend, zodat je alle vier de holtes tegelijk ziet. De wanden van de kamers zijn nagebouwd op basis van de grootte van de holtes.
+3D-model: {model}. Aangepast voor deze notitie: delen gekozen, gladgemaakt, doorgesneden en gekleurd.
+Papillairspieren
+Rechterboezem | Verzamelt het zuurstofarme bloed uit het lichaam. De twee holle aders en de grote ader van het hart zelf komen erin uit.
+Tricuspidalisklep | Zit tussen de rechterboezem en de rechterkamer en heeft meestal drie klepbladen. De klep sluit als de kamer samentrekt, zodat er geen bloed terugstroomt naar de boezem.
+Rechterkamer | Pompt bloed naar de longen. De weg is kort en de druk laag, dus de wand is dunner dan die van de linkerkamer. Ze vormt het grootste deel van de voorkant van het hart.
+Pulmonalisklep | Heeft drie halvemaanvormige klepbladen. De klep voorkomt dat bloed op weg naar de longen terugstroomt naar de rechterkamer.
+Longslagader | Brengt zuurstofarm bloed naar de longen en splitst zich in een rechter- en een linkertak. Het is een slagader omdat het vat van het hart af gaat.
+Longaders | Meestal zijn het er vier. Ze brengen bloed dat in de longen zuurstof heeft opgenomen naar de linkerboezem.
+Linkerboezem | Vult zich met zuurstofrijk bloed uit de longen. De boezem vormt het grootste deel van de achterkant van het hart en is daarom van voren nauwelijks te zien.
+Mitralisklep | Zit tussen de linkerboezem en de linkerkamer en heeft twee klepbladen. De klep heet ook wel bicuspidalisklep.
+Linkerkamer | Stuurt bloed door de aorta naar het hele lichaam. De druk is hier het hoogst, dus de wand is het dikst. De punt van het hart hoort bij deze kamer.
+Aortaklep | Heeft drie halvemaanvormige klepbladen. De klep voorkomt dat bloed uit de aorta terugstroomt naar de linkerkamer.
+Aorta | De breedste slagader van het lichaam. Ze verdeelt zuurstofrijk bloed uit de linkerkamer over het hele lichaam.
+Kamertussenschot | Scheidt de rechter- en de linkerkamer, zodat zuurstofarm en zuurstofrijk bloed niet mengen.
+Papillairspieren (rechts) | Zitten met dunne peesdraden vast aan de klepbladen. Ze spannen zich aan als de kamer samentrekt en voorkomen dat de klep omslaat in de boezem.
+Papillairspieren (links) | Zitten met dunne peesdraden vast aan de mitralisklep. Ze spannen zich aan als de kamer samentrekt en voorkomen dat de klep omslaat in de boezem.
+Bovenste holle ader | Brengt bloed uit het hoofd, de armen en het bovenste deel van de borst naar de rechterboezem.
+Onderste holle ader | Brengt bloed uit de buik en de benen naar de rechterboezem.
+Kransslagaders | Voeden de hartspier zelf. Ze ontspringen helemaal aan het begin van de aorta, net boven de aortaklep.
+Hartaders | Verzamelen het bloed dat de hartspier heeft gevoed. Het meeste bereikt de rechterboezem via de sinus coronarius aan de achterkant van het hart.
+Bloed komt door twee grote aders terug uit het lichaam.
+Hier verzamelt zich het terugkerende bloed.
+De klep gaat open en het bloed stroomt de kamer in.
+Deze kamer trekt samen en duwt het bloed naar de longen.
+Het bloed gaat naar de longen en neemt zuurstof op.
+Zuurstofrijk bloed keert terug naar het hart.
+Hier verzamelt zich het bloed uit de longen.
+De klep gaat open en het bloed stroomt de kamer in.
+Hier is de samentrekking het krachtigst.
+Het bloed verspreidt zich door het hele lichaam.
+Tik op de holte die bloed naar het hele lichaam stuurt. | De linkerkamer stuurt het bloed de langste weg op, dus haar wand is het dikst.
+Tik op de klep tussen de rechterboezem en de rechterkamer. | Tricuspidalis betekent ‘met drie punten’: de klep heeft meestal drie klepbladen.
+Tik op het vat dat zuurstofarm bloed naar de longen brengt. | Het bloed bevat weinig zuurstof, maar het vat gaat van het hart af. Daarom is het een slagader.
+Tik op een van de vaten die de hartspier zelf voeden. | Als een kransslagader verstopt raakt, krijgt een deel van de hartspier geen zuurstof. Zo ontstaan de meeste hartinfarcten.
+Tik op de wand tussen de twee kamers. | Deze wand voorkomt dat zuurstofarm en zuurstofrijk bloed mengen.
+Welke holte vult het bloed uit de longen het eerst? Zoek hem en tik erop. | De linkerboezem ligt aan de achterkant. De longaders komen erin uit.
+Tik op een van de spieren die de klepbladen met draden vasthouden. | Papillairspieren openen de klep niet. Ze voorkomen dat de klepbladen omslaan terwijl de kamer samentrekt.
+Tik op de breedste slagader van het lichaam. | De aorta begint bij de linkerkamer, maakt een boog en loopt dan omlaag.
+Tip: draai het hart en bekijk de achterkant.
+Zuurstofarm bloed
+Zuurstofrijk bloed
+Niet zeker? Je kunt het hart draaien en kijken.
+Goed
+Dat is: %@
+Het goede antwoord: %@
+Hier zit het
+Volgende vraag
+Bekijk het resultaat
+%1 van %2 goed
+Je hebt alles gevonden.
+Zoek de gemiste delen op het hart en doe de quiz opnieuw.
+Tik op een deel
+De naam, de taak en de Latijnse naam verschijnen hier. Snijd het hart open om de vier holtes en de kleppen te zien.

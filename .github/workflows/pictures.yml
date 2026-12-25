@@ -33,7 +33,7 @@ jobs:
     env:
       ONLY_TESTING: ${{ matrix.only }}
       IPAD_ONLY: ${{ matrix.ipad }}
-      TEST_RUNNER_STORE_LANGUAGES: en tr de
+      TEST_RUNNER_STORE_LANGUAGES: en tr de ar
       CLEAN_STATUS_BAR: 1
       UI_LIMIT: 40
       SETTLE_MINUTES: 12
@@ -44,6 +44,8 @@ jobs:
           sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -n 1)"
           HOMEBREW_NO_AUTO_UPDATE=1 brew install xcodegen
           chmod +x scripts/ci/*.sh
+          python3 samples/heart/build_all.py build/heart
+          echo "TEST_RUNNER_HEART_NOTES=$PWD/build/heart" >> "$GITHUB_ENV"
           xcodegen generate
           python3 scripts/patch_known_regions.py HTMLAIViewer.xcodeproj/project.pbxproj
       - name: Build and test (iPhone)

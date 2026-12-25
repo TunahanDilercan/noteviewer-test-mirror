@@ -1,0 +1,70 @@
+Kalp
+Parmağınla çevir, bir yerine dokun.
+Üç boyutlu kalp
+Çevrilebilen kalp modeli. Parçaların listesi aşağıda.
+Kesiti aç
+Adları göster
+Kan akışı
+Kalbin üstünde test çöz
+Yerini göster
+Parça listesi ve çevirme düğmeleri
+Sola çevir
+Sağa çevir
+Kanın yolu
+Vücuttan dönen kan sağdan girer, akciğere gidip gelir ve soldan bütün vücuda çıkar. Kalbin sağı sana göre solda durur, çünkü karşındaki kişinin kalbine bakıyorsun.
+Sınavda karışan nokta
+Akciğer atardamarı oksijeni az, akciğer toplardamarı oksijeni bol kan taşır. Damarın adını taşıdığı kan değil, yönü belirler: kalpten çıkan atardamar, kalbe dönen toplardamardır.
+Öğrenmek içindir, tanı için kullanılmaz. Kesitte sağ ve sol karıncık farklı düzlemlerden açıldı ki dört boşluk birlikte görünsün. Karıncık duvarları, boşlukların ölçüsünden yeniden kuruldu.
+3B model: {model}. Model bu not için değiştirildi: parçalar seçildi, düzleştirildi, kesildi ve renklendirildi.
+Papiller kaslar
+Sağ kulakçık | Vücuttan dönen, oksijeni azalmış kan burada toplanır. Üst ve alt ana toplardamar ile kalbin kendi toplardamarı buraya açılır.
+Üçlü kapak | Sağ kulakçık ile sağ karıncık arasındadır, genellikle üç yaprağı vardır. Sağ karıncık kasılınca kapanır ve kanın kulakçığa dönmesini önler.
+Sağ karıncık | Kanı akciğere pompalar. Yol kısa, basınç düşük olduğu için duvarı sol karıncığınkinden incedir. Kalbin ön yüzünün çoğunu oluşturur.
+Akciğer atardamarı kapağı | Üç yarım ay yaprakçıktan oluşur. Akciğere atılan kanın sağ karıncığa geri akmasını önler.
+Akciğer atardamarı | Oksijeni az kanı akciğerlere taşır, sağ ve sol dala ayrılır. Atardamardır, çünkü kanı kalpten uzaklaştırır.
+Akciğer toplardamarları | Genellikle dört tanedir. Akciğerde oksijen alan kanı sol kulakçığa getirir.
+Sol kulakçık | Akciğerden gelen, oksijeni bol kan buraya dolar. Kalbin arka yüzünün büyük bölümünü oluşturur, bu yüzden önden bakınca zor görünür.
+İkili kapak | Sol kulakçık ile sol karıncık arasındadır, iki yaprağı vardır. Mitral kapak da denir.
+Sol karıncık | Kanı aortla bütün vücuda gönderir. En yüksek basıncı o üretir, bu yüzden duvarı en kalın odacıktır. Kalbin ucu ona aittir.
+Aort kapağı | Üç yarım ay yaprakçıktan oluşur. Aorta atılan kanın sol karıncığa geri akmasını önler.
+Aort | Vücudun en geniş atardamarı. Oksijeni bol kanı sol karıncıktan bütün vücuda dağıtır.
+Karıncıklar arası duvar | Sağ ve sol karıncığı ayırır. Oksijeni az ve bol kan bu sayede karışmaz.
+Papiller kaslar (sağ) | Kirişlerle kapak yapraklarına bağlıdır. Karıncık kasılırken gerilir ve kapağın kulakçığa doğru ters dönmesini önler.
+Papiller kaslar (sol) | Kirişlerle ikili kapağa bağlıdır. Karıncık kasılırken gerilir ve kapağın kulakçığa doğru ters dönmesini önler.
+Üst ana toplardamar | Baş, kollar ve göğsün üst bölümünden dönen kanı sağ kulakçığa getirir.
+Alt ana toplardamar | Karın ve bacaklardan dönen kanı sağ kulakçığa getirir.
+Koroner atardamarlar | Kalp kasının kendisini besler. Aortun hemen başlangıcından, aort kapağının üstünden çıkarlar.
+Kalbin toplardamarları | Kalp kasını besleyen kanı geri toplar. Çoğu, kalbin arkasındaki koroner sinüsle sağ kulakçığa dökülür.
+Kan vücuttan iki ana toplardamarla döner.
+Dönen kan burada toplanır.
+Kapak açılır, kan karıncığa geçer.
+Kasılır ve kanı akciğere iter.
+Kan akciğere gider, orada oksijen alır.
+Oksijeni bol kan kalbe geri döner.
+Akciğerden gelen kan burada toplanır.
+Kapak açılır, kan karıncığa geçer.
+En güçlü kasılma burada olur.
+Kan bütün vücuda dağılır.
+Kanı bütün vücuda gönderen odacığa dokun. | Sol karıncık en uzun yola kan gönderir, bu yüzden duvarı en kalın olandır.
+Sağ kulakçık ile sağ karıncık arasındaki kapağa dokun. | Genellikle üç yaprağı olduğu için üçlü kapak denir.
+Oksijeni az kanı akciğere taşıyan damara dokun. | Oksijeni az olsa da kalpten çıktığı için atardamardır.
+Kalp kasının kendisini besleyen damarlardan birine dokun. | Koroner atardamar tıkanırsa kalp kasının bir bölümü oksijensiz kalır. Kalp krizlerinin çoğu böyle olur.
+İki karıncığı ayıran duvara dokun. | Bu duvar oksijeni az ve bol kanın karışmasını önler.
+Akciğerden dönen kan önce hangi odacığa dolar? Bulup dokun. | Sol kulakçık arkadadır. Akciğer toplardamarları ona açılır.
+Kapak yapraklarını kirişlerle tutan kaslardan birine dokun. | Papiller kaslar kapağı açmaz. Karıncık kasılırken yaprakların ters dönmesini önler.
+Vücudun en geniş atardamarına dokun. | Aort sol karıncıktan çıkar, yay çizip aşağı iner.
+İpucu: Kalbi çevir, arkasına bak.
+Oksijeni az kan
+Oksijeni bol kan
+Emin değilsen kalbi çevirip bakabilirsin.
+Doğru
+Orası %@
+Doğrusu: %@
+İşte burada
+Sonraki soru
+Sonucu gör
+%2 sorudan %1 doğru
+Hepsini yerinde gösterdin.
+Yanlışlarını kalbin üstünde bir daha ara, sonra testi yeniden çöz.
+Bir yerine dokun
+Adı, görevi ve Latincesi burada çıkar. Kesiti açarsan dört odacığı ve kapakları görürsün.

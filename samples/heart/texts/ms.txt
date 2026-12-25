@@ -1,0 +1,70 @@
+Jantung
+Pusing dengan jari. Ketik mana-mana bahagian.
+Jantung tiga dimensi
+Jantung yang boleh dipusing. Senarai bahagiannya ada di bawah.
+Buka keratan
+Tunjuk nama
+Aliran darah
+Buat kuiz pada jantung
+Tunjukkan
+Senarai bahagian dan butang pusing
+Pusing ke kiri
+Pusing ke kanan
+Laluan darah
+Darah yang kembali dari badan masuk di sebelah kanan, pergi ke paru-paru dan kembali, kemudian keluar di sebelah kiri ke seluruh badan. Bahagian kanan jantung berada di sebelah kiri anda kerana anda berdepan dengan orang itu.
+Yang kerap ditanya dalam peperiksaan
+Arteri pulmonari membawa darah yang kurang oksigen, manakala vena pulmonari membawa darah yang kaya oksigen. Nama salur darah datang daripada arahnya, bukan darahnya: arteri keluar dari jantung, vena kembali ke jantung.
+Untuk belajar, bukan untuk diagnosis. Dalam keratan ini, kedua-dua ventrikel dibuka pada satah yang berbeza supaya keempat-empat ruang kelihatan serentak. Dinding ventrikel dibina semula berdasarkan saiz ruangnya.
+Model 3D: {model}. Diubah untuk nota ini: bahagian dipilih, dilicinkan, dipotong dan diwarnakan.
+Otot papilari
+Atrium kanan | Mengumpul darah kurang oksigen yang kembali dari badan. Kedua-dua vena kava dan vena utama jantung sendiri bermuara di sini.
+Injap trikuspid | Terletak di antara atrium kanan dengan ventrikel kanan dan biasanya mempunyai tiga kelopak. Injap ini tertutup apabila ventrikel mengecut supaya darah tidak kembali ke atrium.
+Ventrikel kanan | Mengepam darah ke paru-paru. Jaraknya dekat dan tekanannya rendah, jadi dindingnya lebih nipis daripada ventrikel kiri. Bahagian ini membentuk sebahagian besar hadapan jantung.
+Injap pulmonari | Terdiri daripada tiga kelopak berbentuk separuh bulan. Injap ini menghalang darah yang menuju ke paru-paru daripada kembali ke ventrikel kanan.
+Arteri pulmonari | Membawa darah kurang oksigen ke paru-paru dan bercabang ke kanan dan kiri. Ia arteri kerana keluar dari jantung.
+Vena pulmonari | Biasanya ada empat. Membawa darah yang telah mengambil oksigen di paru-paru ke atrium kiri.
+Atrium kiri | Dipenuhi darah kaya oksigen dari paru-paru. Bahagian ini membentuk sebahagian besar belakang jantung, jadi hampir tidak kelihatan dari hadapan.
+Injap mitral | Terletak di antara atrium kiri dengan ventrikel kiri dan mempunyai dua kelopak. Dikenali juga sebagai injap bikuspid.
+Ventrikel kiri | Menghantar darah melalui aorta ke seluruh badan. Tekanannya paling tinggi, jadi dindingnya paling tebal. Hujung jantung ialah sebahagian daripadanya.
+Injap aorta | Terdiri daripada tiga kelopak berbentuk separuh bulan. Injap ini menghalang darah yang masuk ke aorta daripada kembali ke ventrikel kiri.
+Aorta | Arteri paling lebar dalam badan. Mengagihkan darah kaya oksigen dari ventrikel kiri ke seluruh badan.
+Septum antara ventrikel | Memisahkan ventrikel kanan dan kiri supaya darah kurang oksigen dan darah kaya oksigen tidak bercampur.
+Otot papilari (kanan) | Bersambung dengan kelopak injap melalui tali yang halus. Otot ini menegang apabila ventrikel mengecut dan menghalang injap daripada terbalik ke dalam atrium.
+Otot papilari (kiri) | Bersambung dengan injap mitral melalui tali yang halus. Otot ini menegang apabila ventrikel mengecut dan menghalang injap daripada terbalik ke dalam atrium.
+Vena kava superior | Membawa darah dari kepala, lengan dan bahagian atas dada ke atrium kanan.
+Vena kava inferior | Membawa darah dari perut dan kaki ke atrium kanan.
+Arteri koronari | Membekalkan darah kepada otot jantung itu sendiri. Ia bermula di pangkal aorta, betul-betul di atas injap aorta.
+Vena jantung | Mengumpul darah yang telah membekalkan otot jantung. Kebanyakannya sampai ke atrium kanan melalui sinus koronari di belakang jantung.
+Darah kembali dari badan melalui dua vena besar.
+Darah yang kembali berkumpul di sini.
+Injap terbuka dan darah masuk ke ventrikel.
+Ia mengecut dan menolak darah ke paru-paru.
+Darah pergi ke paru-paru dan mengambil oksigen.
+Darah kaya oksigen kembali ke jantung.
+Darah dari paru-paru berkumpul di sini.
+Injap terbuka dan darah masuk ke ventrikel.
+Pengecutan paling kuat berlaku di sini.
+Darah tersebar ke seluruh badan.
+Ketik ruang yang menghantar darah ke seluruh badan. | Ventrikel kiri menghantar darah ke laluan paling jauh, jadi dindingnya paling tebal.
+Ketik injap di antara atrium kanan dengan ventrikel kanan. | Trikuspid bermaksud tiga hujung: injap ini biasanya mempunyai tiga kelopak.
+Ketik salur yang membawa darah kurang oksigen ke paru-paru. | Darahnya kurang oksigen, tetapi salur ini keluar dari jantung, jadi ia arteri.
+Ketik salah satu salur yang membekalkan darah kepada otot jantung itu sendiri. | Apabila arteri koronari tersumbat, sebahagian otot jantung tidak mendapat oksigen. Begitulah kebanyakan serangan jantung berlaku.
+Ketik dinding yang memisahkan kedua-dua ventrikel. | Dinding ini menghalang darah kurang oksigen dan darah kaya oksigen daripada bercampur.
+Ruang manakah yang mula-mula diisi darah dari paru-paru? Cari dan ketik. | Atrium kiri berada di belakang. Vena pulmonari bermuara di situ.
+Ketik salah satu otot yang memegang kelopak injap dengan tali. | Otot papilari tidak membuka injap. Otot ini menghalang kelopak daripada terbalik semasa ventrikel mengecut.
+Ketik arteri paling lebar dalam badan. | Aorta keluar dari ventrikel kiri, membentuk lengkung, lalu turun.
+Petunjuk: pusing jantung dan lihat bahagian belakang.
+Darah kurang oksigen
+Darah kaya oksigen
+Tidak pasti? Anda boleh memusing jantung dan melihatnya.
+Betul
+Itu ialah: %@
+Jawapan betul: %@
+Di sini
+Soalan seterusnya
+Lihat keputusan
+%1 daripada %2 betul
+Anda menemui semuanya.
+Cari bahagian yang tersilap pada jantung, kemudian buat kuiz sekali lagi.
+Ketik satu bahagian
+Nama, tugas dan nama Latinnya muncul di sini. Buka keratan untuk melihat empat ruang dan injap.

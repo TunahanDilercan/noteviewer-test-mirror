@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<style>
+:root{--zemin:#f4f6f3;--yazi:#17211f;--soluk:#52605c;--cizgi:#cfd8d3;--kart:#fff;--cam:#0f5c4d;--dogru:#146c43;--yanlis:#b3261e;--sahne:#0c1517}
+@media(prefers-color-scheme:dark){:root{--zemin:#0c1517;--yazi:#eaf1ee;--soluk:#a5b4af;--cizgi:#2b3a3a;--kart:#152123;--cam:#7fd6bf;--dogru:#7ddba6;--yanlis:#ff9d94}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--yazi);font:1.0625rem/1.5 -apple-system,system-ui,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:ui-serif,"New York",Georgia,serif;line-height:1.12;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,6.5vw,3.5rem);font-weight:600}
+h2{font-size:1.65rem;margin:44px 0 8px}
+p{margin:0 0 12px;max-width:62ch}
+:is(h1,h2):is(:lang(ar),:lang(he),:lang(fa),:lang(ur),:lang(hi),:lang(mr),:lang(ne),:lang(bn),:lang(ta),:lang(te),:lang(kn),:lang(ml),:lang(gu),:lang(pa),:lang(or),:lang(th),:lang(km),:lang(lo),:lang(my),:lang(si),:lang(am)){letter-spacing:0;line-height:1.35}
+.duzen{display:grid}
+.sahne{position:relative;background:radial-gradient(ellipse at 50% 42%,#26393b 0,#121e20 55%,var(--sahne) 100%);color:#eef5f2;overflow:hidden}
+.bas{position:absolute;z-index:2;left:20px;right:20px;top:18px;pointer-events:none}
+.bas p{color:#b9c9c4;margin:6px 0 0;font-size:1rem}
+#kalp{display:block;width:100%;height:min(74vh,124vw);touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}
+#kalp:active{cursor:grabbing}
+#adlar{position:absolute;inset:0;pointer-events:none}
+#adlar svg{position:absolute;inset:0;width:100%;height:100%}
+#adlar span{position:absolute;font-size:.94rem;font-weight:600;line-height:1.15;color:#fff;width:max-content;min-width:min-content;max-width:9.5em;text-shadow:0 1px 6px #000,0 0 2px #000}
+#adlar .sol{text-align:right}
+#adlar .tek{background:#fff;color:#12201f;text-shadow:none;border-radius:10px;padding:7px 12px;max-width:none;box-shadow:0 6px 22px #0007}
+.dugmeler{position:absolute;z-index:2;left:0;right:0;bottom:16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:0 12px}
+button{font:inherit;color:inherit;min-height:44px;border-radius:12px;border:1px solid var(--cizgi);background:var(--kart);padding:8px 16px;cursor:pointer;font-weight:600}
+.dugmeler button{background:#ffffff1f;border-color:#ffffff40;color:#fff;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.dugmeler button[aria-pressed=true]{background:#fff;color:#12201f}
+button.ana{background:var(--cam);border-color:var(--cam);color:#fff}
+@media(prefers-color-scheme:dark){button.ana{color:#06231c}}
+button:focus-visible,summary:focus-visible,#kalp:focus-visible{outline:3px solid #f2b134;outline-offset:2px}
+.yan{padding:22px 20px 60px;max-width:760px;width:100%;margin:auto}
+#bilgi{min-height:9.5em}
+#bilgi small{display:block;color:var(--soluk);font-size:1rem;font-style:italic;margin:2px 0 8px}
+#bilgi h2{margin:0;font-size:1.9rem}
+#bilgi p{font-size:1.125rem}
+#bilgi .iyi{color:var(--dogru)}#bilgi .kotu{color:var(--yanlis)}
+.sira{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.noktalar{display:flex;gap:6px;margin:0 0 12px;padding:0;list-style:none}
+.noktalar li{flex:1;height:7px;border-radius:9px;background:var(--cizgi)}
+.noktalar .d{background:var(--dogru)}.noktalar .y{background:var(--yanlis)}.noktalar .s{background:var(--yazi)}
+summary{min-height:44px;display:flex;align-items:center;font-weight:600;cursor:pointer}
+details{border-top:1px solid var(--cizgi)}
+ol.yol{padding-inline-start:1.4em;margin:0 0 12px}ol.yol li{margin:4px 0;padding-inline-start:4px}ol.yol li::marker{font-weight:700}
+.mavi::marker{color:#2f6fd0}.kirmizi::marker{color:#d23b32}
+footer{color:var(--soluk);font-size:.94rem;border-top:1px solid var(--cizgi);margin-top:40px;padding-top:14px}
+@media(min-width:900px) and (orientation:landscape){.duzen{grid-template-columns:minmax(0,1.35fr) minmax(330px,1fr)}.sahne{position:sticky;top:0;height:100vh}#kalp{height:100vh}.yan{padding:34px 30px 60px}}
+@media(max-width:599px){#adac{display:none}}
+@media(max-width:350px){.bas p{font-size:.94rem;line-height:1.35}}
+@media(min-width:600px){#ipucu{max-width:11rem}}
+@media print{.dugmeler,.sira,.noktalar,#ipucu,details{display:none}#bilgi{min-height:0}h2{break-after:avoid;margin-top:28px}ol.yol li{break-inside:avoid}.sahne,.sahne *{-webkit-print-color-adjust:exact;print-color-adjust:exact}.sahne{position:relative;break-inside:avoid;height:auto}#kalp{height:auto}}
+</style>
+</head>
+<body>
+<main class="duzen">
+<section class="sahne" aria-label="{{stageLabel}}">
+<div class="bas"><h1>{{title}}</h1><p id="ipucu">{{hint}}</p></div>
+<canvas id="kalp" role="img" aria-label="{{canvasLabel}}"></canvas>
+<div id="adlar" aria-hidden="true"></div>
+<div class="dugmeler"><button id="kesit" aria-pressed="false">{{cut}}</button><button id="adac" aria-pressed="false">{{names}}</button><button id="akis" aria-pressed="false">{{flow}}</button></div>
+</section>
+<section class="yan">
+<div id="bilgi" aria-live="polite"></div>
+<div class="sira"><button id="basla" class="ana">{{startQuiz}}</button><button id="gec" hidden>{{showMe}}</button></div>
+<ul class="noktalar" id="noktalar" aria-hidden="true"></ul>
+<details><summary>{{listTitle}}</summary><div class="sira" id="liste"></div><div class="sira"><button id="sola">{{turnLeft}}</button><button id="saga">{{turnRight}}</button></div></details>
+<h2>{{pathTitle}}</h2>
+<p>{{pathText}}</p>
+<ol class="yol" id="yol"></ol>
+<h2>{{trapTitle}}</h2>
+<p>{{trapText}}</p>
+<footer><p>{{disclaimer}}</p><p>{{credit}}</p></footer>
+</section>
+</main>
+<script>
+(() => {
+const T = {{strings}};
+const KARE = {{frames}};
+const $ = s => document.querySelector(s), ANAHTAR = 'kalp-3b';
+let kayit = {}; try { kayit = JSON.parse(localStorage.getItem(ANAHTAR) || '{}') } catch {}
+const sakla = () => { try { localStorage.setItem(ANAHTAR, JSON.stringify(kayit)) } catch {} };
+const sakin = matchMedia('(prefers-reduced-motion: reduce)');
+const tuval = $('#kalp'), g = tuval.getContext('2d'), N = KARE.sayi;
+const mod = (a, n) => ((a % n) + n) % n;
+
+// Kareler: her açının resmi ve hangi noktanın hangi parça olduğunu söyleyen haritası.
+const yukle = src => { const i = new Image(); i.src = src; return i };
+const kume = {}; for (const k of ['dis', 'ic']) kume[k] = { parca: KARE[k].parca, resim: {}, harita: {}, veri: {} };
+const al = (k, i) => { const s = kume[k], r = KARE[k].kare[i]; if (!r) return null; if (!s.resim[i]) { s.resim[i] = yukle(r[0]); s.resim[i].onload = iste } return s.resim[i] };
+const okuyucu = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+const haritaAl = (k, i) => { const s = kume[k]; if (s.veri[i]) return s.veri[i];
+  if (!s.harita[i]) { s.harita[i] = yukle(KARE[k].kare[i][1]); s.harita[i].onload = iste }
+  const r = s.harita[i]; if (!r.complete || !r.naturalWidth) return null;
+  const w = r.naturalWidth, h = r.naturalHeight; okuyucu.canvas.width = w; okuyucu.canvas.height = h; okuyucu.drawImage(r, 0, 0);
+  const p = okuyucu.getImageData(0, 0, w, h).data, d = new Uint8Array(w * h), orta = {};
+  for (let n = 0; n < d.length; n++) { const v = p[n * 4 + 3] > 127 ? Math.round(p[n * 4] / 10) : 0; d[n] = v; if (v) { const o = orta[v] ??= [0, 0, 0]; o[0] += n % w; o[1] += n / w | 0; o[2]++ } }
+  // Çizginin ucu: parçanın ortasına en yakın kendi noktası.
+  const uc = {}; for (const v in orta) { const [x, y, a] = orta[v]; if (a < 80) continue; const cx = x / a, cy = y / a; let en = 1e9; for (let n = 0; n < d.length; n++) if (d[n] == v) { const e = (n % w - cx) ** 2 + ((n / w | 0) - cy) ** 2; if (e < en) { en = e; uc[v] = [(n % w + .5) / w, ((n / w | 0) + .5) / h, a] } } }
+  return s.veri[i] = { w, h, d, uc } };
+
+let gorunum = 'dis', aci = 0, secili = null, renk = null, akis = null, test = null;
+const kareNo = () => { const i = mod(Math.round(aci), N); if (KARE[gorunum].kare[i]) return i; return Object.keys(KARE[gorunum].kare).map(Number).sort((a, b) => Math.min(mod(a - i, N), mod(i - a, N)) - Math.min(mod(b - i, N), mod(i - b, N)))[0] };
+const sinirla = () => { if (gorunum === 'ic') { const e = KARE.sinir, a = mod(aci + N / 2, N) - N / 2; aci = Math.max(-e, Math.min(e, a)) } };
+let W = 0, H = 0, kutu = [0, 0, 1, 1];
+const olc = () => { const o = Math.min(3, devicePixelRatio || 1); W = tuval.clientWidth; H = tuval.clientHeight; tuval.width = W * o; tuval.height = H * o; g.setTransform(o, 0, 0, o, 0, 0);
+  const ust = $('.bas').offsetHeight * (W < 700 ? 1.04 : .55) + 10, alt = $('.dugmeler').offsetHeight + 26, y = Math.max(80, H - ust - alt), dar = W < 600, b = Math.min(W * (dar ? 1.3 : 1) / KARE.en, y / KARE.boy); kutu = [W / 2 - KARE.en * b * (dar ? .47 : .5), ust + (y - KARE.boy * b) / 2, KARE.en * b, KARE.boy * b] };
+let istendi = false; const iste = () => { if (!istendi) { istendi = true; requestAnimationFrame(ciz) } };
+const yumusak = (c, m, w, h) => { const u = w / m.width; c.globalAlpha = .3; for (let k = 0; k < 8; k++) c.drawImage(m, Math.cos(k * .785) * u, Math.sin(k * .785) * u, w, h); c.globalAlpha = 1 };
+const maske = document.createElement('canvas').getContext('2d'), golge = document.createElement('canvas').getContext('2d');
+let son = null;
+const ciz = zaman => { istendi = false; const i = kareNo(), r = al(gorunum, i); al(gorunum, mod(i + 1, N)); al(gorunum, mod(i - 1, N));
+  const [x, y, w, h] = kutu; if (r && r.complete && r.naturalWidth) son = r; g.clearRect(0, 0, W, H); if (!son) return;
+  g.drawImage(son, x, y, w, h);
+  const m = haritaAl(gorunum, i), no = secili && kume[gorunum].parca.indexOf(secili) + 1;
+  if (m && no && m.uc[no]) { // Seçilen parça ışıkta kalır, gerisi kararır.
+    maske.canvas.width = m.w; maske.canvas.height = m.h; const v = maske.createImageData(m.w, m.h); for (let n = 0; n < m.d.length; n++) v.data[n * 4 + 3] = m.d[n] === no ? 255 : 0; maske.putImageData(v, 0, 0);
+    const o = tuval.width / W; golge.canvas.width = w * o; golge.canvas.height = h * o; golge.imageSmoothingQuality = 'high';
+    golge.globalCompositeOperation = 'source-over'; golge.drawImage(son, 0, 0, w * o, h * o); golge.globalCompositeOperation = 'source-in'; golge.fillStyle = '#071012'; golge.fillRect(0, 0, w * o, h * o);
+    golge.globalCompositeOperation = 'destination-out'; yumusak(golge, maske.canvas, w * o, h * o); g.globalAlpha = .62; g.drawImage(golge.canvas, x, y, w, h); g.globalAlpha = 1;
+    if (renk) { golge.globalCompositeOperation = 'source-over'; golge.clearRect(0, 0, w * o, h * o); yumusak(golge, maske.canvas, w * o, h * o); golge.globalCompositeOperation = 'source-in'; golge.fillStyle = renk; golge.fillRect(0, 0, w * o, h * o); g.globalCompositeOperation = 'color'; g.globalAlpha = .9; g.drawImage(golge.canvas, x, y, w, h); g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1 } }
+  if (akis) damlalar(zaman); adlariYaz(m) };
+
+// Adlar: geniş ekranda iki yanda çizgiyle, dar ekranda yalnız seçilenin adı.
+const kutucuk = $('#adlar'); let yazilan = '';
+const adlariYaz = m => { const hepsi = $('#adac').getAttribute('aria-pressed') === 'true' && W >= 600, p = kume[gorunum].parca;
+  const goster = m ? p.map((ad, k) => [ad, m.uc[k + 1]]).filter(([ad, u]) => u && T.parts[ad] && (hepsi ? u[2] > 340 && ad !== 'papillaryRight' : ad === secili) && !(test && test.cevap == null)) : [];
+  const anahtar = [gorunum, kareNo(), W, H, hepsi, goster.map(a => a[0]).join()].join('|'); if (anahtar === yazilan) return; yazilan = anahtar;
+  const [x, y, w, h] = kutu, NS = 'http://www.w3.org/2000/svg', s = document.createElementNS(NS, 'svg'); kutucuk.replaceChildren(s);
+  const cizgi = (x1, y1, x2, y2) => { for (const [k, r] of [[4, '#0009'], [1.8, '#fff']]) { const l = document.createElementNS(NS, 'path'); l.setAttribute('d', `M${x1} ${y1}L${x2} ${y2}`); l.setAttribute('stroke', r); l.setAttribute('stroke-width', k); s.append(l) } const c = document.createElementNS(NS, 'circle'); c.setAttribute('cx', x1); c.setAttribute('cy', y1); c.setAttribute('r', 4); c.setAttribute('fill', '#fff'); c.setAttribute('stroke', '#0009'); s.append(c) };
+  const yaz = (ad, sinif) => { const e = document.createElement('span'); e.textContent = (sinif !== 'tek' && T.short[ad]) || T.parts[ad][0]; e.className = sinif; kutucuk.append(e); return e };
+  if (!hepsi) { for (const [ad, u] of goster) { const px = x + u[0] * w, py = y + u[1] * h, e = yaz(ad, 'tek'), b = e.offsetWidth, sola = px > W / 2, ex = Math.max(8, Math.min(W - b - 8, sola ? px - b - 34 : px + 34)), ey = Math.max(8, py - 62); e.style.left = ex + 'px'; e.style.top = ey + 'px'; cizgi(px, py, sola ? Math.min(px, ex + b - 14) : Math.max(px, ex + 14), ey + e.offsetHeight) } return }
+  const ys = goster.map(([ad, u]) => ({ ad, px: x + u[0] * w, py: y + u[1] * h })), orta = [...ys].sort((a, b) => a.px - b.px), yari = Math.ceil(ys.length / 2);
+  const bas = $('.bas').offsetHeight + 34, son = H - $('.dugmeler').offsetHeight - 40;
+  // Bir satır aralığında kalbin sol ve sağ sınırı: ad kalbin üstüne binmez, yanındaki boşluğa sığar.
+  const sinirlar = (t, b) => { let sol = m.w, sag = 0; for (let j = Math.max(0, (t - y) / h * m.h | 0); j < Math.min(m.h, (t + b - y) / h * m.h); j++) for (let i = 0; i < m.w; i++) if (m.d[j * m.w + i]) { if (i < sol) sol = i; if (i > sag) sag = i } return sol > sag ? [W / 2, W / 2] : [x + sol / m.w * w, x + sag / m.w * w] };
+  [orta.slice(0, yari), orta.slice(yari)].forEach((l, sag) => { l.sort((a, b) => a.py - b.py); const es = l.map(o => [o, yaz(o.ad, sag ? 'sag' : 'sol')]); let yer = [];
+    const oda = k => { const [a, b] = sinirlar(yer[k] - 6, es[k][1].offsetHeight + 12); return (sag ? W - b : a) - 34 };
+    const diz = () => { let alt = bas; yer = es.map(([o, e]) => { const t = Math.max(alt, o.py - e.offsetHeight / 2); alt = t + e.offsetHeight + 10; return t }); let sinir = son; for (let k = es.length - 1; k >= 0; k--) { yer[k] = Math.min(yer[k], sinir - es[k][1].offsetHeight); sinir = yer[k] - 10 } };
+    diz(); es.forEach(([, e], k) => { e.style.maxWidth = `min(9.5em, ${Math.max(40, oda(k))}px)` }); diz();
+    es.forEach(([o, e], k) => { const en = e.offsetWidth, ic = Math.max(en + 14, Math.min(oda(k) + 14, W * .2)); e.style.top = yer[k] + 'px'; e.style.left = (sag ? W - ic : ic - en) + 'px'; cizgi(o.px, o.py, sag ? W - ic - 8 : ic + 8, yer[k] + e.offsetHeight / 2) }) }) };
+
+const bilgi = (baslik, alt, metin, sinif) => { const b = $('#bilgi'); b.replaceChildren(); const h = document.createElement('h2'); h.textContent = baslik; if (sinif) h.className = sinif; b.append(h); if (alt) { const s = document.createElement('small'); s.textContent = alt; b.append(s) } const p = document.createElement('p'); p.textContent = metin; b.append(p) };
+const sec = ad => { secili = ad; const q = T.parts[ad]; if (q) bilgi(q[0], q[1], q[2]); iste() };
+const donus = hedef => { const bas = aci, fark = mod(hedef - aci + N / 2, N) - N / 2; if (sakin.matches || Math.abs(fark) < .5) { aci = hedef; iste(); return } const t0 = performance.now(), sure = 260 + Math.abs(fark) * 55; const adim = t => { const k = Math.min(1, (t - t0) / sure), e = 1 - (1 - k) ** 3; aci = bas + fark * e; iste(); if (k < 1 && !tutulan) requestAnimationFrame(adim) }; requestAnimationFrame(adim) };
+const gec = (yeni, hedef) => { if (gorunum !== yeni) { gorunum = yeni; sinirla(); $('#kesit').setAttribute('aria-pressed', yeni === 'ic') } if (hedef != null) donus(hedef); iste() };
+const bul = ad => { const v = T.view[ad] || ['dis', 0]; gec(v[0], v[1]) };
+
+// Parmakla çevirme ve dokunma.
+let tutulan = null;
+tuval.addEventListener('pointerdown', e => { tutulan = { x: e.clientX, y: e.clientY, aci, tasindi: false } ; try { tuval.setPointerCapture(e.pointerId) } catch {} });
+tuval.addEventListener('pointermove', e => { if (!tutulan) return; const f = e.clientX - tutulan.x; if (Math.abs(f) > 6) tutulan.tasindi = true; if (tutulan.tasindi) { aci = tutulan.aci - f / W * N * .55; sinirla(); iste() } });
+const birak = e => { const t = tutulan; tutulan = null; if (!t || t.tasindi || e.type !== 'pointerup') return; const k = tuval.getBoundingClientRect(); dokun(e.clientX - k.left, e.clientY - k.top) };
+tuval.addEventListener('pointerup', birak); tuval.addEventListener('pointercancel', birak);
+const parcaBul = (px, py) => { const m = haritaAl(gorunum, kareNo()); if (!m) return null; const [x, y, w, h] = kutu, a = (px - x) / w * m.w, b = (py - y) / h * m.h; let en = null, uz = (22 / w * m.w) ** 2;
+  const ic = (a | 0) >= 0 && (a | 0) < m.w && (b | 0) >= 0 && (b | 0) < m.h && m.d[(b | 0) * m.w + (a | 0)]; if (ic) return kume[gorunum].parca[ic - 1];
+  for (let j = Math.max(0, b - 14 | 0); j < Math.min(m.h, b + 14); j++) for (let i = Math.max(0, a - 14 | 0); i < Math.min(m.w, a + 14); i++) { const v = m.d[j * m.w + i], q = (i - a) ** 2 + (j - b) ** 2; if (v && q < uz) { uz = q; en = v } } return en && kume[gorunum].parca[en - 1] };
+const dokun = (x, y) => { const ad = parcaBul(x, y); if (test) { if (ad && test.cevap == null) cevapla(ad); return } akisDur(); renk = null; if (ad) sec(ad); else { secili = null; bosBilgi(); iste() } };
+window.kalpParca = parcaBul;
+
+// Kan akışı: kesitin üstünde damlalar ve sırayla parlayan duraklar.
+const YOL = KARE.yol; const egri = (n, t) => { const p = YOL[n], u = t * (p.length - 1), k = Math.min(p.length - 2, u | 0), f = u - k, P = j => p[Math.max(0, Math.min(p.length - 1, j))], c = e => .5 * (2 * P(k)[e] + (P(k + 1)[e] - P(k - 1)[e]) * f + (2 * P(k - 1)[e] - 5 * P(k)[e] + 4 * P(k + 1)[e] - P(k + 2)[e]) * f * f + (3 * P(k)[e] - P(k - 1)[e] - 3 * P(k + 1)[e] + P(k + 2)[e]) * f ** 3); return [c(0), c(1), P(k)[2] * (1 - f) + P(k + 1)[2] * f] };
+const damlalar = zaman => { if (kareNo() !== 0 || gorunum !== 'ic') { iste(); return } const [x, y, w, h] = kutu, t = sakin.matches ? 0 : zaman / 1000;
+  YOL.forEach((_, n) => { for (let i = 0; i < 26; i++) { const u = mod(i / 26 + t * .16 + .012 * Math.sin(t * 7.5 + i), 1), [a, b, s] = egri(n, u); g.globalAlpha = s; g.beginPath(); g.arc(x + a * w, y + b * h, Math.max(3, w * .009), 0, 7); g.fillStyle = KARE.yolRenk[n]; g.fill(); g.lineWidth = 1.4; g.strokeStyle = '#ffffffb0'; g.stroke() } }); g.globalAlpha = 1; if (!sakin.matches) iste() };
+const akisDur = () => { if (!akis) return; clearInterval(akis.saat); akis = null; $('#akis').setAttribute('aria-pressed', false); iste() };
+const akisAdim = () => { const d = T.path[akis.n % T.path.length]; akis.n++; secili = null; const q = T.parts[d[0]]; bilgi(`${(akis.n - 1) % T.path.length + 1}. ${q[0]}`, d[1] === 'blue' ? T.lowOxygen : T.highOxygen, d[2]); iste() };
+$('#akis').onclick = () => { if (akis) { akisDur(); bosBilgi(); return } testiBitir(); renk = null; akis = { n: 0 }; $('#akis').setAttribute('aria-pressed', true); gec('ic', 0); akisAdim(); akis.saat = setInterval(akisAdim, 3400) };
+$('#kesit').onclick = () => { akisDur(); gec(gorunum === 'ic' ? 'dis' : 'ic', gorunum === 'ic' ? null : 0) };
+$('#adac').onclick = e => { const a = e.target.getAttribute('aria-pressed') !== 'true'; e.target.setAttribute('aria-pressed', a); yazilan = ''; iste() };
+$('#sola').onclick = () => { aci -= 2; sinirla(); iste() }; $('#saga').onclick = () => { aci += 2; sinirla(); iste() };
+
+// Test: cevap kalbin üstünde verilir.
+const nokta = () => { $('#noktalar').replaceChildren(...T.quiz.map((_, i) => { const l = document.createElement('li'), c = kayit.cevap?.[i]; l.className = c === 1 ? 'd' : c === 0 ? 'y' : test && test.n === i ? 's' : ''; return l })) };
+const soruGoster = () => { const s = T.quiz[test.n]; test.cevap = null; secili = null; renk = null; bilgi(s[0], `${test.n + 1} / ${T.quiz.length}`, s[4] || T.tapHint); $('#basla').hidden = true; $('#gec').hidden = false; nokta(); gec(s[2], s[3]) };
+const kucuk = t => T.keepCapitals ? t : t[0].toLocaleLowerCase(document.documentElement.lang) + t.slice(1);
+const cevapla = ad => { const s = T.quiz[test.n], iyi = s[1].includes(ad); test.cevap = ad; kayit.cevap[test.n] = iyi ? 1 : 0; sakla(); renk = iyi ? '#35d07f' : null; secili = s[1][0]; const v = T.view[s[1][0]]; const m = haritaAl(gorunum, kareNo()); if (!iyi && m && !m.uc[kume[gorunum].parca.indexOf(secili) + 1]) gec(v[0], v[1]); if (!iyi) renk = '#35d07f';
+  bilgi(iyi ? T.right : ad ? T.wrong.replace('%@', kucuk(T.parts[ad]?.[0] ?? ad)) : T.here, iyi || !ad ? T.parts[s[1][0]][0] : T.answer.replace('%@', kucuk(T.parts[s[1][0]][0])), s[5], iyi ? 'iyi' : ad ? 'kotu' : ''); $('#gec').hidden = true; $('#basla').hidden = false; $('#basla').textContent = test.n + 1 < T.quiz.length ? T.next : T.finish; nokta(); iste() };
+const testiBitir = () => { test = null; renk = null; $('#basla').hidden = false; $('#gec').hidden = true; $('#basla').textContent = T.startQuiz; nokta() };
+$('#gec').onclick = () => cevapla('');
+$('#basla').onclick = () => { akisDur(); if (!test) { test = { n: 0 }; kayit.cevap = {}; soruGoster(); return } if (test.n + 1 < T.quiz.length) { test.n++; soruGoster(); return } const d = Object.values(kayit.cevap).filter(Boolean).length; testiBitir(); secili = null; bilgi(T.score.replace('%1', d).replace('%2', T.quiz.length), '', d === T.quiz.length ? T.perfect : T.tryAgain); iste() };
+
+const bosBilgi = () => bilgi(T.welcome, '', T.welcomeText);
+for (const ad of Object.keys(T.parts)) { const b = document.createElement('button'); b.textContent = T.parts[ad][0]; b.onclick = () => { if (test && test.cevap == null) { cevapla(ad); return } if (test) testiBitir(); akisDur(); renk = null; bul(ad); sec(ad) }; $('#liste').append(b) }
+for (const [ad, r, m] of T.path) { const l = document.createElement('li'); l.className = r === 'blue' ? 'mavi' : 'kirmizi'; const b = document.createElement('b'); b.textContent = T.parts[ad][0]; l.append(b, ': ' + m); $('#yol').append(l) }
+bosBilgi(); nokta(); new ResizeObserver(() => { olc(); yazilan = ''; iste() }).observe(tuval); olc();
+for (let i = 0; i < N; i++) setTimeout(() => al('dis', i), 60 * i);
+for (const i in KARE.ic.kare) setTimeout(() => al('ic', i), 1600);
+if (!sakin.matches) { aci = -N * .16; setTimeout(() => donus(0), 450) }
+iste();
+})();
+</script>
+</body>
+</html>

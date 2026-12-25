@@ -12,9 +12,12 @@ enum UITestInkSeed {
 
   static func seedIfRequested(session: InkSession, directory: URL) async {
     if UITestSupport.writesByHand, session.drawing(page: 0) == nil, let copy = session.workingCopy {
-      let drawing = UITestHandwriting.drawing(
-        pageWidth: copy.pageSize.width,
-        isRightToLeft: Locale.current.language.characterDirection == .rightToLeft)
+      let drawing =
+        UITestSupport.writesOnHeart
+        ? UITestHandwriting.heart(pageWidth: copy.pageSize.width)
+        : UITestHandwriting.drawing(
+          pageWidth: copy.pageSize.width,
+          isRightToLeft: Locale.current.language.characterDirection == .rightToLeft)
       session.update(page: 0, drawing: drawing.dataRepresentation(), from: UUID())
     }
     guard UITestSupport.seedsRecoveredInk, !didSeed, let copy = session.workingCopy else {

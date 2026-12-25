@@ -6,16 +6,16 @@ final class StorePictureTests: ScreenTourCase {
   /// Title and folder of the notes in the library. Other languages show the English ones.
   private static let libraries: [String: [(title: String, folder: String)]] = [
     "en": [
-      ("The Heart and Blood Flow", "Biology"), ("Derivatives: the Slope of a Curve", "Math"),
+      ("Photosynthesis", "Biology"), ("Derivatives: the Slope of a Curve", "Math"),
       ("Logic Gates", "Computing"), ("The First 36 Elements", "Chemistry"),
       ("Supply and Demand", "Economics"),
     ],
     "tr": [
-      ("Kalp ve Kan Dolaşımı", "Biyoloji"), ("Türev: Teğetin Eğimi", "Matematik"),
+      ("Fotosentez", "Biyoloji"), ("Türev: Teğetin Eğimi", "Matematik"),
       ("Mantık Kapıları", "Bilişim"), ("İlk 36 Element", "Kimya"), ("Arz ve Talep", "Ekonomi"),
     ],
     "de": [
-      ("Herz und Blutkreislauf", "Biologie"), ("Ableitung: Steigung einer Kurve", "Mathe"),
+      ("Fotosynthese", "Biologie"), ("Ableitung: Steigung einer Kurve", "Mathe"),
       ("Logikgatter", "Informatik"), ("Die ersten 36 Elemente", "Chemie"),
       ("Angebot und Nachfrage", "Wirtschaft"),
     ],
@@ -27,21 +27,38 @@ final class StorePictureTests: ScreenTourCase {
     let languages = named.split(separator: " ").map(String.init)
     try XCTSkipIf(languages.isEmpty, "no languages named")
     for language in languages {
-      XCTContext.runActivity(named: language) { _ in
-        writing(in: language)
-        answer(in: language)
+      try XCTContext.runActivity(named: language) { _ in
+        try answer(in: language)
+        try write(in: language)
+        try library(in: language)
         darkPage(in: language)
       }
     }
   }
 
-  /// The note written on, the library with its handwriting mark, then the share sheet with
-  /// the PDF.
+  /// The quiz on the cut heart: its first question asks for the left ventricle.
   @MainActor
-  private func writing(in language: String) {
-    let app = openSample(in: language, extra: ["-UITestHandwriting"])
-    let title = app.webViews.staticTexts.firstMatch.label
-    toggleSidebar(in: app)
+  private func answer(in language: String) throws {
+    let app = try openHeart(in: language, extra: ["-UITestHideSidebar"])
+    let page = app.webViews.firstMatch
+    // The stage's buttons come first: cut, names (iPad only) and blood flow; then the quiz.
+    let isPad = UIDevice.current.userInterfaceIdiom == .pad
+    page.buttons.element(boundBy: isPad ? 3 : 2).tap()
+    pause()
+    let heart = page.images.firstMatch
+    XCTAssertTrue(heart.waitForExistence(timeout: 15))
+    heart.coordinate(withNormalizedOffset: CGVector(dx: 0.63, dy: 0.5)).tap()
+    pause()
+    picture(of: app, "store-\(language)-1-answer")
+  }
+
+  /// The cut heart written on, then the share sheet with the PDF.
+  @MainActor
+  private func write(in language: String) throws {
+    let app = try openHeart(
+      in: language, extra: ["-UITestHideSidebar", "-UITestHandwriting", "-UITestHeart"])
+    app.webViews.firstMatch.buttons.element(boundBy: 0).tap()
+    pause()
     app.writeMode.tap()
     let strokes = app.descendants(matching: .any)["ink.strokes"].firstMatch
     XCTAssertTrue(strokes.waitForExistence(timeout: 60))
@@ -49,21 +66,6 @@ final class StorePictureTests: ScreenTourCase {
       Poll.until(timeout: 30) { (strokes.value as? String) != "0" }, "the handwriting is there")
     pause()
     picture(of: app, "store-\(language)-2-write")
-
-    if UIDevice.current.userInterfaceIdiom == .pad {
-      toggleSidebar(in: app)
-      pause()
-      picture(of: app, "store-\(language)-3-library")
-      toggleSidebar(in: app)
-    } else {
-      app.navigationBars.buttons.element(boundBy: 0).tap()
-      XCTAssertTrue(app.buttons["library.add"].waitForExistence(timeout: 30))
-      pause()
-      picture(of: app, "store-\(language)-3-library")
-      // By its title: the first cell is the "Today" heading.
-      app.cells.staticTexts[title].firstMatch.tap()
-      XCTAssertTrue(app.writeMode.waitUntilSelected(), "opens showing the writing")
-    }
 
     let share = app.buttons["ink.shareMarked"]
     if !share.exists { app.buttons["reader.more"].firstMatch.tap() }
@@ -74,42 +76,23 @@ final class StorePictureTests: ScreenTourCase {
     picture(of: app, "store-\(language)-4-share")
   }
 
-  /// The first question of the quiz answered right (its first answer is the right one).
+  /// iPhone: the list of notes. iPad: the list beside the open heart.
   @MainActor
-  private func answer(in language: String) {
-    let app = openSample(in: language)
-    toggleSidebar(in: app)
-    let page = app.webViews.firstMatch
-    let answer = page.buttons.element(boundBy: 0)
-    XCTAssertTrue(answer.waitForExistence(timeout: 30))
-    // The question in the middle of the screen, away from the bars.
-    for _ in 0..<8 where answer.frame.midY > app.frame.height * 0.55 {
-      let start = page.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.6))
-      start.press(
-        forDuration: 0.05,
-        thenDragTo: page.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.45)),
-        withVelocity: .slow, thenHoldForDuration: 0.3)
+  private func library(in language: String) throws {
+    let app = try openHeart(in: language)
+    if UIDevice.current.userInterfaceIdiom != .pad {
+      app.navigationBars.buttons.element(boundBy: 0).tap()
+      XCTAssertTrue(app.buttons["library.add"].waitForExistence(timeout: 30))
     }
-    answer.tap()
-    let feedback = page.staticTexts.matching(NSPredicate(format: "label BEGINSWITH '✓'"))
-    XCTAssertTrue(feedback.firstMatch.waitForExistence(timeout: 15), "the answer is right")
     pause()
-    picture(of: app, "store-\(language)-1-answer")
+    picture(of: app, "store-\(language)-3-library")
   }
 
+  /// The sample note in the dark.
   @MainActor
   private func darkPage(in language: String) {
-    let app = openSample(in: language, extra: ["-UITestDark"])
-    pause()
-    picture(of: app, "store-\(language)-5-dark")
-  }
-
-  @MainActor
-  private func openSample(in language: String, extra: [String] = []) -> XCUIApplication {
-    let notes = Self.libraries[language] ?? Self.libraries["en"] ?? []
-    let lines = notes.map { "\($0.title)|\($0.folder)" }.joined(separator: "\n")
     let app = launch(
-      ["-UITestSeedNotes", Data(lines.utf8).base64EncodedString()] + extra, language: language,
+      ["-UITestSeedNotes", seeds(for: language), "-UITestDark"], language: language,
       locale: language)
     let add = app.buttons["library.add"]
     XCTAssertTrue(add.waitForExistence(timeout: 60))
@@ -119,20 +102,30 @@ final class StorePictureTests: ScreenTourCase {
     XCTAssertTrue(sample.waitForExistence(timeout: 30))
     sample.tap()
     XCTAssertTrue(app.webViews.staticTexts.firstMatch.waitForExistence(timeout: 60))
+    pause()
+    picture(of: app, "store-\(language)-5-dark")
+  }
+
+  /// The heart note in this language, handed over like "Open in". `pictures.yml` builds the
+  /// notes with `samples/heart/build_all.py` and names their folder.
+  @MainActor
+  private func openHeart(in language: String, extra: [String] = []) throws -> XCUIApplication {
+    let folder = try XCTUnwrap(
+      ProcessInfo.processInfo.environment["HEART_NOTES"], "no folder of heart notes named")
+    let path = "\(folder)/\(language).html"
+    XCTAssertTrue(FileManager.default.fileExists(atPath: path), "no heart note: \(path)")
+    let app = launch(
+      ["-UITestSeedNotes", seeds(for: language), "-UITestOpenPath", path] + extra,
+      language: language, locale: language)
+    XCTAssertTrue(app.webViews.buttons.firstMatch.waitForExistence(timeout: 60))
+    pause()
     return app
   }
 
-  /// iPad: without the library beside it the note gets the whole width.
-  @MainActor
-  private func toggleSidebar(in app: XCUIApplication) {
-    guard UIDevice.current.userInterfaceIdiom == .pad else { return }
-    let toggle = app.buttons["ToggleSidebar"].firstMatch
-    if toggle.waitForExistence(timeout: 5) {
-      toggle.tap()
-    } else {
-      // The system names this button; the picture is still useful without the tap.
-      add(XCTAttachment(string: app.navigationBars.debugDescription))
-    }
+  private func seeds(for language: String) -> String {
+    let notes = Self.libraries[language] ?? Self.libraries["en"] ?? []
+    let lines = notes.map { "\($0.title)|\($0.folder)" }.joined(separator: "\n")
+    return Data(lines.utf8).base64EncodedString()
   }
 
   /// Animations end and previews load before the picture.

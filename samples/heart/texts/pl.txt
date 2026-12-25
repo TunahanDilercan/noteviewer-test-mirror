@@ -1,0 +1,70 @@
+Serce
+Obracaj palcem. Dotknij dowolnej części.
+Trójwymiarowe serce
+Serce, które możesz obracać. Lista części znajduje się niżej.
+Pokaż przekrój
+Pokaż nazwy
+Przepływ krwi
+Rozwiąż quiz na sercu
+Pokaż mi
+Lista części i przyciski obrotu
+Obróć w lewo
+Obróć w prawo
+Droga krwi
+Krew wracająca z ciała wpływa po prawej stronie, płynie do płuc i z powrotem, a potem wypływa po lewej stronie do całego ciała. Prawa strona serca jest po twojej lewej, bo patrzysz na osobę stojącą przodem do ciebie.
+O to lubią pytać na sprawdzianie
+Tętnica płucna prowadzi krew ubogą w tlen, a żyły płucne krew bogatą w tlen. Nazwa naczynia zależy od kierunku, a nie od krwi: tętnice wychodzą z serca, żyły do niego wracają.
+Do nauki, nie do stawiania diagnozy. Na przekroju obie komory otwarto w różnych płaszczyznach, aby pokazać naraz wszystkie cztery jamy. Ściany komór odtworzono na podstawie wielkości jam.
+Model 3D: {model}. Zmieniony na potrzeby tej notatki: części wybrano, wygładzono, przecięto i pokolorowano.
+Mięśnie brodawkowate
+Prawy przedsionek | Zbiera ubogą w tlen krew wracającą z ciała. Uchodzą do niego dwie żyły główne i główna żyła samego serca.
+Zastawka trójdzielna | Leży między prawym przedsionkiem a prawą komorą i zwykle ma trzy płatki. Zamyka się, gdy komora się kurczy, dzięki czemu krew nie wraca do przedsionka.
+Prawa komora | Pompuje krew do płuc. Droga jest krótka, a ciśnienie niskie, dlatego jej ściana jest cieńsza niż ściana lewej komory. Tworzy większą część przodu serca.
+Zastawka pnia płucnego | Ma trzy płatki w kształcie półksiężyca. Nie pozwala krwi wysłanej do płuc wrócić do prawej komory.
+Tętnica płucna | Prowadzi krew ubogą w tlen do płuc i dzieli się na gałąź prawą i lewą. Jest tętnicą, bo wychodzi z serca.
+Żyły płucne | Zwykle są cztery. Prowadzą do lewego przedsionka krew, która pobrała tlen w płucach.
+Lewy przedsionek | Napełnia się bogatą w tlen krwią z płuc. Tworzy większą część tyłu serca, dlatego z przodu prawie go nie widać.
+Zastawka mitralna | Leży między lewym przedsionkiem a lewą komorą i ma dwa płatki. Nazywa się ją też zastawką dwudzielną.
+Lewa komora | Wysyła krew przez aortę do całego ciała. Wytwarza najwyższe ciśnienie, dlatego ma najgrubszą ścianę. Należy do niej koniuszek serca.
+Zastawka aortalna | Ma trzy płatki w kształcie półksiężyca. Nie pozwala krwi wysłanej do aorty wrócić do lewej komory.
+Aorta | Najszersza tętnica ciała. Rozprowadza po całym ciele bogatą w tlen krew z lewej komory.
+Przegroda międzykomorowa | Oddziela prawą komorę od lewej, dzięki czemu krew uboga i bogata w tlen się nie mieszają.
+Mięśnie brodawkowate (prawe) | Łączą się z płatkami zastawki cienkimi strunami. Napinają się, gdy komora się kurczy, i nie pozwalają zastawce wywinąć się do przedsionka.
+Mięśnie brodawkowate (lewe) | Łączą się z zastawką mitralną cienkimi strunami. Napinają się, gdy komora się kurczy, i nie pozwalają zastawce wywinąć się do przedsionka.
+Żyła główna górna | Prowadzi do prawego przedsionka krew z głowy, rąk i górnej części klatki piersiowej.
+Żyła główna dolna | Prowadzi do prawego przedsionka krew z brzucha i nóg.
+Tętnice wieńcowe | Odżywiają sam mięsień sercowy. Odchodzą od samego początku aorty, tuż nad zastawką aortalną.
+Żyły serca | Zbierają krew, która odżywiła mięsień sercowy. Większość trafia do prawego przedsionka przez zatokę wieńcową z tyłu serca.
+Krew wraca z ciała dwiema dużymi żyłami.
+Tu zbiera się powracająca krew.
+Zastawka się otwiera i krew wpływa do komory.
+Kurczy się i tłoczy krew do płuc.
+Krew płynie do płuc i pobiera tlen.
+Krew bogata w tlen wraca do serca.
+Tu zbiera się krew z płuc.
+Zastawka się otwiera i krew wpływa do komory.
+Tu skurcz jest najsilniejszy.
+Krew rozchodzi się po całym ciele.
+Dotknij jamy, która wysyła krew do całego ciała. | Lewa komora wysyła krew najdłuższą drogą, dlatego jej ściana jest najgrubsza.
+Dotknij zastawki między prawym przedsionkiem a prawą komorą. | Nazwa mówi o budowie: zastawka trójdzielna ma zwykle trzy płatki.
+Dotknij naczynia, które prowadzi krew ubogą w tlen do płuc. | Płynie w niej krew uboga w tlen, ale wychodzi z serca, więc jest tętnicą.
+Dotknij jednego z naczyń odżywiających sam mięsień sercowy. | Gdy tętnica wieńcowa się zatka, część mięśnia sercowego nie dostaje tlenu. Tak powstaje większość zawałów serca.
+Dotknij ściany oddzielającej obie komory. | Ta ściana nie pozwala mieszać się krwi ubogiej i bogatej w tlen.
+Którą jamę najpierw wypełnia krew z płuc? Znajdź ją i dotknij. | Lewy przedsionek leży z tyłu. Uchodzą do niego żyły płucne.
+Dotknij jednego z mięśni, które strunami trzymają płatki zastawki. | Mięśnie brodawkowate nie otwierają zastawki. Nie pozwalają płatkom się wywinąć, gdy komora się kurczy.
+Dotknij najszerszej tętnicy ciała. | Aorta wychodzi z lewej komory, tworzy łuk i biegnie w dół.
+Wskazówka: obróć serce i spójrz na tył.
+Krew uboga w tlen
+Krew bogata w tlen
+Nie masz pewności? Możesz obrócić serce i sprawdzić.
+Dobrze
+To jest: %@
+Poprawna odpowiedź: %@
+To tutaj
+Następne pytanie
+Zobacz wynik
+Dobrze: %1 z %2
+Udało ci się znaleźć wszystko.
+Poszukaj na sercu tego, co poszło źle, i rozwiąż quiz jeszcze raz.
+Dotknij dowolnej części
+Tu pojawią się nazwa, zadanie i nazwa łacińska. Otwórz przekrój, aby zobaczyć cztery jamy i zastawki.

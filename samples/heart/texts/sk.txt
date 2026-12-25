@@ -1,0 +1,70 @@
+Srdce
+Otáčaj prstom. Ťukni na niektorú časť.
+Trojrozmerné srdce
+Srdce, ktorým môžeš otáčať. Zoznam častí je nižšie.
+Otvoriť rez
+Zobraziť názvy
+Tok krvi
+Spustiť kvíz na srdci
+Ukázať
+Zoznam častí a tlačidlá na otáčanie
+Otočiť doľava
+Otočiť doprava
+Cesta krvi
+Krv z tela priteká vpravo, ide do pľúc a späť a vľavo odchádza do celého tela. Pravá strana srdca je od teba vľavo, lebo sa na človeka pozeráš spredu.
+Na toto sa na skúške pýtajú
+Pľúcna tepna vedie krv chudobnú na kyslík, pľúcne žily krv bohatú na kyslík. Cieva sa volá podľa smeru, nie podľa krvi: tepny vedú od srdca, žily k srdcu.
+Na učenie, nie na určenie diagnózy. Na reze sú obe komory otvorené v rôznych rovinách, aby bolo naraz vidieť všetky štyri dutiny. Steny komôr sú vytvorené podľa veľkosti dutín.
+3D model: {model}. Pre túto poznámku upravené: časti boli vybrané, vyhladené, rozrezané a zafarbené.
+Papilárne svaly
+Pravá predsieň | Zbiera krv chudobnú na kyslík, ktorá sa vracia z tela. Ústia do nej obe duté žily a hlavná žila samotného srdca.
+Trojcípa chlopňa | Leží medzi pravou predsieňou a pravou komorou a zvyčajne má tri cípy. Zatvorí sa, keď sa komora stiahne, takže sa krv nevracia do predsiene.
+Pravá komora | Pumpuje krv do pľúc. Cesta je krátka a tlak nízky, preto má tenšiu stenu ako ľavá komora. Tvorí väčšinu prednej strany srdca.
+Pľúcna chlopňa | Má tri polmesiačikovité cípy. Bráni krvi odoslanej do pľúc vrátiť sa do pravej komory.
+Pľúcna tepna | Vedie krv chudobnú na kyslík do pľúc a delí sa na pravú a ľavú vetvu. Je to tepna, lebo vedie od srdca.
+Pľúcne žily | Zvyčajne sú štyri. Vedú do ľavej predsiene krv, ktorá v pľúcach prijala kyslík.
+Ľavá predsieň | Plní sa krvou z pľúc bohatou na kyslík. Tvorí väčšinu zadnej strany srdca, preto ju spredu takmer nevidno.
+Mitrálna chlopňa | Leží medzi ľavou predsieňou a ľavou komorou a má dva cípy. Volá sa aj dvojcípa chlopňa.
+Ľavá komora | Posiela krv aortou do celého tela. Vytvára najvyšší tlak, preto má najhrubšiu stenu. Patrí k nej srdcový hrot.
+Aortálna chlopňa | Má tri polmesiačikovité cípy. Bráni krvi odoslanej do aorty vrátiť sa do ľavej komory.
+Aorta | Najširšia tepna tela. Rozvádza krv bohatú na kyslík z ľavej komory do celého tela.
+Medzikomorová priehradka | Oddeľuje pravú a ľavú komoru, aby sa krv chudobná a bohatá na kyslík nemiešala.
+Papilárne svaly (vpravo) | S cípmi chlopne ich spájajú tenké šľašinky. Napnú sa, keď sa komora stiahne, a bránia chlopni prevrátiť sa do predsiene.
+Papilárne svaly (vľavo) | S mitrálnou chlopňou ich spájajú tenké šľašinky. Napnú sa, keď sa komora stiahne, a bránia chlopni prevrátiť sa do predsiene.
+Horná dutá žila | Vedie do pravej predsiene krv z hlavy, rúk a hornej časti hrudníka.
+Dolná dutá žila | Vedie do pravej predsiene krv z brucha a nôh.
+Vencovité tepny | Vyživujú samotný srdcový sval. Odstupujú hneď na začiatku aorty, tesne nad aortálnou chlopňou.
+Srdcové žily | Zbierajú krv, ktorá vyživila srdcový sval. Väčšina priteká do pravej predsiene vencovitým splavom na zadnej strane srdca.
+Krv sa z tela vracia dvoma veľkými žilami.
+Tu sa zhromažďuje vracajúca sa krv.
+Chlopňa sa otvorí a krv tečie do komory.
+Stiahne sa a vytlačí krv do pľúc.
+Krv ide do pľúc a prijme kyslík.
+Krv bohatá na kyslík sa vracia do srdca.
+Tu sa zhromažďuje krv z pľúc.
+Chlopňa sa otvorí a krv tečie do komory.
+Tu je stiahnutie najsilnejšie.
+Krv sa rozteká do celého tela.
+Ťukni na dutinu, ktorá posiela krv do celého tela. | Ľavá komora posiela krv najdlhšou cestou, preto má najhrubšiu stenu.
+Ťukni na chlopňu medzi pravou predsieňou a pravou komorou. | Názov prezrádza stavbu: trojcípa chlopňa má zvyčajne tri cípy.
+Ťukni na cievu, ktorá vedie krv chudobnú na kyslík do pľúc. | Jej krv má málo kyslíka, ale vedie od srdca, takže je to tepna.
+Ťukni na jednu z ciev, ktoré vyživujú samotný srdcový sval. | Keď sa vencovitá tepna upchá, časť srdcového svalu nedostáva kyslík. Tak vzniká väčšina infarktov.
+Ťukni na stenu, ktorá oddeľuje obe komory. | Táto stena bráni miešaniu krvi chudobnej a bohatej na kyslík.
+Ktorú dutinu naplní krv z pľúc ako prvú? Nájdi ju a ťukni na ňu. | Ľavá predsieň leží vzadu. Ústia do nej pľúcne žily.
+Ťukni na jeden zo svalov, ktoré držia cípy chlopne šľašinkami. | Papilárne svaly chlopňu neotvárajú. Bránia cípom prevrátiť sa, keď sa komora sťahuje.
+Ťukni na najširšiu tepnu tela. | Aorta vychádza z ľavej komory, tvorí oblúk a vedie nadol.
+Pomôcka: otoč srdce a pozri sa zozadu.
+Krv chudobná na kyslík
+Krv bohatá na kyslík
+Nevieš naisto? Môžeš srdce otočiť a pozrieť sa.
+Správne
+Toto je: %@
+Správna odpoveď: %@
+Tu to je
+Ďalšia otázka
+Zobraziť výsledok
+Správne %1 z %2
+Všetko sa ti podarilo nájsť.
+Nájdi na srdci to, čo nevyšlo, a spusti kvíz znova.
+Ťukni na niektorú časť
+Tu sa ukáže názov, úloha a latinský názov. Otvor rez a uvidíš štyri dutiny a chlopne.

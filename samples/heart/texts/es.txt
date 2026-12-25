@@ -1,0 +1,70 @@
+El corazón
+Gíralo con el dedo. Toca cualquier parte.
+Corazón en tres dimensiones
+Un corazón que puedes girar. La lista de sus partes está más abajo.
+Ver el corte
+Ver nombres
+Flujo de sangre
+Hacer el test sobre el corazón
+Mostrar
+Lista de partes y botones para girar
+Girar a la izquierda
+Girar a la derecha
+El recorrido de la sangre
+La sangre que vuelve del cuerpo entra por la derecha, va a los pulmones, regresa y sale por la izquierda hacia todo el cuerpo. El lado derecho del corazón queda a tu izquierda porque estás frente a la persona.
+Lo que suelen preguntar en el examen
+La arteria pulmonar lleva sangre pobre en oxígeno y las venas pulmonares llevan sangre rica en oxígeno. Un vaso se nombra por su dirección, no por su sangre: las arterias salen del corazón y las venas llegan a él.
+Para aprender, no para diagnosticar. En el corte, los dos ventrículos se abren en planos distintos para que se vean a la vez las cuatro cavidades. Las paredes de los ventrículos se reconstruyeron a partir del tamaño de las cavidades.
+Modelo 3D: {model}. Modificado para esta nota: se eligieron, suavizaron, cortaron y colorearon las partes.
+Músculos papilares
+Aurícula derecha | Recoge la sangre pobre en oxígeno que vuelve del cuerpo. En ella desembocan las dos venas cavas y la vena principal del propio corazón.
+Válvula tricúspide | Está entre la aurícula derecha y el ventrículo derecho y suele tener tres valvas. Se cierra cuando el ventrículo se contrae y evita que la sangre vuelva a la aurícula.
+Ventrículo derecho | Bombea sangre a los pulmones. El camino es corto y la presión baja, por eso su pared es más fina que la del ventrículo izquierdo. Forma la mayor parte de la cara anterior del corazón.
+Válvula pulmonar | Tiene tres valvas en forma de media luna. Evita que la sangre enviada a los pulmones vuelva al ventrículo derecho.
+Arteria pulmonar | Lleva sangre pobre en oxígeno a los pulmones y se divide en una rama derecha y otra izquierda. Es una arteria porque sale del corazón.
+Venas pulmonares | Suelen ser cuatro. Llevan a la aurícula izquierda la sangre que ha tomado oxígeno en los pulmones.
+Aurícula izquierda | Se llena de sangre rica en oxígeno que viene de los pulmones. Forma la mayor parte de la cara posterior del corazón, por eso apenas se ve de frente.
+Válvula mitral | Está entre la aurícula izquierda y el ventrículo izquierdo y tiene dos valvas. También se llama válvula bicúspide.
+Ventrículo izquierdo | Envía sangre a todo el cuerpo por la aorta. Genera la presión más alta, por eso tiene la pared más gruesa. La punta del corazón es suya.
+Válvula aórtica | Tiene tres valvas en forma de media luna. Evita que la sangre enviada a la aorta vuelva al ventrículo izquierdo.
+Aorta | La arteria más ancha del cuerpo. Reparte por todo el cuerpo la sangre rica en oxígeno del ventrículo izquierdo.
+Tabique interventricular | Separa el ventrículo derecho del izquierdo para que no se mezclen la sangre pobre y la rica en oxígeno.
+Músculos papilares (derecha) | Se unen a las valvas mediante cuerdas finas. Se tensan cuando el ventrículo se contrae y evitan que la válvula se dé la vuelta hacia la aurícula.
+Músculos papilares (izquierda) | Se unen a la válvula mitral mediante cuerdas finas. Se tensan cuando el ventrículo se contrae y evitan que la válvula se dé la vuelta hacia la aurícula.
+Vena cava superior | Lleva a la aurícula derecha la sangre de la cabeza, los brazos y la parte alta del pecho.
+Vena cava inferior | Lleva a la aurícula derecha la sangre del abdomen y las piernas.
+Arterias coronarias | Alimentan al propio músculo del corazón. Nacen al comienzo de la aorta, justo por encima de la válvula aórtica.
+Venas cardíacas | Recogen la sangre que ha alimentado al músculo del corazón. La mayor parte llega a la aurícula derecha por el seno coronario, en la parte posterior.
+La sangre vuelve del cuerpo por dos grandes venas.
+Aquí se reúne la sangre que regresa.
+La válvula se abre y la sangre pasa al ventrículo.
+Se contrae y empuja la sangre hacia los pulmones.
+La sangre va a los pulmones y toma oxígeno.
+La sangre rica en oxígeno vuelve al corazón.
+Aquí se reúne la sangre que viene de los pulmones.
+La válvula se abre y la sangre pasa al ventrículo.
+Aquí se produce la contracción más fuerte.
+La sangre se reparte por todo el cuerpo.
+Toca la cavidad que envía sangre a todo el cuerpo. | El ventrículo izquierdo envía la sangre por el camino más largo, por eso su pared es la más gruesa.
+Toca la válvula entre la aurícula derecha y el ventrículo derecho. | Tricúspide significa «de tres puntas»: la válvula suele tener tres valvas.
+Toca el vaso que lleva sangre pobre en oxígeno a los pulmones. | Su sangre tiene poco oxígeno, pero sale del corazón, así que es una arteria.
+Toca uno de los vasos que alimentan al propio músculo del corazón. | Si se obstruye una arteria coronaria, parte del músculo del corazón se queda sin oxígeno. Así se producen la mayoría de los infartos.
+Toca la pared que separa los dos ventrículos. | Esta pared evita que se mezclen la sangre pobre y la rica en oxígeno.
+¿Qué cavidad llena primero la sangre que viene de los pulmones? Búscala y tócala. | La aurícula izquierda está detrás. En ella desembocan las venas pulmonares.
+Toca uno de los músculos que sujetan las valvas con cuerdas. | Los músculos papilares no abren la válvula. Evitan que las valvas se den la vuelta mientras el ventrículo se contrae.
+Toca la arteria más ancha del cuerpo. | La aorta sale del ventrículo izquierdo, forma un arco y baja.
+Pista: gira el corazón y mira la parte de atrás.
+Sangre pobre en oxígeno
+Sangre rica en oxígeno
+¿Dudas? Puedes girar el corazón y mirar.
+Correcto
+Eso es: %@
+Respuesta correcta: %@
+Está aquí
+Siguiente pregunta
+Ver el resultado
+%1 de %2 correctas
+Las has encontrado todas.
+Busca en el corazón las que fallaste y repite el test.
+Toca cualquier parte
+Aquí aparecen su nombre, su función y su nombre en latín. Abre el corte para ver las cuatro cavidades y las válvulas.
