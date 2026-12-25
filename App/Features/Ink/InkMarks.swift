@@ -11,7 +11,14 @@ final class InkMarks {
   private(set) var noteIDs: Set<UUID> = []
 
   func set(_ hasWriting: Bool, for noteID: UUID) {
-    if hasWriting { noteIDs.insert(noteID) } else { noteIDs.remove(noteID) }
+    set([noteID], written: hasWriting ? [noteID] : [])
+  }
+
+  /// `written` are the notes among `checked` that have writing. One change for all of them,
+  /// and none when nothing is new: every change draws the whole library again.
+  func set(_ checked: [UUID], written: Set<UUID>) {
+    let new = noteIDs.subtracting(checked).union(written)
+    if new != noteIDs { noteIDs = new }
   }
 }
 

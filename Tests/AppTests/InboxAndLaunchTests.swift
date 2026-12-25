@@ -41,6 +41,37 @@ struct InboxAndLaunchTests {
     #expect(model.notes.map(\.title) == ["Shared"])
   }
 
+  @Test("The library is shown while shared notes are still coming in")
+  func libraryComesFirst() async throws {
+    let inbox = temporaryInbox()
+    let html = "<!DOCTYPE html><html><head><title>Shared</title></head><body>x</body></html>"
+    try inbox.deliver(Data(html.utf8), kind: .file, filename: "shared.html")
+    let here = NoteSummary(title: "Here", source: .paste, byteSize: 1)
+    let dependencies = AppDependencies.inMemory([here], inbox: inbox)
+    _ = await dependencies.reconcileOnce()
+    let model = LibraryModel(dependencies: dependencies, router: AppRouter())
+    // Importing needs the lock, so the shared note cannot arrive before it is given back.
+    let (gate, open) = AsyncStream<Void>.makeStream()
+    let (held, isHeld) = AsyncStream<Void>.makeStream()
+    let holding = Task {
+      await dependencies.storageLock.run {
+        isHeld.finish()
+        for await _ in gate {}
+      }
+    }
+    for await _ in held {}
+
+    let start = Task { await model.start() }
+    for _ in 0..<500 where !model.hasLoaded { try await Task.sleep(for: .milliseconds(20)) }
+
+    #expect(model.hasLoaded)
+    #expect(model.notes.map(\.title) == ["Here"])
+    open.finish()
+    await holding.value
+    await start.value
+    #expect(Set(model.notes.map(\.title)) == ["Here", "Shared"])
+  }
+
   @Test("Two windows starting together share one reconciliation run")
   func reconciliationRunsOnce() async throws {
     let dependencies = AppDependencies.inMemory()

@@ -120,19 +120,16 @@ final class AppDependencies {
   /// than an earlier read, so its session decides. Ink that cannot be read is still
   /// there: the note keeps its mark.
   func loadInkMarks(for noteIDs: [UUID]) async {
+    var written = Set<UUID>()
     for id in noteIDs {
-      let hasWriting: Bool
-      do {
-        hasWriting = try await !inkStore(for: id).writtenPages().isEmpty
-      } catch {
-        hasWriting = true
-      }
-      if let session = inkSessions[id], session.loadState == .loaded {
-        inkMarks.set(session.lastWrittenPage != nil, for: id)
-      } else {
-        inkMarks.set(hasWriting, for: id)
-      }
+      let hasWriting = (try? await !inkStore(for: id).writtenPages().isEmpty) ?? true
+      if hasWriting { written.insert(id) }
     }
+    for id in noteIDs {
+      guard let session = inkSessions[id], session.loadState == .loaded else { continue }
+      if session.lastWrittenPage != nil { written.insert(id) } else { written.remove(id) }
+    }
+    inkMarks.set(noteIDs, written: written)
   }
 
   /// Deletes a note for good. Its ink session stops saving first, and is only closed once

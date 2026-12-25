@@ -52,11 +52,18 @@ public enum SandboxPreparer {
     }
     prefix += printRule
 
-    guard let doctype = source.firstMatch(of: /^\s*<!doctype[^>]*>/.ignoresCase()) else {
-      // Without a DOCTYPE the page is in quirks mode anyway; the prefix goes first.
-      return prefix + source
+    // Without a DOCTYPE the page is in quirks mode anyway; the prefix goes first.
+    let split = source.withHTMLBytes { html -> Int in
+      let open = html.afterSpaces(from: 0)
+      guard html.has("<!doctype", at: open) else { return 0 }
+      return html.next(UInt8(ascii: ">"), from: open).map { $0 + 1 } ?? 0
     }
-    let split = doctype.range.upperBound
-    return String(source[..<split]) + prefix + String(source[split...])
+    let index = source.utf8.index(source.startIndex, offsetBy: split)
+    var render = ""
+    render.reserveCapacity(source.utf8.count + prefix.utf8.count)
+    render += source[..<index]
+    render += prefix
+    render += source[index...]
+    return render
   }
 }

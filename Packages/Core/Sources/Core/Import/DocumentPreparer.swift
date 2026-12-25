@@ -88,7 +88,7 @@ public enum DocumentPreparer {
   private static func textFile(_ document: String) -> Data {
     let bytes = Data(document.utf8)
     let readsAsUTF8 =
-      bytes.allSatisfy { $0 < 0x80 } || DocumentDecoder.declaredEncoding(in: bytes) == .utf8
+      document.utf8.allSatisfy { $0 < 0x80 } || DocumentDecoder.declaredEncoding(in: bytes) == .utf8
     return readsAsUTF8 ? bytes : Data([0xEF, 0xBB, 0xBF]) + bytes
   }
 }

@@ -25,12 +25,19 @@ public enum OfflineLibrary {
   /// Points the document's `<script src>` and `<link href>` tags for a carried library
   /// at the bundled files. Everything else stays byte for byte.
   static func localize(_ html: String) -> String {
-    let source = Array(html.utf8)
     // Most notes load none of them and are not read tag by tag.
-    let isMentioned = ["katex", "chart.js", "tailwindcss"].contains {
-      source.offset(before: $0, from: 0) < source.count
+    let isMentioned = html.withHTMLBytes { html in
+      html.indices.contains { index in
+        switch html[index] | 0x20 {
+        case UInt8(ascii: "k"): html.has("katex", at: index)
+        case UInt8(ascii: "c"): html.has("chart.js", at: index)
+        case UInt8(ascii: "t"): html.has("tailwindcss", at: index)
+        default: false
+        }
+      }
     }
     guard isMentioned else { return html }
+    let source = Array(html.utf8)
     var result: [UInt8] = []
     var copied = 0
     for tag in StartTag.scan(source) {

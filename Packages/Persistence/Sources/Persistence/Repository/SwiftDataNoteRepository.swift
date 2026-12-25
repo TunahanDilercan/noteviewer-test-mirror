@@ -32,7 +32,9 @@ public actor SwiftDataNoteRepository: NoteRepository {
   }
 
   public func allIDs() throws -> Set<UUID> {
-    Set(try modelContext.fetch(FetchDescriptor<NoteRecord>()).map(\.id))
+    var descriptor = FetchDescriptor<NoteRecord>()
+    descriptor.propertiesToFetch = [\.id]
+    return Set(try modelContext.fetch(descriptor).map(\.id))
   }
 
   /// Idempotent: inserting an id that already exists keeps the stored note (a retried

@@ -14,7 +14,11 @@ public enum HTMLDocumentExtractor {
   /// Whether `extract(from:)` would find a document. Stops at the document marker, so it
   /// can run on every keystroke; `extract` reads the whole text.
   public static func containsDocument(_ raw: String) -> Bool {
-    raw.firstMatch(of: /<!doctype\s+html|<html(?:>|\s+\S)/.ignoresCase()) != nil
+    raw.withHTMLBytes { html in
+      guard let start = html.documentStart() else { return false }
+      // A lone `<html` with only white space after it is not a page yet.
+      return html.afterSpaces(from: start + 5) < html.count
+    }
   }
 
   /// The HTML document inside `raw`, or `nil` when there is none.
@@ -24,17 +28,22 @@ public enum HTMLDocumentExtractor {
   /// marker and after the last `</html>` is dropped. Without a closing tag, a trailing
   /// code fence is removed.
   public static func extract(from raw: String) -> String? {
-    let text = raw.withoutByteOrderMark.trimmingCharacters(in: .whitespacesAndNewlines)
-    guard !text.isEmpty,
-      let start = text.firstMatch(of: /<!doctype\s+html|<html[\s>]/.ignoresCase())
-    else { return nil }
-
-    var document = String(text[start.range.lowerBound...])
-    if let end = Array(document.ranges(of: /<\/html\s*>/.ignoresCase())).last {
-      document = String(document[..<end.upperBound])
-    } else {
-      document = document.replacing(/\s*```\s*$/, with: "")
+    guard containsDocument(raw) else { return nil }
+    let (document, isClosed) = raw.withHTMLBytes { html -> (String, Bool) in
+      let start = html.documentStart() ?? 0
+      var end: Int?
+      var index = start
+      while let open = html.next(UInt8(ascii: "<"), from: index) {
+        end = html.endTag("html", at: open) ?? end
+        index = open + 1
+      }
+      // Most files are the document and nothing else: no second copy of a large one.
+      if start == 0, end == html.count { return (raw, true) }
+      return (html.text(start..<(end ?? html.count)), end != nil)
     }
-    return document.trimmingCharacters(in: .whitespacesAndNewlines)
+    if isClosed { return document }
+    var rest = document.trimmingCharacters(in: .whitespacesAndNewlines)
+    if rest.hasSuffix("```") { rest.removeLast(3) }
+    return rest.trimmingCharacters(in: .whitespacesAndNewlines)
   }
 }

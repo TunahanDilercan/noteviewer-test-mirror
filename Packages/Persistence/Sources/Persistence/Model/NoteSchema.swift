@@ -82,10 +82,13 @@ public enum NoteMigrationPlan: SchemaMigrationPlan {
 }
 
 extension ModelContainer {
-  /// The app's store. `inMemory` is for tests and previews.
-  public static func notes(inMemory: Bool = false) throws -> ModelContainer {
+  /// The app's store. `inMemory` is for tests and previews, `url` for tests that need a
+  /// real store in a place of their own.
+  public static func notes(inMemory: Bool = false, at url: URL? = nil) throws -> ModelContainer {
     let schema = Schema(versionedSchema: NoteSchemaV1.self)
-    let configuration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: inMemory)
+    let configuration =
+      url.map { ModelConfiguration(schema: schema, url: $0) }
+      ?? ModelConfiguration(schema: schema, isStoredInMemoryOnly: inMemory)
     return try ModelContainer(
       for: schema, migrationPlan: NoteMigrationPlan.self, configurations: [configuration])
   }

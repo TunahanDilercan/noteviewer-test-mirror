@@ -79,10 +79,16 @@ final class LibraryModel {
 
   // MARK: - Lifecycle
 
-  /// First launch work: repair storage, pick up share-extension deliveries, load.
+  /// First launch work: repair storage, load, pick up share-extension deliveries.
   func start() async {
     if let report = await dependencies.reconcileOnce(), report != ReconcileReport() {
       Logger.app.notice("Reconciled storage: \(String(describing: report), privacy: .public)")
+    }
+    // Notes that are here do not wait for those still to come in. An empty library does:
+    // its first note may be waiting, and "No notes yet" would flash by.
+    if let stored = try? await dependencies.repository.allNotes(), !stored.isEmpty {
+      notes = stored
+      hasLoaded = true
     }
     await refresh()
     await dependencies.loadInkMarks(for: notes.map(\.id))

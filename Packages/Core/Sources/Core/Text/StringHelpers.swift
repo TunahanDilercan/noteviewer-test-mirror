@@ -31,15 +31,10 @@ extension String {
 
   /// The inner text of the first `<tag>` element, tags stripped, entities decoded,
   /// whitespace collapsed. `nil` when the element is missing or empty.
-  func firstElementText(_ tag: String) -> String? {
-    guard
-      let regex = try? Regex("<\(tag)\\b[^>]*>(.*?)</\(tag)\\s*>")
-        .ignoresCase()
-        .dotMatchesNewlines(),
-      let match = firstMatch(of: regex),
-      let inner = match.output[1].substring
-    else { return nil }
-    let text = HTMLEntities.decode(String(inner).strippingTags).collapsingWhitespace
+  func firstElementText(_ tag: StaticString) -> String? {
+    let inner = withHTMLBytes { html in html.firstElement(tag).map { html.text($0) } }
+    guard let inner else { return nil }
+    let text = HTMLEntities.decode(inner.strippingTags).collapsingWhitespace
     return text.isEmpty ? nil : text
   }
 }

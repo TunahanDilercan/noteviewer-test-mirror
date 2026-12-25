@@ -19,13 +19,32 @@ public enum DocumentInspector {
 
   /// The document language from `<html lang="…">`, e.g. `tr` or `pt-BR`.
   public static func language(of html: String) -> String? {
-    let pattern = /<html\b[^>]*?\blang\s*=\s*["']?(?<code>[A-Za-z]{2,3}(?:-[A-Za-z0-9]{2,8})*)/
-    return html.firstMatch(of: pattern.ignoresCase()).map { String($0.output.code) }
+    let value = html.withHTMLBytes { html -> String? in
+      var index = 0
+      while let tag = html.nextTag("html", from: index) {
+        let end = html.next(UInt8(ascii: ">"), from: tag.nameEnd) ?? html.count
+        if let value = html.attribute("lang", from: tag.nameEnd, to: end) {
+          return html.text(value)
+        }
+        index = end
+      }
+      return nil
+    }
+    return value?.prefixMatch(of: /[A-Za-z]{2,3}(?:-[A-Za-z0-9]{2,8})*/).map { String($0.output) }
   }
 
   /// Whether the document declares a viewport meta tag.
   public static func hasViewport(_ html: String) -> Bool {
-    html.contains(/<meta\b[^>]+name\s*=\s*["']?viewport/.ignoresCase())
+    html.withHTMLBytes { html in
+      var index = 0
+      while let tag = html.nextTag("meta", from: index) {
+        let end = html.next(UInt8(ascii: ">"), from: tag.nameEnd) ?? html.count
+        let name = html.attribute("name", from: tag.nameEnd, to: end)
+        if let name, html.has("viewport", at: name.lowerBound) { return true }
+        index = name?.upperBound ?? end
+      }
+      return false
+    }
   }
 
   /// Visible text for search and previews: no head, scripts, styles, SVG or comments;
