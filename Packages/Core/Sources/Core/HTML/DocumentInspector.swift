@@ -1,13 +1,10 @@
-/// Reads metadata from an HTML document: title, language, viewport, searchable text.
+/// Reads metadata from an HTML document: title, language, viewport.
 ///
-/// Regex-based on purpose: Core must build on Linux/Windows without dependencies, and
-/// these values only feed the library UI and search, never rendering.
+/// Read without a parser on purpose: Core must build on Linux/Windows without
+/// dependencies, and these values only feed the library, never rendering.
 public enum DocumentInspector {
   /// Titles longer than this are clipped (library rows, share sheet).
   public static let maxTitleLength = 120
-
-  /// Elements whose content is never visible text.
-  static let invisibleElements = ["head", "script", "style", "noscript", "template", "svg"]
 
   /// The note title: `<title>`, then the first `<h1>`, then a cleaned file name.
   public static func title(of html: String, fallbackFilename: String? = nil) -> String? {
@@ -45,14 +42,6 @@ public enum DocumentInspector {
       }
       return false
     }
-  }
-
-  /// Visible text for search and previews: no head, scripts, styles, SVG or comments;
-  /// entities decoded; whitespace collapsed.
-  public static func visibleText(of html: String) -> String {
-    let withoutComments = html.replacing(/<!--.*?-->/.dotMatchesNewlines(), with: " ")
-    let body = withoutComments.removingElements(invisibleElements)
-    return HTMLEntities.decode(body.strippingTags).collapsingWhitespace
   }
 
   /// "mitoz-testi_v2.html" → "mitoz testi v2".

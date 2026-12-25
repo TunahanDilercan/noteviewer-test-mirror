@@ -15,20 +15,6 @@ extension String {
     replacing(/<[^>]*>/, with: " ")
   }
 
-  /// The string with complete `<tag …>…</tag>` elements removed (case-insensitive).
-  func removingElements(_ tags: [String]) -> String {
-    var result = self
-    for tag in tags {
-      guard
-        let regex = try? Regex("<\(tag)\\b[^>]*>.*?</\(tag)\\s*>")
-          .ignoresCase()
-          .dotMatchesNewlines()
-      else { continue }
-      result = result.replacing(regex, with: " ")
-    }
-    return result
-  }
-
   /// The inner text of the first `<tag>` element, tags stripped, entities decoded,
   /// whitespace collapsed. `nil` when the element is missing or empty.
   func firstElementText(_ tag: StaticString) -> String? {

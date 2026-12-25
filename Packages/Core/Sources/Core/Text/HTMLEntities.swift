@@ -1,3 +1,5 @@
+import Foundation
+
 /// Minimal HTML character reference decoder for titles, previews and search text.
 ///
 /// Handles numeric references (`&#39;`, `&#x1F600;`) and the named references AI-made
@@ -12,7 +14,7 @@ enum HTMLEntities {
   }
 
   private static func replacement(for body: Substring) -> String? {
-    guard body.hasPrefix("#") else { return named[String(body)] }
+    guard body.hasPrefix("#") else { return named[String(body)] ?? accented(body) }
     let digits = body.dropFirst()
     let value: UInt32?
     if digits.first == "x" || digits.first == "X" {
@@ -24,7 +26,27 @@ enum HTMLEntities {
     return String(Character(scalar))
   }
 
+  /// `&uuml;`, `&ccedil;`, `&scaron;`…: a letter and the name of its accent.
+  private static func accented(_ body: Substring) -> String? {
+    guard let letter = body.first, let accent = accents[String(body.dropFirst())] else {
+      return nil
+    }
+    let composed = "\(letter)\(accent)".precomposedStringWithCanonicalMapping
+    return composed.unicodeScalars.count == 1 ? composed : nil
+  }
+
+  private static let accents: [String: String] = [
+    "grave": "\u{300}", "acute": "\u{301}", "circ": "\u{302}", "tilde": "\u{303}",
+    "macr": "\u{304}", "breve": "\u{306}", "dot": "\u{307}", "uml": "\u{308}",
+    "ring": "\u{30A}", "dblac": "\u{30B}", "caron": "\u{30C}", "cedil": "\u{327}",
+    "ogon": "\u{328}",
+  ]
+
   private static let named: [String: String] = [
+    "szlig": "\u{DF}", "oslash": "\u{F8}", "Oslash": "\u{D8}", "aelig": "\u{E6}",
+    "AElig": "\u{C6}", "oelig": "\u{153}", "OElig": "\u{152}", "inodot": "\u{131}",
+    "lstrok": "\u{142}", "Lstrok": "\u{141}", "iquest": "\u{BF}", "iexcl": "\u{A1}",
+    "shy": "\u{AD}", "euro": "\u{20AC}", "sect": "\u{A7}", "bdquo": "\u{201E}",
     "amp": "&", "lt": "<", "gt": ">", "quot": "\"", "apos": "'", "nbsp": "\u{00A0}",
     "ndash": "\u{2013}", "mdash": "\u{2014}", "hellip": "\u{2026}", "bull": "\u{2022}",
     "middot": "\u{00B7}", "lsquo": "\u{2018}", "rsquo": "\u{2019}", "ldquo": "\u{201C}",

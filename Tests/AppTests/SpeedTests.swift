@@ -54,11 +54,13 @@ struct SpeedTests {
 
     let opened = try library(in: folder)
     let model = LibraryModel(dependencies: opened, router: AppRouter())
-    try await measure("repair", limit: .seconds(10)) {
-      #expect(await opened.reconcileOnce() == ReconcileReport())
+    await measure("repair", limit: .seconds(10)) {
+      let report = await opened.reconcileOnce()
+      #expect(report == ReconcileReport())
     }
     try await measure("read the list", limit: .seconds(5)) {
-      #expect(try await opened.repository.allNotes().count == Self.noteCount)
+      let notes = try await opened.repository.allNotes()
+      #expect(notes.count == Self.noteCount)
     }
     await measure("start to finish", limit: .seconds(20)) { await model.start() }
     #expect(model.notes.count == Self.noteCount)
@@ -89,7 +91,8 @@ struct SpeedTests {
     let dependencies = AppDependencies.inMemory()
     let model = LibraryModel(dependencies: dependencies, router: AppRouter())
     await measure("add a 7 MB note", limit: .seconds(5)) {
-      #expect(await model.importPasted(html))
+      let isAdded = await model.importPasted(html)
+      #expect(isAdded)
     }
     #expect(model.notes.map(\.title) == ["Large"])
   }
@@ -98,7 +101,8 @@ struct SpeedTests {
   func webStorage() async {
     await measure("list web storage", limit: .seconds(30)) { _ = await NoteWebData.storedIDs() }
     await measure("content rules", limit: .seconds(30)) {
-      #expect((try? await ContentRules.offline()) != nil)
+      let rules = try? await ContentRules.offline()
+      #expect(rules != nil)
     }
   }
 }

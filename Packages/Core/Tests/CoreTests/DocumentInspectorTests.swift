@@ -34,22 +34,6 @@ struct DocumentInspectorTests {
     #expect(title.count == DocumentInspector.maxTitleLength)
   }
 
-  @Test("Visible text has no CSS, JS or head content")
-  func visibleText() {
-    let text = DocumentInspector.visibleText(of: Fixtures.quizSite)
-    #expect(text.hasPrefix("Mitoz ve Mayoz"))
-    #expect(text.contains("Kontrol et"))
-    #expect(!text.contains("font-family"))
-    #expect(!text.contains("localStorage"))
-    #expect(!text.contains("Hücre Bölünmesi"))
-  }
-
-  @Test("Visible text drops comments and SVG")
-  func visibleTextDropsCommentsAndSVG() {
-    let html = "<body><!-- secret --><svg><text>chart</text></svg><p>A&nbsp;B</p></body>"
-    #expect(DocumentInspector.visibleText(of: html) == "A B")
-  }
-
   @Test("Language and viewport")
   func languageAndViewport() {
     #expect(DocumentInspector.language(of: Fixtures.quizSite) == "tr")
