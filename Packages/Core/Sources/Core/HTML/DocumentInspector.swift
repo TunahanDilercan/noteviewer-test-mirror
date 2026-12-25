@@ -18,8 +18,9 @@ public enum DocumentInspector {
   public static func language(of html: String) -> String? {
     let value = html.withHTMLBytes { html -> String? in
       var index = 0
+      var ends = TagEnds(html)
       while let tag = html.nextTag("html", from: index) {
-        let end = html.next(UInt8(ascii: ">"), from: tag.nameEnd) ?? html.count
+        let end = ends.end(from: tag.nameEnd)
         if let value = html.attribute("lang", from: tag.nameEnd, to: end) {
           return html.text(value)
         }
@@ -34,8 +35,9 @@ public enum DocumentInspector {
   public static func hasViewport(_ html: String) -> Bool {
     html.withHTMLBytes { html in
       var index = 0
+      var ends = TagEnds(html)
       while let tag = html.nextTag("meta", from: index) {
-        let end = html.next(UInt8(ascii: ">"), from: tag.nameEnd) ?? html.count
+        let end = ends.end(from: tag.nameEnd)
         let name = html.attribute("name", from: tag.nameEnd, to: end)
         if let name, html.has("viewport", at: name.lowerBound) { return true }
         index = name?.upperBound ?? end

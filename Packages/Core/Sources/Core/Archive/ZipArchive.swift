@@ -7,6 +7,8 @@ public enum ZipError: Error, Equatable, Sendable {
   case damaged
   /// Compressed, encrypted or with a single file over 4 GB: nothing `ZipWriter` makes.
   case unsupported
+  /// More than the caller wants to have in memory.
+  case tooLarge
 }
 
 /// Writes files one after another into a ZIP that every system can open. Nothing is
@@ -116,6 +118,9 @@ public final class ZipReader {
     let offset: Int
   }
 
+  /// Room for the names of several hundred thousand files.
+  private static let listLimit = 64 << 20
+
   private let handle: FileHandle
   private let length: Int
   private var entries: [String: Entry] = [:]
@@ -128,9 +133,10 @@ public final class ZipReader {
     try readList()
   }
 
-  /// Nil when the archive has no such file.
-  public func data(_ name: String) throws -> Data? {
+  /// Nil when the archive has no such file. One with more than `limit` bytes is not read.
+  public func data(_ name: String, limit: Int = .max) throws -> Data? {
     guard let entry = entries[name] else { return nil }
+    guard entry.size <= limit else { throw ZipError.tooLarge }
     let header = try read(ZipFormat.localHeaderSize, at: entry.offset)
     guard header.uint32(at: 0) == ZipFormat.localSignature else { throw ZipError.damaged }
     let skipped = Int(header.uint16(at: 26)) + Int(header.uint16(at: 28))
@@ -149,6 +155,7 @@ public final class ZipReader {
     if start == Int(UInt32.max) || count == Int(UInt16.max) {
       (count, size, start) = try readLargeEnd(before: length - tailSize + end)
     }
+    guard size <= Self.listLimit else { throw ZipError.tooLarge }
     let list = try read(size, at: start)
     var position = 0
     var total = 0

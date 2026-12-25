@@ -58,6 +58,13 @@ checked by Core's `CorpusTests` on Linux and macOS (a file without an expectatio
 | `tr-windows-1254-no-charset.html` | Turkish, Windows-1254 bytes, no charset | Decoded with the Turkish fallback. Own test, "Imports with a legacy encoding": runs where Foundation has Windows-1254 (macOS; Linux with Swift 6.3), otherwise reported as skipped |
 | `pasted-reply-with-code-fence.txt` | A pasted AI answer with prose around a fenced page | Only the page becomes the note |
 
+## `showcase/` — ten notes that use what a page can do
+
+Turkish study notes for demos, store pictures and tests, each with its own look: canvas,
+SVG, sound, speech, dragging, `dialog`, animation, saved answers, print rules. All work
+without a network. 01–07 were written with Claude, 08–10 with Gemini; facts and code were
+reviewed afterwards. `ShowcaseTests` sends each one through the real import path.
+
 ## Still missing (docs/12 step 0.7)
 
 - Real notes exported from Claude, ChatGPT and Gemini (quiz, formulas, tables) in at

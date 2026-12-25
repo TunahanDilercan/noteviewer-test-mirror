@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mantık Kapıları Devre Kartı</title>
+<style>
+:root{--pcb:#0c4a37;--koyu:#08362a;--serigrafi:#eef5ee;--bakir:#e0a94a;--led:#ff4b3a;--sonuk:#5b2a26;--cip:#15181a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--pcb);color:var(--serigrafi);font:16.5px/1.55 "DIN Alternate","Bahnschrift","Helvetica Neue",system-ui,sans-serif}
+main{max-width:980px;margin:auto;padding:20px 16px 70px;position:relative}
+main::before,main::after{content:"";position:absolute;width:26px;height:26px;border-radius:50%;background:#04201a;box-shadow:0 0 0 7px var(--bakir);top:22px}main::before{left:22px}main::after{right:22px}
+h1{font-size:clamp(2rem,8.6vw,4.4rem);line-height:.98;letter-spacing:-.02em;margin:66px 0 8px;font-weight:700}
+h2{font-size:1.45rem;margin:46px 0 10px;padding-top:12px;border-top:3px solid var(--bakir);line-height:1.2}
+.ref{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.86rem;color:#f2cd8a}
+button,input{font:inherit;color:inherit}
+button{min-height:46px;padding:8px 16px;background:var(--cip);border:2px solid #7d8b86;border-radius:4px;cursor:pointer}
+button[aria-pressed=true],button[aria-checked=true]{border-color:var(--bakir);background:var(--bakir);color:#1c1302;font-weight:700}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.sira{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.kart{background:var(--koyu);border:2px solid #2c7a60;border-radius:6px;padding:14px}
+@media(min-width:760px){.iki{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;align-items:start}}
+svg{display:block;width:100%;height:auto}
+svg .tel{fill:none;stroke:#4b8f78;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}svg .tel.on{stroke:var(--led)}
+svg .kapi{fill:var(--cip);stroke:var(--serigrafi);stroke-width:4;stroke-linejoin:round}
+svg text{fill:var(--serigrafi);font:700 20px ui-monospace,Menlo,Consolas,monospace}
+svg .led{fill:var(--sonuk);stroke:var(--serigrafi);stroke-width:3}svg .led.on{fill:var(--led);filter:drop-shadow(0 0 9px var(--led))}
+.anahtar{display:inline-flex;align-items:center;gap:10px;font-weight:700}
+.anahtar i{width:52px;height:28px;border-radius:4px;background:#2c3331;position:relative;border:2px solid #90a09a}.anahtar i::after{content:"";position:absolute;width:20px;height:20px;top:2px;left:2px;background:#fff;border-radius:2px;transition:left .12s}
+.anahtar[aria-checked=true] i{background:#1c1302}.anahtar[aria-checked=true] i::after{left:26px;background:var(--led)}
+table{border-collapse:collapse;width:100%;font-family:ui-monospace,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;text-align:center;border-bottom:1px solid #2c7a60}th{color:#f2cd8a}tr.simdi td{background:var(--bakir);color:#1c1302;font-weight:700}td.bir{color:#ff9c90;font-weight:700}tr.simdi td.bir{color:#1c1302}
+#ifade{width:100%;height:52px;background:#04201a;border:2px solid var(--bakir);border-radius:4px;padding:0 14px;font:600 1.15rem ui-monospace,Menlo,Consolas,monospace}
+#hata{color:#ffc2ba;min-height:1.6em;margin:6px 0}.kaydir{overflow-x:auto}
+kbd{font:600 .95em ui-monospace,Menlo,monospace;background:#04201a;border:1px solid #7d8b86;border-radius:3px;padding:1px 6px}
+.soru{border:0;margin:0 0 14px;padding:14px;background:var(--koyu);border-radius:6px}.soru legend{float:left;width:100%;font-weight:700;margin-bottom:10px;font-size:1.08rem}.soru div{clear:both;display:flex;flex-wrap:wrap;gap:8px}.soru .d{background:#dff5e8;color:#0a3b22;border-color:#dff5e8}.soru .y{background:#ffd3cd;color:#5a0f07;border-color:#ffd3cd;text-decoration:line-through}.soru p{margin:10px 0 0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>Mantık kapıları</h1>
+<p>Bilgisayarın içindeki her karar 0 ve 1 ile verilir. Anahtarlara dokun, akımın nereye gittiğini izle.</p>
+
+<h2>Tek kapı <span class="ref">U1</span></h2>
+<div class="sira" id="kapilar" role="group" aria-label="Kapı seç"></div>
+<div class="iki"><div class="kart"><svg viewBox="0 0 440 220" role="img" aria-labelledby="durum"><path class="tel" id="tA" d="M50 75H165"/><path class="tel" id="tB" d="M50 145H165"/><path class="tel" id="tQ" d="M285 110H375"/><g id="sembol"></g><circle class="led" id="lA" cx="42" cy="75" r="14"/><circle class="led" id="lB" cx="42" cy="145" r="14"/><circle class="led" id="lQ" cx="392" cy="110" r="21"/><text x="36" y="48">A</text><text x="36" y="188" id="yB">B</text><text x="385" y="70">Q</text></svg>
+<div class="sira"><button class="anahtar" id="sA" role="switch" aria-checked="false">A <i></i></button><button class="anahtar" id="sB" role="switch" aria-checked="false">B <i></i></button></div><p id="durum" role="status" style="margin:0"></p></div>
+<div class="kart"><table id="dt"></table><p id="acik" style="margin:12px 0 0"></p></div></div>
+
+<h2>Toplama yapan devre: yarım toplayıcı <span class="ref">U2, U3</span></h2>
+<p>XOR kapısı toplamı, AND kapısı eldeyi verir. İkilik düzende 1 + 1 = 10 olduğu için iki çıkış gerekir.</p>
+<div class="kart"><svg viewBox="0 0 520 270" role="img" aria-label="Yarım toplayıcı devresi"><path class="tel" id="hA" d="M50 60H230M100 60V175H230"/><path class="tel" id="hB" d="M50 105H230M140 105V215H230"/><path class="tel" id="hS" d="M322 82H440"/><path class="tel" id="hC" d="M318 195H440"/>
+<path class="kapi" d="M226 40Q250 82 226 125H250Q300 125 326 82 300 40 250 40Z"/><path d="M214 40Q238 82 214 125" fill="none" stroke="#eef5ee" stroke-width="4"/><path class="kapi" d="M226 155H270Q318 160 318 195 318 230 270 235H226Z"/>
+<text x="246" y="89">XOR</text><text x="244" y="202">AND</text><circle class="led" id="oS" cx="456" cy="82" r="18"/><circle class="led" id="oC" cx="456" cy="195" r="18"/><text x="414" y="48">Toplam</text><text x="426" y="250">Elde</text><text x="22" y="66">A</text><text x="22" y="112">B</text></svg>
+<div class="sira"><button class="anahtar" id="hsA" role="switch" aria-checked="false">A <i></i></button><button class="anahtar" id="hsB" role="switch" aria-checked="false">B <i></i></button></div><p id="hT" role="status" style="font-size:1.25rem;font-weight:700;margin:0"></p></div>
+
+<h2>Kendi ifadeni yaz <span class="ref">U4</span></h2>
+<p>VE için <kbd>·</kbd>, VEYA için <kbd>+</kbd>, DEĞİL için harfin arkasına <kbd>'</kbd> koy. Harfler A, B, C, D. Doğruluk tablosu kendiliğinden çıkar.</p>
+<label for="ifade">Q =</label><input id="ifade" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="hata">
+<div class="sira" id="tus" aria-label="İşaretler"></div><p id="hata" role="status"></p>
+<div class="kart kaydir"><table id="it"></table></div>
+<div class="sira"><button data-i="A·B'+A'·B">XOR’un aynısı</button><button data-i="(A+B)'">NOR</button><button data-i="A·B+A·C+B·C">Üçte iki oylama</button><button data-i="A+A·B">Sadeleşir mi?</button></div>
+
+<h2>De Morgan kuralı</h2>
+<div class="kart"><p style="margin:0">(A · B)' = A' + B'<br>(A + B)' = A' · B'</p><p style="margin:10px 0 0">Değili parantezin içine dağıtırken işaret de değişir. Yukarıdaki kutuya iki tarafı ayrı ayrı yaz, tabloların aynı çıktığını gör.</p></div>
+
+<h2>Kart testi</h2><div id="test"></div><p id="puan" role="status" style="font-weight:700;font-size:1.25rem"></p><button id="sil">Baştan başla</button>
+</main>
+<script>
+(() => {
+const $ = s => document.querySelector(s), KEY = 'mantik-notu', el = (t, x) => { const e = document.createElement(t); if (x != null) e.textContent = x; return e };
+const ilk = () => ({g: 'AND', A: 0, B: 0, X: 0, Y: 0, i: "A·B'+A'·B", cevap: {}}); let st = ilk(); try { st = {...st, ...JSON.parse(localStorage.getItem(KEY) || '{}')} } catch {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)) } catch {} };
+const VE = '<path class="kapi" d="M160 45H215Q285 50 285 110 285 170 215 175H160Z"/>', VEYA = '<path class="kapi" d="M155 45Q190 110 155 175H195Q255 172 287 110 255 48 195 45Z"/>', X = '<path d="M138 45Q173 110 138 175" fill="none" stroke="#eef5ee" stroke-width="4"/>', N = '<circle class="kapi" cx="294" cy="110" r="9"/>';
+const G = {AND: [(a, b) => a & b, VE, 'İki giriş de 1 ise çıkış 1. Seri bağlı iki anahtar gibi.'], OR: [(a, b) => a | b, VEYA, 'En az bir giriş 1 ise çıkış 1. Paralel bağlı iki anahtar gibi.'], NOT: [a => a ^ 1, '<path class="kapi" d="M165 25 280 110 165 195Z" transform="translate(0 37) scale(1 .664)"/>' + N, 'Tek girişi tersine çevirir.'], NAND: [(a, b) => (a & b) ^ 1, VE + N, 'AND’in tersi. Yalnız NAND kullanarak bütün öteki kapılar yapılabilir.'], NOR: [(a, b) => (a | b) ^ 1, VEYA + N, 'OR’un tersi. Bu da tek başına her kapıyı kurmaya yeter.'], XOR: [(a, b) => a ^ b, VEYA + X, 'Girişler farklıysa 1.'], XNOR: [(a, b) => (a ^ b) ^ 1, VEYA + X + N, 'Girişler aynıysa 1. Karşılaştırma yapar.']};
+if (!G[st.g]) st.g = 'AND';
+const on = (id, v) => $(id).classList.toggle('on', !!v);
+const tek = () => { const [f, s, a] = G[st.g], bir = st.g === 'NOT', q = f(st.A, st.B); $('#sembol').innerHTML = s; on('#tA', st.A); on('#lA', st.A); on('#tB', st.B); on('#lB', st.B); on('#tQ', q); on('#lQ', q);
+  $('#tA').setAttribute('d', bir ? 'M50 75H100V110H165' : 'M50 75H168'); for (const i of ['#tB', '#lB', '#yB']) $(i).style.display = bir ? 'none' : ''; $('#sB').hidden = bir; $('#sA').setAttribute('aria-checked', !!st.A); $('#sB').setAttribute('aria-checked', !!st.B);
+  $('#durum').textContent = bir ? `A = ${st.A} → Q = ${q}` : `A = ${st.A}, B = ${st.B} → Q = ${q}`; $('#acik').textContent = a;
+  $('#dt').innerHTML = `<caption class="ref" style="text-align:left;padding-bottom:6px">${st.g} doğruluk tablosu</caption><thead><tr><th>A</th>${bir ? '' : '<th>B</th>'}<th>Q</th></tr></thead><tbody>` + (bir ? [[0], [1]] : [[0, 0], [0, 1], [1, 0], [1, 1]]).map(([x, y]) => `<tr class="${x === st.A && (bir || y === st.B) ? 'simdi' : ''}"><td>${x}</td>${bir ? '' : `<td>${y}</td>`}<td class="${f(x, y) ? 'bir' : ''}">${f(x, y)}</td></tr>`).join('') + '</tbody>';
+  document.querySelectorAll('#kapilar button').forEach(b => b.setAttribute('aria-pressed', b.textContent === st.g)) };
+Object.keys(G).forEach(k => { const b = el('button', k); b.onclick = () => { st.g = k; tek(); save() }; $('#kapilar').append(b) });
+$('#sA').onclick = () => { st.A ^= 1; tek(); save() }; $('#sB').onclick = () => { st.B ^= 1; tek(); save() };
+const topla = () => { const {X: a, Y: b} = st; on('#hA', a); on('#hB', b); on('#hS', a ^ b); on('#oS', a ^ b); on('#hC', a & b); on('#oC', a & b); $('#hsA').setAttribute('aria-checked', !!a); $('#hsB').setAttribute('aria-checked', !!b); $('#hT').textContent = `${a} + ${b} = ${a & b}${a ^ b} (onluk ${a + b})` };
+$('#hsA').onclick = () => { st.X ^= 1; topla(); save() }; $('#hsB').onclick = () => { st.Y ^= 1; topla(); save() };
+
+/* İfade çözücü: toplam = carpim ('+' carpim)*, carpim = birim ('·'? birim)*, birim = (harf | 0 | 1 | '(' toplam ')') "'"* */
+const coz = m => { const t = m.toUpperCase().replace(/[’‘`´′]/g, "'").replace(/[*.&]/g, '·').replace(/\|/g, '+').replace(/\s/g, ''); let p = 0;
+  const top = () => { let a = car(); while (t[p] === '+') { p++; const l = a, r = car(); a = v => l(v) | r(v) } return a };
+  const car = () => { let a = bir(); while (p < t.length && (t[p] === '·' || /[A-D01(]/.test(t[p]))) { if (t[p] === '·') p++; const l = a, r = bir(); a = v => l(v) & r(v) } return a };
+  const bir = () => { const c = t[p]; let a; if (c === '(') { p++; a = top(); if (t[p] !== ')') throw 'Kapanan parantez eksik.'; p++ } else if (/[A-D]/.test(c ?? '')) { p++; a = v => v[c] } else if (c === '0' || c === '1') { p++; a = () => +c } else throw c ? `“${c}” burada olamaz.` : 'İfade yarım kaldı.'; while (t[p] === "'") { p++; const l = a; a = v => l(v) ^ 1 } return a };
+  if (!t) throw 'Bir ifade yaz.'; if (t.length > 80) throw 'İfade çok uzun.'; const f = top(); if (p < t.length) throw `“${t[p]}” burada olamaz.`; return [f, [...new Set(t.match(/[A-D]/g) || [])].sort()] };
+const ifade = () => { try { const [f, h] = coz($('#ifade').value), n = 2 ** h.length; let bir = 0; const sat = Array.from({length: n}, (_, i) => { const v = {}; h.forEach((k, j) => v[k] = i >> (h.length - 1 - j) & 1); const q = f(v); bir += q; return `<tr>${h.map(k => `<td>${v[k]}</td>`).join('')}<td class="${q ? 'bir' : ''}">${q}</td></tr>` }).join(''); $('#it').innerHTML = `<thead><tr>${h.map(k => `<th>${k}</th>`).join('')}<th>Q</th></tr></thead><tbody>${sat}</tbody>`; $('#hata').textContent = bir === n ? 'Çıkış her zaman 1.' : bir ? `${n} durumun ${bir} tanesinde çıkış 1.` : 'Çıkış her zaman 0.'; st.i = $('#ifade').value; save() } catch (e) { $('#hata').textContent = typeof e === 'string' ? e : 'İfade okunamadı.' } };
+$('#ifade').oninput = ifade; document.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { $('#ifade').value = b.dataset.i; ifade() });
+["A", "B", "C", "D", "·", "+", "'", "(", ")", "Sil"].forEach(k => { const b = el('button', k); if (k === "'") b.setAttribute('aria-label', 'Değil'); b.onclick = () => { const i = $('#ifade'); i.value = k === 'Sil' ? i.value.slice(0, -1) : i.value + k; ifade() }; $('#tus').append(b) });
+
+const Q = [['A = 1, B = 0 iken hangi kapının çıkışı 1 olur?', ['AND', 'XOR', 'NOR'], 1, 'Girişler farklı olduğu için XOR 1 verir.'], ['NAND kapısının çıkışı ne zaman 0 olur?', ['İki giriş de 1 iken', 'İki giriş de 0 iken', 'Girişler farklıyken'], 0, 'AND’in tersidir: yalnız 1, 1 için 0.'], ["(A + B)' neye eşittir?", ["A' + B'", "A' · B'", 'A · B'], 1, 'De Morgan: değil dağılırken VEYA, VE olur.'], ['Yarım toplayıcıda eldeyi hangi kapı verir?', ['XOR', 'OR', 'AND'], 2, 'Elde yalnız 1 + 1 durumunda oluşur.'], ['Üç girişli bir ifadenin doğruluk tablosu kaç satırdır?', ['6', '8', '9'], 1, '2 üzeri 3 = 8.'], ['A + A · B ifadesi neye sadeleşir?', ['A', 'B', 'A · B'], 0, 'Yutma kuralı. Yukarıdaki kutuda deneyip görebilirsin.']];
+const test = () => { $('#test').innerHTML = ''; Q.forEach(([q, a, d, n], i) => { const f = el('fieldset'), k = el('div'), p = el('p'); f.className = 'soru'; p.setAttribute('role', 'status'); const boya = () => { const v = st.cevap[i]; if (v == null) return; [...k.children].forEach((b, j) => b.className = j === d ? 'd' : j === v ? 'y' : ''); p.textContent = n }; a.forEach((t, j) => { const b = el('button', t); b.onclick = () => { st.cevap[i] = j; save(); boya(); puan() }; k.append(b) }); f.append(el('legend', q), k, p); $('#test').append(f); boya() }); puan() };
+const puan = () => { const v = Object.entries(st.cevap); $('#puan').textContent = v.length ? `${v.filter(([i, x]) => Q[i][2] === x).length} / ${Q.length} doğru` : '' };
+const bas = () => { $('#ifade').value = st.i; tek(); topla(); ifade(); test() }; $('#sil').onclick = () => { st = ilk(); bas(); save() }; bas();
+})();
+</script>
+</body>
+</html>

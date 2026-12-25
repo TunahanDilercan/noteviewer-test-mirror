@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mavi Plak Atölyesi — Notalar, Aralıklar ve Akorlar</title>
+<style>
+:root {
+  --bg: #F4EFE6;
+  --paper: #FFFDF8;
+  --ink: #141413;
+  --muted: #45413A;
+  --blue: #00478F;
+  --red: #A82410;
+  --font-sans: "Helvetica Neue", Arial, system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, Menlo, Consolas, monospace;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 12px 16px;
+  font-weight: 700;
+  z-index: 100;
+}
+.skip-link:focus {
+  left: 12px;
+}
+:focus-visible {
+  outline: 3px solid var(--red);
+  outline-offset: 2px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.sleeve {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 12px 12px 48px;
+}
+.catalog-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border-top: 4px solid var(--ink);
+  border-bottom: 2px solid var(--ink);
+  padding: 8px 0;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.lp-hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  padding: 20px 0;
+  border-bottom: 6px solid var(--ink);
+}
+.hero-type h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 8vw, 4.4rem);
+  line-height: 0.94;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  font-weight: 900;
+}
+.hero-type h1 .blk-blue {
+  display: block;
+  color: var(--blue);
+}
+.hero-type h1 .blk-red {
+  display: inline-block;
+  background: var(--red);
+  color: var(--paper);
+  padding: 2px 10px 4px;
+  margin-top: 6px;
+}
+.hero-lead {
+  margin: 14px 0 0;
+  max-width: 54ch;
+  font-size: 1.02rem;
+  color: var(--ink);
+  font-weight: 500;
+}
+.hero-art {
+  background: var(--ink);
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-art svg {
+  width: 100%;
+  max-width: 340px;
+  height: auto;
+  display: block;
+}
+.sec-block {
+  margin-top: 28px;
+  border-top: 4px solid var(--ink);
+  padding-top: 16px;
+}
+.sec-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.sec-num {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 700;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 3px 8px;
+  text-transform: uppercase;
+}
+.sec-head h2 {
+  margin: 0;
+  font-size: clamp(1.45rem, 4vw, 2.2rem);
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  font-weight: 900;
+}
+.lesson-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+.lesson-card {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  padding: 14px;
+}
+.lesson-card.accent-blue {
+  border-left: 10px solid var(--blue);
+}
+.lesson-card.accent-red {
+  border-left: 10px solid var(--red);
+}
+.lesson-card h3 {
+  margin: 0 0 6px;
+  font-size: 1.12rem;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+}
+.lesson-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+button, select {
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  min-height: 44px;
+  min-width: 44px;
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.btn-outline {
+  background: var(--paper);
+  color: var(--ink);
+  padding: 8px 14px;
+}
+.btn-outline:active, .btn-action.is-selected {
+  background: var(--ink);
+  color: var(--paper);
+}
+.btn-primary {
+  background: var(--red);
+  color: var(--paper);
+  border-color: var(--ink);
+  padding: 10px 16px;
+}
+.btn-action {
+  background: var(--blue);
+  color: var(--paper);
+  padding: 10px 12px;
+}
+.studio-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  padding: 12px;
+}
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.field-group label {
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.field-group select {
+  background: var(--bg);
+  color: var(--ink);
+  padding: 8px 10px;
+  width: 100%;
+}
+.mode-buttons {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.readout-bar {
+  margin-top: 12px;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 12px 14px;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  border-left: 10px solid var(--red);
+}
+.staff-panel {
+  margin-top: 12px;
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  padding: 10px 8px 8px;
+}
+.staff-panel svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.caption {
+  margin: 6px 4px 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+.piano-wrap {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+.octave {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  height: 158px;
+  border: 3px solid var(--ink);
+  background: var(--ink);
+  user-select: none;
+  -webkit-user-select: none;
+}
+.pkey-white {
+  position: relative;
+  height: 100%;
+  min-width: 44px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  padding: 0 2px 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  font-size: 0.8rem;
+  z-index: 1;
+}
+.pkey-black {
+  position: absolute;
+  top: 0;
+  width: 44px;
+  height: 94px;
+  background: var(--ink);
+  color: var(--paper);
+  border: 2px solid var(--ink);
+  border-top: 0;
+  padding: 0 2px 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  font-size: 0.75rem;
+  z-index: 3;
+}
+.pkey-black[data-pos="1"] { left: calc(14.2857% - 24px); }
+.pkey-black[data-pos="3"] { left: calc(28.5714% - 20px); }
+.pkey-black[data-pos="6"] { left: calc(57.1428% - 26px); }
+.pkey-black[data-pos="8"] { left: calc(71.4285% - 22px); }
+.pkey-black[data-pos="10"] { left: calc(85.7142% - 18px); }
+.pkey-white.in-group {
+  background: var(--blue);
+  color: var(--paper);
+}
+.pkey-black.in-group {
+  background: var(--blue);
+  color: var(--paper);
+  border-color: var(--paper);
+}
+.pkey-white.is-playing, .pkey-black.is-playing {
+  background: var(--red);
+  color: var(--paper);
+}
+.key-hint {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  opacity: 0.85;
+}
+.ear-box {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  padding: 14px;
+}
+.ear-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.score-pill {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 0.9rem;
+  background: var(--bg);
+  border: 2px solid var(--ink);
+  padding: 8px 12px;
+}
+.ear-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+.ear-btn {
+  background: var(--bg);
+  color: var(--ink);
+  padding: 10px 8px;
+  text-align: left;
+}
+.ear-btn.correct {
+  background: var(--blue);
+  color: var(--paper);
+}
+.ear-btn.wrong {
+  background: var(--red);
+  color: var(--paper);
+}
+.feedback-box {
+  margin-top: 12px;
+  padding: 10px 12px;
+  background: var(--bg);
+  border-left: 8px solid var(--blue);
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+.quiz-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+.quiz-card {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  padding: 14px;
+}
+.quiz-q {
+  margin: 0 0 10px;
+  font-weight: 800;
+  font-size: 1rem;
+}
+.quiz-opts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+.quiz-opt {
+  background: var(--bg);
+  color: var(--ink);
+  text-align: left;
+  padding: 10px 12px;
+  font-weight: 600;
+}
+.quiz-opt.is-correct {
+  background: var(--blue);
+  color: var(--paper);
+}
+.quiz-opt.is-wrong {
+  background: var(--red);
+  color: var(--paper);
+}
+.quiz-exp {
+  margin-top: 10px;
+  padding: 10px 12px;
+  background: var(--bg);
+  border-left: 6px solid var(--ink);
+  font-size: 0.9rem;
+}
+.lp-footer {
+  margin-top: 32px;
+  padding-top: 14px;
+  border-top: 4px solid var(--ink);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.86rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+@media (min-width: 768px) {
+  .sleeve { padding: 20px 24px 56px; }
+  .lp-hero { grid-template-columns: 1.35fr 0.95fr; align-items: stretch; }
+  .lesson-grid { grid-template-columns: repeat(3, 1fr); }
+  .studio-controls { grid-template-columns: 1fr 1fr 2fr; align-items: end; }
+  .mode-buttons { grid-column: 3 / 4; grid-template-columns: repeat(4, 1fr); }
+  .piano-wrap { grid-template-columns: 1fr 1fr; gap: 0; }
+  .octave + .octave { border-left: 0; }
+  .ear-grid { grid-template-columns: repeat(4, 1fr); }
+  .quiz-opts { grid-template-columns: 1fr 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#studio-sec">Etkileşimli piyanoya atla</a>
+<div class="sleeve">
+  <div class="catalog-bar">
+    <span>KATALOG NO: BLP-1964 / STEREO</span>
+    <span>BAŞLANGIÇ MÜZİK TEORİSİ</span>
+    <button type="button" id="reset-all-btn" class="btn-outline">Baştan başla</button>
+  </div>
+
+  <header class="lp-hero">
+    <div class="hero-type">
+      <h1>
+        <span>NOTA</span>
+        <span class="blk-blue">ARALIK</span>
+        <span class="blk-red">VE AKOR</span>
+      </h1>
+      <p class="hero-lead">Bir oktavdaki 12 yarım sesi keşfedin, kök notadan majör ve minör yapıları kurun, portede görün ve kulağınızı sınayın. Ses yalnız siz dokunduğunuzda çalar.</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 320 200">
+        <rect x="0" y="0" width="320" height="200" fill="#141413"/>
+        <rect x="14" y="16" width="84" height="168" fill="#00478F"/>
+        <rect x="30" y="36" width="18" height="128" fill="#F4EFE6"/>
+        <rect x="58" y="36" width="18" height="84" fill="#A82410"/>
+        <circle cx="206" cy="100" r="78" fill="#F4EFE6"/>
+        <circle cx="206" cy="100" r="62" fill="#141413"/>
+        <circle cx="206" cy="100" r="46" fill="#00478F"/>
+        <circle cx="206" cy="100" r="24" fill="#A82410"/>
+        <circle cx="206" cy="100" r="6" fill="#F4EFE6"/>
+        <rect x="108" y="16" width="12" height="168" fill="#A82410"/>
+      </svg>
+    </div>
+  </header>
+
+  <div id="live-status" class="sr-only" aria-live="polite"></div>
+
+  <main id="main-content">
+    <section class="sec-block" id="lesson-sec" aria-labelledby="lesson-heading">
+      <div class="sec-head">
+        <h2 id="lesson-heading">Temel Kavramlar</h2>
+        <span class="sec-num">BÖLÜM 01</span>
+      </div>
+      <div class="lesson-grid">
+        <article class="lesson-card accent-blue">
+          <h3>1. Notalar ve Yarım Ses</h3>
+          <p>Bir oktavda eşit aralıklı <strong>12 yarım ses</strong> vardır. Komşu iki tuş (beyaz veya siyah) arası 1 yarım sestir. Doğal notalar arasında yalnız <strong>Mi–Fa</strong> ve <strong>Si–Do</strong> arasında siyah tuş yoktur; bunlar doğal yarım sestir. Standart akortta <strong>La4 = 440 Hz</strong> olarak alınır.</p>
+        </article>
+        <article class="lesson-card accent-red">
+          <h3>2. Aralıklar</h3>
+          <p>İki nota arasındaki perde uzaklığına <strong>aralık</strong> denir ve yarım ses (YS) sayısıyla ölçülür: Küçük ikili (1 YS), büyük ikili (2 YS), küçük üçlü (3 YS), büyük üçlü (4 YS), tam dörtlü (5 YS), tam beşli (7 YS) ve oktav (12 YS).</p>
+        </article>
+        <article class="lesson-card accent-blue">
+          <h3>3. Gamlar ve Akorlar</h3>
+          <p><strong>Majör gam</strong> 2-2-1-2-2-2-1, <strong>doğal minör gam</strong> 2-1-2-2-1-2-2 yarım ses adımlarıyla ilerler. Üç sesli <strong>majör akor</strong> kök + büyük üçlü + tam beşli (0–4–7); <strong>minör akor</strong> ise kök + küçük üçlü + tam beşli (0–3–7) seslerinden kurulur.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="sec-block" id="studio-sec" aria-labelledby="studio-heading">
+      <div class="sec-head">
+        <h2 id="studio-heading">Piyano, Gam-Akor ve Porte</h2>
+        <span class="sec-num">BÖLÜM 02</span>
+      </div>
+
+      <div class="studio-controls">
+        <div class="field-group">
+          <label for="root-select">Kök Nota</label>
+          <select id="root-select"></select>
+        </div>
+        <div class="field-group">
+          <label for="wave-select">Çalgı Tınısı</label>
+          <select id="wave-select">
+            <option value="jazz">Caz Piyano (Yumuşak)</option>
+            <option value="organ">Elektrikli Org</option>
+            <option value="sine">Saf Sinüs</option>
+          </select>
+        </div>
+        <div class="mode-buttons" role="group" aria-label="Gam ve akor gösterimi">
+          <button type="button" id="btn-maj-chord" class="btn-action" data-mode="majChord">Majör Akor</button>
+          <button type="button" id="btn-min-chord" class="btn-action" data-mode="minChord">Minör Akor</button>
+          <button type="button" id="btn-maj-scale" class="btn-action" data-mode="majScale">Majör Gam</button>
+          <button type="button" id="btn-min-scale" class="btn-action" data-mode="minScale">Minör Gam</button>
+        </div>
+      </div>
+
+      <div id="theory-readout" class="readout-bar" aria-live="polite">Seçili yapı bilgisi burada görünür.</div>
+
+      <div class="staff-panel">
+        <svg id="staff-svg" viewBox="0 0 620 180" role="img" aria-labelledby="staff-title staff-caption">
+          <title id="staff-title">Sol anahtarlı müzik portesi</title>
+          <rect x="0" y="0" width="620" height="180" fill="#FFFDF8"/>
+          <g stroke="#141413" stroke-width="1.8">
+            <line x1="16" y1="56" x2="604" y2="56"/>
+            <line x1="16" y1="72" x2="604" y2="72"/>
+            <line x1="16" y1="88" x2="604" y2="88"/>
+            <line x1="16" y1="104" x2="604" y2="104"/>
+            <line x1="16" y1="120" x2="604" y2="120"/>
+            <line x1="16" y1="56" x2="16" y2="120" stroke-width="3"/>
+            <line x1="597" y1="56" x2="597" y2="120" stroke-width="1.8"/>
+            <line x1="603" y1="56" x2="603" y2="120" stroke-width="4"/>
+          </g>
+          <path d="M 49 109 C 42 114 36 107 39 99 C 42 90 55 91 56 103 C 58 116 44 124 33 117 C 22 109 25 91 39 78 C 51 66 55 52 50 40 C 47 33 41 35 42 45 L 46 134 C 46 142 36 144 33 138" fill="none" stroke="#141413" stroke-width="3.4" stroke-linecap="round"/>
+          <circle cx="34" cy="137" r="3.4" fill="#141413"/>
+          <g id="staff-notes-layer"></g>
+        </svg>
+        <p id="staff-caption" class="caption">Tuşlara dokunarak veya klavyeyle (alt oktav: Z-M, üst oktav: Q-U) çalabilirsiniz.</p>
+      </div>
+
+      <div id="piano-wrap" class="piano-wrap">
+        <div id="octave-4" class="octave" role="group" aria-label="Dördüncü oktav: Do4 ile Si4 arası"></div>
+        <div id="octave-5" class="octave" role="group" aria-label="Beşinci oktav: Do5 ile Si5 arası"></div>
+      </div>
+    </section>
+
+    <section class="sec-block" id="ear-sec" aria-labelledby="ear-heading">
+      <div class="sec-head">
+        <h2 id="ear-heading">Kulak Alıştırması: Duyduğun Aralık Hangisi?</h2>
+        <span class="sec-num">BÖLÜM 03</span>
+      </div>
+      <div class="ear-box">
+        <div class="ear-top">
+          <button type="button" id="ear-play-btn" class="btn-primary">Yeni Aralık Çal</button>
+          <button type="button" id="ear-repeat-btn" class="btn-outline">Tekrar Dinle</button>
+          <span id="ear-score" class="score-pill">Skor: 0 / 0</span>
+        </div>
+        <div id="ear-options" class="ear-grid" role="group" aria-label="Duyulan aralık seçenekleri"></div>
+        <div id="ear-feedback" class="feedback-box" aria-live="polite">Başlamak için "Yeni Aralık Çal" düğmesine dokunun. İki nota art arda çalınacaktır.</div>
+      </div>
+    </section>
+
+    <section class="sec-block" id="quiz-sec" aria-labelledby="quiz-heading">
+      <div class="sec-head">
+        <h2 id="quiz-heading">6 Soruluk Değerlendirme Testi</h2>
+        <span id="quiz-score" class="sec-num" aria-live="polite">0 / 6 YANITLANDI — 0 DOĞRU</span>
+      </div>
+      <div id="quiz-list" class="quiz-grid"></div>
+    </section>
+  </main>
+
+  <footer class="lp-footer">
+    <span>Mavi Plak Atölyesi — Sistem yazı tipleri ve yerleşik Web Audio sentezi ile çalışır.</span>
+    <span>İlerleme bu cihazda saklanır.</span>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var STORAGE_KEY = "mavi_plak_teori_v1";
+  var NOTE_NAMES = ["Do", "Do#", "Re", "Re#", "Mi", "Fa", "Fa#", "Sol", "Sol#", "La", "La#", "Si"];
+  var ENHARMONIC = ["Do", "Do# / Reb", "Re", "Re# / Mib", "Mi", "Fa", "Fa# / Solb", "Sol", "Sol# / Lab", "La", "La# / Sib", "Si"];
+  var STEP_MAP = [[0,0],[0,1],[1,0],[1,1],[2,0],[3,0],[3,1],[4,0],[4,1],[5,0],[5,1],[6,0]];
+  var KEY_BINDINGS = ["z","s","x","d","c","v","g","b","h","n","j","m","q","2","w","3","e","r","5","t","6","y","7","u"];
+
+  var MODES = {
+    majChord: { label: "Majör Akor", offsets: [0, 4, 7], formula: "Kök (0) + Büyük Üçlü (4 YS) + Tam Beşli (7 YS)", isChord: true },
+    minChord: { label: "Minör Akor", offsets: [0, 3, 7], formula: "Kök (0) + Küçük Üçlü (3 YS) + Tam Beşli (7 YS)", isChord: true },
+    majScale: { label: "Majör Gam", offsets: [0, 2, 4, 5, 7, 9, 11, 12], formula: "Adımlar: 2-2-1-2-2-2-1 yarım ses (T-T-Y-T-T-T-Y)", isChord: false },
+    minScale: { label: "Doğal Minör Gam", offsets: [0, 2, 3, 5, 7, 8, 10, 12], formula: "Adımlar: 2-1-2-2-1-2-2 yarım ses (T-Y-T-T-Y-T-T)", isChord: false }
+  };
+
+  var INTERVALS = [
+    { semitones: 1, name: "Küçük İkili", shortLabel: "1 YS" },
+    { semitones: 2, name: "Büyük İkili", shortLabel: "2 YS" },
+    { semitones: 3, name: "Küçük Üçlü", shortLabel: "3 YS" },
+    { semitones: 4, name: "Büyük Üçlü", shortLabel: "4 YS" },
+    { semitones: 5, name: "Tam Dörtlü", shortLabel: "5 YS" },
+    { semitones: 7, name: "Tam Beşli", shortLabel: "7 YS" },
+    { semitones: 12, name: "Oktav", shortLabel: "12 YS" }
+  ];
+
+  var QUIZ_DATA = [
+    {
+      q: "1. Piyanoda aralarında siyah tuş bulunmayan, doğal olarak 1 yarım ses uzaklıktaki iki nota çifti hangisidir?",
+      opts: ["Do–Re ve Fa–Sol", "Mi–Fa ve Si–Do", "Re–Mi ve Sol–La", "Fa–Sol ve La–Si"],
+      ans: 1,
+      exp: "Doğal notalar arasında yalnız Mi–Fa ve Si–Do çiftlerinin arasında siyah tuş yoktur; aralarındaki uzaklık 1 yarım sestir. Diğer komşu beyaz tuşlar arası 2 yarım sestir."
+    },
+    {
+      q: "2. Sol anahtarlı bir portede Orta Do (Do4) notası nerede yer alır?",
+      opts: ["Portenin en üstteki beşinci çizgisinde", "Alttan ikinci çizginin üzerinde", "Portenin hemen altındaki birinci ek çizgide", "Üçüncü ile dördüncü çizgi arasındaki boşlukta"],
+      ans: 2,
+      exp: "Sol anahtarında en alt çizgi Mi4, onun altındaki boşluk Re4, portenin hemen altındaki kısa birinci ek çizgi ise Orta Do (Do4) notasıdır."
+    },
+    {
+      q: "3. Kök notadan 7 yarım ses yukarı çıkıldığında hangi aralık elde edilir (örneğin Do'dan Sol'e)?",
+      opts: ["Büyük Üçlü", "Tam Dörtlü", "Tam Beşli", "Oktav"],
+      ans: 2,
+      exp: "Tam beşli aralığı 7 yarım sesten oluşur (Do–Sol). Büyük üçlü 4, tam dörtlü 5, oktav ise 12 yarım sestir."
+    },
+    {
+      q: "4. Üç sesli majör akoru, aynı köklü minör akordan ayıran yapısal fark nedir?",
+      opts: [
+        "Majör akorda kök ile üçlü arası 4 yarım ses, minör akorda 3 yarım sestir",
+        "Majör akor dört notadan, minör akor iki notadan oluşur",
+        "Majör akorda beşli 9 yarım ses, minör akorda 5 yarım sestir",
+        "Minör akorda kök nota yer almaz"
+      ],
+      ans: 0,
+      exp: "Her iki akor da kök (0) ve tam beşli (7 YS) içerir. Majör akor büyük üçlü (0–4–7), minör akor küçük üçlü (0–3–7) ile kurulur."
+    },
+    {
+      q: "5. Kök notadan başlayarak majör gam kurmak için izlenen tam (T = 2 YS) ve yarım (Y = 1 YS) adım dizisi hangisidir?",
+      opts: ["T – Y – T – T – Y – T – T", "T – T – Y – T – T – T – Y", "Y – T – T – Y – T – T – T", "T – T – T – Y – T – T – Y"],
+      ans: 1,
+      exp: "Majör gam kalıbı T–T–Y–T–T–T–Y (2–2–1–2–2–2–1 yarım ses) şeklindedir. T–Y–T–T–Y–T–T dizisi ise doğal minör gamı verir."
+    },
+    {
+      q: "6. Standart akortta La4 notası 440 Hz frekansındadır. Bir oktav tizdeki La5 notasının frekansı kaç Hz olur?",
+      opts: ["452 Hz", "660 Hz", "880 Hz", "1320 Hz"],
+      ans: 2,
+      exp: "Bir oktav (12 yarım ses) yukarı çıkıldığında sesin frekansı tam iki katına çıkar: 440 Hz × 2 = 880 Hz."
+    }
+  ];
+
+  function defaultState() {
+    return {
+      root: 0,
+      wave: "jazz",
+      mode: "majChord",
+      earCorrect: 0,
+      earTotal: 0,
+      quizAnswers: {}
+    };
+  }
+
+  var state = defaultState();
+  var earRound = null;
+  var audioCtx = null;
+  var seqTimers = [];
+
+  function loadState() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      var parsed = JSON.parse(raw);
+      if (typeof parsed.root === "number" && parsed.root >= 0 && parsed.root < 12) state.root = parsed.root;
+      if (parsed.wave === "jazz" || parsed.wave === "organ" || parsed.wave === "sine") state.wave = parsed.wave;
+      if (parsed.mode && MODES[parsed.mode]) state.mode = parsed.mode;
+      if (typeof parsed.earCorrect === "number" && parsed.earCorrect >= 0) state.earCorrect = parsed.earCorrect;
+      if (typeof parsed.earTotal === "number" && parsed.earTotal >= 0) state.earTotal = parsed.earTotal;
+      if (parsed.quizAnswers && typeof parsed.quizAnswers === "object") state.quizAnswers = parsed.quizAnswers;
+    } catch (e) {
+      state = defaultState();
+    }
+  }
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (e) {}
+  }
+
+  function clearTimers() {
+    while (seqTimers.length) {
+      clearTimeout(seqTimers.pop());
+    }
+    var playing = document.querySelectorAll(".is-playing");
+    for (var i = 0; i < playing.length; i++) playing[i].classList.remove("is-playing");
+  }
+
+  function ensureAudio() {
+    var Ctx = window.AudioContext || window.webkitAudioContext;
+    if (!Ctx) return null;
+    if (!audioCtx) audioCtx = new Ctx();
+    if (audioCtx.state === "suspended") audioCtx.resume();
+    return audioCtx;
+  }
+
+  function midiToFreq(midi) {
+    return 440 * Math.pow(2, (midi - 69) / 12);
+  }
+
+  function playTone(midi, delaySec, durationSec, gainPeak) {
+    var ctx = ensureAudio();
+    if (!ctx) return;
+    var now = ctx.currentTime + (delaySec || 0);
+    var dur = durationSec || 0.55;
+    var peak = gainPeak || 0.2;
+    var freq = midiToFreq(midi);
+
+    var master = ctx.createGain();
+    master.gain.setValueAtTime(0.0001, now);
+    master.gain.linearRampToValueAtTime(peak, now + 0.015);
+    master.gain.exponentialRampToValueAtTime(0.0008, now + dur);
+    master.connect(ctx.destination);
+
+    var osc1 = ctx.createOscillator();
+    osc1.type = state.wave === "organ" ? "sawtooth" : (state.wave === "sine" ? "sine" : "triangle");
+    osc1.frequency.setValueAtTime(freq, now);
+
+    if (state.wave === "organ") {
+      var filter = ctx.createBiquadFilter();
+      filter.type = "lowpass";
+      filter.frequency.setValueAtTime(1600, now);
+      osc1.connect(filter);
+      filter.connect(master);
+    } else {
+      osc1.connect(master);
+    }
+    osc1.start(now);
+    osc1.stop(now + dur + 0.02);
+
+    if (state.wave === "jazz") {
+      var osc2 = ctx.createOscillator();
+      var subGain = ctx.createGain();
+      osc2.type = "sine";
+      osc2.frequency.setValueAtTime(freq * 2, now);
+      subGain.gain.setValueAtTime(0.22, now);
+      subGain.gain.exponentialRampToValueAtTime(0.01, now + dur * 0.6);
+      osc2.connect(subGain);
+      subGain.connect(master);
+      osc2.start(now);
+      osc2.stop(now + dur + 0.02);
+    }
+  }
+
+  function flashKey(midi, ms) {
+    var btn = document.getElementById("key-" + midi);
+    if (!btn) return;
+    btn.classList.add("is-playing");
+    var t = setTimeout(function () {
+      btn.classList.remove("is-playing");
+    }, ms || 360);
+    seqTimers.push(t);
+  }
+
+  function svgEl(tag, attrs) {
+    var el = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (var k in attrs) {
+      if (Object.prototype.hasOwnProperty.call(attrs, k)) el.setAttribute(k, String(attrs[k]));
+    }
+    return el;
+  }
+
+  /* Ses adı harfe göre seçilir: üçlü iki, beşli dört harf yukarıdadır (Do–Mib–Sol, Do–Re#–Sol değil). */
+  var LETTERS = ["Do", "Re", "Mi", "Fa", "Sol", "La", "Si"];
+  var NATURALS = [0, 2, 4, 5, 7, 9, 11];
+
+  function spellFrom(letter, base, offsets, degrees) {
+    return offsets.map(function (off, i) {
+      var step = letter + degrees[i];
+      var oct = 4 + Math.floor(step / 7);
+      var acc = base + off - (12 * (oct + 1) + NATURALS[step % 7]);
+      var sign = acc > 0 ? "#".repeat(acc) : "b".repeat(-acc);
+      return { midi: base + off, d: step, acc: acc, name: LETTERS[step % 7] + sign, label: LETTERS[step % 7] + sign + oct };
+    });
+  }
+
+  /* Kök siyah tuşsa diyezli ve bemollü yazımdan daha az işaret isteyen seçilir. */
+  function spell(base, offsets, degrees) {
+    var info = STEP_MAP[base % 12];
+    var ways = [spellFrom(info[0], base, offsets, degrees)];
+    if (info[1]) ways.push(spellFrom(info[0] + 1, base, offsets, degrees));
+    function cost(notes) {
+      return notes.reduce(function (sum, n) { var a = Math.abs(n.acc); return sum + (a > 1 ? 100 : a); }, 0);
+    }
+    return ways.sort(function (a, b) { return cost(a) - cost(b); })[0];
+  }
+
+  function single(midi) {
+    var info = STEP_MAP[midi % 12];
+    var oct = Math.floor(midi / 12) - 1;
+    return { midi: midi, d: (oct - 4) * 7 + info[0], acc: info[1], name: NOTE_NAMES[midi % 12], label: NOTE_NAMES[midi % 12] + oct };
+  }
+
+  function renderStaff(notes, captionText) {
+    var layer = document.getElementById("staff-notes-layer");
+    while (layer.firstChild) layer.removeChild(layer.firstChild);
+    var count = notes.length;
+    for (var i = 0; i < count; i++) {
+      var d = notes[i].d;
+      var cy = 136 - d * 8;
+      var cx = count === 1 ? 320 : (count === 2 ? 230 + i * 150 : (count === 3 ? 195 + i * 115 : 102 + i * 67));
+
+      if (d === 0) {
+        layer.appendChild(svgEl("line", { x1: cx - 16, y1: 136, x2: cx + 16, y2: 136, stroke: "#141413", "stroke-width": 2.2 }));
+      } else if (d >= 12) {
+        layer.appendChild(svgEl("line", { x1: cx - 16, y1: 40, x2: cx + 16, y2: 40, stroke: "#141413", "stroke-width": 2.2 }));
+      }
+
+      var stemUp = d < 6;
+      layer.appendChild(svgEl("line", {
+        x1: stemUp ? cx + 7 : cx - 7,
+        y1: cy,
+        x2: stemUp ? cx + 7 : cx - 7,
+        y2: stemUp ? cy - 30 : cy + 30,
+        stroke: "#141413",
+        "stroke-width": 2.2
+      }));
+
+      layer.appendChild(svgEl("ellipse", {
+        cx: cx,
+        cy: cy,
+        rx: 8,
+        ry: 5.8,
+        transform: "rotate(-18 " + cx + " " + cy + ")",
+        fill: i === 0 ? "#A82410" : "#00478F"
+      }));
+
+      if (notes[i].acc < 0) {
+        var flat = svgEl("text", { x: cx - 18, y: cy + 7, "text-anchor": "middle", "font-size": 26, fill: "#A82410" });
+        flat.textContent = "\u266D";
+        layer.appendChild(flat);
+      }
+      if (notes[i].acc > 0) {
+        var sx = cx - 18;
+        layer.appendChild(svgEl("line", { x1: sx - 2.5, y1: cy - 9, x2: sx - 2.5, y2: cy + 9, stroke: "#A82410", "stroke-width": 1.8 }));
+        layer.appendChild(svgEl("line", { x1: sx + 2.5, y1: cy - 9, x2: sx + 2.5, y2: cy + 9, stroke: "#A82410", "stroke-width": 1.8 }));
+        layer.appendChild(svgEl("line", { x1: sx - 6, y1: cy - 2, x2: sx + 6, y2: cy - 5, stroke: "#A82410", "stroke-width": 2.1 }));
+        layer.appendChild(svgEl("line", { x1: sx - 6, y1: cy + 4, x2: sx + 6, y2: cy + 1, stroke: "#A82410", "stroke-width": 2.1 }));
+      }
+
+      var label = svgEl("text", {
+        x: cx,
+        y: 168,
+        "text-anchor": "middle",
+        "font-size": 13,
+        "font-weight": 800,
+        fill: "#141413"
+      });
+      label.textContent = notes[i].label;
+      layer.appendChild(label);
+    }
+    if (captionText) {
+      document.getElementById("staff-caption").textContent = captionText;
+    }
+  }
+
+  function highlightGroup(midis) {
+    var allKeys = document.querySelectorAll(".octave button");
+    for (var i = 0; i < allKeys.length; i++) {
+      var m = Number(allKeys[i].getAttribute("data-midi"));
+      allKeys[i].classList.toggle("in-group", midis.indexOf(m) !== -1);
+    }
+    var modeBtns = document.querySelectorAll(".mode-buttons button");
+    for (var j = 0; j < modeBtns.length; j++) {
+      var active = modeBtns[j].getAttribute("data-mode") === state.mode;
+      modeBtns[j].classList.toggle("is-selected", active);
+      modeBtns[j].setAttribute("aria-pressed", active ? "true" : "false");
+    }
+  }
+
+  function applyStructure(shouldPlay) {
+    clearTimers();
+    var baseMidi = 60 + state.root;
+    var def = MODES[state.mode];
+    var notes = spell(baseMidi, def.offsets, def.isChord ? [0, 2, 4] : [0, 1, 2, 3, 4, 5, 6, 7]);
+    var midis = notes.map(function (n) { return n.midi; });
+    var names = notes.map(function (n) { return n.label; });
+    highlightGroup(midis);
+    var title = notes[0].name + " " + def.label;
+    document.getElementById("theory-readout").textContent =
+      title + " | Notalar: " + names.join(" – ") + " | Kurulum: " + def.formula;
+    renderStaff(notes, "Portede gösterilen: " + title + " (" + names.join(", ") + "). Kırmızı nota kök sestir.");
+
+    if (!shouldPlay) return;
+    var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (def.isChord) {
+      for (var c = 0; c < midis.length; c++) {
+        playTone(midis[c], c * 0.03, 0.85, 0.16);
+        flashKey(midis[c], 500);
+      }
+    } else {
+      for (var s = 0; s < midis.length; s++) {
+        (function (noteMidi, idx) {
+          playTone(noteMidi, idx * 0.22, 0.42, 0.2);
+          var t = setTimeout(function () {
+            flashKey(noteMidi, reduced ? 120 : 210);
+          }, idx * 220);
+          seqTimers.push(t);
+        })(midis[s], s);
+      }
+    }
+  }
+
+  function triggerSingleNote(midi) {
+    clearTimers();
+    var pc = midi % 12;
+    var oct = Math.floor(midi / 12) - 1;
+    var freq = midiToFreq(midi).toFixed(1);
+    playTone(midi, 0, 0.65, 0.24);
+    flashKey(midi, 320);
+    document.getElementById("theory-readout").textContent =
+      "Tek Nota: " + ENHARMONIC[pc] + " (Oktav " + oct + ") | Frekans: " + freq + " Hz";
+    renderStaff([single(midi)], "Çalınan nota: " + ENHARMONIC[pc] + oct + " (" + freq + " Hz).");
+  }
+
+  function buildPiano() {
+    var oct4 = document.getElementById("octave-4");
+    var oct5 = document.getElementById("octave-5");
+    for (var i = 0; i < 24; i++) {
+      var midi = 60 + i;
+      var pc = midi % 12;
+      var oct = Math.floor(midi / 12) - 1;
+      var isBlack = STEP_MAP[pc][1] === 1;
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.id = "key-" + midi;
+      btn.className = isBlack ? "pkey-black" : "pkey-white";
+      btn.setAttribute("data-midi", String(midi));
+      if (isBlack) btn.setAttribute("data-pos", String(pc));
+      btn.setAttribute("aria-label", ENHARMONIC[pc] + " oktav " + oct);
+
+      var nameSpan = document.createElement("span");
+      nameSpan.textContent = NOTE_NAMES[pc] + (pc === 0 ? oct : "");
+      var hintSpan = document.createElement("span");
+      hintSpan.className = "key-hint";
+      hintSpan.setAttribute("aria-hidden", "true");
+      hintSpan.textContent = KEY_BINDINGS[i].toUpperCase();
+      btn.appendChild(nameSpan);
+      btn.appendChild(hintSpan);
+
+      (function (m, el) {
+        var pointerUsed = false;
+        el.addEventListener("pointerdown", function () {
+          /* iPhone ve iPad sesi ancak dokunuş bitince açar: ilk nota click ile çalınır. */
+          if (!audioCtx || audioCtx.state !== "running") return;
+          pointerUsed = true;
+          triggerSingleNote(m);
+        });
+        el.addEventListener("pointercancel", function () { pointerUsed = false; });
+        el.addEventListener("click", function () {
+          if (pointerUsed) {
+            pointerUsed = false;
+            return;
+          }
+          triggerSingleNote(m);
+        });
+      })(midi, btn);
+
+      (i < 12 ? oct4 : oct5).appendChild(btn);
+    }
+  }
+
+  function playCurrentInterval() {
+    if (!earRound) return;
+    clearTimers();
+    playTone(earRound.base, 0, 0.55, 0.22);
+    playTone(earRound.base + earRound.item.semitones, 0.55, 0.65, 0.22);
+  }
+
+  function updateEarScoreUI() {
+    document.getElementById("ear-score").textContent = "Skor: " + state.earCorrect + " / " + state.earTotal;
+  }
+
+  function startNewEarRound() {
+    var item = INTERVALS[Math.floor(Math.random() * INTERVALS.length)];
+    var base = 60 + Math.floor(Math.random() * 11);
+    earRound = { base: base, item: item, answered: false };
+    var btns = document.querySelectorAll(".ear-btn");
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].classList.remove("correct", "wrong");
+    }
+    document.getElementById("ear-feedback").textContent =
+      "Aralık çalındı. Aşağıdaki düğmelerden duyduğunuz aralığı seçin.";
+    playCurrentInterval();
+  }
+
+  function handleEarGuess(idx, btnEl) {
+    if (!earRound) {
+      document.getElementById("ear-feedback").textContent =
+        "Önce 'Yeni Aralık Çal' düğmesine dokunarak soruyu başlatın.";
+      return;
+    }
+    if (earRound.answered) {
+      document.getElementById("ear-feedback").textContent =
+        "Bu soru yanıtlandı. Yeni bir soru için 'Yeni Aralık Çal' düğmesine dokunun.";
+      return;
+    }
+    earRound.answered = true;
+    var chosen = INTERVALS[idx];
+    var target = earRound.item;
+    var secondMidi = earRound.base + target.semitones;
+    var degree = { 1: 1, 2: 1, 3: 2, 4: 2, 5: 3, 7: 4, 12: 7 }[target.semitones];
+    var pair = spell(earRound.base, [0, target.semitones], [0, degree]);
+    var n1 = pair[0].label;
+    var n2 = pair[1].label;
+
+    state.earTotal += 1;
+    var isRight = chosen.semitones === target.semitones;
+    if (isRight) {
+      state.earCorrect += 1;
+      btnEl.classList.add("correct");
+      document.getElementById("ear-feedback").textContent =
+        "DOĞRU: " + target.name + " (" + target.semitones + " yarım ses). Çalınan notalar: " + n1 + " – " + n2 + ".";
+    } else {
+      btnEl.classList.add("wrong");
+      var allBtns = document.querySelectorAll(".ear-btn");
+      for (var i = 0; i < INTERVALS.length; i++) {
+        if (INTERVALS[i].semitones === target.semitones) allBtns[i].classList.add("correct");
+      }
+      document.getElementById("ear-feedback").textContent =
+        "YANLIŞ: Seçiminiz " + chosen.name + ". Doğru yanıt " + target.name + " (" + target.semitones + " yarım ses, " + n1 + " – " + n2 + ").";
+    }
+    saveState();
+    updateEarScoreUI();
+    highlightGroup([earRound.base, secondMidi]);
+    renderStaff(pair, "Kulak alıştırması aralığı: " + n1 + " – " + n2 + " (" + target.name + ").");
+  }
+
+  function buildEarSection() {
+    var wrap = document.getElementById("ear-options");
+    for (var i = 0; i < INTERVALS.length; i++) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "ear-btn";
+      b.textContent = INTERVALS[i].name + " (" + INTERVALS[i].shortLabel + ")";
+      (function (idx, el) {
+        el.addEventListener("click", function () { handleEarGuess(idx, el); });
+      })(i, b);
+      wrap.appendChild(b);
+    }
+    document.getElementById("ear-play-btn").addEventListener("click", startNewEarRound);
+    document.getElementById("ear-repeat-btn").addEventListener("click", function () {
+      if (!earRound) startNewEarRound();
+      else playCurrentInterval();
+    });
+    updateEarScoreUI();
+  }
+
+  function renderQuiz() {
+    var list = document.getElementById("quiz-list");
+    while (list.firstChild) list.removeChild(list.firstChild);
+    var answeredCount = 0;
+    var correctCount = 0;
+
+    for (var qIdx = 0; qIdx < QUIZ_DATA.length; qIdx++) {
+      var item = QUIZ_DATA[qIdx];
+      var saved = state.quizAnswers[qIdx];
+      var hasAns = typeof saved === "number";
+      if (hasAns) {
+        answeredCount += 1;
+        if (saved === item.ans) correctCount += 1;
+      }
+
+      var card = document.createElement("article");
+      card.className = "quiz-card";
+      var qP = document.createElement("p");
+      qP.className = "quiz-q";
+      qP.textContent = item.q;
+      card.appendChild(qP);
+
+      var optsDiv = document.createElement("div");
+      optsDiv.className = "quiz-opts";
+      for (var oIdx = 0; oIdx < item.opts.length; oIdx++) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "quiz-opt";
+        btn.textContent = ["A) ", "B) ", "C) ", "D) "][oIdx] + item.opts[oIdx];
+        if (hasAns) {
+          if (oIdx === item.ans) btn.classList.add("is-correct");
+          else if (oIdx === saved) btn.classList.add("is-wrong");
+          btn.setAttribute("aria-pressed", oIdx === saved ? "true" : "false");
+        }
+        (function (qi, oi) {
+          btn.addEventListener("click", function () {
+            state.quizAnswers[qi] = oi;
+            saveState();
+            renderQuiz();
+          });
+        })(qIdx, oIdx);
+        optsDiv.appendChild(btn);
+      }
+      card.appendChild(optsDiv);
+
+      if (hasAns) {
+        var exp = document.createElement("div");
+        exp.className = "quiz-exp";
+        var prefix = saved === item.ans ? "DOĞRU — " : "YANLIŞ — ";
+        exp.textContent = prefix + item.exp;
+        card.appendChild(exp);
+      }
+      list.appendChild(card);
+    }
+
+    document.getElementById("quiz-score").textContent =
+      answeredCount + " / " + QUIZ_DATA.length + " YANITLANDI — " + correctCount + " DOĞRU";
+  }
+
+  function populateControls() {
+    var rootSel = document.getElementById("root-select");
+    for (var i = 0; i < 12; i++) {
+      var opt = document.createElement("option");
+      opt.value = String(i);
+      opt.textContent = ENHARMONIC[i];
+      rootSel.appendChild(opt);
+    }
+    rootSel.value = String(state.root);
+    var waveSel = document.getElementById("wave-select");
+    waveSel.value = state.wave;
+
+    rootSel.addEventListener("change", function () {
+      state.root = Number(rootSel.value);
+      saveState();
+      applyStructure(true);
+    });
+    waveSel.addEventListener("change", function () {
+      state.wave = waveSel.value;
+      saveState();
+    });
+
+    var modeBtns = document.querySelectorAll(".mode-buttons button");
+    for (var j = 0; j < modeBtns.length; j++) {
+      modeBtns[j].addEventListener("click", function () {
+        state.mode = this.getAttribute("data-mode");
+        saveState();
+        applyStructure(true);
+      });
+    }
+  }
+
+  function setupKeyboardShortcuts() {
+    document.addEventListener("keydown", function (e) {
+      if (e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
+      var tag = e.target && e.target.tagName ? e.target.tagName.toLowerCase() : "";
+      if (tag === "select" || tag === "input" || tag === "textarea") return;
+      var idx = KEY_BINDINGS.indexOf(e.key.toLowerCase());
+      if (idx !== -1) {
+        triggerSingleNote(60 + idx);
+      }
+    });
+  }
+
+  function setupReset() {
+    document.getElementById("reset-all-btn").addEventListener("click", function () {
+      clearTimers();
+      try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+      state = defaultState();
+      earRound = null;
+      document.getElementById("root-select").value = "0";
+      document.getElementById("wave-select").value = "jazz";
+      var earBtns = document.querySelectorAll(".ear-btn");
+      for (var i = 0; i < earBtns.length; i++) earBtns[i].classList.remove("correct", "wrong");
+      document.getElementById("ear-feedback").textContent =
+        "Sıfırlandı. Başlamak için 'Yeni Aralık Çal' düğmesine dokunun.";
+      updateEarScoreUI();
+      renderQuiz();
+      applyStructure(false);
+      document.getElementById("live-status").textContent = "Tüm ayarlar ve yanıtlar sıfırlandı.";
+    });
+  }
+
+  loadState();
+  buildPiano();
+  populateControls();
+  buildEarSection();
+  renderQuiz();
+  setupKeyboardShortcuts();
+  setupReset();
+  applyStructure(false);
+})();
+</script>
+</body>
+</html>

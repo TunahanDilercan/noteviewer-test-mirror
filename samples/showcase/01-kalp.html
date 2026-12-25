@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalp ve Kan Dolaşımı</title>
+<style>
+:root{--ink:#13262e;--paper:#eef3f4;--red:#c1122f;--blue:#1d4f91;--line:#b9c8cd;--mon:#06140f;--trace:#5cf2a2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
+header{background:var(--mon);color:#d9f7e8;padding:26px 20px 0}
+header>div,main{max-width:1040px;margin:auto}
+h1{font-size:clamp(2.1rem,8vw,4.2rem);line-height:1;letter-spacing:-.03em;margin:0 0 8px;font-weight:600}
+header p{margin:0 0 14px;max-width:52ch}
+#ekg{display:block;width:100%;height:120px}
+.vital{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:end;padding:10px 0 18px;font-family:ui-monospace,Menlo,Consolas,monospace}
+.vital b{display:block;font-size:2.6rem;line-height:1;color:var(--trace);font-weight:500}
+.vital span{font-size:.85rem}
+main{padding:28px 20px 60px}
+h2{font-size:1.55rem;letter-spacing:-.01em;margin:44px 0 10px;line-height:1.2}
+.cols{display:grid;gap:26px}
+@media(min-width:760px){.cols{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:start}.stick{position:sticky;top:12px}}
+svg.map{width:100%;height:auto;max-height:86vh;background:#fff;border:1px solid var(--line)}
+.oda{cursor:pointer;stroke:#fff;stroke-width:3;transition:fill-opacity .2s}
+.oda:focus{outline:none;stroke:var(--ink);stroke-width:4}
+.oda.on{fill-opacity:1!important}
+svg text{font:600 13px "Avenir Next","Segoe UI",sans-serif;fill:var(--ink);pointer-events:none}
+button,select,input{font:inherit;color:inherit}
+button{min-height:46px;padding:9px 18px;border:1.5px solid var(--ink);background:#fff;border-radius:3px;cursor:pointer}
+button.main{background:var(--red);border-color:var(--red);color:#fff}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #f0a202;outline-offset:2px}
+input[type=range]{width:100%;height:44px;accent-color:var(--red)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+#info{border-left:6px solid var(--blue);background:#fff;padding:14px 18px;min-height:9.5em}
+#info.kirli{border-color:var(--blue)}#info.temiz{border-color:var(--red)}
+#info h3{margin:0 0 4px;font-size:1.2rem}#info p{margin:0}
+details{border-top:1px solid var(--line);padding:4px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{min-height:44px;display:flex;align-items:center;font-weight:600;cursor:pointer}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.soru{border:0;padding:0;margin:0 0 26px}.soru legend{font-weight:600;font-size:1.1rem;padding:0;margin-bottom:8px}
+.soru label{display:flex;gap:12px;align-items:center;min-height:46px;padding:6px 12px;background:#fff;border:1px solid var(--line);margin-top:-1px}
+.soru label.dogru{background:#dff3e6;border-color:#1b7a43}.soru label.yanlis{background:#fbe1e5;border-color:var(--red)}
+.soru output{display:block;margin-top:8px}
+@media print{header{color:#000;background:#fff}#ekg,button{display:none}}
+</style>
+</head>
+<body>
+<header><div>
+<h1>Kalp ve kan dolaşımı</h1>
+<p>İki pompa, tek kas. Hızı değiştir; hem monitör hem aşağıdaki şema seninle birlikte değişsin.</p>
+<canvas id="ekg" role="img" aria-label="Akan kalp ritmi çizgisi"></canvas>
+<div class="vital"><div><b id="bpmT">72</b><span>atım / dakika</span></div><div><b id="lit">5,0</b><span>litre / dakika*</span></div><div><b id="gun">103.680</b><span>atım / gün</span></div></div>
+</div></header>
+<main>
+<div class="row"><label for="bpm" style="font-weight:600">Kalp hızı</label><input id="bpm" type="range" min="40" max="180" value="72"></div>
+<div class="row"><button data-b="60">Uyku</button><button data-b="72">Oturma</button><button data-b="110">Yürüyüş</button><button data-b="165">Koşu</button><button id="ses" class="main" aria-pressed="false">Kalp sesini aç</button></div>
+<p><small>* Her atımda yaklaşık 70 mililitre kan pompalandığı kabul edildi. Egzersizde bu hacim de artar, gerçek değer daha yüksektir.</small></p>
+
+<div class="cols">
+<section class="stick">
+<h2 style="margin-top:14px">Kanın yolu</h2>
+<svg class="map" viewBox="0 0 364 524" aria-label="Kalbin dört odası, akciğerler ve vücut">
+<rect x="92" y="14" width="180" height="72" rx="34" fill="#e4eef2" stroke="#b9c8cd"/><text x="182" y="36" text-anchor="middle">Akciğerler</text>
+<rect x="82" y="444" width="200" height="68" rx="10" fill="#e4eef2" stroke="#b9c8cd"/><text x="182" y="504" text-anchor="middle">Vücut</text>
+<g id="kalp">
+<path d="M182 150C132 112 60 140 66 226c5 74 62 130 118 172 58-42 112-98 114-172 4-86-66-114-116-76Z" fill="#f7d9d9"/>
+<path class="oda" tabindex="0" role="button" data-o="sagK" aria-label="Sağ kulakçık" d="M80 178q44-34 92-6v52H76q-4-24 4-46Z" fill="#1d4f91" fill-opacity=".5"/>
+<path class="oda" tabindex="0" role="button" data-o="sagV" aria-label="Sağ karıncık" d="M78 236h94v136Q100 322 78 236Z" fill="#1d4f91" fill-opacity=".5"/>
+<path class="oda" tabindex="0" role="button" data-o="solK" aria-label="Sol kulakçık" d="M192 172q50-30 92 8 8 20 4 44h-96Z" fill="#c1122f" fill-opacity=".5"/>
+<path class="oda" tabindex="0" role="button" data-o="solV" aria-label="Sol karıncık" d="M192 236h94q-14 78-94 144Z" fill="#c1122f" fill-opacity=".5"/>
+</g>
+<path id="yol" d="M110 480C40 480 28 420 28 330 28 240 40 190 100 195 140 200 130 260 128 290 126 330 160 330 162 280 165 220 160 150 140 110 125 75 140 58 182 58 224 58 245 75 245 110 246 150 262 165 258 200 254 240 244 260 240 295 236 340 207 330 205 280 200 220 200 160 230 132 300 108 338 180 338 300 338 420 320 480 250 480Z" fill="none" stroke="#13262e" stroke-opacity=".16" stroke-width="13"/>
+<g id="taneler"></g>
+<circle id="iz" r="12" fill="none" stroke="#f0a202" stroke-width="5" visibility="hidden"/>
+</svg>
+<div class="row"><button id="onceki">Önceki durak</button><button id="sonraki" class="main">Sonraki durak</button></div>
+</section>
+<section>
+<h2 style="margin-top:14px">Dokun ve oku</h2>
+<div id="info" aria-live="polite"><h3>Bir odaya dokun</h3><p>Mavi taraf oksijeni azalmış kanı, kırmızı taraf oksijeni bol kanı taşır. Şemada kalbin sağı solda görünür, çünkü karşındaki kişinin kalbine bakıyorsun.</p></div>
+<h2>Neden iki dolaşım?</h2>
+<details open><summary>Küçük dolaşım: kalp ve akciğer</summary><p>Sağ karıncık kanı akciğere yollar. Kan orada karbondioksiti bırakır, oksijeni alır ve sol kulakçığa döner. Yol kısa olduğu için basınç düşüktür.</p></details>
+<details><summary>Büyük dolaşım: kalp ve vücut</summary><p>Sol karıncık kanı aortla bütün vücuda gönderir. Daha uzun yola daha yüksek basınç gerekir, bu yüzden sol karıncığın duvarı sağdakinden kalındır.</p></details>
+<details><summary>Kapakçıklar ne işe yarar?</summary><p>Kanın geri kaçmasını önler. Duyduğun "lub" sesi kulakçıkla karıncık arasındaki kapakçıkların, "dub" sesi atardamar çıkışındaki kapakçıkların kapanmasıdır.</p></details>
+<h2>Damarları karıştırma</h2>
+<table><thead><tr><th scope="col">Damar</th><th scope="col">Yön</th><th scope="col">Özellik</th></tr></thead><tbody>
+<tr><th scope="row">Atardamar</th><td>Kalpten dışarı</td><td>Kalın, esnek duvar</td></tr>
+<tr><th scope="row">Toplardamar</th><td>Kalbe doğru</td><td>İnce duvar, kapakçıklar</td></tr>
+<tr><th scope="row">Kılcal damar</th><td>İkisinin arası</td><td>Tek sıra hücre, madde alışverişi</td></tr></tbody></table>
+<p><strong>Tuzak:</strong> Akciğer atardamarı oksijeni az kan taşır. Damarın adını kanın rengi değil, yönü belirler.</p>
+</section></div>
+
+<h2>Kendini dene</h2>
+<form id="test"></form>
+<p id="puan" role="status" style="font-size:1.25rem;font-weight:600"></p>
+<button id="sil">Baştan başla</button>
+</main>
+<script>
+(() => {
+const $ = s => document.querySelector(s), KEY = 'kalp-notu';
+let state = {bpm: 72, cevap: {}};
+try { state = {...state, ...JSON.parse(localStorage.getItem(KEY) || '{}')} } catch {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)) } catch {} };
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+
+const odalar = {
+ sagK: ['Sağ kulakçık', 'kirli', 'Vücuttan dönen, oksijeni azalmış kan iki büyük toplardamarla buraya gelir.'],
+ sagV: ['Sağ karıncık', 'kirli', 'Kanı akciğer atardamarına pompalar. Yol kısa olduğu için duvarı incedir.'],
+ solK: ['Sol kulakçık', 'temiz', 'Akciğerden gelen, oksijeni bol kan akciğer toplardamarlarıyla buraya dolar.'],
+ solV: ['Sol karıncık', 'temiz', 'En güçlü oda. Kanı aortla bütün vücuda gönderir.']};
+const duraklar = [[28,330,'Ana toplardamarlar','kirli','Vücudu dolaşan kan kalbe geri çıkar.'],[100,195,...odalar.sagK],[128,300,...odalar.sagV],[140,110,'Akciğer atardamarı','kirli','Adı atardamar ama oksijeni az kan taşır.'],[182,58,'Akciğer kılcalları','temiz','Karbondioksit çıkar, oksijen girer. Renk burada değişir.'],[258,200,...odalar.solK],[238,305,...odalar.solV],[230,132,'Aort','temiz','Vücudun en geniş atardamarı.'],[182,480,'Vücut kılcalları','kirli','Oksijen dokulara geçer, karbondioksit kana karışır.']];
+const goster = ([ad, tip, yazi], on) => {
+  $('#info').className = tip; $('#info').innerHTML = '';
+  const h = document.createElement('h3'), p = document.createElement('p'); h.textContent = ad; p.textContent = yazi; $('#info').append(h, p);
+  document.querySelectorAll('.oda').forEach(o => o.classList.toggle('on', o === on));
+};
+document.querySelectorAll('.oda').forEach(o => {
+  const ac = () => { $('#iz').setAttribute('visibility','hidden'); goster(odalar[o.dataset.o], o) };
+  o.addEventListener('click', ac);
+  o.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); ac() } });
+});
+let durak = -1;
+const git = d => { durak = (durak + d + duraklar.length) % duraklar.length; const [x, y, ...r] = duraklar[durak];
+  $('#iz').setAttribute('cx', x); $('#iz').setAttribute('cy', y); $('#iz').setAttribute('visibility','visible'); r[0] = `${durak + 1}. ${r[0]}`;
+  goster(r, [...document.querySelectorAll('.oda')].find(o => r[0].endsWith(odalar[o.dataset.o][0]))) };
+$('#sonraki').onclick = () => git(1); $('#onceki').onclick = () => git(durak < 0 ? 0 : -1);
+
+const yol = $('#yol'), boy = yol.getTotalLength(), NS = 'http://www.w3.org/2000/svg';
+const yakin = (x, y) => { let en = 1e9, l = 0; for (let i = 0; i < boy; i += 2) { const p = yol.getPointAtLength(i), d = Math.hypot(p.x - x, p.y - y); if (d < en) { en = d; l = i } } return l };
+const akciger = yakin(182, 58), vucut = yakin(182, 480);
+const tane = Array.from({length: 30}, (_, i) => { const c = document.createElementNS(NS, 'circle'); c.setAttribute('r', 4.6); $('#taneler').append(c); return {c, l: i * boy / 30} });
+const c = $('#ekg'), g = c.getContext('2d'); let W, H;
+const boyut = () => { const d = devicePixelRatio || 1; W = c.clientWidth; H = c.clientHeight; c.width = W * d; c.height = H * d; g.setTransform(d, 0, 0, d, 0, 0) };
+addEventListener('resize', () => { boyut(); ciz() }); boyut();
+const tepe = (x, m, s, a) => a * Math.exp(-((x - m) ** 2) / (2 * s * s));
+const dalga = f => tepe(f,.18,.025,.13) - tepe(f,.27,.008,.14) + tepe(f,.3,.01,1) - tepe(f,.33,.01,.26) + tepe(f,.55,.045,.24);
+let faz = 0;
+const ciz = () => {
+  g.clearRect(0, 0, W, H); g.strokeStyle = '#123a2b'; g.lineWidth = 1; g.beginPath();
+  for (let x = .5; x < W; x += 24) { g.moveTo(x, 0); g.lineTo(x, H) } for (let y = .5; y < H; y += 24) { g.moveTo(0, y); g.lineTo(W, y) } g.stroke();
+  g.strokeStyle = '#5cf2a2'; g.lineWidth = 2.4; g.lineJoin = 'round'; g.beginPath();
+  const sn = W / 130; for (let x = 0; x <= W; x += 1.5) { const t = faz - (W - x) / 130 * state.bpm / 60, f = ((t % 1) + 1) % 1; g.lineTo(x, H * .72 - dalga(f) * H * .56) } g.stroke();
+  for (const t of tane) { const p = yol.getPointAtLength(t.l % boy); t.c.setAttribute('cx', p.x); t.c.setAttribute('cy', p.y); const l = t.l % boy; t.c.setAttribute('fill', l > akciger && l < vucut ? '#c1122f' : '#1d4f91') }
+};
+let ses = null, son = performance.now();
+const vur = (f, t, v) => { const o = ses.createOscillator(), k = ses.createGain(); o.frequency.setValueAtTime(f, t); o.frequency.exponentialRampToValueAtTime(f * .55, t + .11); k.gain.setValueAtTime(.0001, t); k.gain.exponentialRampToValueAtTime(v, t + .012); k.gain.exponentialRampToValueAtTime(.0001, t + .15); o.connect(k).connect(ses.destination); o.start(t); o.stop(t + .17) };
+let caliyor = false;
+const kare = s => {
+  const dt = Math.min(.1, (s - son) / 1000); son = s; const once = faz; faz += dt * state.bpm / 60;
+  if (caliyor && Math.floor(once - .3) !== Math.floor(faz - .3)) { vur(95, ses.currentTime, .7); vur(130, ses.currentTime + Math.min(.32, 18 / state.bpm), .5) }
+  if (!calm.matches) { const f = ((faz % 1) + 1) % 1, k = 1 - .045 * Math.exp(-((f - .38) ** 2) / .008); $('#kalp').setAttribute('transform', `translate(182 270) scale(${k}) translate(-182 -270)`); for (const t of tane) t.l += dt * state.bpm * 1.5 * (1 + 1.6 * Math.exp(-((f - .4) ** 2) / .015)); ciz() }
+  requestAnimationFrame(kare);
+};
+$('#ses').onclick = async e => { ses ??= new (window.AudioContext || window.webkitAudioContext)(); await ses.resume(); caliyor = !caliyor; e.target.setAttribute('aria-pressed', caliyor); e.target.textContent = caliyor ? 'Kalp sesini kapat' : 'Kalp sesini aç' };
+const hiz = v => { state.bpm = +v; $('#bpm').value = v; $('#bpmT').textContent = v; $('#lit').textContent = (v * .07).toFixed(1).replace('.', ','); $('#gun').textContent = (v * 1440).toLocaleString('tr-TR'); save(); if (calm.matches) ciz() };
+$('#bpm').oninput = e => hiz(e.target.value); document.querySelectorAll('[data-b]').forEach(b => b.onclick = () => hiz(b.dataset.b));
+
+const sorular = [
+ ['Vücuttan dönen kan önce hangi odaya girer?', ['Sol kulakçık','Sağ kulakçık','Sağ karıncık'], 1, 'Ana toplardamarlar sağ kulakçığa açılır.'],
+ ['Hangi odanın duvarı en kalındır?', ['Sol karıncık','Sağ karıncık','Sol kulakçık'], 0, 'Kanı bütün vücuda göndermek için en yüksek basıncı o üretir.'],
+ ['Akciğer atardamarı ne taşır?', ['Oksijeni bol kan','Oksijeni az kan','Yalnız plazma'], 1, 'Kalpten çıktığı için atardamardır, kan henüz oksijen almamıştır.'],
+ ['Kapakçıkların görevi nedir?', ['Kanı ısıtmak','Oksijen üretmek','Kanın geri kaçmasını önlemek'], 2, 'Kan böylece tek yönde ilerler.'],
+ ['Madde alışverişi nerede olur?', ['Kılcal damarlarda','Aortta','Kulakçıklarda'], 0, 'Kılcal damar duvarı tek sıra hücredir.'],
+ ['Kalp dakikada 80 kez atıyor ve her atımda 70 mL pompalıyorsa dakikada kaç litre eder?', ['0,56','5,6','56'], 1, '80 × 70 = 5600 mL, yani 5,6 litre.']];
+const testi = () => { $('#test').innerHTML = ''; sorular.forEach(([s, sec, d, ac], i) => {
+  const f = document.createElement('fieldset'); f.className = 'soru'; const l = document.createElement('legend'); l.textContent = `${i + 1}. ${s}`; const o = document.createElement('output'); f.append(l);
+  const boya = () => { const v = state.cevap[i]; if (v == null) return; f.querySelectorAll('label').forEach((e, j) => e.className = j === d ? 'dogru' : j === v ? 'yanlis' : ''); o.textContent = (v === d ? 'Doğru. ' : 'Olmadı. ') + ac };
+  sec.forEach((t, j) => { const e = document.createElement('label'), r = document.createElement('input'); r.type = 'radio'; r.name = 's' + i; r.checked = state.cevap[i] === j; r.onchange = () => { state.cevap[i] = j; save(); boya(); puan() }; e.append(r, t); f.append(e) });
+  f.append(o); $('#test').append(f); boya() }); puan() };
+const puan = () => { const v = Object.entries(state.cevap); $('#puan').textContent = v.length ? `${v.filter(([i, c]) => sorular[i][2] === c).length} doğru, ${v.length} / ${sorular.length} soru yanıtlandı` : '' };
+$('#sil').onclick = () => { state.cevap = {}; hiz(72); testi() };
+testi(); hiz(state.bpm); ciz(); requestAnimationFrame(kare);
+})();
+</script>
+</body>
+</html>

@@ -62,7 +62,7 @@ protocol SearchIndex: Sendable {
 }
 
 struct SystemSearchIndex: SearchIndex {
-  /// Readable only while the device is unlocked, like the notes' own files.
+  /// Readable only while the device is unlocked.
   private var index: CSSearchableIndex {
     CSSearchableIndex(name: "notes", protectionClass: .complete)
   }

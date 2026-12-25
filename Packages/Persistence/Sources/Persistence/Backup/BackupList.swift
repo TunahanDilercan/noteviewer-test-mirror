@@ -37,14 +37,24 @@ extension BackupList.Note {
       deliveryID: meta?.deliveryID, guessedEncoding: meta?.guessedEncoding)
   }
 
-  /// Size, language and online content come from the file itself, as when it was added.
+  /// Size, language and online content come from the file itself, as when it was added. The
+  /// rest is held to what the app itself can store: a backup file can come from anyone.
   func summary(as id: UUID, _ prepared: PreparedDocument) -> NoteSummary {
-    NoteSummary(
-      id: id, title: title, source: SourceKind(rawValue: source) ?? .filePicker,
-      originalFilename: originalFilename, byteSize: prepared.original.count,
+    let zoom = NoteSummary.pageZoomRange
+    return NoteSummary(
+      id: id, title: Self.clipped(title), source: SourceKind(rawValue: source) ?? .filePicker,
+      originalFilename: originalFilename.map(Self.clipped), byteSize: prepared.original.count,
       language: prepared.language, requiresNetwork: prepared.requiresNetwork, createdAt: createdAt,
       lastOpenedAt: lastOpenedAt,
-      isFavorite: isFavorite, scrollPosition: scrollPosition, pageZoom: pageZoom, folder: folder)
+      isFavorite: isFavorite, scrollPosition: min(max(scrollPosition, 0), 10_000_000),
+      pageZoom: min(max(pageZoom, zoom.lowerBound), zoom.upperBound),
+      folder: folder.map(Self.clipped).flatMap { $0.isEmpty ? nil : $0 })
+  }
+
+  /// A single character can be made of any number of parts.
+  private static func clipped(_ text: String) -> String {
+    let limit = DocumentInspector.maxTitleLength
+    return String(String.UnicodeScalarView(text.prefix(limit).unicodeScalars.prefix(limit * 10)))
   }
 }
 

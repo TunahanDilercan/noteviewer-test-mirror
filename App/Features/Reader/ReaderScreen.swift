@@ -291,7 +291,7 @@ struct ReaderScreen: View {
     do {
       try await ReaderRepair.regenerateRender(files: files, id: id, encodings: encodings)
     } catch {
-      Logger.app.error("Render repair failed: \(error.localizedDescription, privacy: .public)")
+      Logger.app.error("Render repair failed: \(error.logCode, privacy: .public)")
     }
     hasLoadFailed = false
     reloadToken += 1

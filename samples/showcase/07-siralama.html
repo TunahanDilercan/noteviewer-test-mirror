@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sıralama Algoritmaları</title>
+<style>
+:root{--z:#000;--a:#ffb000;--s:#7a5400;--b:#fff}
+*{box-sizing:border-box;border-radius:0}
+body{margin:0;background:var(--z);color:var(--a);font:16px/1.5 ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+main{max-width:1000px;margin:auto;padding:16px 16px 60px}
+h1{font-size:clamp(2rem,10.4vw,6rem);line-height:.9;margin:14px 0 14px;letter-spacing:-.07em;font-weight:700}
+h1::after{content:"";display:inline-block;width:.5em;height:.78em;background:var(--a);margin-left:.12em;animation:yan 1.1s steps(1) infinite}@keyframes yan{50%{opacity:0}}
+h2{font-size:1.15rem;background:var(--a);color:#000;padding:6px 10px;margin:42px 0 14px}
+p{max-width:70ch}
+button,select,input{font:inherit;color:inherit}
+button,select{min-height:46px;background:#000;border:2px solid var(--a);padding:6px 14px;cursor:pointer}
+button[aria-pressed=true],button.dolu{background:var(--a);color:#000;font-weight:700}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.sira{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;align-items:center}
+canvas{display:block;width:100%;height:260px;border:2px solid var(--a)}
+.alan{display:grid;gap:12px}@media(min-width:800px){.alan{grid-template-columns:1.5fr 1fr}}
+pre{margin:0;border:2px solid var(--s);padding:12px 0;overflow-x:auto;line-height:1.65}pre span{display:block;padding:0 12px;min-width:max-content}pre .sim{background:var(--a);color:#000}
+.say{display:grid;grid-template-columns:repeat(3,1fr);margin:0 0 12px;border:2px solid var(--a);border-top:0}.say div{padding:8px 10px}.say b{display:block;font-size:1.5rem;line-height:1.1;color:var(--b)}
+input[type=range]{accent-color:var(--a);height:44px;flex:1;min-width:150px}
+.tablo{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:480px}th,td{border:1px solid var(--s);padding:8px 10px;text-align:left}thead th{color:var(--b)}
+#yaris div{display:grid;grid-template-columns:7.5em 1fr;align-items:center;gap:10px;margin:8px 0}#yaris i{display:block;height:26px;background:var(--a);min-width:2px;transition:width .5s}#yaris small{display:block}
+#el{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}#el button{width:52px;padding:0;font-size:1.25rem}
+.soru{border:2px solid var(--s);margin:0 0 12px;padding:10px 14px 14px}.soru legend{padding:0 6px;color:var(--b);font-weight:700}.soru button{margin:6px 8px 0 0;border-color:var(--s);text-align:left}.soru .d{background:#b8ffb0;color:#000;border-color:#b8ffb0}.soru .y{background:#ff8c7a;color:#000;border-color:#ff8c7a;text-decoration:line-through}.soru p{margin:10px 0 0;color:var(--b)}
+@media(prefers-reduced-motion:reduce){h1::after{animation:none}#yaris i{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>sırala</h1>
+<p>Karışık bir listeyi küçükten büyüğe dizmenin pek çok yolu var. Hepsi doğru sonucu verir, fark kaç adım harcadıklarında.</p>
+<h2>1. İzle</h2>
+<div class="sira" id="alg" role="group" aria-label="Algoritma"></div>
+<div class="alan"><div><canvas id="c" role="img" aria-label="Sıralanan çubuklar"></canvas><div class="say"><div><b id="kars">0</b>karşılaştırma</div><div><b id="yaz">0</b>yazma</div><div><b id="dur">hazır</b>durum</div></div></div><pre id="kod" aria-label="Algoritmanın adımları"></pre></div>
+<div class="sira"><button id="oyna" class="dolu">Oynat</button><button id="adim">Tek adım</button><button id="karis">Karıştır</button><button id="ters">Ters diz</button><button id="ses" aria-pressed="false">Ses</button></div>
+<div class="sira"><label for="hiz">Hız</label><input id="hiz" type="range" min="1" max="100"><label for="n">Çubuk</label><select id="n"><option>8</option><option>16</option><option>32</option><option>64</option></select></div>
+<p id="aciklama"></p>
+
+<h2>2. Yarıştır</h2>
+<p>Aynı listeyi hepsine verir, karşılaştırma ve yazma sayılarını toplar. Çubuk ne kadar kısaysa o kadar az iş yapılmıştır.</p>
+<div class="sira"><button data-y="50">50 sayı</button><button data-y="200">200 sayı</button><button data-y="800">800 sayı</button><label><input type="checkbox" id="neredeyse" style="width:22px;height:22px;accent-color:#ffb000;vertical-align:middle"> neredeyse sıralı olsun</label></div><div id="yaris" aria-live="polite"></div>
+
+<h2>3. Elle sırala</h2>
+<p>İki kutuya dokun, yer değiştirsinler. En az kaç takasla sıralayabilirsin?</p><div id="el"></div><p id="elS" role="status"></p><button id="elY">Yeni liste</button>
+
+<h2>4. Karşılaştır</h2>
+<div class="tablo" tabindex="0" aria-label="Karşılaştırma tablosu"><table><thead><tr><th scope="col">Ad</th><th scope="col">En iyi</th><th scope="col">Ortalama</th><th scope="col">En kötü</th><th scope="col">Kararlı mı?</th></tr></thead><tbody><tr><th scope="row">Kabarcık</th><td>n</td><td>n²</td><td>n²</td><td>evet</td></tr><tr><th scope="row">Seçmeli</th><td>n²</td><td>n²</td><td>n²</td><td>hayır</td></tr><tr><th scope="row">Eklemeli</th><td>n</td><td>n²</td><td>n²</td><td>evet</td></tr><tr><th scope="row">Birleştirmeli</th><td>n log n</td><td>n log n</td><td>n log n</td><td>evet</td></tr><tr><th scope="row">Hızlı</th><td>n log n</td><td>n log n</td><td>n²</td><td>hayır</td></tr></tbody></table></div>
+<p>Kararlı demek, eşit değerlerin ilk sıralarını koruması demektir. Notlara göre sıralanmış bir sınıf listesinde aynı notu alanlar alfabetik kalıyorsa sıralama kararlıdır.</p>
+
+<h2>5. Sına</h2><div id="test"></div><p id="puan" role="status" style="color:#fff;font-size:1.2rem"></p><button id="sil">Baştan başla</button>
+</main>
+<script>
+(() => {
+const $ = s => document.querySelector(s), KEY = 'siralama-notu', el = (t, x) => { const e = document.createElement(t); if (x != null) e.textContent = x; return e };
+const ilk = () => ({alg: 'kabarcik', hiz: 60, n: 16, cevap: {}}); let st = ilk(); try { st = {...st, ...JSON.parse(localStorage.getItem(KEY) || '{}')} } catch {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)) } catch {} };
+/* Her adım: [tür, i, j, satır]. 'k' karşılaştırma, 'y' yazma, 't' takas (iki yazma), 's' kesinleşen */
+const A = {
+ kabarcik: ['Kabarcık', 'Yan yana iki sayıya bakar, sıra yanlışsa değiştirir. Her turda en büyük sayı sona çıkar.', ['tekrarla:', '  her komşu çift için:', '    sol > sağ ise', '      yer değiştir', '  hiç değişmediyse dur'], function* (a) { for (let s = a.length - 1; s > 0; s--) { let d = false; for (let i = 0; i < s; i++) { yield ['k', i, i + 1, 2]; if (a[i] > a[i + 1]) { [a[i], a[i + 1]] = [a[i + 1], a[i]]; d = true; yield ['t', i, i + 1, 3] } } yield ['s', s, s, 4]; if (!d) return } }],
+ secmeli: ['Seçmeli', 'Kalanların en küçüğünü bulur, sıradaki yere koyar. Az yazar ama her seferinde hepsine bakar.', ['her yer i için:', '  en küçük = i', '  kalan her j için:', '    a[j] < a[en küçük] ise', '      en küçük = j', '  i ile değiştir'], function* (a) { for (let i = 0; i < a.length - 1; i++) { let m = i; for (let j = i + 1; j < a.length; j++) { yield ['k', m, j, 3]; if (a[j] < a[m]) m = j } if (m !== i) { [a[i], a[m]] = [a[m], a[i]]; yield ['t', i, m, 5] } yield ['s', i, i, 0] } }],
+ eklemeli: ['Eklemeli', 'Elindeki iskambil kâğıtlarını dizer gibi: yeni kâğıdı sıralı bölümde yerine kaydırır.', ['her yeni sayı için:', '  sola doğru bak', '  soldaki daha büyükse', '    onu sağa kaydır', '  boşluğa yerleştir'], function* (a) { for (let i = 1; i < a.length; i++) { const v = a[i]; let j = i; while (j > 0) { yield ['k', j - 1, j, 2]; if (a[j - 1] <= v) break; a[j] = a[j - 1]; j--; a[j] = v; yield ['y', j, j + 1, 3] } yield ['y', j, j, 4] } }],
+ birlestirmeli: ['Birleştirmeli', 'Listeyi ikiye böler, parçaları sıralar, sonra iki sıralı parçayı fermuar gibi birleştirir.', ['tek sayı kaldıysa dur', 'sol yarıyı sırala', 'sağ yarıyı sırala', 'iki baştan küçük olanı', '  sırayla geri yaz'], function* (a, l = 0, r = a.length) { if (r - l < 2) return; const m = (l + r) >> 1; yield* this(a, l, m); yield* this(a, m, r); const s = a.slice(l, m), t = a.slice(m, r); let i = 0, j = 0, k = l; while (i < s.length && j < t.length) { yield ['k', l + i, m + j, 3]; a[k] = s[i] <= t[j] ? s[i++] : t[j++]; yield ['y', k, k, 4]; k++ } while (i < s.length) { a[k] = s[i++]; yield ['y', k, k++, 4] } while (j < t.length) { a[k] = t[j++]; yield ['y', k, k++, 4] } }],
+ hizli: ['Hızlı', 'Bir pivot seçer. Küçükleri soluna, büyükleri sağına ayırır, sonra iki yanı aynı yolla sıralar.', ['ortadakini pivot yap', 'her sayı için:', '  pivottan küçükse', '    sol bölüme at', 'pivotu araya koy', 'iki yanı ayrı sırala'], function* (a, l = 0, r = a.length - 1) { if (l >= r) { if (l === r) yield ['s', l, l, 5]; return } const m = (l + r) >> 1; [a[m], a[r]] = [a[r], a[m]]; yield ['t', m, r, 0]; let p = l; for (let i = l; i < r; i++) { yield ['k', i, r, 2]; if (a[i] < a[r]) { if (i !== p) { [a[i], a[p]] = [a[p], a[i]]; yield ['t', i, p, 3] } p++ } } [a[p], a[r]] = [a[r], a[p]]; yield ['t', p, r, 4]; yield ['s', p, p, 4]; yield* this(a, l, p - 1); yield* this(a, p + 1, r) }]};
+const uret = (k, a) => { const f = A[k][3]; const kendi = (...x) => f.apply(kendi, x); return kendi(a) };
+if (!A[st.alg]) st.alg = 'kabarcik';
+const kar = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]] } return a };
+const c = $('#c'), g = c.getContext('2d'); let a = [], it, son = null, kes = new Set(), k = 0, y = 0, calis = false, zaman, ses = null, sesli = false;
+const ciz = () => { const d = devicePixelRatio || 1, W = c.clientWidth, H = c.clientHeight; if (c.width !== Math.round(W * d)) { c.width = Math.round(W * d); c.height = Math.round(H * d) } g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, W, H); const w = W / a.length, bitti = $('#dur').textContent === 'bitti';
+  a.forEach((v, i) => { const ak = son && son[0] !== 's' && (i === son[1] || i === son[2]), h = v / a.length * (H - 26); g.fillStyle = ak ? '#fff' : bitti || kes.has(i) ? '#ffb000' : '#a87400'; g.fillRect(i * w + 1, H - h, Math.max(1, w - 2), h); if (a.length <= 16) { g.fillStyle = ak ? '#fff' : '#ffb000'; g.font = '14px monospace'; g.textAlign = 'center'; g.fillText(v, i * w + w / 2, H - h - 6) } }) };
+const kod = s => [...$('#kod').children].forEach((e, i) => e.classList.toggle('sim', i === s));
+const say = () => { $('#kars').textContent = k; $('#yaz').textContent = y };
+const kur = liste => { dur(); a = liste; it = uret(st.alg, a); son = null; kes = new Set(); k = y = 0; $('#dur').textContent = 'hazır'; say(); kod(-1); ciz() };
+const bip = v => { if (!sesli || !ses) return; const t = ses.currentTime, o = ses.createOscillator(), q = ses.createGain(); o.type = 'square'; o.frequency.value = 180 + v / a.length * 700; q.gain.setValueAtTime(.05, t); q.gain.exponentialRampToValueAtTime(.0001, t + .06); o.connect(q).connect(ses.destination); o.start(t); o.stop(t + .07) };
+const ileri = () => { const r = it.next(); if (r.done) { dur(); $('#dur').textContent = 'bitti'; son = null; kod(-1); ciz(); return false } son = r.value; if (son[0] === 'k') k++; if (son[0] === 'y') y++; if (son[0] === 't') y += 2; if (son[0] === 's') kes.add(son[1]); bip(a[son[1]]); $('#dur').textContent = calis ? 'çalışıyor' : 'bekliyor'; say(); kod(son[3]); ciz(); return true };
+const dur = () => { clearTimeout(zaman); calis = false; $('#oyna').textContent = 'Oynat' };
+const don = () => { if (!calis || !ileri()) return; zaman = setTimeout(don, 900 * (1 - st.hiz / 100) ** 2 + 8) };
+$('#oyna').onclick = () => { if (calis) { dur(); $('#dur').textContent = 'bekliyor'; return } if ($('#dur').textContent === 'bitti') kur(kar(a)); calis = true; $('#oyna').textContent = 'Durdur'; don() };
+$('#adim').onclick = () => { dur(); if ($('#dur').textContent === 'bitti') kur(kar(a)); ileri() };
+const seri = n => Array.from({length: n}, (_, i) => i + 1); $('#karis').onclick = () => kur(kar(seri(st.n))); $('#ters').onclick = () => kur(seri(st.n).reverse());
+$('#ses').onclick = async () => { ses ??= new (window.AudioContext || window.webkitAudioContext)(); await ses.resume(); sesli = !sesli; $('#ses').setAttribute('aria-pressed', sesli) };
+$('#hiz').oninput = e => { st.hiz = +e.target.value; save() }; $('#n').onchange = e => { st.n = +e.target.value; save(); kur(kar(seri(st.n))) };
+const sec = () => { const [, ac, satir] = A[st.alg]; document.querySelectorAll('#alg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === st.alg)); $('#aciklama').textContent = ac; $('#kod').innerHTML = ''; satir.forEach(s => $('#kod').append(el('span', s))) };
+Object.entries(A).forEach(([key, [ad]]) => { const b = el('button', ad); b.dataset.k = key; b.onclick = () => { st.alg = key; save(); sec(); kur(kar(seri(st.n))) }; $('#alg').append(b) });
+
+document.querySelectorAll('[data-y]').forEach(b => b.onclick = () => { const n = +b.dataset.y; let l = seri(n); if ($('#neredeyse').checked) for (let i = 0; i < Math.max(2, n / 40); i++) { const j = Math.random() * (n - 1) | 0; [l[j], l[j + 1]] = [l[j + 1], l[j]] } else kar(l);
+  const r = Object.entries(A).map(([key, [ad]]) => { let i = 0; const x = [...l]; for (const s of uret(key, x)) i += s[0] === 't' ? 2 : s[0] === 's' ? 0 : 1; return [ad, i] }).sort((p, q) => p[1] - q[1]), en = r.at(-1)[1]; const kutu = $('#yaris'); kutu.innerHTML = ''; r.forEach(([ad, i]) => { const d = el('div'), o = el('span'), cu = el('i'); cu.style.width = 0; o.append(cu, el('small', i.toLocaleString('tr-TR') + ' işlem')); d.append(el('span', ad), o); kutu.append(d); requestAnimationFrame(() => requestAnimationFrame(() => cu.style.width = i / en * 100 + '%')) }) });
+
+const enAz = l => { const g = new Set(), s = [...l].sort((p, q) => p - q); let n = 0; l.forEach((_, i) => { let j = i, u = 0; while (!g.has(j)) { g.add(j); j = s.indexOf(l[j]); u++ } n += Math.max(0, u - 1) }); return n };
+const elle = () => { let l; do l = kar(seri(7)); while (enAz(l) < 3); const hedef = enAz(l); let tak = 0, s = null; const ciz2 = () => { $('#el').innerHTML = ''; l.forEach((v, i) => { const b = el('button', v); b.setAttribute('aria-pressed', s === i); b.onclick = () => { if (s === null) s = i; else { if (s !== i) { [l[s], l[i]] = [l[i], l[s]]; tak++ } s = null } ciz2(); $('#el').children[i].focus() }; $('#el').append(b) }); const ok = enAz(l) === 0; $('#elS').textContent = ok ? `Sıralandı: ${tak} takas. En az ${hedef} yeterliydi.` : `${tak} takas yaptın.` }; ciz2() }; $('#elY').onclick = elle;
+
+const Q = [['Kabarcık sıralamada ilk turun sonunda ne kesinleşir?', ['En küçük sayı başa gelir', 'En büyük sayı sona gelir', 'Liste sıralanır'], 1, 'Büyük sayı her karşılaştırmada sağa taşınır.'], ['Neredeyse sıralı bir listede hangisi iyi çalışır?', ['Eklemeli', 'Seçmeli'], 0, 'Eklemeli, yerinde duran sayıya bir kez bakıp geçer. Seçmeli yine hepsine bakar.'], ['n iki katına çıkarsa n² işlem yaklaşık kaç katına çıkar?', ['2', '4', '8'], 1, '(2n)² = 4n².'], ['Hızlı sıralamanın en kötü durumu ne zaman olur?', ['Pivot hep en küçük veya en büyük çıkınca', 'Liste kısa olunca', 'Pivot ortada çıkınca'], 0, 'Bölme işe yaramaz, her turda yalnız bir sayı ayrılır.'], ['Hangisi ek belleğe ihtiyaç duyar?', ['Seçmeli', 'Birleştirmeli', 'Kabarcık'], 1, 'Yarıları birleştirirken kopyalarını tutar.'], ['Kararlı sıralama ne demektir?', ['Hep aynı sürer', 'Eşit değerler ilk sırasını korur', 'Hata vermez'], 1, 'Aynı notu alanlar arasında önceki sıra bozulmaz.']];
+const test = () => { $('#test').innerHTML = ''; Q.forEach(([q, s, d, n], i) => { const f = el('fieldset'), p = el('p'); f.className = 'soru'; p.setAttribute('role', 'status'); f.append(el('legend', q)); const bs = s.map((t, j) => { const b = el('button', t); b.onclick = () => { st.cevap[i] = j; save(); boya(); puan() }; f.append(b); return b }); const boya = () => { const v = st.cevap[i]; if (v == null) return; bs.forEach((b, j) => b.className = j === d ? 'd' : j === v ? 'y' : ''); p.textContent = '> ' + n }; f.append(p); $('#test').append(f); boya() }); puan() };
+const puan = () => { const v = Object.entries(st.cevap); $('#puan').textContent = v.length ? `sonuç: ${v.filter(([i, x]) => Q[i][2] === x).length}/${Q.length}` : '' };
+const bas = () => { $('#hiz').value = st.hiz; $('#n').value = st.n; sec(); kur(kar(seri(st.n))); test(); elle(); $('#yaris').innerHTML = '' }; $('#sil').onclick = () => { st = ilk(); save(); bas() };
+new ResizeObserver(ciz).observe(c); bas();
+})();
+</script>
+</body>
+</html>

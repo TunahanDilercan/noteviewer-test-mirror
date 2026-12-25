@@ -16,6 +16,8 @@ public enum SourceKind: String, Codable, Sendable, CaseIterable {
 
 /// A value snapshot of a note for the UI and services. Safe to pass across actors.
 public struct NoteSummary: Identifiable, Hashable, Sendable {
+  public static let pageZoomRange = 0.5...3.0
+
   public let id: UUID
   /// Empty when the document has no title and no usable file name; the UI shows a
   /// localized "Untitled" instead.

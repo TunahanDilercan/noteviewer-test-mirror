@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Türev: Teğetin Eğimi</title>
+<style>
+:root{--pad:#edf5e6;--cizgi:#c4dcb8;--kalin:#9cc08b;--kursun:#262a2b;--kirmizi:#c62f1c;--mavi:#1b57a6}
+*{box-sizing:border-box}
+body{margin:0;color:var(--kursun);font:17px/28px "Gill Sans","Gill Sans Nova","Trebuchet MS",system-ui,sans-serif;background-color:var(--pad);background-image:linear-gradient(var(--cizgi) 1px,transparent 1px),linear-gradient(90deg,var(--cizgi) 1px,transparent 1px);background-size:28px 28px}
+main{max-width:860px;margin:auto;padding:28px 20px 84px;position:relative}
+h1{font-size:clamp(2.4rem,10vw,5rem);line-height:.95;margin:0 0 20px;font-weight:600;letter-spacing:-.02em}
+h2{font-size:1.6rem;line-height:28px;margin:56px 0 14px}
+p{margin:0 0 14px;max-width:62ch}
+.not{font-family:"Bradley Hand","Segoe Print","Noteworthy",cursive;color:var(--kirmizi);font-weight:700;font-size:1.12rem}
+.pano{background:#fff;border:2px solid var(--kursun);margin:0 0 14px}
+canvas{display:block;width:100%;height:min(66vw,420px);touch-action:none;cursor:grab}
+.sayi{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--kursun);text-align:center}
+.sayi div{padding:8px 4px}.sayi div+div{border-left:2px solid var(--kursun)}
+.sayi b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}.sayi span{font-size:.88rem;line-height:1.2;display:block}
+button,input,select{font:inherit;color:inherit}
+button,select{min-height:46px;padding:6px 16px;background:#fff;border:2px solid var(--kursun);border-radius:0;cursor:pointer}
+button[aria-pressed=true],button.dolu{background:var(--kursun);color:#fff}
+:focus-visible{outline:3px solid var(--mavi);outline-offset:3px}
+.sira{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;align-items:center}
+input[type=range]{width:100%;height:44px;accent-color:var(--kirmizi)}
+input[type=text]{height:46px;width:8em;border:2px solid var(--kursun);background:#fff;padding:0 12px;font-size:1.1rem;border-radius:0}
+math{font-size:1.3em}.formul{background:#fff;border-left:8px solid var(--mavi);padding:14px 18px;overflow-x:auto;margin:0 0 14px}
+table{border-collapse:collapse;background:#fff;width:100%;max-width:560px}td,th{border:1.5px solid var(--kursun);padding:8px 14px;text-align:left}
+ol.adim{padding-left:1.4em;margin:0 0 14px}
+#gonder+output{display:block}
+.soru{border:0;padding:0;margin:0 0 28px}.soru legend{padding:0;font-weight:600;font-size:1.1rem}
+.soru label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 14px;margin:6px 6px 0 0;background:#fff;border:2px solid var(--kursun)}
+.soru .d{border-color:#1d7a34;box-shadow:inset 0 0 0 2px #1d7a34}.soru .y{border-color:var(--kirmizi);text-decoration:line-through}
+.soru output{display:block;padding-top:8px}
+@media(min-width:760px){.kenar{position:absolute;right:-6px;top:58px;width:200px;transform:rotate(4deg)}}
+@media print{body{background:none}button,input[type=range]{display:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>Türev,<br>teğetin eğimidir</h1>
+<p class="not kenar">Noktayı parmağınla kaydır, eğim nasıl değişiyor bak!</p>
+<div class="sira" role="group" aria-label="Fonksiyon seç"><button data-f="kare">x²</button><button data-f="kup">x³ − 3x</button><button data-f="sin">sin x</button><button data-f="mut">|x|</button></div>
+<div class="pano"><canvas id="grafik" tabindex="0" role="img" aria-label="Fonksiyon grafiği. Sol ve sağ ok tuşları noktayı kaydırır."></canvas>
+<div class="sayi"><div><b id="vx"></b><span>x</span></div><div><b id="vy"></b><span>f(x)</span></div><div><b id="vm" style="color:var(--kirmizi)"></b><span id="ve">kesenin eğimi</span></div></div></div>
+<label for="h">İkinci noktanın uzaklığı: <b id="vh"></b></label>
+<input id="h" type="range" min="0" max="200" value="150">
+<div class="sira"><button id="yaklas" class="dolu">h’yi sıfıra yaklaştır</button><button id="iz" aria-pressed="false">Türevin grafiğini de çiz</button></div>
+<p id="yorum" class="not" aria-live="polite" style="min-height:56px"></p>
+
+<h2>Tanım</h2>
+<p>Eğri üstünde iki nokta al, aralarından geçen doğrunun eğimini hesapla. İkinci noktayı birinciye yaklaştır. Eğim tek bir sayıya yaklaşıyorsa o sayı türevdir.</p>
+<div class="formul"><math display="block"><mrow><msup><mi>f</mi><mo>′</mo></msup><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><munder><mo>lim</mo><mrow><mi>h</mi><mo>→</mo><mn>0</mn></mrow></munder><mfrac><mrow><mi>f</mi><mo>(</mo><mi>x</mi><mo>+</mo><mi>h</mi><mo>)</mo><mo>−</mo><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mi>h</mi></mfrac></mrow></math></div>
+<details><summary style="min-height:44px;cursor:pointer;font-weight:600">x² için adım adım göster</summary>
+<ol class="adim"><li><math><mrow><mo>(</mo><mi>x</mi><mo>+</mo><mi>h</mi><msup><mo>)</mo><mn>2</mn></msup><mo>−</mo><msup><mi>x</mi><mn>2</mn></msup><mo>=</mo><mn>2</mn><mi>x</mi><mi>h</mi><mo>+</mo><msup><mi>h</mi><mn>2</mn></msup></mrow></math></li><li>h’ye böl: <math><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mi>h</mi></mrow></math></li><li>h sıfıra gider, geriye <math><mrow><mn>2</mn><mi>x</mi></mrow></math> kalır.</li></ol></details>
+
+<h2>Hazır kurallar</h2>
+<table><thead><tr><th scope="col">f(x)</th><th scope="col">f′(x)</th></tr></thead><tbody>
+<tr><td>c (sabit)</td><td>0</td></tr><tr><td>xⁿ</td><td>n · xⁿ⁻¹</td></tr><tr><td>u + v</td><td>u′ + v′</td></tr><tr><td>u · v</td><td>u′v + uv′</td></tr><tr><td>sin x</td><td>cos x</td></tr><tr><td>eˣ</td><td>eˣ</td></tr></tbody></table>
+
+<h2>Alıştırma defteri</h2>
+<p>Her seferinde yeni bir polinom gelir. Seri: <b id="seri">0</b>, en iyi: <b id="eniyi">0</b></p>
+<p id="alis" style="font-size:1.35rem" aria-live="polite"></p>
+<form class="sira" id="form"><label for="cevap">Cevabın</label><input id="cevap" type="text" inputmode="text" autocomplete="off"><button class="dolu">Kontrol et</button><button type="button" id="yeni">Başka soru</button></form>
+<p id="sonuc" class="not" role="status"></p>
+
+<h2>Son kontrol</h2>
+<form id="test"></form><p id="puan" role="status" style="font-weight:600"></p><button id="sil">Baştan başla</button>
+</main>
+<script>
+(() => {
+const $ = s => document.querySelector(s), KEY = 'turev-notu', bosluk = {f: 'kare', x: 1, h: 150, iz: false, en: 0, cevap: {}};
+let st = {...bosluk}; try { st = {...st, ...JSON.parse(localStorage.getItem(KEY) || '{}')} } catch {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)) } catch {} };
+const F = {kare: [x => x * x, x => 2 * x], kup: [x => x ** 3 - 3 * x, x => 3 * x * x - 3], sin: [Math.sin, Math.cos], mut: [Math.abs, x => Math.abs(x) < 1e-9 ? NaN : Math.sign(x)]};
+if (!F[st.f]) st.f = 'kare';
+const tr = (n, d = 2) => Number.isFinite(n) ? (Math.abs(n) < .5 * 10 ** -d ? 0 : n).toFixed(d).replace('.', ',').replace('-', '−') : 'yok';
+const c = $('#grafik'), g = c.getContext('2d'); let W, H, B;
+const X = x => W / 2 + x * B, Y = y => H * .62 - y * B;
+const uz = () => st.h / 100;
+const ciz = () => {
+  const d = devicePixelRatio || 1; W = c.clientWidth; H = c.clientHeight; if (c.width !== Math.round(W * d) || c.height !== Math.round(H * d)) { c.width = Math.round(W * d); c.height = Math.round(H * d) } g.setTransform(d, 0, 0, d, 0, 0); B = W / 8.4;
+  g.clearRect(0, 0, W, H); g.lineWidth = 1; g.strokeStyle = '#dbe9d3'; g.fillStyle = '#5a6358'; g.font = '13px system-ui'; g.beginPath();
+  for (let i = -4; i <= 4; i++) { g.moveTo(X(i), 0); g.lineTo(X(i), H) } for (let i = -4; i <= 6; i++) { g.moveTo(0, Y(i)); g.lineTo(W, Y(i)) } g.stroke();
+  g.strokeStyle = '#262a2b'; g.beginPath(); g.moveTo(0, Y(0)); g.lineTo(W, Y(0)); g.moveTo(X(0), 0); g.lineTo(X(0), H); g.stroke();
+  for (let i = -4; i <= 4; i++) if (i) g.fillText(String(i).replace('-', '−'), X(i) + 3, Y(0) + 15);
+  const [f, t] = F[st.f];
+  const egri = (k, renk, w, dash = []) => { g.strokeStyle = renk; g.lineWidth = w; g.setLineDash(dash); g.beginPath(); let acik = false; for (let p = 0; p <= W; p += 2) { const y = k((p - W / 2) / B); if (!Number.isFinite(y)) { acik = false; continue } acik && Math.abs(Y(y)) < 5000 ? g.lineTo(p, Y(y)) : g.moveTo(p, Y(y)); acik = true } g.stroke(); g.setLineDash([]) };
+  if (st.iz) egri(st.f === 'mut' ? x => Math.abs(x) < 1.1 / B ? NaN : Math.sign(x) : t, '#1b57a6', 2.5, [7, 6]);
+  egri(f, '#262a2b', 3);
+  const x = st.x, y = f(x), h = uz(), m = h ? (f(x + h) - y) / h : t(x);
+  if (Number.isFinite(m)) { g.strokeStyle = '#c62f1c'; g.lineWidth = 3; g.beginPath(); g.moveTo(0, Y(y + m * (-W / 2 / B - x))); g.lineTo(W, Y(y + m * (W / 2 / B - x))); g.stroke() }
+  if (h) { g.fillStyle = '#fff'; g.strokeStyle = '#c62f1c'; g.beginPath(); g.arc(X(x + h), Y(f(x + h)), 6, 0, 7); g.fill(); g.stroke() }
+  g.fillStyle = '#c62f1c'; g.beginPath(); g.arc(X(x), Y(y), 11, 0, 7); g.fill();
+  $('#vx').textContent = tr(x); $('#vy').textContent = tr(y); $('#vm').textContent = tr(m); $('#vh').textContent = 'h = ' + tr(h); $('#ve').textContent = h ? 'kesenin eğimi' : 'teğetin eğimi, f′(x)';
+  $('#yorum').textContent = !Number.isFinite(m) ? 'Köşede tek bir teğet yok: soldan −1, sağdan 1. Türev burada tanımsız!' : h ? !Number.isFinite(t(x)) ? 'Kesen doğru. Sağdan gelince eğim hep 1. Soldan gelseydik −1 olurdu, bu yüzden türev yok.' : `Kesen doğru. h küçüldükçe eğim ${tr(t(x))} değerine yaklaşmalı.` : Math.abs(m) < .005 ? 'Eğim sıfır: teğet yatay. Tepe veya çukur olabilir.' : m > 0 ? 'Eğim artı: fonksiyon burada artıyor.' : 'Eğim eksi: fonksiyon burada azalıyor.';
+};
+const tasi = x => { x = Math.max(-3.8, Math.min(3.8, x)); for (const k of [-1, 0, 1]) if (Math.abs(x - k) < .05) x = k; st.x = +x.toFixed(2); ciz(); save() };
+const yer = e => tasi((e.clientX - c.getBoundingClientRect().left - W / 2) / B);
+c.addEventListener('pointerdown', e => { c.setPointerCapture(e.pointerId); yer(e) }); c.addEventListener('pointermove', e => { if (c.hasPointerCapture(e.pointerId)) yer(e) });
+c.addEventListener('keydown', e => { const k = {ArrowLeft: -.1, ArrowRight: .1}[e.key]; if (k) { e.preventDefault(); tasi(Math.round((st.x + k) * 10) / 10) } });
+let kare = 0; const dur = () => cancelAnimationFrame(kare);
+$('#h').oninput = e => { dur(); st.h = +e.target.value; ciz(); save() };
+$('#yaklas').onclick = () => { dur(); if (!st.h) st.h = 150; const bas = st.h, t0 = performance.now(), kisa = matchMedia('(prefers-reduced-motion: reduce)').matches; const adim = t => { const p = kisa ? 1 : Math.min(1, (t - t0) / 1600); st.h = Math.round(bas * (1 - p) ** 2); $('#h').value = st.h; ciz(); p < 1 ? kare = requestAnimationFrame(adim) : save() }; kare = requestAnimationFrame(adim) };
+const dugme = () => { document.querySelectorAll('[data-f]').forEach(b => b.setAttribute('aria-pressed', b.dataset.f === st.f)); $('#iz').setAttribute('aria-pressed', st.iz) };
+document.querySelectorAll('[data-f]').forEach(b => b.onclick = () => { st.f = b.dataset.f; dugme(); ciz(); save() });
+$('#iz').onclick = () => { st.iz = !st.iz; dugme(); ciz(); save() };
+
+let soru, seri = 0; const ust = {1: '', 2: '²', 3: '³'}, r = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+const yeni = () => { const a = r(1, 4) * (r(0, 1) ? 1 : -1), n = r(2, 3), b = r(-6, 6), k = r(-3, 3), t = (v, s, ilk) => !v ? '' : (v < 0 ? (ilk ? '−' : ' − ') : ilk ? '' : ' + ') + (Math.abs(v) === 1 ? '' : Math.abs(v)) + s;
+  soru = {c: a * n * k ** (n - 1) + b, a, n, b, k}; $('#alis').textContent = `f(x) = ${t(a, 'x' + ust[n], true)}${t(b, 'x')} ise f′(${String(k).replace('-', '−')}) kaçtır?`; $('#cevap').value = ''; $('#sonuc').textContent = '' };
+$('#yeni').onclick = () => { yeni(); $('#cevap').focus() };
+$('#form').onsubmit = e => { e.preventDefault(); const v = $('#cevap').value.trim().replace('−', '-').replace(',', '.'); if (!v || isNaN(v)) { $('#sonuc').textContent = 'Bir sayı yaz.'; return }
+  const {c: d, a, n, b, k} = soru; if (+v === d) { if (!soru.bitti) { seri++; soru.bitti = true } st.en = Math.max(st.en, seri); $('#sonuc').textContent = 'Doğru! Yeni bir tane dene.' } else { seri = 0; soru.bitti = true; $('#sonuc').textContent = `Olmadı. f′(x) = ${a * n}x${n === 3 ? '²' : ''}${b ? (b > 0 ? ' + ' : ' − ') + Math.abs(b) : ''}, x yerine ${k} yaz: ${d}`.replaceAll('-', '−') } $('#seri').textContent = seri; $('#eniyi').textContent = st.en; save() };
+
+const Q = [['f(x) = 5 fonksiyonunun türevi nedir?', ['5', '0', '5x'], 1, 'Sabit fonksiyon değişmez, eğimi sıfırdır.'], ['f(x) = x⁴ ise f′(x)?', ['4x³', 'x³', '4x⁴'], 0, 'Üs başa iner, üs bir azalır.'], ['f′(2) = −3 ne demek?', ['f(2) = −3', 'x = 2’de fonksiyon azalıyor', 'Grafik x eksenini keser'], 1, 'Türev eğimdir, fonksiyonun değeri değildir.'], ['x³ − 3x hangi noktalarda yatay teğete sahiptir?', ['x = 0', 'x = ±1', 'x = ±3'], 1, '3x² − 3 = 0 denkleminin kökleri ±1.'], ['|x| fonksiyonu x = 0’da türevli midir?', ['Evet, türevi 0', 'Hayır'], 1, 'Soldan ve sağdan eğimler farklıdır. Süreklilik türev için yetmez.'], ['Konumun zamana göre türevi nedir?', ['Hız', 'İvme', 'Yol'], 0, 'Hızın türevi de ivmedir.']];
+const test = () => { $('#test').innerHTML = ''; Q.forEach(([q, a, d, n], i) => { const f = document.createElement('fieldset'), l = document.createElement('legend'), o = document.createElement('output'); f.className = 'soru'; l.textContent = `${i + 1}) ${q}`; f.append(l);
+  const boya = () => { const v = st.cevap[i]; if (v == null) return; f.querySelectorAll('label').forEach((e, j) => e.className = j === d ? 'd' : j === v ? 'y' : ''); o.textContent = (v === d ? 'Doğru. ' : 'Yanlış. ') + n };
+  a.forEach((t, j) => { const e = document.createElement('label'), x = document.createElement('input'); x.type = 'radio'; x.name = 'q' + i; x.checked = st.cevap[i] === j; x.onchange = () => { st.cevap[i] = j; save(); boya(); puan() }; e.append(x, t); f.append(e) }); f.append(o); $('#test').append(f); boya() }); puan() };
+const puan = () => { const v = Object.entries(st.cevap); $('#puan').textContent = v.length ? `Not: ${Math.round(100 * v.filter(([i, x]) => Q[i][2] === x).length / Q.length)} / 100` : '' };
+const bas = () => { $('#h').value = st.h; $('#eniyi').textContent = st.en; $('#seri').textContent = seri; dugme(); test(); yeni(); ciz() };
+$('#sil').onclick = () => { dur(); st = {...bosluk, cevap: {}}; seri = 0; save(); bas() };
+new ResizeObserver(ciz).observe(c); bas();
+})();
+</script>
+</body>
+</html>

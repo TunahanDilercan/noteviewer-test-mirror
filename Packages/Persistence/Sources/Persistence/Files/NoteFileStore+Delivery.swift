@@ -43,7 +43,7 @@ extension NoteFileStore {
   ///
   /// Throws only when a repair write fails; then too the original and ink are untouched.
   public func resumeDelivery(
-    id: UUID, deliveryID: UUID, original: Data, matchOriginal: Bool,
+    id: UUID, deliveryID: UUID?, original: Data, matchOriginal: Bool,
     fallbackEncodings: [String.Encoding], fresh: NoteSummary
   ) throws -> DeliveryFolder {
     if let early = folderOutcome(id: id) { return early }

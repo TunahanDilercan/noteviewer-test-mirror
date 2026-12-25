@@ -1,9 +1,10 @@
+import Persistence
 import SwiftUI
 
 /// The reader's More menu: what the library offers for the note and, for the interactive
 /// page, zoom, find, PDF export and resetting quiz answers.
 struct ReaderMoreMenu: View {
-  private static let zoomRange = 0.5...3.0
+  private static let zoomRange = NoteSummary.pageZoomRange
   private static let zoomStep = 0.1
 
   /// The note's name, where the bar has no room for it.

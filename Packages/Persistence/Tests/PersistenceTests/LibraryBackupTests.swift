@@ -8,50 +8,7 @@ import Testing
 /// restore changes nothing, and nothing on the device is ever replaced.
 @Suite("Library backup")
 struct LibraryBackupTests {
-  /// A device with its own notes.
-  private struct Device {
-    let folder = TemporaryDirectory()
-    let repository = InMemoryNoteRepository()
-    let files: NoteFileStore
-    let importer: ImportService
-    let backup: LibraryBackup
-
-    init() {
-      files = NoteFileStore(root: folder.url.appending(path: "Notes"))
-      let lock = StorageLock()
-      importer = ImportService(repository: repository, files: files, lock: lock)
-      backup = LibraryBackup(repository: repository, files: files, lock: lock)
-    }
-
-    func add(_ html: String, deliveryID: UUID? = nil) async throws -> NoteSummary {
-      try await importer.importNote(
-        ImportRequest(payload: .text(html), source: .paste, deliveryID: deliveryID))
-    }
-
-    func ink(_ id: UUID) -> InkStore {
-      InkStore(
-        directory: files.inkDirectory(for: id), isBlank: { _ in false }, isReadable: { _ in true },
-        noteExists: { true })
-    }
-
-    func openToWrite(_ id: UUID) async throws -> InkWorkingCopy {
-      try await ink(id).openOrCreateWorkingCopy(
-        noteID: id, document: Data("PDF".utf8), pageCount: 2,
-        pageSize: InkSize(width: 595, height: 842))
-    }
-
-    /// Writes on the first page the way the reader does.
-    func write(_ drawing: String, on id: UUID) async throws {
-      let page = try await openToWrite(id).pageID(0)
-      _ = try await ink(id).save(Data(drawing.utf8), for: page, baseRevision: 0)
-      try await ink(id).keepRecovered(Data("older".utf8), for: page)
-    }
-
-    func restore(_ url: URL) async throws -> RestoreResult {
-      try await backup.restore(from: url, fallbackEncodings: [.windowsCP1252])
-    }
-  }
-
+  private typealias Device = BackupDevice
   private let shelf = TemporaryDirectory()
   private var file: URL { shelf.url.appending(path: "backup.zip") }
 
@@ -122,7 +79,7 @@ struct LibraryBackupTests {
 
     let new = Device()
     _ = try await new.add(Samples.quiz, deliveryID: sample)
-    #expect(try await new.restore(file).gotHandwriting == [sample])
+    #expect(try await new.restore(file).completed == [sample])
     #expect(try new.files.ink(id: sample) == old.files.ink(id: sample))
   }
 
@@ -137,7 +94,7 @@ struct LibraryBackupTests {
     let new = Device()
     _ = try await new.add(Samples.quiz, deliveryID: sample)
     _ = try await new.openToWrite(sample)
-    #expect(try await new.restore(file).gotHandwriting == [sample])
+    #expect(try await new.restore(file).completed == [sample])
     #expect(try new.files.ink(id: sample) == old.files.ink(id: sample))
   }
 
@@ -203,7 +160,7 @@ struct LibraryBackupTests {
     #expect(result.withoutAnswers == 1)
   }
 
-  @Test("Handwriting whose list names a file outside the note is refused")
+  @Test("Handwriting whose list names a file outside the note is left out, the page is not")
   func craftedInk() async throws {
     let id = UUID()
     let copy = UUID()
@@ -222,9 +179,9 @@ struct LibraryBackupTests {
       ])
     let device = Device()
     let result = try await device.restore(file)
-    #expect(result.added.isEmpty)
-    #expect(result.failed == 1)
-    #expect(try device.files.storedIDs().isEmpty)
+    #expect(result.added.map(\.id) == [id])
+    #expect(result.withoutInk == 1)
+    #expect(try device.files.ink(id: id).isEmpty)
   }
 
   @Test("A note that cannot be read is told, the others are saved")

@@ -91,11 +91,7 @@ struct LibraryScreen: View {
     }
     .supportSheet(isPresented: $router.isSupportPresented, usage: dependencies.usage)
     .sheet(isPresented: $router.isBackupPresented) {
-      BackupScreen(dependencies: dependencies) { changed in
-        // Opened again, the note shows the handwriting that came back.
-        if let id = router.selectedNoteID, changed.contains(id) { router.selectedNoteID = nil }
-        await model.reload()
-      }
+      BackupScreen(dependencies: dependencies) { await model.reload() }
     }
     .linkHelpAlert(isPresented: $isLinkHelpPresented, router: router)
     .userFacingErrorAlert($router.presentedError)
@@ -103,10 +99,8 @@ struct LibraryScreen: View {
     .modifier(RatingPrompt(router: router, model: model, dependencies: dependencies))
     .modifier(NoteAlerts(router: router, model: model))
     .modifier(QuizPromptPresenter(router: router, files: dependencies.files))
-    .onChange(of: dependencies.deletedNotes.latest) { _, deletion in
-      guard let deletion else { return }
-      Task { await model.noteWasDeleted(deletion.noteID) }
-    }
+    .onChange(of: dependencies.deletedNotes.latest) { _, signal in leave(signal) }
+    .onChange(of: dependencies.completedNotes.latest) { _, signal in leave(signal) }
     .onChange(of: opener?.pendingFiles.count ?? 0) { importOpenedFiles() }
     // A reminder, a search result or the shortcut, also the one that launched the app.
     .onChange(of: NoteRequests.shared.waiting, initial: true) { openRequestedNote() }
@@ -150,6 +144,12 @@ struct LibraryScreen: View {
         Task { await dependencies.pro.refresh() }
       }
     }
+  }
+
+  /// What the window shows of these notes is no longer true.
+  private func leave(_ signal: NoteSignal.Signal?) {
+    guard let signal else { return }
+    Task { await model.leave(signal.noteIDs) }
   }
 
   /// Imports opened files one at a time, in order (`LibraryOpener.importPendingFiles`).

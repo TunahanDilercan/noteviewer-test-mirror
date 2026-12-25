@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İlk 36 Element</title>
+<style>
+:root{--z:#101114;--y:#f5f5f2;--alkali:#ff5a36;--toprak:#ffb000;--gecis:#e8e4d8;--metal:#8fb7c9;--yari:#33c08d;--ametal:#5ea2ff;--halojen:#f27ab8;--soy:#b9a0ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--z);color:var(--y);font:17px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif}
+main{max-width:1180px;margin:auto;padding:22px 16px 70px}
+h1{font-size:clamp(3.4rem,19vw,11rem);line-height:.8;letter-spacing:-.07em;margin:10px 0 20px -.05em;font-weight:700}
+h1 small{display:block;font-size:.2em;letter-spacing:-.02em;line-height:1.2;margin:0 0 .5em .3em;font-weight:500}
+h2{font-size:1.9rem;letter-spacing:-.03em;line-height:1.1;margin:52px 0 12px}
+button,input{font:inherit}
+.cubuk{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.cubuk button{min-height:44px;border:0;padding:8px 14px;background:var(--r,#2a2c33);color:#101114;font-weight:600;cursor:pointer}
+.cubuk button.sade{color:var(--y);background:#2a2c33}.cubuk button[aria-pressed=false]{background:#2a2c33;color:var(--y);box-shadow:inset 0 -5px var(--r,#666)}
+#ara{height:48px;width:100%;max-width:380px;background:#fff;color:#101114;border:0;padding:0 14px;margin:0 0 14px;border-radius:0}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.kay{overflow-x:auto;padding:4px 0 12px;-webkit-overflow-scrolling:touch}
+#tablo{display:grid;grid-template-columns:repeat(18,minmax(58px,1fr));gap:3px;min-width:1090px}
+.e{aspect-ratio:1/1.12;border:0;border-radius:0;padding:5px 6px;text-align:left;background:var(--r);color:#101114;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;transition:opacity .2s}
+.e b{font-size:1.65rem;line-height:1;letter-spacing:-.04em}.e i,.e span{font-style:normal;font-size:.74rem;line-height:1.1}.e.sil{opacity:.14}
+@media(min-width:700px) and (max-width:1139px){#tablo{grid-template-columns:repeat(18,minmax(44px,1fr));min-width:843px}.e{padding:5px 4px}.e b{font-size:1.4rem}.e span{display:none}}
+.e.bulundu{box-shadow:inset 0 0 0 4px #fff}
+dialog{border:0;padding:0;width:min(560px,calc(100vw - 24px));max-height:92vh;background:var(--r,#fff);color:#101114}
+dialog::backdrop{background:#000c}
+dialog>div{padding:20px 22px 24px}
+#dSem{font-size:7rem;font-weight:700;line-height:.85;letter-spacing:-.07em}
+#dAd{font-size:1.8rem;font-weight:700;margin:12px 0 4px;letter-spacing:-.03em}
+#kabuk{width:190px;height:190px;float:right;margin:-6px -8px 0 0}
+#kabuk g{transform-origin:100px 100px;animation:don var(--s) linear infinite}@keyframes don{to{transform:rotate(1turn)}}
+@media(prefers-reduced-motion:reduce){#kabuk g{animation:none}}
+dialog dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:14px 0 18px;clear:both}dialog dt{font-weight:600}dialog dd{margin:0}
+dialog button,.koyu{min-height:46px;background:#101114;color:#fff;border:0;padding:8px 18px;cursor:pointer}
+.oyun{background:var(--y);color:#101114;padding:20px;display:grid;gap:10px}.oyun p{margin:0}
+#hedef{font-size:clamp(1.8rem,7vw,3.2rem);line-height:1.05;font-weight:700;letter-spacing:-.04em;min-height:2.1em}
+progress{width:100%;height:14px;appearance:none;-webkit-appearance:none;border:0;background:#cfccc0}progress::-webkit-progress-bar{background:#cfccc0}progress::-webkit-progress-value{background:var(--alkali)}
+.kart{display:grid;gap:3px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}.kart div{background:#1d1f25;padding:16px}.kart h3{margin:0 0 6px;font-size:1.15rem}.kart p{margin:0}
+.soru{border:0;padding:16px;margin:0 0 3px;background:#1d1f25}.soru legend{float:left;width:100%;font-weight:600;font-size:1.1rem;margin-bottom:10px}.soru div{clear:both;display:grid;gap:3px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.soru button{min-height:48px;border:0;background:#34373f;color:#fff;padding:8px 14px;text-align:left;cursor:pointer}.soru .d{background:var(--yari);color:#101114;font-weight:700}.soru .y{background:var(--alkali);color:#101114;text-decoration:line-through}.soru p{margin:10px 0 0}
+</style>
+</head>
+<body>
+<main>
+<h1><small>İlk otuz altı</small>Element</h1>
+<div class="cubuk" id="tur" role="group" aria-label="Türe göre süz"></div>
+<label for="ara">Ad, sembol veya atom numarası</label><br><input id="ara" type="search" autocomplete="off" spellcheck="false">
+<div class="kay" tabindex="0" aria-label="Periyodik tablo, yana kaydırılır"><div id="tablo"></div></div>
+<p id="durum" role="status"></p>
+
+<h2>Tabloyu okumanın üç yolu</h2>
+<div class="kart"><div><h3>Satır: periyot</h3><p>Aynı satırdakilerin elektron kabuğu sayısı aynıdır. Sodyumdan argona kadar hepsinde üç kabuk var.</p></div><div><h3>Sütun: grup</h3><p>Aynı sütundakiler benzer davranır, çünkü son kabuktaki elektron düzenleri benzer. Lityum, sodyum ve potasyum suyla tepkimeye girer.</p></div><div><h3>Soldan sağa</h3><p>Aynı satırda sağa gidildikçe atom yarıçapı genel olarak küçülür: çekirdeğin yükü artar, kabuk sayısı aynı kalır.</p></div></div>
+
+<h2>Element avı</h2>
+<div class="oyun"><p id="hedef" aria-live="polite">Otuz saniyede kaç element bulursun?</p><progress id="sure" max="30" value="30" aria-label="Kalan süre"></progress><p>Puan: <b id="av">0</b> · Rekor: <b id="rekor">0</b></p><p><button id="basla" class="koyu">Başlat</button></p></div>
+
+<h2>Altı soru</h2><div id="test"></div><p id="puan" role="status" style="font-weight:700;font-size:1.3rem"></p>
+<div class="cubuk"><button id="sil" class="sade">Baştan başla</button></div>
+</main>
+<dialog id="d" aria-labelledby="dAd"><div><svg id="kabuk" viewBox="0 0 200 200" aria-hidden="true"></svg><div id="dSem"></div><p id="dAd"></p><p id="dBilgi" style="margin:0"></p><dl id="dl"></dl><button id="kapat">Kapat</button> <button id="onc" aria-label="Önceki element">←</button> <button id="son" aria-label="Sonraki element">→</button></div></dialog>
+<script>
+(() => {
+const $ = s => document.querySelector(s), KEY = 'element-notu', el = (t, x) => { const e = document.createElement(t); if (x != null) e.textContent = x; return e };
+let st = {tur: '', rekor: 0, cevap: {}}; try { st = {...st, ...JSON.parse(localStorage.getItem(KEY) || '{}')} } catch {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)) } catch {} };
+const T = {alkali: 'Alkali metal', toprak: 'Toprak alkali metal', gecis: 'Geçiş metali', metal: 'Diğer metal', yari: 'Yarı metal', ametal: 'Ametal', halojen: 'Halojen', soy: 'Soy gaz'};
+const ham = `H|Hidrojen|1,008|1|ametal|Evrende en bol bulunan element.
+He|Helyum|4,003|18|soy|Balonları yükseltir, yanmaz.
+Li|Lityum|6,94|1|alkali|Telefon ve araba pillerinde kullanılır.
+Be|Berilyum|9,012|2|toprak|Hafif ve serttir, tozu zehirlidir.
+B|Bor|10,81|13|yari|Isıya dayanıklı camın içinde bulunur.
+C|Karbon|12,011|14|ametal|Elmas da kurşun kalemin ucu da karbondur.
+N|Azot|14,007|15|ametal|Havanın yaklaşık yüzde 78’i.
+O|Oksijen|15,999|16|ametal|Havanın yaklaşık yüzde 21’i.
+F|Flor|18,998|17|halojen|Elektronegatifliği en yüksek element.
+Ne|Neon|20,180|18|soy|Elektrik verilince kırmızı-turuncu ışır.
+Na|Sodyum|22,990|1|alkali|Klorla birleşince sofra tuzu olur.
+Mg|Magnezyum|24,305|2|toprak|Klorofilin merkezindeki atom.
+Al|Alüminyum|26,982|13|metal|Hafiftir, yüzeyindeki oksit onu korur.
+Si|Silisyum|28,085|14|yari|Bilgisayar yongalarının ana maddesi.
+P|Fosfor|30,974|15|ametal|DNA’nın yapısında bulunur.
+S|Kükürt|32,06|16|ametal|Sarı renkli katı, yanınca keskin kokulu gaz çıkarır.
+Cl|Klor|35,45|17|halojen|Suyu mikroplardan arındırmakta kullanılır.
+Ar|Argon|39,95|18|soy|Havada azot ve oksijenden sonra en çok bulunan gazlardandır.
+K|Potasyum|39,098|1|alkali|Sinirlerin çalışması için gerekir.
+Ca|Kalsiyum|40,078|2|toprak|Kemik ve dişlerin yapısında.
+Sc|Skandiyum|44,956|3|gecis|Alüminyum alaşımlarını güçlendirir.
+Ti|Titanyum|47,867|4|gecis|Hafif ve dayanıklıdır, protezlerde kullanılır.
+V|Vanadyum|50,942|5|gecis|Takım çeliğine sertlik verir.
+Cr|Krom|51,996|6|gecis|Paslanmaz çeliğin paslanmamasını sağlar.
+Mn|Mangan|54,938|7|gecis|Çelik üretiminde kullanılır.
+Fe|Demir|55,845|8|gecis|Kanda oksijeni taşıyan hemoglobinin merkezinde.
+Co|Kobalt|58,933|9|gecis|Cam ve seramiğe koyu mavi renk verir.
+Ni|Nikel|58,693|10|gecis|Madenî paralarda ve pillerde bulunur.
+Cu|Bakır|63,546|11|gecis|Elektrik kablolarının ana metali.
+Zn|Çinko|65,38|12|gecis|Demiri pastan korumak için kaplanır.
+Ga|Galyum|69,723|13|metal|Avucunun sıcaklığında erir.
+Ge|Germanyum|72,630|14|yari|İlk transistör bundan yapıldı.
+As|Arsenik|74,922|15|yari|Zehirli bileşikleriyle bilinir.
+Se|Selenyum|78,971|16|ametal|Vücuda çok az miktarda gerekir.
+Br|Brom|79,904|17|halojen|Oda sıcaklığında sıvı olan iki elementten biri.
+Kr|Kripton|83,798|18|soy|Bazı lambalarda dolgu gazı.`;
+const kabuk = z => { if (z <= 2) return [z]; if (z <= 10) return [2, z - 2]; if (z <= 18) return [2, 8, z - 10]; if (z <= 20) return [2, 8, 8, z - 18]; if (z === 24) return [2, 8, 13, 1]; if (z === 29) return [2, 8, 18, 1]; return z <= 30 ? [2, 8, z - 12, 2] : [2, 8, 18, z - 28] };
+const E = ham.split('\n').map((l, i) => { const [s, ad, m, gr, t, n] = l.split('|'), z = i + 1; return {z, s, ad, m, gr: +gr, t, n, k: kabuk(z), p: z <= 2 ? 1 : z <= 10 ? 2 : z <= 18 ? 3 : 4, h: ['H','He','N','O','F','Ne','Cl','Ar','Kr'].includes(s) ? 'Gaz' : s === 'Br' ? 'Sıvı' : 'Katı'} });
+let av = null;
+const kart = E.map(e => { const b = el('button'); b.className = 'e'; b.style.cssText = `--r:var(--${e.t});grid-column:${e.gr};grid-row:${e.p}`; b.append(el('i', e.z), el('b', e.s), el('span', e.ad)); b.setAttribute('aria-label', `${e.z}, ${e.ad}, ${e.s}`); b.onclick = () => av ? vur(e, b) : ac(e.z); $('#tablo').append(b); return b });
+const suz = () => { const q = $('#ara').value.trim().toLocaleLowerCase('tr'); let n = 0; E.forEach((e, i) => { const ok = (!st.tur || e.t === st.tur) && (!q || e.ad.toLocaleLowerCase('tr').includes(q) || e.s.toLowerCase() === q || String(e.z) === q); n += ok; kart[i].classList.toggle('sil', !ok) }); $('#durum').textContent = st.tur || q ? `${n} element` : 'Bir elemente dokun.' };
+const turler = [['', 'Hepsi'], ...Object.entries(T)].map(([k, a]) => { const b = el('button', a); if (k) b.style.setProperty('--r', `var(--${k})`); else b.className = 'sade'; b.onclick = () => { st.tur = st.tur === k ? '' : k; save(); isle(); suz() }; $('#tur').append(b); return [k, b] });
+const isle = () => turler.forEach(([k, b]) => b.setAttribute('aria-pressed', st.tur === k)); $('#ara').oninput = suz;
+
+const d = $('#d'); let acik = 1;
+const ac = z => { acik = (z + 35) % 36 + 1; const e = E[acik - 1]; d.style.setProperty('--r', `var(--${e.t})`); $('#dSem').textContent = e.s; $('#dAd').textContent = e.ad; $('#dBilgi').textContent = e.n; $('#dl').innerHTML = '';
+  for (const [a, b] of [['Atom numarası', e.z], ['Atom kütlesi', e.m], ['Yeri', `${e.p}. periyot, ${e.gr}. grup`], ['Tür', T[e.t]], ['Oda sıcaklığında', e.h], ['Elektron kabukları', e.k.join(' · ')]]) $('#dl').append(el('dt', a), el('dd', b));
+  $('#kabuk').innerHTML = '<circle cx="100" cy="100" r="11" fill="#101114"/>' + e.k.map((n, i) => { const r = 27 + i * 21; return `<circle cx="100" cy="100" r="${r}" fill="none" stroke="#101114" stroke-width="1.5"/><g style="--s:${9 + i * 6}s">${Array.from({length: n}, (_, j) => `<circle cx="${100 + r * Math.cos(j / n * 2 * Math.PI)}" cy="${100 + r * Math.sin(j / n * 2 * Math.PI)}" r="4.4" fill="#101114"/>`).join('')}</g>` }).join('');
+  if (!d.open) d.showModal() };
+$('#kapat').onclick = () => d.close(); $('#onc').onclick = () => ac(acik - 1); $('#son').onclick = () => ac(acik + 1); d.onclick = e => { if (e.target === d) d.close() };
+
+const sec = () => { const once = av.h; do av.h = E[Math.random() * 36 | 0]; while (av.h === once); $('#hedef').textContent = `${av.h.ad} nerede?` };
+const vur = (e, b) => { if (e === av.h) { av.n++; $('#av').textContent = av.n; b.classList.add('bulundu'); setTimeout(() => b.classList.remove('bulundu'), 500); sec() } else $('#hedef').textContent = `Bu ${e.ad}. ${av.h.ad} nerede?` };
+const bitir = () => { clearInterval(av.t); st.rekor = Math.max(st.rekor, av.n); $('#hedef').textContent = `Süre doldu: ${av.n} element buldun.`; $('#rekor').textContent = st.rekor; av = null; save(); $('#basla').textContent = 'Yeniden başlat' };
+$('#basla').onclick = () => { if (av) return bitir(); st.tur = ''; $('#ara').value = ''; isle(); suz(); const son = Date.now() + 30000; av = {n: 0, h: null, t: setInterval(() => { const k = (son - Date.now()) / 1000; $('#sure').value = Math.max(0, k); if (k <= 0) bitir() }, 200)}; $('#av').textContent = 0; $('#basla').textContent = 'Bitir'; sec(); const kay = $('.kay'); kay.scrollIntoView({block: 'center'}) };
+
+const Q = [['Sembolü Na olan element hangisi?', ['Azot', 'Sodyum', 'Neon'], 1, 'Na, Latince natrium adından gelir.'], ['Aynı gruptaki elementlerin ortak yanı nedir?', ['Kütleleri', 'Kabuk sayıları', 'Son kabuk elektron düzenleri'], 2, 'Bu yüzden benzer tepkimeler verirler.'], ['Hangisi oda sıcaklığında sıvıdır?', ['Brom', 'Klor', 'Galyum'], 0, 'Galyum yaklaşık 30 °C’de erir, oda sıcaklığında katıdır.'], ['Atom numarası neyi gösterir?', ['Nötron sayısını', 'Proton sayısını', 'Kütleyi'], 1, 'Elementi belirleyen proton sayısıdır.'], ['Soy gazlar neden zor tepkimeye girer?', ['Çok ağırdırlar', 'Son kabukları doludur', 'Elektronları yoktur'], 1, 'Dolu kabuk kararlıdır. Helyumda iki, ötekilerde sekiz elektron.'], ['Klorun son kabuğunda kaç elektron vardır?', ['1', '5', '7'], 2, 'Dizilimi 2 · 8 · 7. Bir elektron alınca kabuğu dolar.']];
+const test = () => { $('#test').innerHTML = ''; Q.forEach(([q, a, dg, n], i) => { const f = el('fieldset'), k = el('div'), p = el('p'); f.className = 'soru'; p.setAttribute('role', 'status'); const boya = () => { const v = st.cevap[i]; if (v == null) return; [...k.children].forEach((b, j) => b.className = j === dg ? 'd' : j === v ? 'y' : ''); p.textContent = n }; a.forEach((t, j) => { const b = el('button', t); b.onclick = () => { st.cevap[i] = j; save(); boya(); puan() }; k.append(b) }); f.append(el('legend', q), k, p); $('#test').append(f); boya() }); puan() };
+const puan = () => { const v = Object.entries(st.cevap); $('#puan').textContent = v.length ? `${v.filter(([i, x]) => Q[i][2] === x).length} / ${Q.length}` : '' };
+const bas = () => { $('#rekor').textContent = st.rekor; isle(); suz(); test() };
+$('#sil').onclick = () => { if (av) bitir(); st = {tur: '', rekor: 0, cevap: {}}; $('#ara').value = ''; save(); bas() }; bas();
+})();
+</script>
+</body>
+</html>

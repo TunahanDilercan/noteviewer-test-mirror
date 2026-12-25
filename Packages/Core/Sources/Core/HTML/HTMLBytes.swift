@@ -28,6 +28,23 @@ extension UInt8 {
   }
 }
 
+/// The end of each tag, asked for from front to back. Tags without a `>` of their own all
+/// end at the same one; looked for each time, a small crafted page took minutes.
+struct TagEnds {
+  private let html: HTMLBytes
+  private var last: Int?
+
+  init(_ html: HTMLBytes) { self.html = html }
+
+  /// The first `>` at or after `start`, or the end of the page. `start` never goes back.
+  mutating func end(from start: Int) -> Int {
+    if let last, last >= start { return last }
+    let end = html.next(UInt8(ascii: ">"), from: start) ?? html.count
+    last = end
+    return end
+  }
+}
+
 extension HTMLBytes {
   /// The offset of the next `byte` at or after `start`.
   func next(_ byte: UInt8, from start: Int) -> Int? {

@@ -26,7 +26,7 @@ enum ReaderRepair {
       do {
         try files.regenerateRender(id: id, fallbackEncodings: encodings)
       } catch {
-        Logger.app.error("Render update failed: \(error.localizedDescription, privacy: .public)")
+        Logger.app.error("Render update failed: \(error.logCode, privacy: .public)")
       }
     }
     return files.renderURL(for: id)
@@ -55,7 +55,11 @@ enum PDFExportLocation {
   {
     let folder = base.appending(path: "\(prefix)\(launch.uuidString)", directoryHint: .isDirectory)
       .appending(path: UUID().uuidString, directoryHint: .isDirectory)
-    try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+    // Copies of the user's notes: what is written here cannot be opened while the device is
+    // locked, but a write that has begun can end.
+    try FileManager.default.createDirectory(
+      at: folder, withIntermediateDirectories: true,
+      attributes: [.protectionKey: FileProtectionType.completeUnlessOpen])
     return folder.appending(path: filename)
   }
 

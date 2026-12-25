@@ -26,11 +26,27 @@ struct BackupModelTests {
     let new = AppDependencies.inMemory()
     let model = BackupModel(dependencies: new)
     await model.restore(from: file)
-    #expect(model.outcome == .restored(added: 1, kept: 0, failed: 0, withoutAnswers: 0))
+    #expect(
+      model.outcome == .restored(added: 1, kept: 0, failed: 0, withoutAnswers: 0, withoutInk: 0))
     #expect(try await new.repository.allNotes().map(\.id) == [note.id])
     await model.restore(from: file)
-    #expect(model.outcome == .restored(added: 0, kept: 1, failed: 0, withoutAnswers: 0))
+    #expect(
+      model.outcome == .restored(added: 0, kept: 1, failed: 0, withoutAnswers: 0, withoutInk: 0))
     #expect(model.work == nil)
+  }
+
+  /// A session made before the restore knows of no writing and would never save: every
+  /// window that shows the note has to leave it.
+  @Test("Notes that got something back are announced to every window")
+  func completedNotesAreAnnounced() async {
+    let app = AppDependencies.inMemory()
+    let id = UUID()
+    let before = app.inkSession(for: id)
+    await app.notesWereRestored(added: [], completed: [id])
+    #expect(app.completedNotes.latest?.noteIDs == [id])
+    #expect(app.inkSession(for: id) !== before)
+    await app.notesWereRestored(added: [UUID()], completed: [])
+    #expect(app.completedNotes.latest?.number == 1)
   }
 
   @Test("A file that is no backup says so and changes nothing")

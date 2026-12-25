@@ -24,7 +24,9 @@ final class AppDependencies {
   /// One ink session per open note, shared by all windows (Phase 1P).
   private var inkSessions: [UUID: InkSession] = [:]
   let inkMarks = InkMarks()
-  let deletedNotes = DeletedNotes()
+  let deletedNotes = NoteSignal()
+  /// Notes that got their page or handwriting back from a backup.
+  let completedNotes = NoteSignal()
   let reminders: ReviewReminders
   let usage: UsageLog
   /// Nil for throwaway storage: tests and previews leave nothing in the system's search.
@@ -63,7 +65,7 @@ final class AppDependencies {
       do {
         return try await reconciler.run()
       } catch {
-        Logger.app.error("Reconcile failed: \(error.localizedDescription, privacy: .public)")
+        Logger.app.error("Reconcile failed: \(error.logCode, privacy: .public)")
         return nil
       }
     }
@@ -153,7 +155,7 @@ final class AppDependencies {
     closeInkSession(for: noteID)
     reminders.remove(noteID: noteID)
     usage.count { $0.forget(noteID) }
-    deletedNotes.announce(noteID)
+    deletedNotes.announce([noteID])
   }
 
   /// Writes every open note's last strokes to disk.
@@ -161,10 +163,12 @@ final class AppDependencies {
     for session in inkSessions.values { await session.flush() }
   }
 
-  /// Handwriting came back from a backup. A note that was here without any may have a
-  /// session that knows of none; the next one reads it from disk.
-  func inkWasRestored(added: [UUID], completed: Set<UUID>) async {
+  /// Notes came back from a backup. One that was here without its handwriting may have a
+  /// session that knows of none. It is closed, and every window that shows the note leaves
+  /// it: a closed session saves nothing. Opened again, the note reads it from disk.
+  func notesWereRestored(added: [UUID], completed: Set<UUID>) async {
     for id in completed { closeInkSession(for: id) }
+    if !completed.isEmpty { completedNotes.announce(completed) }
     await loadInkMarks(for: added + completed)
   }
 
@@ -213,7 +217,7 @@ final class AppDependencies {
       Task { await dependencies.removeLeftoverAnswers() }
       return dependencies
     } catch {
-      Logger.app.fault("Note store unavailable: \(error.localizedDescription, privacy: .public)")
+      Logger.app.fault("Note store unavailable: \(error.logCode, privacy: .public)")
       throw error
     }
   }

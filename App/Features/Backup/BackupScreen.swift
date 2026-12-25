@@ -8,10 +8,10 @@ struct BackupScreen: View {
   @State private var model: BackupModel
   @State private var file: ExportedFile?
   @State private var isChoosingFile = false
-  /// Called after a restore, with the notes that got handwriting back.
-  private let restored: (Set<UUID>) async -> Void
+  /// Called after a restore.
+  private let restored: () async -> Void
 
-  init(dependencies: AppDependencies, restored: @escaping (Set<UUID>) async -> Void) {
+  init(dependencies: AppDependencies, restored: @escaping () async -> Void) {
     _model = State(initialValue: BackupModel(dependencies: dependencies))
     self.restored = restored
   }
@@ -113,8 +113,8 @@ struct BackupScreen: View {
 
   private func restore(_ url: URL) {
     Task {
-      let changed = await model.restore(from: url)
-      await restored(changed)
+      await model.restore(from: url)
+      await restored()
     }
   }
 
@@ -143,16 +143,18 @@ extension BackupModel.Outcome {
   var lines: [LocalizedStringResource] {
     var lines: [LocalizedStringResource] = []
     switch self {
-    case .made(let failed, let withoutAnswers):
+    case .made(let failed, let withoutAnswers, let withoutInk):
       if failed > 0 { lines.append(.Backup.failed(failed)) }
       if withoutAnswers > 0 { lines.append(.Backup.withoutAnswers(withoutAnswers)) }
+      if withoutInk > 0 { lines.append(.Backup.withoutHandwriting(withoutInk)) }
     case .makeFailed:
       lines.append(.Backup.makeFailed)
-    case .restored(let added, let kept, let failed, let withoutAnswers):
+    case .restored(let added, let kept, let failed, let withoutAnswers, let withoutInk):
       lines.append(.Backup.added(added))
       if kept > 0 { lines.append(.Backup.kept(kept)) }
       if failed > 0 { lines.append(.Backup.failed(failed)) }
       if withoutAnswers > 0 { lines.append(.Backup.withoutAnswers(withoutAnswers)) }
+      if withoutInk > 0 { lines.append(.Backup.withoutHandwriting(withoutInk)) }
     case .notABackup:
       lines.append(.Backup.notABackup)
     }
@@ -161,5 +163,5 @@ extension BackupModel.Outcome {
 }
 
 #Preview {
-  BackupScreen(dependencies: .inMemory()) { _ in }
+  BackupScreen(dependencies: .inMemory()) {}
 }

@@ -13,10 +13,10 @@ final class BackupModel {
 
   enum Outcome: Equatable {
     /// How many notes could not be put into the file, and how many only without their
-    /// saved quiz answers.
-    case made(failed: Int, withoutAnswers: Int)
+    /// saved quiz answers or with damaged handwriting.
+    case made(failed: Int, withoutAnswers: Int, withoutInk: Int)
     case makeFailed
-    case restored(added: Int, kept: Int, failed: Int, withoutAnswers: Int)
+    case restored(added: Int, kept: Int, failed: Int, withoutAnswers: Int, withoutInk: Int)
     case notABackup
   }
 
@@ -47,7 +47,9 @@ final class BackupModel {
         guard withAnswers.contains(id) else { return nil }
         return try await NoteWebData.answers(for: id)
       }
-      outcome = .made(failed: result.failed, withoutAnswers: result.withoutAnswers)
+      outcome = .made(
+        failed: result.failed, withoutAnswers: result.withoutAnswers,
+        withoutInk: result.withoutInk)
       return url
     } catch {
       Logger.app.error("Backup failed: \(error.logCode, privacy: .public)")
@@ -57,11 +59,9 @@ final class BackupModel {
     }
   }
 
-  /// Adds the notes that are missing. Returns the notes that got handwriting back: a
-  /// window that shows one has to open it again.
-  @discardableResult
-  func restore(from url: URL) async -> Set<UUID> {
-    guard work == nil else { return [] }
+  /// Adds the notes that are missing and completes the ones that lost something.
+  func restore(from url: URL) async {
+    guard work == nil else { return }
     work = .restoring
     outcome = nil
     defer { work = nil }
@@ -69,22 +69,22 @@ final class BackupModel {
     defer {
       if isScoped { url.stopAccessingSecurityScopedResource() }
     }
+    // A note opened on this device may have answers of its own.
+    let withAnswers = Set(await NoteWebData.storedIDs())
     do {
       let result = try await dependencies.backup.restore(
-        from: url, fallbackEncodings: dependencies.fallbackEncodings
-      ) { id, data in
-        try await NoteWebData.restoreAnswers(data, for: id)
-      }
-      await dependencies.inkWasRestored(
-        added: result.added.map(\.id), completed: result.gotHandwriting)
+        from: url, fallbackEncodings: dependencies.fallbackEncodings,
+        hasAnswers: { withAnswers.contains($0) },
+        answers: { id, data in try await NoteWebData.restoreAnswers(data, for: id) })
+      await dependencies.notesWereRestored(
+        added: result.added.map(\.id), completed: result.completed)
       outcome = .restored(
-        added: result.added.count + result.gotHandwriting.count, kept: result.kept,
-        failed: result.failed, withoutAnswers: result.withoutAnswers)
-      return result.gotHandwriting
+        added: result.added.count + result.completed.count, kept: result.kept,
+        failed: result.failed, withoutAnswers: result.withoutAnswers,
+        withoutInk: result.withoutInk)
     } catch {
       Logger.app.error("Restore failed: \(error.logCode, privacy: .public)")
       outcome = .notABackup
-      return []
     }
   }
 

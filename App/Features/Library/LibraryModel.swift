@@ -131,7 +131,7 @@ final class LibraryModel {
       dependencies.searchIndex?.update(notes)
     } catch {
       isCurrent = false
-      Logger.app.error("Loading notes failed: \(error.localizedDescription, privacy: .public)")
+      Logger.app.error("Loading notes failed: \(error.logCode, privacy: .public)")
     }
     hasLoaded = true
     return isCurrent
@@ -304,9 +304,9 @@ final class LibraryModel {
     await reload()
   }
 
-  /// A note was deleted, maybe in another window: close it here too.
-  func noteWasDeleted(_ id: UUID) async {
-    if router.selectedNoteID == id { router.selectedNoteID = nil }
+  /// Notes were deleted or completed, maybe in another window: close them here too.
+  func leave(_ ids: Set<UUID>) async {
+    if let id = router.selectedNoteID, ids.contains(id) { router.selectedNoteID = nil }
     await reload()
   }
 

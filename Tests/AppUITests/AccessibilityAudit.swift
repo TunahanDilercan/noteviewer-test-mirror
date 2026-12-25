@@ -12,13 +12,15 @@ enum AccessibilityAudit {
     file: StaticString = #filePath, line: UInt = #line
   ) throws {
     var problems = try Self.problems(on: app, for: .all, overSheet: overSheet)
-    if problems.contains(where: { $0.type == .dynamicType }) {
-      // The audit changes the text size and measures how the text grew; on a busy simulator
-      // it can measure too early (run 51645305583: text that had grown, reported once). Text
-      // that really does not grow is reported every time.
-      let again = try Self.problems(on: app, for: .dynamicType, overSheet: overSheet)
+    // The full audit changes the text size and measures while things move: it reported text
+    // that had grown (run 51645305583), and black on light gray in the middle of a scrolled
+    // page as poor contrast (run 51819134302). Both are measured again, each on its own.
+    // What is really wrong is reported every time.
+    for type in [XCUIAccessibilityAuditType.dynamicType, .contrast]
+    where problems.contains(where: { $0.type == type }) {
+      let again = try Self.problems(on: app, for: type, overSheet: overSheet)
       problems.removeAll { problem in
-        problem.type == .dynamicType && !again.contains { $0.message == problem.message }
+        problem.type == type && !again.contains { $0.message == problem.message }
       }
     }
     if !problems.isEmpty {

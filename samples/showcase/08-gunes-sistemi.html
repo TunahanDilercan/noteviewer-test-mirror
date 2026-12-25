@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gece Gözlemevi: Güneş Sistemi Dersliği</title>
+<style>
+:root {
+  --bg-deep: #060c18;
+  --bg-panel: #0c1629;
+  --bg-elevated: #12203a;
+  --line: #23385c;
+  --line-fine: #182946;
+  --text-main: #edf2fa;
+  --text-muted: #b3c3dc;
+  --accent: #f0a83a;
+  --accent-ink: #08101e;
+  --ok-bg: #0f3022;
+  --ok-line: #38a873;
+  --ok-text: #d7f7e6;
+  --err-bg: #361515;
+  --err-line: #cf5b5b;
+  --err-text: #fde2e2;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-deep);
+  color: var(--text-main);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.62;
+  overflow-x: hidden;
+}
+body {
+  background-image:
+    linear-gradient(to right, rgba(35, 56, 92, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(35, 56, 92, 0.22) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+.shell {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 20px 16px 56px;
+}
+h1, h2, h3, button, label, input, .mono, .badge, th {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+.mono {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 0.84rem;
+  letter-spacing: 0.04em;
+}
+header.masthead {
+  border: 1px solid var(--line);
+  background: var(--bg-panel);
+  padding: 18px;
+  margin-bottom: 24px;
+}
+.masthead-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid var(--line-fine);
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+}
+.coord {
+  color: var(--accent);
+  text-transform: uppercase;
+}
+.top-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+h1 {
+  font-size: clamp(1.45rem, 3.6vw, 2rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin: 0 0 8px;
+  line-height: 1.25;
+}
+.lead {
+  margin: 0;
+  color: var(--text-muted);
+  max-width: 66ch;
+  font-size: 1rem;
+}
+section.panel {
+  border: 1px solid var(--line);
+  background: var(--bg-panel);
+  padding: 20px 18px;
+  margin-bottom: 24px;
+}
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+}
+.section-head h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.section-code {
+  color: var(--accent);
+}
+.prose-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+@media (min-width: 700px) {
+  .prose-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.note-box {
+  border-left: 2px solid var(--accent);
+  background: var(--bg-elevated);
+  padding: 12px 14px;
+}
+.note-box h3 {
+  margin: 0 0 6px;
+  font-size: 0.98rem;
+  color: var(--accent);
+}
+.note-box p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+button {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 8px 14px;
+  background: var(--bg-elevated);
+  color: var(--text-main);
+  border: 1px solid var(--line);
+  font-size: 0.92rem;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 2px;
+}
+button:hover {
+  border-color: var(--accent);
+}
+button.primary, button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+  font-weight: 600;
+}
+button:focus-visible, input:focus-visible, dialog:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.view-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.speed-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.speed-box label {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+input[type="range"] {
+  min-height: 44px;
+  width: 140px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.stage-wrap {
+  border: 1px solid var(--line);
+  background: #050a14;
+  position: relative;
+  width: 100%;
+}
+canvas#orbitCanvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  max-width: 620px;
+  margin: 0 auto;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+.scale-wrap {
+  padding: 16px 12px;
+}
+.scale-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.caption {
+  margin: 10px 0 14px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+.planet-bar {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+@media (min-width: 560px) {
+  .planet-bar {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+.calc-inputs {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+@media (min-width: 600px) {
+  .calc-inputs {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.field label {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+.field input[type="number"] {
+  min-height: 44px;
+  padding: 8px 12px;
+  background: var(--bg-deep);
+  color: var(--text-main);
+  border: 1px solid var(--line);
+  font-size: 1rem;
+  width: 100%;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+@media (min-width: 520px) {
+  .calc-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 800px) {
+  .calc-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+.calc-card {
+  border: 1px solid var(--line);
+  background: var(--bg-elevated);
+  padding: 12px;
+}
+.calc-card h3 {
+  margin: 0 0 8px;
+  font-size: 0.98rem;
+  color: var(--accent);
+  border-bottom: 1px solid var(--line-fine);
+  padding-bottom: 4px;
+}
+.stat-line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin: 4px 0;
+}
+.quiz-item {
+  border: 1px solid var(--line);
+  background: var(--bg-elevated);
+  padding: 14px;
+  margin-bottom: 14px;
+}
+.quiz-q {
+  margin: 0 0 12px;
+  font-weight: 600;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 0.98rem;
+}
+.quiz-opts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+.quiz-opt {
+  text-align: left;
+  width: 100%;
+  justify-content: flex-start;
+  background: var(--bg-panel);
+}
+.quiz-opt.selected-ok {
+  background: var(--ok-bg);
+  border-color: var(--ok-line);
+  color: var(--ok-text);
+}
+.quiz-opt.selected-err {
+  background: var(--err-bg);
+  border-color: var(--err-line);
+  color: var(--err-text);
+}
+.quiz-exp {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-left: 3px solid var(--accent);
+  background: var(--bg-deep);
+  font-size: 0.92rem;
+}
+.score-banner {
+  border: 1px solid var(--accent);
+  background: var(--bg-deep);
+  padding: 12px 14px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+dialog#planetDialog {
+  background: var(--bg-panel);
+  color: var(--text-main);
+  border: 1px solid var(--accent);
+  padding: 20px;
+  max-width: 480px;
+  width: calc(100% - 28px);
+}
+dialog::backdrop {
+  background: rgba(3, 7, 15, 0.82);
+}
+.dlg-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+}
+.dlg-head h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: var(--accent);
+}
+.dlg-specs {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 0.92rem;
+}
+.dlg-specs th, .dlg-specs td {
+  text-align: left;
+  padding: 6px 4px;
+  border-bottom: 1px solid var(--line-fine);
+}
+.dlg-specs th {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+.sr-status {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  min-height: 1.4em;
+  margin-top: 6px;
+}
+.hidden {
+  display: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="masthead">
+    <div class="masthead-top">
+      <span class="mono coord">GÖZLEM DEFTERİ // KUZEY KUBBE // 1,00 AB</span>
+      <div class="top-actions">
+        <button type="button" id="soundToggle" aria-pressed="false">Ses: Kapalı</button>
+        <button type="button" id="resetBtn">Baştan başla</button>
+      </div>
+    </div>
+    <h1>Güneş Sistemi: Yörünge, Ölçek ve Kütleçekimi</h1>
+    <p class="lead">Lise düzeyi gök mekaniği ve gezegen karşılaştırma dersliği. Gök haritasındaki gezegenleri inceleyin, gerçek çap oranlarını karşılaştırın ve kütleçekimi etkisini hesaplayın.</p>
+    <div id="liveNotice" class="sr-status mono" aria-live="polite"></div>
+  </header>
+
+  <main>
+    <section class="panel" aria-labelledby="dersBaslik">
+      <div class="section-head">
+        <h2 id="dersBaslik">Temel İlkeler</h2>
+        <span class="mono section-code">BÖLÜM 01</span>
+      </div>
+      <div class="prose-grid">
+        <div class="note-box">
+          <h3>Kütle Dağılımı ve İki Kuşak</h3>
+          <p>Güneş, sistemin toplam kütlesinin yaklaşık yüzde 99,86'sını barındırır. İç bölgedeki Merkür, Venüs, Dünya ve Mars yüksek yoğunluklu kayaç gezegenlerdir. Mars'ın ötesindeki Asteroit Kuşağı'ndan sonra dev gezegenler başlar: Jüpiter ve Satürn hidrojen-helyum ağırlıklı gaz devleri, Uranüs ve Neptün ise su, amonyak ve metan buzlarınca zengin buz devleridir.</p>
+        </div>
+        <div class="note-box">
+          <h3>Yörünge Hızı, Kütle ve Ağırlık</h3>
+          <p>Kepler yasalarına göre Güneş'e yakın gezegenler hem daha kısa bir yörünge çizer hem de daha yüksek hızla dolanır; bu yüzden yılları kısadır. Bir cismin kütlesi (madde miktarı) evrenin her yerinde sabit kalır; ağırlığı ise bulunduğu gök cisminin kütleçekim ivmesiyle doğru orantılı olarak değişir.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="haritaBaslik">
+      <div class="section-head">
+        <h2 id="haritaBaslik">Gök Haritası ve Çap Ölçeği</h2>
+        <span class="mono section-code">BÖLÜM 02</span>
+      </div>
+      <div class="toolbar">
+        <div class="view-tabs" role="group" aria-label="Görünüm seçimi">
+          <button type="button" id="tabOrbit" aria-pressed="true">Yörünge Haritası</button>
+          <button type="button" id="tabScale" aria-pressed="false">Ölçek Görünümü</button>
+        </div>
+        <div class="speed-box" id="orbitControls">
+          <button type="button" id="pauseBtn" aria-pressed="false">Duraklat</button>
+          <label for="speedRange">Hız: <span id="speedVal" class="mono">1,00x</span></label>
+          <input type="range" id="speedRange" min="0" max="3" step="0.25" value="1">
+        </div>
+      </div>
+
+      <div id="orbitView">
+        <div class="stage-wrap">
+          <canvas id="orbitCanvas" width="600" height="600" aria-label="Güneş çevresinde dolanan sekiz gezegenin etkileşimli gök haritası. Ayrıntı penceresini açmak için bir gezegene dokunun veya aşağıdaki gezegen düğmelerini kullanın."></canvas>
+        </div>
+        <p class="caption">Not: Tüm yörüngelerin tek ekranda seçilebilmesi için yörünge aralıkları şematiktir; açısal dolanım hızları ise gezegenlerin gerçek yörünge dönemleriyle ters orantılıdır. Gezegene dokunarak gözlem fişini açabilirsiniz.</p>
+      </div>
+
+      <div id="scaleView" class="hidden">
+        <div class="stage-wrap scale-wrap" id="scaleContainer"></div>
+        <p class="caption">Gerçek çap ölçeği: Gezegen daireleri ortalama çaplarıyla bire bir orantılı çizilmiştir (Jüpiter 139.820 km, Dünya 12.742 km, Merkür 4.879 km). Sol kenardaki yay, aynı ölçekte Güneş kesitini (yaklaşık 1.392.700 km çap) gösterir.</p>
+      </div>
+
+      <div class="planet-bar" id="planetButtons" aria-label="Gezegen bilgi kartları"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="hesapBaslik">
+      <div class="section-head">
+        <h2 id="hesapBaslik">Senin Kilon ve Yaşın Orada Kaç?</h2>
+        <span class="mono section-code">BÖLÜM 03</span>
+      </div>
+      <div class="calc-inputs">
+        <div class="field">
+          <label for="massInput">Dünya'daki tartı değerin / kütlen (kg)</label>
+          <input type="number" id="massInput" min="1" max="500" step="0.5" value="60">
+        </div>
+        <div class="field">
+          <label for="ageInput">Dünya'daki yaşın (yıl)</label>
+          <input type="number" id="ageInput" min="1" max="130" step="0.5" value="16">
+        </div>
+      </div>
+      <p class="caption">Kütlen her gezegende aynı kalır. Aşağıdaki "Tartı Karşılığı", o gezegenin kütleçekiminde Dünya ayarlı bir yaylı baskülün göstereceği değeri (NASA 1 bar / yüzey kütleçekimi oranıyla); "Yaş" ise o gezegenin Güneş çevresindeki tam dolanım sayısını verir.</p>
+      <div class="calc-grid" id="calcResults" aria-live="polite"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="testBaslik">
+      <div class="section-head">
+        <h2 id="testBaslik">Gözlem Değerlendirme Testi (6 Soru)</h2>
+        <span class="mono section-code">BÖLÜM 04</span>
+      </div>
+      <div id="quizList"></div>
+      <div class="score-banner" aria-live="polite" id="scoreBanner"></div>
+    </section>
+  </main>
+</div>
+
+<dialog id="planetDialog" aria-labelledby="dlgTitle">
+  <div class="dlg-head">
+    <h3 id="dlgTitle">Gezegen</h3>
+    <button type="button" id="dlgClose">Kapat</button>
+  </div>
+  <div id="dlgGraphic"></div>
+  <table class="dlg-specs">
+    <tbody id="dlgTable"></tbody>
+  </table>
+  <p id="dlgDesc"></p>
+</dialog>
+
+<script>
+(function () {
+  "use strict";
+
+  var STORAGE_KEY = "gozlemevi_gunes_sistemi_v1";
+
+  var PLANETS = [
+    { id: "merkur", name: "Merkür", type: "Kayaç (İç) Gezegen", diam: 4879, au: "0,39 AB", days: 87.97, grav: 0.378, color: "#9da8b8", rings: false, desc: "Güneş'e en yakın ve en küçük gezegendir. Kalıcı ve yoğun bir atmosferi bulunmadığı için gündüz ile gece arasındaki sıcaklık farkı 550 dereceyi aşar." },
+    { id: "venus", name: "Venüs", type: "Kayaç (İç) Gezegen", diam: 12104, au: "0,72 AB", days: 224.7, grav: 0.907, color: "#e3bb76", rings: false, desc: "Kalın karbondioksit atmosferinin yarattığı şiddetli sera etkisi yüzünden ortalama yüzey sıcaklığı yaklaşık 465 °C ile sistemin en sıcak gezegenidir. Eksen dönüşü çoğu gezegene göre ters yöndedir." },
+    { id: "dunya", name: "Dünya", type: "Kayaç (İç) Gezegen", diam: 12742, au: "1,00 AB", days: 365.25, grav: 1.0, color: "#5b9bd5", rings: false, desc: "Yüzeyinde sıvı suyun kararlı halde bulunduğu bilinen tek gezegendir. Azot-oksijen atmosferi ve manyetik alanı yüzeyi zararlı ışınımdan korur; tek doğal uydusu Ay'dır." },
+    { id: "mars", name: "Mars", type: "Kayaç (İç) Gezegen", diam: 6779, au: "1,52 AB", days: 686.98, grav: 0.377, color: "#d16b47", rings: false, desc: "Toprağındaki demir oksit nedeniyle kızıl görünür. İnce bir karbondioksit atmosferine, Olimpos Dağı yanardağına ve Phobos ile Deimos adlı iki küçük uyduya sahiptir." },
+    { id: "jupiter", name: "Jüpiter", type: "Gaz Devi (Dış)", diam: 139820, au: "5,20 AB", days: 4332.59, grav: 2.36, color: "#d8a373", rings: false, desc: "Güneş Sistemi'nin en büyük ve en kütleli gezegenidir. Büyük Kırmızı Leke adlı dev fırtına sistemini barındırır; Io, Europa, Ganymede ve Callisto en büyük dört uydusudur." },
+    { id: "saturn", name: "Satürn", type: "Gaz Devi (Dış)", diam: 116460, au: "9,58 AB", days: 10759.22, grav: 0.916, color: "#e5cb8f", rings: true, desc: "Buz ve kaya parçacıklarından oluşan geniş halka sistemiyle tanınır. Ortalama yoğunluğu (yaklaşık 0,69 g/cm³) suyun yoğunluğundan düşüktür; en büyük uydusu kalın atmosferli Titan'dır." },
+    { id: "uranus", name: "Uranüs", type: "Buz Devi (Dış)", diam: 50724, au: "19,20 AB", days: 30688.5, grav: 0.889, color: "#7ec8d9", rings: false, desc: "Yaklaşık 98 derecelik eksen eğikliği nedeniyle yörüngesinde adeta yan yatmış biçimde dolanır. Atmosferindeki metan gazı kırmızı ışığı soğurduğu için camgöbeği tonunda görünür." },
+    { id: "neptun", name: "Neptün", type: "Buz Devi (Dış)", diam: 49244, au: "30,05 AB", days: 60182.0, grav: 1.12, color: "#4f77d4", rings: false, desc: "Güneş'e en uzak gezegendir. Güneş Sistemi'ndeki en hızlı rüzgarlar bu gezegende gözlenir; en büyük doğal uydusu yörüngesinde ters yönde dolanan Triton'dur." }
+  ];
+
+  var QUIZ = [
+    {
+      q: "1. Merkür Güneş'e Venüs'ten daha yakın olduğu halde Venüs'ün ortalama yüzey sıcaklığının daha yüksek olmasının temel nedeni nedir?",
+      opts: [
+        "Venüs'ün yoğun karbondioksit atmosferinin güçlü sera etkisi oluşturması",
+        "Venüs'ün Güneş çevresinde Merkür'den daha hızlı dolanması",
+        "Venüs'ün çok sayıda büyük uydusunun gelgit ısınması yaratması",
+        "Venüs'ün bir gaz devi olması"
+      ],
+      ans: 0,
+      exp: "Venüs kayaç bir gezegendir ve uydusu yoktur. Yüzey sıcaklığını yaklaşık 465 °C düzeyine çıkaran etken, kalın karbondioksit atmosferinin ısıyı hapseden güçlü sera etkisidir."
+    },
+    {
+      q: "2. Dünya'da kütlesi 60 kg olan bir gözlemci Mars'a gittiğinde kütlesi ve ağırlığı nasıl değişir?",
+      opts: [
+        "Hem kütlesi hem ağırlığı yaklaşık üçte birine düşer",
+        "Kütlesi 60 kg kalır; Mars'ın kütleçekimi daha küçük olduğu için ağırlığı azalır",
+        "Kütlesi azalır; ağırlığı ise her gezegende sabit kalır",
+        "Mars Güneş'ten daha uzak olduğu için kütlesi artar"
+      ],
+      ans: 1,
+      exp: "Kütle madde miktarıdır ve konuma göre değişmez (60 kg kalır). Ağırlık ise kütleçekim kuvvetidir; Mars'ın yüzey kütleçekimi Dünya'nın yaklaşık 0,38 katı olduğundan ağırlık azalır."
+    },
+    {
+      q: "3. Gezegenlerin Güneş'e olan ortalama uzaklığı arttıkça yörünge dolanım süreleri (gezegen yılı) nasıl değişir?",
+      opts: [
+        "Uzaklık arttıkça yörünge süresi kısalır",
+        "Tüm gezegenler bir tam dolanımı 365 günde tamamlar",
+        "Uzaklık arttıkça hem yörünge yolu uzar hem ortalama yörünge hızı azalır; dolanım süresi uzar",
+        "Yalnızca gezegenin kütlesine bağlıdır, uzaklıkla ilişkisi yoktur"
+      ],
+      ans: 2,
+      exp: "Kepler'in üçüncü yasasına göre Güneş'ten uzaklaştıkça yörünge yarıçapı büyür ve çizgisel yörünge hızı düşer; bu yüzden Merkür yılı yaklaşık 88 günken Neptün yılı yaklaşık 165 Dünya yılıdır."
+    },
+    {
+      q: "4. Aşağıdaki gezegen eşleştirmelerinden hangisinde her iki gezegen de 'buz devi' sınıfında yer alır?",
+      opts: [
+        "Jüpiter ve Satürn",
+        "Mars ve Merkür",
+        "Satürn ve Uranüs",
+        "Uranüs ve Neptün"
+      ],
+      ans: 3,
+      exp: "Jüpiter ve Satürn hidrojen-helyum ağırlıklı gaz devleridir; iç yapılarında su, amonyak ve metan buzlarınca zengin olan Uranüs ve Neptün ise buz devleri olarak sınıflandırılır."
+    },
+    {
+      q: "5. Yaklaşık 98 derecelik eksen eğikliği nedeniyle yörünge düzleminde adeta yan yatmış gibi dönen gezegen hangisidir?",
+      opts: [
+        "Uranüs",
+        "Satürn",
+        "Dünya",
+        "Merkür"
+      ],
+      ans: 0,
+      exp: "Uranüs'ün dönme ekseni yörünge düzlemine neredeyse paraleldir (yaklaşık 98 derece eğiklik); bu durum kutuplarında onlarca Dünya yılı süren mevsimlere yol açar."
+    },
+    {
+      q: "6. Güneş Sistemi'ndeki toplam kütlenin dağılımı hakkında aşağıdaki ifadelerden hangisi doğrudur?",
+      opts: [
+        "Toplam kütlenin yarısı Güneş'te, diğer yarısı Jüpiter'dedir",
+        "Toplam kütlenin yüzde 99'undan fazlası tek başına Güneş'te toplanmıştır",
+        "Dört kayaç gezegenin toplam kütlesi gaz devlerinden fazladır",
+        "Sekiz gezegenin kütleleri birbirine neredeyse eşittir"
+      ],
+      ans: 1,
+      exp: "Güneş, sistemin toplam kütlesinin yaklaşık yüzde 99,86'sını oluşturur. Kalan yüzde 0,14'lük payın büyük bölümü ise başta Jüpiter olmak üzere dev gezegenlere aittir."
+    }
+  ];
+
+  var prefersReduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function defaultState() {
+    return {
+      view: "orbit",
+      speed: prefersReduced ? 0 : 1,
+      paused: Boolean(prefersReduced),
+      sound: false,
+      mass: 60,
+      age: 16,
+      answers: {}
+    };
+  }
+
+  var state = defaultState();
+
+  function loadState() {
+    try {
+      var raw = window.localStorage.getItem(STORAGE_KEY);
+      if (!raw) return;
+      var parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed !== "object") return;
+      if (parsed.view === "orbit" || parsed.view === "scale") state.view = parsed.view;
+      if (typeof parsed.speed === "number" && parsed.speed >= 0 && parsed.speed <= 3) state.speed = parsed.speed;
+      if (typeof parsed.paused === "boolean") state.paused = parsed.paused;
+      if (typeof parsed.sound === "boolean") state.sound = parsed.sound;
+      if (typeof parsed.mass === "number" && parsed.mass > 0) state.mass = parsed.mass;
+      if (typeof parsed.age === "number" && parsed.age > 0) state.age = parsed.age;
+      if (parsed.answers && typeof parsed.answers === "object") state.answers = parsed.answers;
+    } catch (e) {
+      state = defaultState();
+    }
+  }
+
+  function saveState() {
+    try {
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (e) {}
+  }
+
+  var audioCtx = null;
+  function playTone(freq, duration) {
+    if (!state.sound) return;
+    try {
+      var Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return;
+      if (!audioCtx) audioCtx = new Ctx();
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      var osc = audioCtx.createOscillator();
+      var gain = audioCtx.createGain();
+      osc.type = "sine";
+      osc.frequency.value = freq;
+      gain.gain.setValueAtTime(0.05, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start();
+      osc.stop(audioCtx.currentTime + duration);
+    } catch (e) {}
+  }
+
+  function announce(msg) {
+    var el = document.getElementById("liveNotice");
+    if (el) el.textContent = msg;
+  }
+
+  function fmtTR(num, digits) {
+    return Number(num).toFixed(digits).replace(".", ",");
+  }
+
+  var angles = [0.4, 1.7, 3.1, 4.5, 0.9, 2.4, 5.1, 3.8];
+  var screenPositions = [];
+  var canvas = document.getElementById("orbitCanvas");
+  var ctx = canvas.getContext("2d");
+  var lastTime = 0;
+
+  function drawOrbits(now) {
+    if (!lastTime) lastTime = now;
+    var dt = Math.min((now - lastTime) / 1000, 0.1);
+    lastTime = now;
+
+    var dpr = window.devicePixelRatio || 1;
+    var rect = canvas.getBoundingClientRect();
+    var cssSize = Math.max(260, Math.floor(rect.width || 560));
+    if (canvas.width !== Math.floor(cssSize * dpr)) {
+      canvas.width = Math.floor(cssSize * dpr);
+      canvas.height = Math.floor(cssSize * dpr);
+    }
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    var w = cssSize;
+    var h = cssSize;
+    var cx = w / 2;
+    var cy = h / 2;
+
+    ctx.fillStyle = "#050a14";
+    ctx.fillRect(0, 0, w, h);
+
+    ctx.strokeStyle = "#14243e";
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(cx, 12);
+    ctx.lineTo(cx, h - 12);
+    ctx.moveTo(12, cy);
+    ctx.lineTo(w - 12, cy);
+    ctx.stroke();
+
+    var minR = w * 0.095;
+    var maxR = w * 0.445;
+    var stepR = (maxR - minR) / 7;
+
+    ctx.fillStyle = "#f0a83a";
+    ctx.beginPath();
+    ctx.arc(cx, cy, Math.max(9, w * 0.025), 0, Math.PI * 2);
+    ctx.fill();
+
+    screenPositions = [];
+
+    for (var i = 0; i < PLANETS.length; i++) {
+      var p = PLANETS[i];
+      var r = minR + stepR * i;
+
+      if (!state.paused && state.speed > 0 && state.view === "orbit") {
+        var omega = (365.25 / p.days) * 0.42 * state.speed;
+        angles[i] = (angles[i] + omega * dt) % (Math.PI * 2);
+      }
+
+      ctx.strokeStyle = "#1f3458";
+      ctx.setLineDash([3, 4]);
+      ctx.beginPath();
+      ctx.arc(cx, cy, r, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      var px = cx + Math.cos(angles[i]) * r;
+      var py = cy + Math.sin(angles[i]) * r;
+      var pr = Math.max(5, Math.min(13, Math.log10(p.diam) * 3.1 - 7.5));
+
+      if (p.rings) {
+        ctx.strokeStyle = "#e5cb8f";
+        ctx.lineWidth = 1.6;
+        ctx.beginPath();
+        ctx.ellipse(px, py, pr * 1.85, pr * 0.75, 0.35, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.arc(px, py, pr, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = "#050a14";
+      ctx.lineWidth = 1;
+      ctx.stroke();
+
+      ctx.fillStyle = "#d9e4f5";
+      ctx.font = "13px -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(p.name, px, py - pr - 5);
+
+      screenPositions.push({ index: i, x: px, y: py, hitR: Math.max(22, pr + 10) });
+    }
+
+    window.requestAnimationFrame(drawOrbits);
+  }
+
+  canvas.addEventListener("pointerdown", function (ev) {
+    var rect = canvas.getBoundingClientRect();
+    var x = ev.clientX - rect.left;
+    var y = ev.clientY - rect.top;
+    var best = -1;
+    var bestDist = 9999;
+    for (var i = 0; i < screenPositions.length; i++) {
+      var sp = screenPositions[i];
+      var dx = x - sp.x;
+      var dy = y - sp.y;
+      var dist = Math.sqrt(dx * dx + dy * dy);
+      if (dist <= sp.hitR && dist < bestDist) {
+        bestDist = dist;
+        best = sp.index;
+      }
+    }
+    if (best >= 0) openPlanetDialog(best);
+  });
+
+  function renderScaleView() {
+    var box = document.getElementById("scaleContainer");
+    var maxD = 139820;
+    var maxR = 54;
+    var sunR = (1392700 / maxD) * maxR;
+    var xs = [72, 132, 194, 254, 348, 476, 586, 666];
+    var cy = 96;
+    var parts = ['<svg class="scale-svg" viewBox="0 0 730 205" role="img" aria-label="Gezegenlerin gerçek çap oranlarını karşılaştıran ölçek çizimi">'];
+    parts.push('<line x1="20" y1="' + cy + '" x2="715" y2="' + cy + '" stroke="#1c3052" stroke-dasharray="3 3"/>');
+    parts.push('<circle cx="' + (26 - sunR) + '" cy="' + cy + '" r="' + sunR.toFixed(1) + '" fill="#f0a83a" opacity="0.88"/>');
+    parts.push('<text x="8" y="22" fill="#f0a83a" font-size="11" font-family="sans-serif">Güneş kenarı</text>');
+
+    for (var i = 0; i < PLANETS.length; i++) {
+      var p = PLANETS[i];
+      var r = Math.max(1.8, (p.diam / maxD) * maxR);
+      var x = xs[i];
+      if (p.rings) {
+        parts.push('<ellipse cx="' + x + '" cy="' + cy + '" rx="' + (r * 1.75).toFixed(1) + '" ry="' + (r * 0.48).toFixed(1) + '" fill="none" stroke="#e5cb8f" stroke-width="2"/>');
+      }
+      parts.push('<circle data-pidx="' + i + '" cx="' + x + '" cy="' + cy + '" r="' + r.toFixed(2) + '" fill="' + p.color + '"/>');
+      parts.push('<circle data-pidx="' + i + '" cx="' + x + '" cy="' + cy + '" r="24" fill="transparent" style="cursor:pointer"/>');
+      parts.push('<text x="' + x + '" y="174" text-anchor="middle" fill="#edf2fa" font-size="12" font-family="sans-serif">' + p.name + '</text>');
+      parts.push('<text x="' + x + '" y="191" text-anchor="middle" fill="#b3c3dc" font-size="10.5" font-family="monospace">' + p.diam.toLocaleString("tr-TR") + ' km</text>');
+    }
+    parts.push("</svg>");
+    box.innerHTML = parts.join("");
+
+    box.addEventListener("click", function (ev) {
+      var idx = ev.target && ev.target.getAttribute && ev.target.getAttribute("data-pidx");
+      if (idx !== null && idx !== undefined) openPlanetDialog(Number(idx));
+    });
+  }
+
+  function renderPlanetButtons() {
+    var bar = document.getElementById("planetButtons");
+    var html = "";
+    for (var i = 0; i < PLANETS.length; i++) {
+      html += '<button type="button" data-planet="' + i + '">' + PLANETS[i].name + "</button>";
+    }
+    bar.innerHTML = html;
+    bar.addEventListener("click", function (ev) {
+      var btn = ev.target.closest("button[data-planet]");
+      if (!btn) return;
+      openPlanetDialog(Number(btn.getAttribute("data-planet")));
+    });
+  }
+
+  var dlg = document.getElementById("planetDialog");
+  var lastTrigger = null;
+
+  function openPlanetDialog(index) {
+    var p = PLANETS[index];
+    if (!p) return;
+    playTone(520 + index * 35, 0.12);
+    lastTrigger = document.activeElement;
+    document.getElementById("dlgTitle").textContent = p.name;
+    var ringSvg = p.rings ? '<ellipse cx="44" cy="44" rx="38" ry="13" fill="none" stroke="#e5cb8f" stroke-width="2.5"/>' : "";
+    document.getElementById("dlgGraphic").innerHTML =
+      '<svg width="88" height="88" viewBox="0 0 88 88" aria-hidden="true">' +
+      '<circle cx="44" cy="44" r="22" fill="' + p.color + '"/>' + ringSvg + "</svg>";
+    document.getElementById("dlgTable").innerHTML =
+      "<tr><th>Sınıf</th><td>" + p.type + "</td></tr>" +
+      "<tr><th>Ortalama Çap</th><td>" + p.diam.toLocaleString("tr-TR") + " km</td></tr>" +
+      "<tr><th>Güneş'e Uzaklık</th><td>" + p.au + "</td></tr>" +
+      "<tr><th>Yörünge Süresi</th><td>" + fmtTR(p.days, 2) + " Dünya günü</td></tr>" +
+      "<tr><th>Kütleçekimi Oranı</th><td>" + fmtTR(p.grav, 2) + " x Dünya</td></tr>";
+    document.getElementById("dlgDesc").textContent = p.desc;
+
+    if (typeof dlg.showModal === "function") {
+      if (!dlg.open) dlg.showModal();
+    } else {
+      dlg.setAttribute("open", "open");
+    }
+    document.getElementById("dlgClose").focus();
+  }
+
+  function closePlanetDialog() {
+    if (typeof dlg.close === "function" && dlg.open) {
+      dlg.close();
+    } else {
+      dlg.removeAttribute("open");
+    }
+    if (lastTrigger && typeof lastTrigger.focus === "function") lastTrigger.focus();
+  }
+
+  document.getElementById("dlgClose").addEventListener("click", closePlanetDialog);
+  dlg.addEventListener("click", function (ev) {
+    if (ev.target === dlg) closePlanetDialog();
+  });
+
+  function renderCalculator() {
+    var mass = Math.max(0.5, Math.min(999, Number(state.mass) || 60));
+    var age = Math.max(0.1, Math.min(200, Number(state.age) || 16));
+    var container = document.getElementById("calcResults");
+    var earthDaysTotal = age * 365.25;
+    var html = "";
+    for (var i = 0; i < PLANETS.length; i++) {
+      var p = PLANETS[i];
+      var eqKg = mass * p.grav;
+      var weightN = eqKg * 9.81;
+      var pAge = earthDaysTotal / p.days;
+      html +=
+        '<div class="calc-card">' +
+        "<h3>" + p.name + "</h3>" +
+        '<div class="stat-line"><span>Tartı karşılığı:</span><strong class="mono">' + fmtTR(eqKg, 1) + " kg</strong></div>" +
+        '<div class="stat-line"><span>Ağırlık kuvveti:</span><span class="mono">' + fmtTR(weightN, 0) + " N</span></div>" +
+        '<div class="stat-line"><span>Oradaki yaşın:</span><strong class="mono">' + fmtTR(pAge, 2) + " yıl</strong></div>" +
+        "</div>";
+    }
+    container.innerHTML = html;
+  }
+
+  function renderQuiz() {
+    var wrap = document.getElementById("quizList");
+    var html = "";
+    var answeredCount = 0;
+    var correctCount = 0;
+
+    for (var i = 0; i < QUIZ.length; i++) {
+      var item = QUIZ[i];
+      var chosen = state.answers[i];
+      var hasAns = typeof chosen === "number";
+      if (hasAns) {
+        answeredCount++;
+        if (chosen === item.ans) correctCount++;
+      }
+      html += '<div class="quiz-item"><p class="quiz-q">' + item.q + '</p><div class="quiz-opts">';
+      for (var j = 0; j < item.opts.length; j++) {
+        var cls = "quiz-opt";
+        var prefix = "";
+        if (hasAns) {
+          if (j === item.ans) {
+            cls += " selected-ok";
+            prefix = "[Doğru Seçenek] ";
+          } else if (j === chosen && chosen !== item.ans) {
+            cls += " selected-err";
+            prefix = "[Seçiminiz] ";
+          }
+        }
+        html += '<button type="button" class="' + cls + '" data-qi="' + i + '" data-oi="' + j + '">' + prefix + item.opts[j] + "</button>";
+      }
+      html += "</div>";
+      if (hasAns) {
+        var statusWord = chosen === item.ans ? "Doğru yanıt. " : "Yanlış yanıt. ";
+        html += '<div class="quiz-exp"><strong>' + statusWord + "</strong>" + item.exp + "</div>";
+      }
+      html += "</div>";
+    }
+    wrap.innerHTML = html;
+
+    var banner = document.getElementById("scoreBanner");
+    banner.innerHTML =
+      "<span>Yanıtlanan: <strong>" + answeredCount + " / " + QUIZ.length + "</strong></span>" +
+      "<span class=\"mono\">Doğru Sayısı: " + correctCount + " / " + QUIZ.length + "</span>";
+  }
+
+  document.getElementById("quizList").addEventListener("click", function (ev) {
+    var btn = ev.target.closest("button[data-qi]");
+    if (!btn) return;
+    var qi = Number(btn.getAttribute("data-qi"));
+    var oi = Number(btn.getAttribute("data-oi"));
+    state.answers[qi] = oi;
+    saveState();
+    var ok = oi === QUIZ[qi].ans;
+    playTone(ok ? 660 : 280, 0.16);
+    renderQuiz();
+    announce((qi + 1) + ". soru yanıtlandı: " + (ok ? "Doğru." : "Yanlış, açıklamayı inceleyin."));
+  });
+
+  function syncControlsToUI() {
+    var isOrbit = state.view === "orbit";
+    document.getElementById("tabOrbit").setAttribute("aria-pressed", isOrbit ? "true" : "false");
+    document.getElementById("tabScale").setAttribute("aria-pressed", !isOrbit ? "true" : "false");
+    document.getElementById("orbitView").classList.toggle("hidden", !isOrbit);
+    document.getElementById("orbitControls").classList.toggle("hidden", !isOrbit);
+    document.getElementById("scaleView").classList.toggle("hidden", isOrbit);
+
+    var pauseBtn = document.getElementById("pauseBtn");
+    pauseBtn.setAttribute("aria-pressed", state.paused ? "true" : "false");
+    pauseBtn.textContent = state.paused ? "Devam Et" : "Duraklat";
+
+    var sr = document.getElementById("speedRange");
+    sr.value = String(state.speed);
+    document.getElementById("speedVal").textContent = fmtTR(state.speed, 2) + "x";
+
+    var st = document.getElementById("soundToggle");
+    st.setAttribute("aria-pressed", state.sound ? "true" : "false");
+    st.textContent = state.sound ? "Ses: Açık" : "Ses: Kapalı";
+
+    document.getElementById("massInput").value = String(state.mass);
+    document.getElementById("ageInput").value = String(state.age);
+  }
+
+  document.getElementById("tabOrbit").addEventListener("click", function () {
+    state.view = "orbit";
+    saveState();
+    syncControlsToUI();
+    playTone(480, 0.1);
+    announce("Yörünge haritası görünümüne geçildi.");
+  });
+
+  document.getElementById("tabScale").addEventListener("click", function () {
+    state.view = "scale";
+    saveState();
+    syncControlsToUI();
+    playTone(540, 0.1);
+    announce("Gerçek çap ölçeği görünümüne geçildi.");
+  });
+
+  document.getElementById("pauseBtn").addEventListener("click", function () {
+    state.paused = !state.paused;
+    if (!state.paused && state.speed === 0) state.speed = 1;
+    saveState();
+    syncControlsToUI();
+    announce(state.paused ? "Yörünge hareketi duraklatıldı." : "Yörünge hareketi başlatıldı.");
+  });
+
+  document.getElementById("speedRange").addEventListener("input", function (ev) {
+    state.speed = Number(ev.target.value);
+    if (state.speed > 0 && state.paused) state.paused = false;
+    saveState();
+    syncControlsToUI();
+  });
+
+  document.getElementById("soundToggle").addEventListener("click", function () {
+    state.sound = !state.sound;
+    saveState();
+    syncControlsToUI();
+    if (state.sound) playTone(600, 0.12);
+    announce(state.sound ? "Etkileşim sesleri açıldı." : "Etkileşim sesleri kapatıldı.");
+  });
+
+  document.getElementById("massInput").addEventListener("input", function (ev) {
+    var val = parseFloat(ev.target.value);
+    if (val > 0) {
+      state.mass = val;
+      saveState();
+      renderCalculator();
+    }
+  });
+
+  document.getElementById("ageInput").addEventListener("input", function (ev) {
+    var val = parseFloat(ev.target.value);
+    if (val > 0) {
+      state.age = val;
+      saveState();
+      renderCalculator();
+    }
+  });
+
+  document.getElementById("resetBtn").addEventListener("click", function () {
+    try {
+      window.localStorage.removeItem(STORAGE_KEY);
+    } catch (e) {}
+    state = defaultState();
+    syncControlsToUI();
+    renderCalculator();
+    renderQuiz();
+    announce("Tüm yanıtlar ve ayarlar sıfırlandı; derslik başlangıç durumuna döndü.");
+  });
+
+  loadState();
+  renderScaleView();
+  renderPlanetButtons();
+  syncControlsToUI();
+  renderCalculator();
+  renderQuiz();
+  window.requestAnimationFrame(drawOrbits);
+})();
+</script>
+</body>
+</html>

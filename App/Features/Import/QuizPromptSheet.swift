@@ -59,7 +59,7 @@ struct QuizPromptSheet: View {
         .frame(height: editorHeight)
         .padding(Spacing.xs)
         .background(
-          Color(uiColor: .secondarySystemBackground),
+          Color(uiColor: .tertiarySystemFill),
           in: RoundedRectangle(cornerRadius: Radius.box)
         )
         .overlay { if isReading { ProgressView() } }

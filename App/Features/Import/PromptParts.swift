@@ -56,7 +56,7 @@ struct PromptText: View {
       .frame(maxWidth: .infinity, alignment: .leading)
       .padding(Spacing.m)
       .background(
-        Color(uiColor: .secondarySystemBackground),
+        Color(uiColor: .tertiarySystemFill),
         in: RoundedRectangle(cornerRadius: Radius.box)
       )
     }

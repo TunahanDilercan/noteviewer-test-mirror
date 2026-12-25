@@ -143,6 +143,18 @@ public struct NoteFileStore: Sendable {
     try fileManager.moveItem(at: staging, to: directory(for: id))
   }
 
+  /// Puts the page of a note back whose original is gone, from a backup. Returns whether it
+  /// was: an original that is there, readable or not, is never touched.
+  func putBackOriginal(id: UUID, original: Data, render: String) throws -> Bool {
+    let url = originalURL(for: id)
+    guard Self.entry(at: url) == .absent else { return false }
+    try FileManager.default.createDirectory(
+      at: directory(for: id), withIntermediateDirectories: true)
+    try publishRender(render, id: id)
+    try original.write(to: url, options: .withoutOverwriting)
+    return true
+  }
+
   /// Rebuilds the render copy from the stored original (a lost or unreadable render
   /// file, or a `SandboxPreparer.version` bump). The original itself is never touched.
   public func regenerateRender(id: UUID, fallbackEncodings: [String.Encoding]) throws {

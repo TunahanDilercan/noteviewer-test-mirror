@@ -199,7 +199,7 @@ struct LibraryModelTests {
     await first.delete(shared.id)
     // `LibraryScreen` hands every window the latest deletion.
     let deletion = try #require(dependencies.deletedNotes.latest)
-    await other.noteWasDeleted(deletion.noteID)
+    await other.leave(deletion.noteIDs)
     #expect(otherRouter.selectedNoteID == nil)
     #expect(other.notes.isEmpty)
 

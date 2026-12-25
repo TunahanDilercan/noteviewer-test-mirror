@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pazar Tezgâhında Ekonomi: Arz, Talep ve Piyasa Dengesi</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+:root {
+  --linen: #f6efe2;
+  --crate: #fffcf6;
+  --crate-line: #ccb592;
+  --kraft: #ead7b7;
+  --kraft-dark: #7a5229;
+  --ink: #21160c;
+  --muted: #4e3924;
+  --red: #a31d1d;
+  --red-bg: #fbe9e9;
+  --green: #155b33;
+  --green-bg: #e6f4ec;
+  --navy: #124963;
+  --navy-bg: #e6f1f6;
+  --gold: #c98a1c;
+  --focus: #0b5cab;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--linen);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.55;
+  overflow-x: hidden;
+}
+.awning {
+  height: 28px;
+  background: repeating-linear-gradient(
+    90deg,
+    #a31d1d 0, #a31d1d 32px,
+    #fbf3e4 32px, #fbf3e4 64px,
+    #155b33 64px, #155b33 96px,
+    #fbf3e4 96px, #fbf3e4 128px
+  );
+  border-bottom: 3px solid #5c3a1b;
+}
+.awning-scallop {
+  display: block;
+  width: 100%;
+  height: 16px;
+  background: radial-gradient(circle at 16px 0, #7a4b22 15px, transparent 16px) repeat-x;
+  background-size: 32px 16px;
+}
+.wrap {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 12px 14px 48px;
+}
+.stall-header {
+  background: var(--crate);
+  border: 3px solid #7a5229;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 5px 0 #c9b08a;
+  margin-bottom: 22px;
+}
+.top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.ribbon {
+  display: inline-block;
+  background: var(--green);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+.top-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+h1 {
+  margin: 0 0 8px;
+  font-size: clamp(1.45rem, 3.5vw, 2.1rem);
+  line-height: 1.25;
+}
+h2 {
+  margin: 0 0 12px;
+  font-size: clamp(1.2rem, 2.6vw, 1.5rem);
+  border-left: 6px solid var(--red);
+  padding-left: 10px;
+}
+h3 {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+}
+p { margin: 0 0 10px; }
+button, input {
+  font: inherit;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 2px solid #6b4623;
+  background: var(--kraft);
+  color: var(--ink);
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+.btn:active { transform: translateY(1px); }
+.btn-primary {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #ffffff;
+}
+.btn-red {
+  background: var(--red);
+  border-color: var(--red);
+  color: #ffffff;
+}
+.btn-green {
+  background: var(--green);
+  border-color: var(--green);
+  color: #ffffff;
+}
+.btn[aria-pressed="true"], .btn.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #ffffff;
+}
+button:focus-visible, input:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+.live-banner {
+  font-size: 0.92rem;
+  color: var(--muted);
+  background: #f3e6cf;
+  border-left: 4px solid var(--kraft-dark);
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+.section-box {
+  background: var(--crate);
+  border: 2px solid var(--crate-line);
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 0 #dfd0b8;
+}
+.awning-strip {
+  height: 10px;
+  border-radius: 5px;
+  margin-bottom: 14px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--red) 0, var(--red) 20px,
+    var(--gold) 20px, var(--gold) 40px,
+    var(--green) 40px, var(--green) 60px
+  );
+}
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+.price-tag {
+  position: relative;
+  background: var(--kraft);
+  border: 2px dashed var(--kraft-dark);
+  border-radius: 10px;
+  padding: 14px 14px 14px 30px;
+}
+.price-tag::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 18px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--crate);
+  border: 2px solid var(--kraft-dark);
+}
+.tag-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 12px;
+}
+.tag-val {
+  display: block;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+.tag-lbl {
+  display: block;
+  font-size: 0.84rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+.stall-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+.svg-frame {
+  background: #fffdf9;
+  border: 2px solid #bfa682;
+  border-radius: 10px;
+  padding: 8px;
+}
+.svg-frame svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.control-group {
+  background: #faf3e6;
+  border: 1px solid #d7c2a3;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+.slider-lbl {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+input[type="range"] {
+  width: 100%;
+  min-height: 44px;
+  accent-color: var(--navy);
+  cursor: pointer;
+}
+.mode-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+.mode-row .btn { flex: 1 1 130px; }
+.legend-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-top: 8px;
+}
+.swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+.news-card {
+  background: #faf2e1;
+  border: 2px solid #8c6239;
+  border-radius: 10px;
+  padding: 16px;
+}
+.shift-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin: 14px 0;
+}
+.feedback-box {
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid var(--navy);
+  background: var(--navy-bg);
+  margin-top: 10px;
+}
+.feedback-box.ok {
+  border-color: var(--green);
+  background: var(--green-bg);
+  color: #0e3d22;
+}
+.feedback-box.bad {
+  border-color: var(--red);
+  background: var(--red-bg);
+  color: #5e1111;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.field label {
+  display: block;
+  font-weight: 700;
+  font-size: 0.92rem;
+  margin-bottom: 4px;
+}
+.field input[type="number"] {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  font-size: 16px;
+  border: 2px solid #8c6239;
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--ink);
+}
+.quiz-item {
+  border: 2px solid #d5c0a0;
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 14px;
+  background: #fffaf0;
+}
+.quiz-q {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.quiz-opts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+.quiz-opt {
+  text-align: left;
+  justify-content: flex-start;
+  font-weight: 600;
+  background: #ffffff;
+}
+.quiz-opt.correct {
+  background: var(--green-bg);
+  border-color: var(--green);
+  color: #0e3d22;
+}
+.quiz-opt.wrong {
+  background: var(--red-bg);
+  border-color: var(--red);
+  color: #5e1111;
+}
+@media (min-width: 760px) {
+  .cards-grid { grid-template-columns: repeat(2, 1fr); }
+  .stall-layout { grid-template-columns: 1.35fr 1fr; align-items: start; }
+  .shift-grid { grid-template-columns: repeat(2, 1fr); }
+  .calc-grid { grid-template-columns: repeat(4, 1fr); }
+  .tag-grid { grid-template-columns: repeat(4, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+#marketSvg text { paint-order: stroke; stroke: #fffdf8; stroke-width: 4px; stroke-linejoin: round; }
+@media (max-width: 600px) { #marketSvg g text { font-size: 17px; } #marketSvg > text { font-size: 20px; } }
+</style>
+</head>
+<body>
+<div class="awning" aria-hidden="true"></div>
+<div class="awning-scallop" aria-hidden="true"></div>
+
+<main class="wrap">
+  <header class="stall-header">
+    <div class="top-bar">
+      <span class="ribbon">PAZAR TEZGÂHI İKTİSAT DERSİ</span>
+      <div class="top-actions">
+        <button type="button" class="btn" id="soundBtn" aria-pressed="true">Ses: Açık</button>
+        <button type="button" class="btn btn-red" id="resetBtn">Baştan başla</button>
+      </div>
+    </div>
+    <h1>Arz, Talep ve Piyasa Dengesi</h1>
+    <p>Bir semt pazarındaki domates tezgâhını düşün: Etiketteki fiyat rastgele yazılmaz. Alıcıların isteği ile üreticilerin pazara getirdiği ürün miktarı karşılaştığında denge doğar.</p>
+    <div id="liveMsg" class="live-banner" role="status" aria-live="polite">Tezgâh hazır. Sürgüleri kaydırarak piyasa dengesini keşfedebilirsiniz.</div>
+  </header>
+
+  <section class="section-box" aria-labelledby="konuBaslik">
+    <div class="awning-strip" aria-hidden="true"></div>
+    <h2 id="konuBaslik">1. Tezgâh Notları: Temel Kavramlar</h2>
+    <div class="cards-grid">
+      <article class="price-tag">
+        <h3>Talep Yasası (Alıcılar)</h3>
+        <p>Diğer koşullar sabitken (<em>ceteris paribus</em>) ürünün fiyatı düştükçe talep edilen miktar artar; fiyat yükseldikçe azalır. Bu yüzden talep doğrusu sağa aşağı eğimlidir. Gelir, zevkler, ikame ve tamamlayıcı mal fiyatları ise doğruyu bütünüyle kaydırır.</p>
+      </article>
+      <article class="price-tag">
+        <h3>Arz Yasası (Üreticiler)</h3>
+        <p>Diğer koşullar sabitken satış fiyatı yükseldikçe üreticiler pazara daha çok ürün sunmak ister; arz edilen miktar artar. Gübre, mazot gibi girdi maliyetleri, teknoloji veya iklim koşulları değiştiğinde arz doğrusu sağa ya da sola kayar.</p>
+      </article>
+      <article class="price-tag">
+        <h3>Piyasa Dengesi (P* ve Q*)</h3>
+        <p>Arz ve talep doğrularının kesiştiği noktada talep edilen miktar arz edilen miktara eşittir (Qd = Qs). Bu fiyatta ne tezgâhta çürüyen ürün fazlası kalır ne de eli boş dönen alıcı kuyruğu oluşur.</p>
+      </article>
+      <article class="price-tag">
+        <h3>Fiyat Kontrolleri ve Esneklik</h3>
+        <p>Denge fiyatının altındaki <strong>tavan fiyat</strong> kıtlık (talep fazlası), üstündeki <strong>taban fiyat</strong> ise arz fazlası doğurur. <strong>Talebin fiyat esnekliği</strong> ise alıcıların fiyat değişimine yüzde kaç oranında miktar tepkisi verdiğini ölçer.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section-box" aria-labelledby="grafikBaslik">
+    <div class="awning-strip" aria-hidden="true"></div>
+    <h2 id="grafikBaslik">2. Canlı Pazar Grafiği: Kaydırma ve Fiyat Müdahalesi</h2>
+    <p>Sürgülerle talep ve arzı kaydırın; ardından tavan veya taban fiyat uygulayarak piyasada oluşan kıtlık ya da fazlayı fiyat çizgisinin üstündeki kalın aralıkta inceleyin.</p>
+
+    <div class="stall-layout">
+      <div>
+        <div class="svg-frame">
+          <svg id="marketSvg" viewBox="0 0 560 360" role="img" aria-label="Arz ve talep denge grafiği">
+            <g stroke="#eadfce" stroke-width="1">
+              <line x1="64" y1="24" x2="534" y2="24"></line>
+              <line x1="64" y1="82" x2="534" y2="82"></line>
+              <line x1="64" y1="140" x2="534" y2="140"></line>
+              <line x1="64" y1="198" x2="534" y2="198"></line>
+              <line x1="64" y1="256" x2="534" y2="256"></line>
+              <line x1="181.5" y1="24" x2="181.5" y2="314"></line>
+              <line x1="299" y1="24" x2="299" y2="314"></line>
+              <line x1="416.5" y1="24" x2="416.5" y2="314"></line>
+              <line x1="534" y1="24" x2="534" y2="314"></line>
+            </g>
+            <line id="eqGuideX" x1="64" y1="198" x2="299" y2="198" stroke="#6c5843" stroke-width="1.5" stroke-dasharray="5,4"></line>
+            <line id="eqGuideY" x1="299" y1="198" x2="299" y2="314" stroke="#6c5843" stroke-width="1.5" stroke-dasharray="5,4"></line>
+            <line id="demandLine" x1="64" y1="82" x2="534" y2="314" stroke="#a31d1d" stroke-width="4" stroke-linecap="round"></line>
+            <line id="supplyLine" x1="64" y1="314" x2="534" y2="82" stroke="#155b33" stroke-width="4" stroke-linecap="round"></line>
+            <line id="pmLine" x1="64" y1="232" x2="534" y2="232" stroke="#124963" stroke-width="3" stroke-dasharray="8,5" visibility="hidden"></line>
+            <line id="gapLine" x1="64" y1="232" x2="64" y2="232" stroke="#21160c" stroke-width="9" visibility="hidden"></line>
+            <circle id="qdDot" cx="0" cy="0" r="5.5" fill="#a31d1d" stroke="#ffffff" stroke-width="2" visibility="hidden"></circle>
+            <circle id="qsDot" cx="0" cy="0" r="5.5" fill="#155b33" stroke="#ffffff" stroke-width="2" visibility="hidden"></circle>
+            <circle id="eqDot" cx="299" cy="198" r="7" fill="#21160c" stroke="#ffffff" stroke-width="2.5"></circle>
+            <line x1="64" y1="24" x2="64" y2="314" stroke="#21160c" stroke-width="2.5"></line>
+            <line x1="64" y1="314" x2="534" y2="314" stroke="#21160c" stroke-width="2.5"></line>
+            <g fill="#21160c" font-size="12" font-weight="700">
+              <text x="56" y="28" text-anchor="end">100</text>
+              <text x="56" y="86" text-anchor="end">80</text>
+              <text x="56" y="144" text-anchor="end">60</text>
+              <text x="56" y="202" text-anchor="end">40</text>
+              <text x="56" y="260" text-anchor="end">20</text>
+              <text x="56" y="318" text-anchor="end">0</text>
+              <text x="64" y="334" text-anchor="middle">0</text>
+              <text x="181.5" y="334" text-anchor="middle">30</text>
+              <text x="299" y="334" text-anchor="middle">60</text>
+              <text x="416.5" y="334" text-anchor="middle">90</text>
+              <text x="534" y="334" text-anchor="middle">120</text>
+              <text x="18" y="170" transform="rotate(-90 18 170)" text-anchor="middle">Fiyat (TL/kg)</text>
+              <text x="299" y="354" text-anchor="middle">Miktar (kg/gün)</text>
+            </g>
+            <text id="dTagSvg" x="480" y="290" fill="#a31d1d" font-size="14" font-weight="800">Talep (D)</text>
+            <text id="sTagSvg" x="480" y="60" fill="#155b33" font-size="14" font-weight="800">Arz (S)</text>
+            <text id="eqLabel" x="308" y="190" fill="#21160c" font-size="13" font-weight="800">Denge (60, 40)</text>
+            <text id="pmLabel" x="72" y="225" fill="#124963" font-size="12.5" font-weight="800" visibility="hidden"></text>
+          </svg>
+        </div>
+        <div class="legend-row">
+          <span><i class="swatch" style="background:#a31d1d"></i>Talep Doğrusu (Qd = D0 - 1,5P)</span>
+          <span><i class="swatch" style="background:#155b33"></i>Arz Doğrusu (Qs = S0 + 1,5P)</span>
+          <span><i class="swatch" style="background:#124963"></i>Yasal Fiyat Sınırı</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="control-group">
+          <label class="slider-lbl" for="dSlider">
+            <span>Talep Konumu (D0)</span>
+            <span id="dVal">120</span>
+          </label>
+          <input type="range" id="dSlider" min="96" max="144" step="6" value="120">
+
+          <label class="slider-lbl" for="sSlider">
+            <span>Arz Konumu (S0)</span>
+            <span id="sVal">0</span>
+          </label>
+          <input type="range" id="sSlider" min="-24" max="24" step="6" value="0">
+        </div>
+
+        <div class="control-group">
+          <div style="font-weight:700;margin-bottom:4px;">Piyasa Rejimi (Fiyat Müdahalesi)</div>
+          <div class="mode-row" role="group" aria-label="Piyasa rejimi seçimi">
+            <button type="button" class="btn" id="modeFree" aria-pressed="true">Serbest Piyasa</button>
+            <button type="button" class="btn" id="modeCeil" aria-pressed="false">Tavan Fiyat</button>
+            <button type="button" class="btn" id="modeFloor" aria-pressed="false">Taban Fiyat</button>
+          </div>
+          <div id="pmWrap" style="margin-top:12px;" hidden>
+            <label class="slider-lbl" for="pmSlider">
+              <span id="pmTitle">Yasal Fiyat (TL)</span>
+              <span id="pmVal">28 TL</span>
+            </label>
+            <input type="range" id="pmSlider" min="16" max="64" step="2" value="28">
+          </div>
+        </div>
+
+        <div id="policyNote" class="feedback-box">Serbest piyasada fiyat kendiliğinden P* = 40 TL düzeyinde dengelenir; kıtlık veya fazla yoktur.</div>
+      </div>
+    </div>
+
+    <div class="tag-grid">
+      <div class="price-tag">
+        <span class="tag-lbl">Denge Fiyatı (P*)</span>
+        <span class="tag-val" id="tagEqP">40 TL</span>
+      </div>
+      <div class="price-tag">
+        <span class="tag-lbl">Denge Miktarı (Q*)</span>
+        <span class="tag-val" id="tagEqQ">60 kg</span>
+      </div>
+      <div class="price-tag">
+        <span class="tag-lbl">Geçerli İşlem Fiyatı</span>
+        <span class="tag-val" id="tagActP">40 TL</span>
+      </div>
+      <div class="price-tag">
+        <span class="tag-lbl">Piyasa Dengesi Durumu</span>
+        <span class="tag-val" id="tagStatus">Tam Denge</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-box" aria-labelledby="oyunBaslik">
+    <div class="awning-strip" aria-hidden="true"></div>
+    <h2 id="oyunBaslik">3. Pazar Bülteni Kart Oyunu: Hangi Eğri Nereye Kayar?</h2>
+    <p>Domates tezgâhına yeni bir haber ulaştı. Bu gelişmenin domates piyasasında hangi doğruyu hangi yöne kaydıracağını seçin.</p>
+
+    <div class="news-card">
+      <div class="top-bar">
+        <strong id="newsProgress">Haber 1 / 6</strong>
+        <span class="ribbon" id="newsScore">Doğru: 0 / 6</span>
+      </div>
+      <h3 id="newsTitle">Haber Başlığı</h3>
+      <p id="newsText">Haber metni yükleniyor...</p>
+
+      <div class="shift-grid" id="newsOpts" role="group" aria-label="Eğri kayma yönü seçenekleri">
+        <button type="button" class="btn" data-shift="d_right">Talep Sağa Kayar (Artar)</button>
+        <button type="button" class="btn" data-shift="d_left">Talep Sola Kayar (Azalır)</button>
+        <button type="button" class="btn" data-shift="s_right">Arz Sağa Kayar (Artar)</button>
+        <button type="button" class="btn" data-shift="s_left">Arz Sola Kayar (Azalır)</button>
+      </div>
+
+      <div id="newsFeedback" class="feedback-box" aria-live="polite">Bir yön seçerek tahmininizi sınayın.</div>
+
+      <div class="top-bar" style="margin-top:12px;margin-bottom:0;">
+        <div class="top-actions">
+          <button type="button" class="btn" id="prevNewsBtn">Önceki Haber</button>
+          <button type="button" class="btn btn-primary" id="nextNewsBtn">Sonraki Haber</button>
+        </div>
+        <button type="button" class="btn btn-green" id="applyNewsBtn">Bu Kaymayı Yukarıdaki Grafikte Göster</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-box" aria-labelledby="esneklikBaslik">
+    <div class="awning-strip" aria-hidden="true"></div>
+    <h2 id="esneklikBaslik">4. Talebin Fiyat Esnekliği Hesaplayıcısı (Orta Nokta Yöntemi)</h2>
+    <p>Başlangıç ve bitiş noktasına göre değişmeyen <strong>orta nokta (yay) formülü</strong> ile esnekliği ve toplam hasılat (Fiyat x Miktar) değişimini hesaplayın.</p>
+
+    <div class="top-actions" style="margin-bottom:14px;">
+      <button type="button" class="btn" id="preSalt">Örnek: Sofra Tuzu (İnelastik)</button>
+      <button type="button" class="btn" id="preBerry">Örnek: Taze Çilek (Esnek)</button>
+      <button type="button" class="btn" id="preUnit">Örnek: Birim Esnek</button>
+    </div>
+
+    <div class="calc-grid">
+      <div class="field">
+        <label for="p1In">İlk Fiyat P1 (TL)</label>
+        <input type="number" id="p1In" min="1" max="500" step="1" value="40">
+      </div>
+      <div class="field">
+        <label for="p2In">Yeni Fiyat P2 (TL)</label>
+        <input type="number" id="p2In" min="1" max="500" step="1" value="50">
+      </div>
+      <div class="field">
+        <label for="q1In">İlk Miktar Q1 (kg)</label>
+        <input type="number" id="q1In" min="0" max="2000" step="1" value="100">
+      </div>
+      <div class="field">
+        <label for="q2In">Yeni Miktar Q2 (kg)</label>
+        <input type="number" id="q2In" min="0" max="2000" step="1" value="60">
+      </div>
+    </div>
+
+    <div class="cards-grid">
+      <div class="price-tag">
+        <span class="tag-lbl">Mutlak Fiyat Esnekliği |Ed|</span>
+        <span class="tag-val" id="edVal">2,25</span>
+        <span class="tag-lbl" id="edType">Esnek Talep (|Ed| &gt; 1)</span>
+      </div>
+      <div class="price-tag">
+        <span class="tag-lbl">Toplam Hasılat (TR = P x Q)</span>
+        <span class="tag-val" id="trSummary">4000 TL -&gt; 3000 TL</span>
+        <span class="tag-lbl" id="edExplain">Esnek talepte fiyat artışı toplam hasılatı düşürdü.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-box" aria-labelledby="testBaslik">
+    <div class="awning-strip" aria-hidden="true"></div>
+    <h2 id="testBaslik">5. Konu Kavrama Testi (6 Soru)</h2>
+    <div class="top-bar">
+      <p style="margin:0;">Her soruda seçiminizi yaptığınız anda ayrıntılı iktisadi açıklamayı okuyabilirsiniz.</p>
+      <span class="ribbon" id="quizScore">Puan: 0 / 6</span>
+    </div>
+    <div id="quizList"></div>
+  </section>
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var STORAGE_KEY = "pazar_ekonomi_v1";
+  var NEWS = [
+    {
+      title: "1. Gübre ve Sulama Maliyeti Düştü",
+      text: "Üretim bölgesinde tarımsal sulama elektriği ve organik gübre fiyatları önemli ölçüde ucuzladı.",
+      ans: "s_right",
+      d0: 120, s0: 18,
+      exp: "Girdi maliyetinin düşmesi her fiyat düzeyinde üretimi kârlı kılar. Arz doğrusu sağa kayar; denge fiyatı düşer, denge miktarı artar."
+    },
+    {
+      title: "2. Tamamlayıcı Ürünler Ucuzladı",
+      text: "Salatalık ve zeytinyağı fiyatları yarıya indi; hanelerin taze salata hazırlama alışkanlığı hızla arttı.",
+      ans: "d_right",
+      d0: 138, s0: 0,
+      exp: "Salata malzemeleri domatesin tamamlayıcısıdır. Tamamlayıcı mal ucuzlayınca domates talebi her fiyatta artar ve talep doğrusu sağa kayar; P* ve Q* yükselir."
+    },
+    {
+      title: "3. Beklenmedik Zirai Don Olayı",
+      text: "Antalya ve Çukurova seralarının bir bölümü gece yaşanan ani don nedeniyle ürün kaybına uğradı.",
+      ans: "s_left",
+      d0: 120, s0: -18,
+      exp: "Olumsuz doğa koşulları pazara sunulan ürünü daraltır. Arz doğrusu sola kayar; denge fiyatı yükselir, denge miktarı azalır."
+    },
+    {
+      title: "4. İkame Üründe Büyük İndirim",
+      text: "Yemeklik hazır biber sosu ve konserve ürünlerde yaygın indirim kampanyası başladı.",
+      ans: "d_left",
+      d0: 102, s0: 0,
+      exp: "İkame (rakip) ürün ucuzladığında tüketicilerin bir kısmı ona yönelir. Domates talebi sola kayar; denge fiyatı ve miktarı düşer."
+    },
+    {
+      title: "5. Hanehalkı Geliri Yükseldi",
+      text: "Bölgedeki çalışanların kullanılabilir gelirinde artış yaşandı (taze domates normal bir maldır).",
+      ans: "d_right",
+      d0: 138, s0: 0,
+      exp: "Normal mallarda gelir artışı tüketicilerin alım gücünü yükseltir ve talep doğrusunu sağa kaydırır; denge fiyatı da miktarı da artar."
+    },
+    {
+      title: "6. Akıllı Sera Otomasyonu Yaygınlaştı",
+      text: "Yeni damla sulama sensörleri birim alanda daha az fireyle daha yüksek rekolte alınmasını sağladı.",
+      ans: "s_right",
+      d0: 120, s0: 18,
+      exp: "Verimliliği artıran teknolojik gelişme birim maliyeti düşürür ve arz doğrusunu sağa kaydırır; P* düşer, Q* artar."
+    }
+  ];
+
+  var QUIZ = [
+    {
+      q: "1. Diğer tüm koşullar sabitken yalnızca domatesin kendi satış fiyatı 35 TL'den 45 TL'ye çıkarsa talep grafiğinde ne gerçekleşir?",
+      opts: [
+        "Talep doğrusu bütünüyle sola kayar.",
+        "Mevcut talep doğrusu üzerinde yukarı-sola hareket olur ve talep edilen miktar azalır.",
+        "Arz doğrusu sağa kayar.",
+        "Talep doğrusu sağa kayar ve denge miktarı artar."
+      ],
+      ans: 1,
+      exp: "Bir malın kendi fiyatındaki değişim doğruyu kaydırmaz; aynı talep doğrusu üzerinde başka bir noktaya hareket ettirir. Doğrunun kayması için gelir veya ilişkili mal fiyatı gibi fiyat dışı bir unsur değişmelidir."
+    },
+    {
+      q: "2. Bir tezgâhta günlük talep Qd = 100 - 2P ve günlük arz Qs = 20 + 2P denklemleriyle veriliyor. Denge fiyatı (P*) ve denge miktarı (Q*) kaçtır?",
+      opts: [
+        "P* = 15 TL, Q* = 70 kg",
+        "P* = 20 TL, Q* = 60 kg",
+        "P* = 25 TL, Q* = 50 kg",
+        "P* = 30 TL, Q* = 80 kg"
+      ],
+      ans: 1,
+      exp: "Dengede Qd = Qs eşitliği yazılır: 100 - 2P = 20 + 2P denklemi 4P = 80 ve P* = 20 TL verir. Yerine konulduğunda Q* = 100 - 2(20) = 60 kg bulunur."
+    },
+    {
+      q: "3. Serbest piyasa denge fiyatı 40 TL olan bir ürüne devlet 28 TL tavan (azami) fiyat koyarsa hangi sonuç doğar?",
+      opts: [
+        "Fiyat dengenin altında tutulduğu için talep edilen miktar arz edilen miktarı aşar ve kıtlık oluşur.",
+        "Satılamayan ürün fazlası tezgâhta birikir.",
+        "Kural bağlayıcı olmaz, alışveriş 40 TL'den sürer.",
+        "Arz doğrusu kendiliğinden sağa kayar."
+      ],
+      ans: 0,
+      exp: "Denge fiyatının (40 TL) altında belirlenen tavan fiyat (28 TL) bağlayıcıdır. Bu düşük fiyatta alıcılar çok isterken üreticiler az ürün getirir; Qd > Qs olduğu için talep fazlası yani kıtlık oluşur."
+    },
+    {
+      q: "4. Aynı dönemde hem gelir artışı nedeniyle talep sağa kayar hem de kuraklık nedeniyle arz sola kayarsa yeni denge için hangisi kesinlikle doğrudur?",
+      opts: [
+        "Denge fiyatı kesinlikle düşer, denge miktarı kesinlikle artar.",
+        "Denge miktarı kesinlikle artar, denge fiyatının yönü belirsizdir.",
+        "Denge fiyatı kesinlikle yükselir; denge miktarının yönü kaymaların büyüklüğüne bağlıdır.",
+        "Denge fiyatı ve miktarı değişmez."
+      ],
+      ans: 2,
+      exp: "Talebin artması da arzın daralması da fiyatı yukarı iter; dolayısıyla P* kesinlikle yükselir. Ancak talep miktarı artırırken arz daralması miktarı düşürdüğünden Q* için net sonuç hangi kaymanın daha büyük olduğuna bağlıdır."
+    },
+    {
+      q: "5. Talebin fiyat esnekliği mutlak değerce 1'den büyükken (|Ed| > 1, esnek talep) satıcı birim fiyatı indirdiğinde toplam hasılat (P x Q) nasıl değişir?",
+      opts: [
+        "Toplam hasılat azalır çünkü birim fiyat düşmüştür.",
+        "Toplam hasılat hiç değişmez.",
+        "Toplam hasılat artar çünkü miktardaki yüzde artış fiyattaki yüzde düşüşten büyüktür.",
+        "Toplam hasılat sıfır olur."
+      ],
+      ans: 2,
+      exp: "Esnek talepte alıcılar indirime güçlü miktar artışıyla yanıt verir. Satılan miktardaki oransal artış fiyattaki oransal indirimi aştığı için toplam hasılat (P x Q) yükselir."
+    },
+    {
+      q: "6. Piyasa denge fiyatı 45 TL olan bir üründe devlet üreticiyi korumak amacıyla 35 TL taban (asgari) fiyat ilan ederse ne olur?",
+      opts: [
+        "Piyasa fiyatı 35 TL'ye düşer ve kıtlık yaşanır.",
+        "Taban fiyat dengenin altında kaldığı için bağlayıcı olmaz; piyasa 45 TL denge fiyatında kalır.",
+        "Tezgâhta büyük bir arz fazlası oluşur.",
+        "Talep sıfırlanır."
+      ],
+      ans: 1,
+      exp: "Taban fiyat yasal alt sınırdır. Piyasa zaten 45 TL ile 35 TL alt sınırının üzerinde işlem gördüğünden müdahale bağlayıcı değildir ve arz fazlası doğmaz."
+    }
+  ];
+
+  function defaultState() {
+    return {
+      sound: true,
+      d0: 120,
+      s0: 0,
+      mode: "free",
+      pm: 28,
+      newsIdx: 0,
+      newsAns: {},
+      el: { p1: 40, p2: 50, q1: 100, q2: 60 },
+      quiz: {}
+    };
+  }
+
+  var state = loadState();
+  var audioCtx = null;
+
+  function loadState() {
+    var base = defaultState();
+    try {
+      var raw = window.localStorage.getItem(STORAGE_KEY);
+      if (!raw) return base;
+      var parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === "object") {
+        if (typeof parsed.sound === "boolean") base.sound = parsed.sound;
+        if (typeof parsed.d0 === "number") base.d0 = parsed.d0;
+        if (typeof parsed.s0 === "number") base.s0 = parsed.s0;
+        if (parsed.mode === "free" || parsed.mode === "ceil" || parsed.mode === "floor") base.mode = parsed.mode;
+        if (typeof parsed.pm === "number") base.pm = parsed.pm;
+        if (typeof parsed.newsIdx === "number" && parsed.newsIdx >= 0 && parsed.newsIdx < NEWS.length) base.newsIdx = parsed.newsIdx;
+        if (parsed.newsAns && typeof parsed.newsAns === "object") base.newsAns = parsed.newsAns;
+        if (parsed.el && typeof parsed.el === "object") {
+          base.el.p1 = Number(parsed.el.p1) || 40;
+          base.el.p2 = Number(parsed.el.p2) || 50;
+          base.el.q1 = Number(parsed.el.q1) >= 0 ? Number(parsed.el.q1) : 100;
+          base.el.q2 = Number(parsed.el.q2) >= 0 ? Number(parsed.el.q2) : 60;
+        }
+        if (parsed.quiz && typeof parsed.quiz === "object") base.quiz = parsed.quiz;
+      }
+    } catch (e) {}
+    return base;
+  }
+
+  function saveState() {
+    try {
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (e) {}
+  }
+
+  function playTone(kind) {
+    if (!state.sound) return;
+    try {
+      var Ctx = window.AudioContext || window.webkitAudioContext;
+      if (!Ctx) return;
+      if (!audioCtx) audioCtx = new Ctx();
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      var osc = audioCtx.createOscillator();
+      var gain = audioCtx.createGain();
+      var now = audioCtx.currentTime;
+      osc.type = "triangle";
+      if (kind === "ok") {
+        osc.frequency.setValueAtTime(523.25, now);
+        osc.frequency.setValueAtTime(659.25, now + 0.07);
+      } else if (kind === "bad") {
+        osc.frequency.setValueAtTime(280, now);
+        osc.frequency.setValueAtTime(220, now + 0.08);
+      } else {
+        osc.frequency.setValueAtTime(440, now);
+      }
+      gain.gain.setValueAtTime(0.06, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(now);
+      osc.stop(now + 0.17);
+    } catch (e) {}
+  }
+
+  function announce(msg) {
+    document.getElementById("liveMsg").textContent = msg;
+  }
+
+  function toX(q) { return 64 + (q / 120) * 470; }
+  function toY(p) { return 314 - (p / 100) * 290; }
+
+  function clipSegment(a, b) {
+    var pts = [];
+    function addIfValid(q, p) {
+      if (q >= -0.001 && q <= 120.001 && p >= -0.001 && p <= 100.001) {
+        var cq = Math.max(0, Math.min(120, q));
+        var cp = Math.max(0, Math.min(100, p));
+        for (var i = 0; i < pts.length; i++) {
+          if (Math.abs(pts[i].q - cq) < 0.01 && Math.abs(pts[i].p - cp) < 0.01) return;
+        }
+        pts.push({ q: cq, p: cp });
+      }
+    }
+    addIfValid(a, 0);
+    addIfValid(a + 100 * b, 100);
+    if (b !== 0) {
+      addIfValid(0, -a / b);
+      addIfValid(120, (120 - a) / b);
+    }
+    pts.sort(function (u, v) { return u.q - v.q; });
+    return pts.length >= 2 ? [pts[0], pts[pts.length - 1]] : [{ q: 0, p: 0 }, { q: 120, p: 0 }];
+  }
+
+  function renderGraph() {
+    var d0 = state.d0;
+    var s0 = state.s0;
+    var eqP = (d0 - s0) / 3;
+    var eqQ = s0 + 1.5 * eqP;
+
+    document.getElementById("dSlider").value = String(d0);
+    document.getElementById("sSlider").value = String(s0);
+    document.getElementById("dVal").textContent = String(d0);
+    document.getElementById("sVal").textContent = (s0 > 0 ? "+" : "") + String(s0);
+
+    var dSeg = clipSegment(d0, -1.5);
+    var sSeg = clipSegment(s0, 1.5);
+    var dLine = document.getElementById("demandLine");
+    dLine.setAttribute("x1", toX(dSeg[0].q));
+    dLine.setAttribute("y1", toY(dSeg[0].p));
+    dLine.setAttribute("x2", toX(dSeg[1].q));
+    dLine.setAttribute("y2", toY(dSeg[1].p));
+
+    var sLine = document.getElementById("supplyLine");
+    sLine.setAttribute("x1", toX(sSeg[0].q));
+    sLine.setAttribute("y1", toY(sSeg[0].p));
+    sLine.setAttribute("x2", toX(sSeg[1].q));
+    sLine.setAttribute("y2", toY(sSeg[1].p));
+
+    document.getElementById("dTagSvg").setAttribute("x", Math.min(442, Math.max(80, toX(dSeg[1].q) - 92)));
+    document.getElementById("dTagSvg").setAttribute("y", Math.min(304, toY(dSeg[1].p) - 8));
+    document.getElementById("sTagSvg").setAttribute("x", Math.min(442, Math.max(80, toX(sSeg[1].q) - 92)));
+    document.getElementById("sTagSvg").setAttribute("y", Math.max(38, toY(sSeg[1].p) + 18));
+
+    var ex = toX(eqQ);
+    var ey = toY(eqP);
+    document.getElementById("eqDot").setAttribute("cx", ex);
+    document.getElementById("eqDot").setAttribute("cy", ey);
+    var gx = document.getElementById("eqGuideX");
+    gx.setAttribute("x2", ex); gx.setAttribute("y1", ey); gx.setAttribute("y2", ey);
+    var gy = document.getElementById("eqGuideY");
+    gy.setAttribute("x1", ex); gy.setAttribute("y1", ey); gy.setAttribute("x2", ex);
+    var eqLbl = document.getElementById("eqLabel");
+    eqLbl.setAttribute("x", ex + 10 > 445 ? ex - 108 : ex + 10);
+    eqLbl.setAttribute("y", ey - 10);
+    eqLbl.textContent = "Denge (" + eqQ + " kg, " + eqP + " TL)";
+
+    var modes = ["free", "ceil", "floor"];
+    var ids = ["modeFree", "modeCeil", "modeFloor"];
+    for (var i = 0; i < 3; i++) {
+      document.getElementById(ids[i]).setAttribute("aria-pressed", state.mode === modes[i] ? "true" : "false");
+    }
+
+    var pmWrap = document.getElementById("pmWrap");
+    var pmLine = document.getElementById("pmLine");
+    var pmLabel = document.getElementById("pmLabel");
+    var qdDot = document.getElementById("qdDot");
+    var qsDot = document.getElementById("qsDot");
+    var gapLine = document.getElementById("gapLine");
+    var note = document.getElementById("policyNote");
+
+    var actP = eqP;
+    var statusTxt = "Tam Denge";
+
+    if (state.mode === "free") {
+      pmWrap.hidden = true;
+      pmLine.setAttribute("visibility", "hidden");
+      pmLabel.setAttribute("visibility", "hidden");
+      qdDot.setAttribute("visibility", "hidden");
+      qsDot.setAttribute("visibility", "hidden");
+      gapLine.setAttribute("visibility", "hidden");
+      note.className = "feedback-box";
+      note.textContent = "Serbest piyasada fiyat P* = " + eqP + " TL ve miktar Q* = " + eqQ + " kg düzeyinde dengededir.";
+    } else {
+      pmWrap.hidden = false;
+      var pm = state.pm;
+      document.getElementById("pmSlider").value = String(pm);
+      document.getElementById("pmVal").textContent = pm + " TL";
+      document.getElementById("pmTitle").textContent = state.mode === "ceil" ? "Tavan Fiyat (Azami TL)" : "Taban Fiyat (Asgari TL)";
+      var py = toY(pm);
+      pmLine.setAttribute("y1", py);
+      pmLine.setAttribute("y2", py);
+      pmLine.setAttribute("visibility", "visible");
+      pmLabel.setAttribute("y", py - 6 < 36 ? py + 15 : py - 6);
+      pmLabel.setAttribute("visibility", "visible");
+
+      var qd = d0 - 1.5 * pm;
+      var qs = s0 + 1.5 * pm;
+
+      if (state.mode === "ceil") {
+        pmLabel.textContent = "Tavan Fiyat: " + pm + " TL";
+        if (pm < eqP) {
+          var diffC = qd - qs;
+          actP = pm;
+          statusTxt = diffC + " kg Kıtlık";
+          qdDot.setAttribute("cx", toX(qd)); qdDot.setAttribute("cy", py); qdDot.setAttribute("visibility", "visible");
+          qsDot.setAttribute("cx", toX(qs)); qsDot.setAttribute("cy", py); qsDot.setAttribute("visibility", "visible");
+          gapLine.setAttribute("x1", toX(qs)); gapLine.setAttribute("x2", toX(qd));
+          gapLine.setAttribute("y1", py); gapLine.setAttribute("y2", py); gapLine.setAttribute("visibility", "visible");
+          note.className = "feedback-box bad";
+          note.textContent = "Bağlayıcı Tavan Fiyat (" + pm + " TL < " + eqP + " TL): Alıcılar " + qd + " kg talep ederken üreticiler " + qs + " kg sunar. Fiyat çizgisindeki kalın aralık " + diffC + " kg kıtlığı (talep fazlasını) gösterir.";
+        } else {
+          qdDot.setAttribute("visibility", "hidden");
+          qsDot.setAttribute("visibility", "hidden");
+          gapLine.setAttribute("visibility", "hidden");
+          statusTxt = "Bağlayıcı Değil";
+          note.className = "feedback-box ok";
+          note.textContent = "Tavan fiyat (" + pm + " TL) denge fiyatının (" + eqP + " TL) üzerinde veya ona eşit olduğu için bağlayıcı değildir. İşlemler " + eqP + " TL denge fiyatından sürer.";
+        }
+      } else {
+        pmLabel.textContent = "Taban Fiyat: " + pm + " TL";
+        if (pm > eqP) {
+          var diffF = qs - qd;
+          actP = pm;
+          statusTxt = diffF + " kg Fazla";
+          qdDot.setAttribute("cx", toX(qd)); qdDot.setAttribute("cy", py); qdDot.setAttribute("visibility", "visible");
+          qsDot.setAttribute("cx", toX(qs)); qsDot.setAttribute("cy", py); qsDot.setAttribute("visibility", "visible");
+          gapLine.setAttribute("x1", toX(qd)); gapLine.setAttribute("x2", toX(qs));
+          gapLine.setAttribute("y1", py); gapLine.setAttribute("y2", py); gapLine.setAttribute("visibility", "visible");
+          note.className = "feedback-box ok";
+          note.textContent = "Bağlayıcı Taban Fiyat (" + pm + " TL > " + eqP + " TL): Üreticiler " + qs + " kg getirir ancak alıcılar " + qd + " kg alır. Fiyat çizgisindeki kalın aralık " + diffF + " kg arz fazlasını gösterir.";
+        } else {
+          qdDot.setAttribute("visibility", "hidden");
+          qsDot.setAttribute("visibility", "hidden");
+          gapLine.setAttribute("visibility", "hidden");
+          statusTxt = "Bağlayıcı Değil";
+          note.className = "feedback-box";
+          note.textContent = "Taban fiyat (" + pm + " TL) denge fiyatının (" + eqP + " TL) altında veya ona eşit olduğu için bağlayıcı değildir. Piyasa " + eqP + " TL'de dengede kalır.";
+        }
+      }
+    }
+
+    document.getElementById("tagEqP").textContent = eqP + " TL";
+    document.getElementById("tagEqQ").textContent = eqQ + " kg";
+    document.getElementById("tagActP").textContent = actP + " TL";
+    document.getElementById("tagStatus").textContent = statusTxt;
+  }
+
+  function renderNews() {
+    var idx = state.newsIdx;
+    var item = NEWS[idx];
+    document.getElementById("newsProgress").textContent = "Haber " + (idx + 1) + " / " + NEWS.length;
+    document.getElementById("newsTitle").textContent = item.title;
+    document.getElementById("newsText").textContent = item.text;
+
+    var correctCount = 0;
+    for (var k = 0; k < NEWS.length; k++) {
+      if (state.newsAns[k] === NEWS[k].ans) correctCount++;
+    }
+    document.getElementById("newsScore").textContent = "Doğru: " + correctCount + " / " + NEWS.length;
+
+    var chosen = state.newsAns[idx];
+    var btns = document.querySelectorAll("#newsOpts button");
+    for (var b = 0; b < btns.length; b++) {
+      var code = btns[b].getAttribute("data-shift");
+      btns[b].classList.remove("active");
+      btns[b].setAttribute("aria-pressed", chosen === code ? "true" : "false");
+      if (chosen === code) btns[b].classList.add("active");
+    }
+
+    var fb = document.getElementById("newsFeedback");
+    if (!chosen) {
+      fb.className = "feedback-box";
+      fb.textContent = "Bu haberin hangi doğruyu hangi yöne kaydıracağını seçin.";
+    } else if (chosen === item.ans) {
+      fb.className = "feedback-box ok";
+      fb.textContent = "Doğru seçim! " + item.exp;
+    } else {
+      fb.className = "feedback-box bad";
+      fb.textContent = "Bu seçim tam uymadı. İpucu ve açıklama: " + item.exp;
+    }
+  }
+
+  function fmtNum(n) {
+    return n.toFixed(2).replace(".", ",");
+  }
+
+  function renderElasticity() {
+    var p1 = Number(state.el.p1);
+    var p2 = Number(state.el.p2);
+    var q1 = Number(state.el.q1);
+    var q2 = Number(state.el.q2);
+
+    /* Yazılan kutuya dokunulmaz: silinen sayı hemen 0 olurdu. */
+    ["p1", "p2", "q1", "q2"].forEach(function (key) {
+      var box = document.getElementById(key + "In");
+      if (box !== document.activeElement) box.value = String(state.el[key]);
+    });
+
+    var edValEl = document.getElementById("edVal");
+    var edTypeEl = document.getElementById("edType");
+    var trEl = document.getElementById("trSummary");
+    var exEl = document.getElementById("edExplain");
+
+    if (p1 <= 0 || p2 <= 0 || q1 < 0 || q2 < 0 || (q1 + q2) === 0) {
+      edValEl.textContent = "Geçersiz Giriş";
+      edTypeEl.textContent = "Fiyatlar pozitif, miktar toplamı sıfırdan büyük olmalıdır.";
+      trEl.textContent = "-";
+      exEl.textContent = "Lütfen geçerli sayısal değerler girin.";
+      return;
+    }
+    var tr1 = Math.round(p1 * q1);
+    var tr2 = Math.round(p2 * q2);
+    trEl.textContent = tr1 + " TL -> " + tr2 + " TL";
+
+    if (p1 === p2) {
+      edValEl.textContent = "Tanımsız";
+      edTypeEl.textContent = "Fiyat değişimi sıfır (P1 = P2)";
+      exEl.textContent = "Esneklik ölçümü için ilk fiyat ile yeni fiyat birbirinden farklı olmalıdır.";
+      return;
+    }
+
+    var pctQ = (q2 - q1) / ((q1 + q2) / 2);
+    var pctP = (p2 - p1) / ((p1 + p2) / 2);
+    var ed = pctQ / pctP;
+    var absEd = Math.abs(ed);
+    edValEl.textContent = fmtNum(absEd);
+
+    var kind = "";
+    if (Math.abs(absEd - 1) < 0.005) {
+      kind = "Birim Esnek Talep (|Ed| = 1)";
+    } else if (absEd === 0) {
+      kind = "Tam İnelastik Talep (|Ed| = 0)";
+    } else if (absEd > 1) {
+      kind = "Esnek Talep (|Ed| > 1)";
+    } else {
+      kind = "İnelastik / Esnek Olmayan Talep (|Ed| < 1)";
+    }
+    if (ed > 0) kind = "Talep yasasına uymayan değişim";
+    edTypeEl.textContent = kind;
+
+    if (ed > 0) {
+      exEl.textContent = "Dikkat: Fiyat ve miktar aynı yönde değişti; bu durum standart talep yasasına (negatif eğim) uymaz.";
+    } else if (tr2 > tr1) {
+      exEl.textContent = "Toplam hasılat " + (tr2 - tr1) + " TL arttı.";
+    } else if (tr2 < tr1) {
+      exEl.textContent = "Toplam hasılat " + (tr1 - tr2) + " TL azaldı.";
+    } else {
+      exEl.textContent = "Birim esnek bölgede toplam hasılat sabit kaldı.";
+    }
+  }
+
+  function buildQuiz() {
+    var box = document.getElementById("quizList");
+    box.innerHTML = "";
+    var score = 0;
+    for (var i = 0; i < QUIZ.length; i++) {
+      var item = QUIZ[i];
+      var chosen = typeof state.quiz[i] === "number" ? state.quiz[i] : null;
+      if (chosen === item.ans) score++;
+
+      var wrap = document.createElement("div");
+      wrap.className = "quiz-item";
+
+      var qP = document.createElement("p");
+      qP.className = "quiz-q";
+      qP.textContent = item.q;
+      wrap.appendChild(qP);
+
+      var optsDiv = document.createElement("div");
+      optsDiv.className = "quiz-opts";
+
+      for (var j = 0; j < item.opts.length; j++) {
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "btn quiz-opt";
+        btn.textContent = String.fromCharCode(65 + j) + ") " + item.opts[j];
+        btn.setAttribute("data-qi", String(i));
+        btn.setAttribute("data-oi", String(j));
+        btn.setAttribute("aria-pressed", chosen === j ? "true" : "false");
+        if (chosen !== null) {
+          if (j === item.ans) btn.classList.add("correct");
+          else if (j === chosen) btn.classList.add("wrong");
+        }
+        optsDiv.appendChild(btn);
+      }
+      wrap.appendChild(optsDiv);
+
+      if (chosen !== null) {
+        var fb = document.createElement("div");
+        fb.className = chosen === item.ans ? "feedback-box ok" : "feedback-box bad";
+        fb.textContent = (chosen === item.ans ? "Doğru! " : "Yanlış. Doğru yanıt " + String.fromCharCode(65 + item.ans) + " seçeneğidir. ") + item.exp;
+        wrap.appendChild(fb);
+      }
+      box.appendChild(wrap);
+    }
+    document.getElementById("quizScore").textContent = "Puan: " + score + " / " + QUIZ.length;
+  }
+
+  function syncSoundBtn() {
+    var sb = document.getElementById("soundBtn");
+    sb.setAttribute("aria-pressed", state.sound ? "true" : "false");
+    sb.textContent = state.sound ? "Ses: Açık" : "Ses: Kapalı";
+  }
+
+  document.getElementById("soundBtn").addEventListener("click", function () {
+    state.sound = !state.sound;
+    syncSoundBtn();
+    saveState();
+    if (state.sound) playTone("tap");
+    announce(state.sound ? "Ses efektleri açıldı." : "Ses efektleri kapatıldı.");
+  });
+
+  document.getElementById("resetBtn").addEventListener("click", function () {
+    playTone("tap");
+    state = defaultState();
+    try { window.localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+    syncSoundBtn();
+    renderGraph();
+    renderNews();
+    renderElasticity();
+    buildQuiz();
+    announce("Tüm ayarlar, grafik konumu ve test yanıtları sıfırlandı. Baştan başlayabilirsiniz.");
+  });
+
+  document.getElementById("dSlider").addEventListener("input", function (e) {
+    state.d0 = Number(e.target.value);
+    renderGraph();
+    saveState();
+  });
+
+  document.getElementById("sSlider").addEventListener("input", function (e) {
+    state.s0 = Number(e.target.value);
+    renderGraph();
+    saveState();
+  });
+
+  document.getElementById("pmSlider").addEventListener("input", function (e) {
+    state.pm = Number(e.target.value);
+    renderGraph();
+    saveState();
+  });
+
+  function setMode(m, defaultPm) {
+    playTone("tap");
+    state.mode = m;
+    if (typeof defaultPm === "number") state.pm = defaultPm;
+    renderGraph();
+    saveState();
+  }
+
+  document.getElementById("modeFree").addEventListener("click", function () { setMode("free"); });
+  document.getElementById("modeCeil").addEventListener("click", function () {
+    var eqP = (state.d0 - state.s0) / 3;
+    setMode("ceil", Math.max(16, Math.floor((eqP - 12) / 2) * 2));
+  });
+  document.getElementById("modeFloor").addEventListener("click", function () {
+    var eqP = (state.d0 - state.s0) / 3;
+    setMode("floor", Math.min(64, Math.ceil((eqP + 12) / 2) * 2));
+  });
+
+  document.getElementById("newsOpts").addEventListener("click", function (e) {
+    var btn = e.target.closest("button[data-shift]");
+    if (!btn) return;
+    var code = btn.getAttribute("data-shift");
+    state.newsAns[state.newsIdx] = code;
+    playTone(code === NEWS[state.newsIdx].ans ? "ok" : "bad");
+    renderNews();
+    saveState();
+  });
+
+  document.getElementById("prevNewsBtn").addEventListener("click", function () {
+    playTone("tap");
+    state.newsIdx = (state.newsIdx - 1 + NEWS.length) % NEWS.length;
+    renderNews();
+    saveState();
+  });
+
+  document.getElementById("nextNewsBtn").addEventListener("click", function () {
+    playTone("tap");
+    state.newsIdx = (state.newsIdx + 1) % NEWS.length;
+    renderNews();
+    saveState();
+  });
+
+  document.getElementById("applyNewsBtn").addEventListener("click", function () {
+    playTone("ok");
+    var item = NEWS[state.newsIdx];
+    state.d0 = item.d0;
+    state.s0 = item.s0;
+    state.mode = "free";
+    renderGraph();
+    saveState();
+    document.getElementById("grafikBaslik").scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    announce(item.title + " senaryosu canlı pazar grafiğine uygulandı.");
+  });
+
+  ["p1In", "p2In", "q1In", "q2In"].forEach(function (id) {
+    document.getElementById(id).addEventListener("input", function () {
+      state.el.p1 = Number(document.getElementById("p1In").value);
+      state.el.p2 = Number(document.getElementById("p2In").value);
+      state.el.q1 = Number(document.getElementById("q1In").value);
+      state.el.q2 = Number(document.getElementById("q2In").value);
+      renderElasticity();
+      saveState();
+    });
+  });
+
+  function setPreset(p1, p2, q1, q2, msg) {
+    playTone("tap");
+    state.el = { p1: p1, p2: p2, q1: q1, q2: q2 };
+    renderElasticity();
+    saveState();
+    announce(msg);
+  }
+  document.getElementById("preSalt").addEventListener("click", function () { setPreset(20, 30, 100, 92, "Sofra tuzu örneği yüklendi: İnelastik talep."); });
+  document.getElementById("preBerry").addEventListener("click", function () { setPreset(80, 60, 50, 110, "Taze çilek örneği yüklendi: Esnek talep."); });
+  document.getElementById("preUnit").addEventListener("click", function () { setPreset(40, 50, 100, 80, "Birim esnek talep örneği yüklendi."); });
+
+  document.getElementById("quizList").addEventListener("click", function (e) {
+    var btn = e.target.closest("button[data-qi]");
+    if (!btn) return;
+    var qi = Number(btn.getAttribute("data-qi"));
+    var oi = Number(btn.getAttribute("data-oi"));
+    state.quiz[qi] = oi;
+    playTone(oi === QUIZ[qi].ans ? "ok" : "bad");
+    buildQuiz();
+    saveState();
+  });
+
+  syncSoundBtn();
+  renderGraph();
+  renderNews();
+  renderElasticity();
+  buildQuiz();
+})();
+</script>
+</body>
+</html>

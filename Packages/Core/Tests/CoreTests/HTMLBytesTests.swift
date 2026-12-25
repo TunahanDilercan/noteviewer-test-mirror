@@ -35,6 +35,19 @@ struct HTMLBytesTests {
     compare(try DocumentDecoder.decode(data).text)
   }
 
+  /// 4 MB, half of what a note can be, and one `>` at the very end. Looking for it again
+  /// from each tag took minutes.
+  @Test(
+    "Tags that share one end take no longer than others",
+    arguments: ["<img src=data:, ", "<script src=data:, ", "<meta name=a "])
+  func sharedEnd(tag: String) {
+    let html = String(repeating: tag, count: 4_000_000 / tag.utf8.count) + ">"
+    let started = ContinuousClock.now
+    _ = DependencyScanner.scan(html)
+    _ = DocumentInspector.hasViewport(html)
+    #expect(ContinuousClock.now - started < .seconds(20))
+  }
+
   private func compare(_ html: String) {
     let found = DependencyScanner.scan(html).map(\.url).filter { !$0.hasPrefix("#") }
     #expect(found == RegexReference.addresses(html).filter { !$0.hasPrefix("#") }, "\(html)")

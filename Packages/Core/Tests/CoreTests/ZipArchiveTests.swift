@@ -93,6 +93,13 @@ struct ZipArchiveTests {
     #expect(throws: ZipError.damaged) { try zip.data("a") }
   }
 
+  @Test("A file larger than wanted is not read")
+  func limit() throws {
+    let zip = try reader(archive([("a", Data("handwriting".utf8))]))
+    #expect(throws: ZipError.tooLarge) { try zip.data("a", limit: 10) }
+    #expect(try zip.data("a", limit: 11)?.count == 11)
+  }
+
   @Test("No cut-off or changed archive crashes the reader")
   func hostileBytes() throws {
     let whole = try archive([("a", Data("one".utf8)), ("b", Data("two".utf8))])

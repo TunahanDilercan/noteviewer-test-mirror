@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İngilizce Phrasal Verb Kartları</title>
+<style>
+:root{--p:#ff4d74;--m:#1f3fbf;--k:#fbfbf7;--c:#161b3a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--k);color:var(--c);font:18px/1.5 "Futura","Century Gothic","Avenir Next",system-ui,sans-serif;overflow-x:hidden}
+main{max-width:760px;margin:auto;padding:24px 18px 70px}
+.afis{position:relative;height:clamp(230px,56vw,360px);margin:0 0 22px}
+.afis svg{position:absolute;inset:0;width:100%;height:100%}.afis svg *{mix-blend-mode:multiply}
+h1{position:absolute;left:0;bottom:0;margin:0;font-size:clamp(2.7rem,12vw,5.6rem);line-height:.88;letter-spacing:-.05em;color:var(--c)}
+h2{font-size:1.8rem;letter-spacing:-.03em;line-height:1.1;margin:52px 0 12px}
+button,input{font:inherit;color:inherit}
+button{min-height:48px;border:0;border-radius:99px;padding:8px 22px;background:var(--m);color:#fff;font-weight:600;cursor:pointer}
+button.p{background:var(--p);color:var(--c)}button.bos{background:none;color:var(--m);box-shadow:inset 0 0 0 2px var(--m)}
+:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+.kutular{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 16px;padding:0;list-style:none;text-align:center}
+.kutular li{padding:8px 4px;border-bottom:8px solid var(--m)}.kutular li:nth-child(1){border-color:var(--p)}.kutular li:nth-child(3){border-color:var(--c)}.kutular b{display:block;font-size:1.9rem;line-height:1.1}
+.sahne{perspective:1300px;height:330px;touch-action:pan-y}
+#kart{display:block;position:relative;width:100%;height:100%;padding:0;background:none;color:var(--c);border-radius:22px;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.3,1.3,.5,1);font-weight:400}
+#kart.ters{transform:rotateY(180deg)}
+.yuz{position:absolute;inset:0;border-radius:22px;padding:26px;display:grid;align-content:center;justify-items:center;gap:10px;text-align:center;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:3px solid var(--c);background:#fff}
+.on{background:radial-gradient(circle at 88% 8%,var(--p) 0 74px,transparent 75px),#fff}.arka{transform:rotateY(180deg);background:radial-gradient(circle at 8% 100%,#b9c6ff 0 120px,transparent 121px),#fff}
+.on b{font-size:clamp(2.5rem,11vw,4.2rem);letter-spacing:-.05em;line-height:1}.arka b{font-size:1.75rem;line-height:1.15}
+.yuz i{font-style:normal;font-size:1.05rem}
+.dizi{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.cumle{font-size:1.45rem;line-height:1.7;margin:0 0 12px}
+.cumle input{width:9.5em;max-width:100%;height:48px;border:0;border-bottom:4px solid var(--m);background:#e8ecff;text-align:center;border-radius:0}
+.cumle input.d{border-color:#157347;background:#dcf5e6}.cumle input.y{border-color:var(--p);background:#ffe3e9}
+#eslesme{display:grid;grid-template-columns:1fr 1fr;gap:10px}#eslesme button{border-radius:12px;background:#fff;color:var(--c);box-shadow:inset 0 0 0 2px var(--c);line-height:1.2;padding:12px 10px}
+#eslesme button[aria-pressed=true]{background:var(--m);color:#fff}#eslesme button:disabled{background:#dcf5e6;opacity:.75;cursor:default}
+.soru{border:0;padding:0 0 18px;margin:0 0 18px;border-bottom:3px dotted var(--m)}.soru legend{padding:0;font-size:1.16rem;font-weight:600;margin-bottom:10px}
+.soru button{background:#fff;color:var(--c);box-shadow:inset 0 0 0 2px var(--m);margin:0 8px 8px 0;font-weight:400}.soru .d{background:#157347;color:#fff;box-shadow:none}.soru .y{background:var(--p);box-shadow:none;text-decoration:line-through}.soru p{margin:4px 0 0}
+@media(prefers-reduced-motion:reduce){#kart{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="afis"><svg viewBox="0 0 760 360" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><circle cx="560" cy="130" r="120" fill="#ff4d74"/><path d="M380 40h170v170H380z" fill="#8fa3ff"/><path d="M700 330 560 330 630 200z" fill="#8fa3ff"/><path d="M40 60q60-70 120 0t120 0" fill="none" stroke="#ff4d74" stroke-width="22"/></svg><h1>Get up,<br>carry on</h1></div>
+<p>İngilizcede fiilin yanına küçük bir kelime gelir ve anlam bütünüyle değişir. On iki <em>phrasal verb</em>, üç kutu: bildiğin kart ileri gider, bilmediğin başa döner.</p>
+
+<h2>Kartlar</h2>
+<ul class="kutular"><li><b id="k0">12</b>Yeni</li><li><b id="k1">0</b>Tanıdık</li><li><b id="k2">0</b>Öğrenildi</li></ul>
+<div class="sahne"><button id="kart" aria-live="polite"><span class="yuz on"><b id="en" lang="en"></b><i>Çevirmek için dokun</i></span><span class="yuz arka" aria-hidden="true"><b id="tr"></b><i id="or" lang="en"></i><i id="ot"></i></span></button></div>
+<div class="dizi"><button id="dinle" class="bos">Dinle</button><button id="bilmedim" class="p">Bilmedim</button><button id="bildim">Bildim</button></div>
+<p><small>Kartı parmağınla sağa kaydırmak “bildim”, sola kaydırmak “bilmedim” demektir. Sesi aygıtın kendi okuyucusu verir.</small></p>
+
+<h2>Eşleştir</h2><p id="esD" role="status">Bir İngilizce, bir Türkçe seç.</p><div id="eslesme"></div>
+<h2>Boşluğu yaz</h2><p class="cumle" id="cumle"></p><div class="dizi"><button id="kontrol">Kontrol et</button><button id="ipucu" class="bos">İpucu</button><button id="baska" class="bos">Başka cümle</button></div><p id="yS" role="status"></p>
+<h2>Ayrılır mı, ayrılmaz mı?</h2>
+<p><b>Ayrılabilir:</b> <span lang="en">turn off the light</span> ve <span lang="en">turn the light off</span>, ikisi de doğru. Zamir kullanınca araya girmek zorundadır: <span lang="en">turn it off</span>. <span lang="en"><s>turn off it</s></span> yanlıştır.</p><p><b>Ayrılmaz:</b> <span lang="en">look after my sister</span>. <span lang="en"><s>look my sister after</s></span> denmez.</p>
+<h2>Mini sınav</h2><div id="test"></div><p id="puan" role="status" style="font-weight:700;font-size:1.3rem"></p><button id="sil" class="bos">Baştan başla</button>
+</main>
+<script>
+(() => {
+const $ = s => document.querySelector(s), KEY = 'phrasal-kart', el = (t, x) => { const e = document.createElement(t); if (x != null) e.textContent = x; return e };
+const K = [['give up','vazgeçmek','Don’t give up now, you are almost there.','Şimdi vazgeçme, neredeyse vardın.'],['look after','bakmak, ilgilenmek','I look after my little sister on Fridays.','Cumaları kız kardeşime bakarım.'],['turn off','kapatmak','Please turn off the light.','Lütfen ışığı kapat.'],['find out','öğrenmek, ortaya çıkarmak','We need to find out the truth.','Gerçeği öğrenmemiz gerek.'],['put off','ertelemek','They put off the meeting until Monday.','Toplantıyı pazartesiye ertelediler.'],['run out of','tükenmek, bitirmek','We may run out of milk today.','Bugün sütümüz bitebilir.'],['carry on','devam etmek','Carry on with your work, please.','Lütfen işine devam et.'],['pick up','almaya gitmek','Can you pick up my brother at six?','Kardeşimi altıda alabilir misin?'],['get along with','iyi geçinmek','I get along with my neighbours.','Komşularımla iyi geçinirim.'],['look forward to','dört gözle beklemek','I look forward to seeing you.','Seni görmeyi dört gözle bekliyorum.'],['set up','kurmak','They want to set up a small company.','Küçük bir şirket kurmak istiyorlar.'],['work out','çözmek, hesaplamak','I can’t work out this problem.','Bu problemi çözemiyorum.']];
+const yeni = () => ({kutu: K.map(() => 0), sira: K.map((_, i) => i), cevap: {}});
+let st = yeni(); try { const o = JSON.parse(localStorage.getItem(KEY) || 'null'); if (o?.kutu?.length === K.length && o.sira?.length === K.length) st = {...st, ...o} } catch {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)) } catch {} };
+const kar = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]] } return a };
+const kart = $('#kart');
+const goster = () => { const [e, t, o, ot] = K[st.sira[0]]; kart.classList.remove('ters'); kart.style.transform = ''; $('#en').textContent = e; $('.on').setAttribute('aria-hidden', 'false'); $('.arka').setAttribute('aria-hidden', 'true'); $('#tr').textContent = t; $('#or').textContent = o; $('#ot').textContent = ot; [0, 1, 2].forEach(i => $('#k' + i).textContent = st.kutu.filter(k => k === i).length) };
+const cevir = () => { const t = kart.classList.toggle('ters'); $('.on').setAttribute('aria-hidden', t); $('.arka').setAttribute('aria-hidden', !t) };
+const ver = bildi => { const i = st.sira.shift(); st.kutu[i] = bildi ? Math.min(2, st.kutu[i] + 1) : 0; st.sira.splice(bildi ? (st.kutu[i] === 2 ? st.sira.length : 6) : 2, 0, i); save(); goster() };
+$('#bildim').onclick = () => ver(true); $('#bilmedim').onclick = () => ver(false);
+let bas = null, kaydi = false;
+kart.addEventListener('pointerdown', e => { bas = e.clientX; kaydi = false });
+kart.addEventListener('pointermove', e => { if (bas == null) return; const d = e.clientX - bas; if (Math.abs(d) > 12) { kaydi = true; kart.style.transition = 'none'; kart.style.transform = `translateX(${d}px) rotate(${d / 28}deg)${kart.classList.contains('ters') ? ' rotateY(180deg)' : ''}` } });
+const birak = e => { if (bas == null) return; const d = e.clientX - bas; bas = null; kart.style.transition = ''; kart.style.transform = ''; if (e.type === 'pointerup' && Math.abs(d) > 90) ver(d > 0) };
+kart.addEventListener('pointerup', birak); kart.addEventListener('pointercancel', birak); kart.onclick = () => { if (!kaydi) cevir(); kaydi = false };
+if ('speechSynthesis' in window) $('#dinle').onclick = () => { const s = K[st.sira[0]], u = new SpeechSynthesisUtterance(kart.classList.contains('ters') ? s[2] : s[0]); u.lang = 'en-GB'; u.rate = .9; speechSynthesis.cancel(); speechSynthesis.speak(u) }; else $('#dinle').hidden = true;
+
+const eslesme = () => { const a = kar(K.map((_, i) => i)).slice(0, 5), sol = kar([...a]), sag = kar([...a]); let sec = {}; const kutu = $('#eslesme'); kutu.innerHTML = ''; let kalan = 5;
+  for (let i = 0; i < 5; i++) for (const [taraf, k] of [['e', sol[i]], ['t', sag[i]]]) { const b = el('button', K[k][taraf === 'e' ? 0 : 1]); if (taraf === 'e') b.lang = 'en'; b.setAttribute('aria-pressed', false); b.onclick = () => { sec[taraf]?.b.setAttribute('aria-pressed', false); sec[taraf] = {b, k}; b.setAttribute('aria-pressed', true); if (sec.e && sec.t) { const {e, t} = sec, ok = e.k === t.k; [e, t].forEach(x => { x.b.setAttribute('aria-pressed', false); if (ok) x.b.disabled = true }); sec = {}; if (ok) kalan--; $('#esD').textContent = ok ? (kalan ? 'Doğru eş.' : 'Hepsi bitti. Yeni beşli hazırlanıyor.') : 'Bu ikisi eş değil.'; if (!kalan) setTimeout(eslesme, 1500) } }; kutu.append(b) } };
+
+let c; const cumle = () => { c = K[Math.random() * K.length | 0]; const i = c[2].toLowerCase().indexOf(c[0]), kutu = $('#cumle'); kutu.innerHTML = ''; const inp = el('input'); inp.id = 'yaz'; inp.lang = 'en'; inp.autocomplete = 'off'; inp.autocapitalize = 'off'; inp.spellcheck = false; inp.setAttribute('aria-label', `Eksik fiil: ${c[3]}`); inp.onkeydown = e => { if (e.key === 'Enter') kontrol() }; const a = el('span', c[2].slice(0, i)), b = el('span', c[2].slice(i + c[0].length)); a.lang = b.lang = 'en'; kutu.append(a, inp, b); $('#yS').textContent = c[3] };
+const kontrol = () => { const inp = $('#yaz'), ok = inp.value.trim().toLowerCase().replace(/\s+/g, ' ') === c[0]; inp.className = ok ? 'd' : 'y'; $('#yS').textContent = ok ? 'Doğru: ' + c[2] : 'Henüz değil. ' + c[3] };
+$('#kontrol').onclick = kontrol; $('#baska').onclick = cumle; $('#ipucu').onclick = () => { $('#yS').textContent = c[0].split(' ').map(w => w[0] + ' _'.repeat(w.length - 1)).join('   ') };
+
+const Q = [['“Stop trying” hangisine yakındır?', ['carry on','give up','set up'], 1, 'Give up: vazgeçmek.'], ['Doğru cümle hangisi?', ['Turn off it.','Turn it off.'], 1, 'Zamir, fiil ile edatın arasına girer.'], ['We ran out of petrol. Ne oldu?', ['Benzin bitti','Benzin aldık','Koştuk'], 0, 'Ran, run fiilinin geçmiş hâlidir.'], ['I look forward to ___ you.', ['see','seeing','saw'], 1, 'Buradaki to bir edattır, arkasından -ing gelir.'], ['“Postpone” hangisiyle aynı anlamda?', ['put off','pick up','find out'], 0, 'Put off: ertelemek.'], ['Hangisi ayrılamaz?', ['turn off','look after','set up'], 1, 'Look after her denir, araya bir şey girmez.']];
+const test = () => { $('#test').innerHTML = ''; Q.forEach(([q, a, d, n], i) => { const f = el('fieldset'), p = el('p'); f.className = 'soru'; p.setAttribute('role', 'status'); f.append(el('legend', `${i + 1}. ${q}`)); const bs = a.map((t, j) => { const b = el('button', t); b.onclick = () => { st.cevap[i] = j; save(); boya(); puan() }; f.append(b); return b }); const boya = () => { const v = st.cevap[i]; if (v == null) return; bs.forEach((b, j) => b.className = j === d ? 'd' : j === v ? 'y' : ''); p.textContent = n }; f.append(p); $('#test').append(f); boya() }); puan() };
+const puan = () => { const v = Object.entries(st.cevap); $('#puan').textContent = v.length ? `${v.filter(([i, x]) => Q[i][2] === x).length} / ${Q.length} doğru` : '' };
+$('#sil').onclick = () => { st = yeni(); save(); goster(); test(); eslesme(); cumle() };
+goster(); test(); eslesme(); cumle();
+})();
+</script>
+</body>
+</html>

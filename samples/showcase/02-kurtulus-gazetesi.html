@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Millî Mücadele Gazetesi 1919–1923</title>
+<style>
+:root{--k:#dfddd6;--m:#121212;--kir:#a80f1c;--g:#5a5851}
+*{box-sizing:border-box}
+body{margin:0;background:var(--k);color:var(--m);font:18px/1.5 Georgia,"Times New Roman",serif}
+main{max-width:1060px;margin:auto;padding:18px 18px 70px}
+.ust{display:flex;justify-content:space-between;gap:12px;font-size:.85rem;border-bottom:1px solid;padding-bottom:6px}
+.logo{font:900 clamp(2.5rem,11.5vw,7.6rem)/.92 "Bodoni 72","Didot","Playfair Display",Georgia,serif;text-align:center;letter-spacing:-.045em;margin:12px 0 10px}
+.bant{border-top:6px double;border-bottom:1px solid;padding:7px 0;text-align:center;font-size:.92rem}
+.manset{display:grid;gap:18px;padding:18px 0;border-bottom:3px solid}
+#bas{font:900 clamp(2rem,7.4vw,4.6rem)/1 "Bodoni 72",Didot,Georgia,serif;margin:0 0 10px;letter-spacing:-.025em;text-wrap:balance}
+#tarih{color:var(--kir);font-weight:700}
+#olay{font-size:1.1rem;max-width:62ch;min-height:6.2em;margin:.3em 0}
+input[type=range]{width:100%;height:48px;accent-color:var(--kir)}
+.yil{display:flex;justify-content:space-between;font-size:.9rem}
+button,input,textarea{font:inherit;color:inherit}
+button{min-height:46px;background:var(--m);color:#fff;border:0;border-radius:0;padding:8px 18px;cursor:pointer}
+button.ince{background:none;color:var(--m);box-shadow:inset 0 0 0 1.5px var(--m)}
+:focus-visible{outline:3px solid var(--kir);outline-offset:3px}
+h2{font:900 1.9rem/1.08 "Bodoni 72",Didot,Georgia,serif;margin:0 0 10px;letter-spacing:-.01em}
+.sutun{columns:3 270px;column-gap:30px;column-rule:1px solid var(--g);padding:22px 0;border-bottom:3px solid;hyphens:auto}
+.sutun article{margin-bottom:20px}.sutun h3{font-size:1.24rem;line-height:1.18;margin:0 0 4px;break-after:avoid}
+.sutun p{margin:0 0 .6em}.sutun article:first-child p:first-of-type::first-letter{float:left;font:900 4.1rem/.78 Georgia,serif;padding:6px 8px 0 0;color:var(--kir)}
+section{padding:26px 0;border-bottom:3px solid}
+#sira{list-style:none;margin:14px 0;padding:0;touch-action:pan-y}
+#sira li{display:flex;align-items:center;gap:10px;background:#f1f0eb;border:1px solid var(--m);margin-top:-1px;padding:4px 6px 4px 0;user-select:none;-webkit-user-select:none}
+#sira li.tasi{background:#fff;box-shadow:0 6px 18px #0005;position:relative;z-index:2}
+#sira li.ok{border-left:10px solid #1b6b3a}#sira li.yok{border-left:10px solid var(--kir)}
+.tut{touch-action:none;cursor:grab;width:46px;height:46px;display:grid;place-items:center;flex:none}
+#sira span{flex:1}#sira button{min-width:44px;padding:0;background:none;color:var(--m)}
+.iki{display:grid;gap:30px}@media(min-width:800px){.iki{grid-template-columns:1fr 1fr}.manset{grid-template-columns:2.2fr 1fr}}
+dl{margin:0}dt{font-weight:700}dd{margin:0 0 12px}
+#kendi{min-height:3.2em;border-bottom:2px solid;font:900 1.9rem/1.1 "Bodoni 72",Didot,Georgia,serif;padding:6px 0}
+#kendi:empty::before{content:attr(data-bos);color:var(--g)}
+.soru{border:0;border-top:1px solid;margin:0;padding:14px 0}.soru legend{float:left;width:100%;font-weight:700;font-size:1.12rem;margin-bottom:8px}
+.soru div{clear:both;display:flex;flex-wrap:wrap;gap:8px}
+.soru button{background:none;color:var(--m);box-shadow:inset 0 0 0 1px var(--m);text-align:left}
+.soru button.dogru{background:#1b6b3a;color:#fff}.soru button.yanlis{background:var(--kir);color:#fff;text-decoration:line-through}
+.soru p{margin:10px 0 0;font-style:italic}
+@media print{button,input{display:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="ust"><span>Çalışma sayısı</span><span>1919 – 1923</span></div>
+<h1 class="logo">Millî Mücadele</h1>
+<div class="bant">Samsun’dan Cumhuriyet’e on dört haber. Bu bir ders notudur, dönemin gazetelerinden alıntı değildir.</div>
+
+<div class="manset"><div><p id="tarih" style="margin:0"></p><p id="bas" aria-live="polite"></p><p id="olay"></p></div>
+<div><strong>Neden önemli?</strong><p id="neden" style="margin:.3em 0"></p><p id="tur" style="color:var(--g)"></p></div></div>
+<label for="zaman"><strong>Tarihi çevir</strong></label>
+<input id="zaman" type="range" min="0" max="13" step="1" value="0">
+<div class="yil" aria-hidden="true"><span>1919</span><span>1923</span></div>
+<p style="display:flex;gap:10px;flex-wrap:wrap"><button id="geri" class="ince">Önceki haber</button><button id="ileri">Sonraki haber</button></p>
+
+<div class="sutun">
+<article><h3>Savaş neden bitmedi?</h3><p>Mondros Ateşkes Anlaşması 30 Ekim 1918’de imzalandı. Yedinci madde, İtilaf Devletlerine güvenliklerini tehdit edecek bir durumda stratejik yerleri işgal etme hakkı veriyordu. İşgaller bu maddeye dayandırıldı.</p><p>15 Mayıs 1919’da İzmir’in işgali halkın tepkisini büyüttü.</p></article>
+<article><h3>Kongreler dönemi</h3><p>Amasya Genelgesi mücadelenin gerekçesini, amacını ve yöntemini yazdı. Erzurum Kongresi bölgesel toplandı ama aldığı kararlar bütün yurdu ilgilendiriyordu. Sivas Kongresi dağınık direniş cemiyetlerini tek çatı altında birleştirdi.</p></article>
+<article><h3>Meclis savaşırken yönetti</h3><p>23 Nisan 1920’de açılan Meclis, yasama ve yürütme yetkisini kendinde topladı. Ordu, vergi, dış ilişkiler ve anayasa aynı çatı altında, savaş sürerken kuruldu. Yeni devletin ilk anayasası 20 Ocak 1921’de kabul edildi.</p></article>
+<article><h3>Dönüm noktası: Sakarya</h3><p>Kütahya–Eskişehir muharebelerinden sonra ordu Sakarya’nın doğusuna çekildi. Mustafa Kemal Paşa’ya Meclisin yetkilerini kullanma hakkıyla birlikte başkomutanlık verildi. Yirmi iki gün, yirmi iki gece süren savaşın ardından Yunan ordusu geri çekildi.</p></article>
+<article><h3>Masada kazanılan</h3><p>Mudanya silahları susturdu, Lozan yeni devletin sınırlarını ve bağımsızlığını tanıttı. Kapitülasyonlar kaldırıldı. Musul sorunu çözülmedi, sonraya kaldı.</p></article>
+</div>
+
+<section><h2>Dizgici arıyor: haberleri sıraya koy</h2><p>Baştaki çizgilerden tutup sürükle veya okları kullan. En eski olay en üste.</p>
+<ol id="sira"></ol><p style="display:flex;gap:10px;flex-wrap:wrap"><button id="bak">Sıraya bak</button><button id="karistir" class="ince">Karıştır</button></p><p id="siraSonuc" role="status"></p></section>
+
+<section class="iki"><div><h2>Sözlük</h2><dl><dt>Millî egemenlik</dt><dd>Yönetme yetkisinin millete ait olması.</dd><dt>Manda</dt><dd>Bir ülkenin başka bir devletin yönetimi altına girmesi. Sivas Kongresi’nde reddedildi.</dd><dt>Misakımillî</dt><dd>Son Osmanlı Mebusan Meclisinin kabul ettiği, vatan sınırlarını ve bağımsızlık şartlarını anlatan belge.</dd><dt>Kuvayımilliye</dt><dd>Düzenli ordu kurulmadan önce işgale direnen yerel birlikler.</dd></dl></div>
+<div><h2>Kendi manşetini yaz</h2><p>Yukarıda bir haber seç. Olayı en çok yedi kelimeyle anlat. Yazdığın burada saklanır.</p><div id="kendi" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Kendi manşetin" data-bos="Buraya yaz"></div><p id="kelime" role="status"></p></div></section>
+
+<section><h2>Son sayfa: bilgi yarışması</h2><div id="test"></div><p id="puan" role="status" style="font-weight:700;font-size:1.2rem"></p><button id="sil" class="ince">Baştan başla</button></section>
+</main>
+<script>
+(() => {
+const $ = s => document.querySelector(s), KEY = 'milli-mucadele', el = (t, x) => { const e = document.createElement(t); if (x != null) e.textContent = x; return e };
+let st = {gun: 0, cevap: {}, manset: '', sira: null};
+try { st = {...st, ...JSON.parse(localStorage.getItem(KEY) || '{}')} } catch {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)) } catch {} };
+const H = [
+['19 Mayıs 1919','Mustafa Kemal Samsun’da','Mustafa Kemal Paşa 9. Ordu Müfettişi göreviyle Samsun’a çıktı.','Millî Mücadele’nin başlangıcı sayılır.','Başlangıç'],
+['22 Haziran 1919','“Milletin bağımsızlığını millet kurtaracak”','Amasya Genelgesi yayımlandı, Sivas’ta millî bir kongre toplanması istendi.','Mücadelenin gerekçesi, amacı ve yöntemi ilk kez birlikte yazıldı.','Örgütlenme'],
+['23 Temmuz 1919','Erzurum’da kongre toplandı','Doğu illerinin temsilcileri bir araya geldi. Vatanın bölünmez bir bütün olduğu kararı alındı.','Bölgesel toplandı, millî kararlar aldı. Manda ve himaye ilk kez burada reddedildi.','Örgütlenme'],
+['4 Eylül 1919','Sivas’ta tek çatı','Yurdun temsilcileri Sivas’ta buluştu, cemiyetler birleştirildi.','Temsil Heyeti bütün yurdu temsil eder hâle geldi.','Örgütlenme'],
+['28 Ocak 1920','Misakımillî kabul edildi','Son Osmanlı Mebusan Meclisi vatan sınırlarını belirleyen kararı aldı.','İstanbul 16 Mart 1920’de resmen işgal edildi.','Siyaset'],
+['23 Nisan 1920','Meclis Ankara’da açıldı','Türkiye Büyük Millet Meclisi ilk toplantısını yaptı.','Egemenliğin millete ait olduğu yeni bir yönetim kuruldu.','Siyaset'],
+['10 Ağustos 1920','Sevr imzalandı','Osmanlı Hükûmeti Paris yakınlarındaki Sèvres’de ağır şartlı anlaşmayı imzaladı.','Meclis anlaşmayı tanımadı, anlaşma yürürlüğe girmedi.','Dış ilişkiler'],
+['Ocak 1921','Birinci İnönü','Düzenli ordu Batı Cephesi’nde ilk başarısını kazandı.','Düzenli orduya güven arttı, ardından Londra Konferansı toplandı.','Cephe'],
+['1 Nisan 1921','İkinci İnönü kazanıldı','23 Mart’ta başlayan Yunan saldırısı yeniden durduruldu.','Moral yükseldi, İtalya Anadolu’dan çekilmeye başladı.','Cephe'],
+['13 Eylül 1921','Sakarya’da yirmi iki gün','23 Ağustos’ta başlayan meydan savaşı zaferle bitti.','Türk ordusunun geri çekilişi sona erdi. Fransa ile Ankara Anlaşması imzalandı.','Cephe'],
+['30 Ağustos 1922','Dumlupınar’da kesin zafer','26 Ağustos’ta başlayan Büyük Taarruz, Başkomutanlık Meydan Muharebesi ile sonuca ulaştı.','9 Eylül’de İzmir kurtarıldı.','Cephe'],
+['11 Ekim 1922','Mudanya’da silahlar sustu','Ateşkes imzalandı, Doğu Trakya savaşılmadan geri alındı.','Savaşın askerî bölümü bitti.','Dış ilişkiler'],
+['24 Temmuz 1923','Lozan imzalandı','Barış anlaşması yeni devletin bağımsızlığını tanıdı.','Kapitülasyonlar kaldırıldı, Sevr’in yerini aldı.','Dış ilişkiler'],
+['29 Ekim 1923','Cumhuriyet ilan edildi','Meclis devletin yönetim biçimini Cumhuriyet olarak kabul etti.','Mustafa Kemal ilk cumhurbaşkanı seçildi.','Siyaset']];
+const haber = i => { st.gun = (i + H.length) % H.length; const [t, b, o, n, k] = H[st.gun]; $('#tarih').textContent = t; $('#bas').textContent = b; $('#olay').textContent = o; $('#neden').textContent = n; $('#tur').textContent = `${k} · ${st.gun + 1} / ${H.length}`; $('#zaman').value = st.gun; $('#zaman').setAttribute('aria-valuetext', `${t}: ${b}`); save() };
+$('#zaman').oninput = e => haber(+e.target.value); $('#geri').onclick = () => haber(st.gun - 1); $('#ileri').onclick = () => haber(st.gun + 1);
+
+const S = [0, 2, 3, 5, 9, 11, 13], liste = $('#sira');
+const karistir = () => { const a = [...S]; do { for (let i = a.length - 1; i; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]] } } while (a.every((x, i) => x === S[i])); return a };
+const sirala = () => { liste.innerHTML = ''; $('#siraSonuc').textContent = ''; st.sira.forEach(k => { const li = el('li'); li.dataset.k = k; const t = el('div'); t.className = 'tut'; t.setAttribute('aria-hidden', 'true'); t.innerHTML = '<svg width="22" height="16"><path d="M0 2h22M0 8h22M0 14h22" stroke="#121212" stroke-width="2"/></svg>';
+  const yu = el('button', '↑'), as = el('button', '↓'); yu.setAttribute('aria-label', H[k][1] + ', yukarı'); as.setAttribute('aria-label', H[k][1] + ', aşağı');
+  yu.onclick = () => { li.previousElementSibling?.before(li); oku(); yu.focus() }; as.onclick = () => { li.nextElementSibling?.after(li); oku(); as.focus() };
+  // Yakalama listede durur: satır yer değiştirirken tutamak sayfadan bir an çıkar.
+  t.addEventListener('pointerdown', e => { e.preventDefault(); liste.setPointerCapture(e.pointerId); li.classList.add('tasi'); let y0 = e.clientY;
+    const mv = m => { const d = m.clientY - y0, o = li.previousElementSibling, s = li.nextElementSibling; if (o && d < -o.offsetHeight / 2) { y0 -= o.offsetHeight; o.before(li) } else if (s && d > s.offsetHeight / 2) { y0 += s.offsetHeight; s.after(li) } li.style.transform = `translateY(${m.clientY - y0}px)` };
+    const up = () => { liste.removeEventListener('pointermove', mv); for (const n of ['pointerup', 'pointercancel']) liste.removeEventListener(n, up); li.style.transform = ''; li.classList.remove('tasi'); oku() };
+    liste.addEventListener('pointermove', mv); for (const n of ['pointerup', 'pointercancel']) liste.addEventListener(n, up) });
+  li.append(t, el('span', H[k][1]), yu, as); liste.append(li) }) };
+const oku = () => { st.sira = [...liste.children].map(l => +l.dataset.k); liste.querySelectorAll('li').forEach(l => l.classList.remove('ok', 'yok')); save() };
+$('#bak').onclick = () => { let n = 0; [...liste.children].forEach((l, i) => { const ok = +l.dataset.k === S[i]; n += ok; l.classList.add(ok ? 'ok' : 'yok') }); $('#siraSonuc').textContent = n === S.length ? 'Baskıya hazır: hepsi doğru sırada.' : `${n} haber yerinde. Kırmızı kenarlıları taşı.` };
+$('#karistir').onclick = () => { st.sira = karistir(); save(); sirala() };
+
+const ken = $('#kendi'); const say = () => { const n = ken.innerText.trim().split(/\s+/).filter(Boolean).length; $('#kelime').textContent = n ? `${n} kelime${n > 7 ? ', biraz kısalt' : ''}` : '' };
+ken.innerText = st.manset; ken.oninput = () => { if (!ken.innerText.trim()) ken.replaceChildren(); st.manset = ken.innerText.slice(0, 300); say(); save() };
+ken.addEventListener('paste', e => { e.preventDefault(); const s = getSelection(); if (!s.rangeCount) return; const r = s.getRangeAt(0); r.deleteContents(); r.insertNode(document.createTextNode(e.clipboardData.getData('text/plain'))); s.collapseToEnd(); ken.oninput() });
+
+const Q = [['İşgallere dayanak yapılan madde hangi anlaşmadadır?', ['Sevr','Mondros','Lozan'], 1, 'Mondros’un yedinci maddesi.'],
+['Bölgesel toplanıp millî kararlar alan kongre hangisidir?', ['Erzurum','Sivas','Balıkesir'], 0, 'Erzurum Kongresi.'],
+['Cemiyetler nerede tek çatı altında birleşti?', ['Amasya','Erzurum','Sivas'], 2, 'Sivas Kongresi’nde.'],
+['Hangisi hiç yürürlüğe girmedi?', ['Mudanya','Sevr','Lozan'], 1, 'Meclis Sevr’i tanımadı.'],
+['Türk ordusunun geri çekilişi hangi savaşla sona erdi?', ['Birinci İnönü','Sakarya','Büyük Taarruz'], 1, 'Sakarya’dan sonra üstünlük Türk ordusuna geçti.'],
+['Kapitülasyonları kaldıran belge hangisidir?', ['Lozan','Misakımillî','Mudanya'], 0, 'Lozan Barış Anlaşması.']];
+const test = () => { $('#test').innerHTML = ''; Q.forEach(([q, a, d, n], i) => { const f = el('fieldset'); f.className = 'soru'; f.append(el('legend', `${i + 1}. ${q}`)); const k = el('div'), p = el('p'); p.setAttribute('role', 'status');
+  const boya = () => { const v = st.cevap[i]; if (v == null) return; [...k.children].forEach((b, j) => b.className = j === d ? 'dogru' : j === v ? 'yanlis' : ''); p.textContent = (v === d ? 'Doğru. ' : 'Düzeltme: ') + n };
+  a.forEach((t, j) => { const b = el('button', t); b.type = 'button'; b.onclick = () => { st.cevap[i] = j; save(); boya(); puan() }; k.append(b) }); f.append(k, p); $('#test').append(f); boya() }); puan() };
+const puan = () => { const v = Object.entries(st.cevap); $('#puan').textContent = v.length ? `${v.filter(([i, c]) => Q[i][2] === c).length} / ${Q.length} doğru` : '' };
+const bas = () => { st.sira ??= karistir(); haber(st.gun); sirala(); test(); say() };
+$('#sil').onclick = () => { st = {gun: 0, cevap: {}, manset: '', sira: null}; ken.textContent = ''; bas(); save(); scrollTo(0, 0) };
+bas();
+})();
+</script>
+</body>
+</html>

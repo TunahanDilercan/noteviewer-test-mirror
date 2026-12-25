@@ -102,22 +102,24 @@ public enum DependencyScanner {
     // tag inside it, so the time stays in proportion to the size of the page.
     var next = (script: 0, link: 0, media: 0)
     var index = 0
+    var ends = TagEnds(html)
     while let open = html.next(UInt8(ascii: "<"), from: index) {
       index = open + 1
       if open >= next.script, let nameEnd = html.tagName("script", at: open) {
-        let end = html.next(UInt8(ascii: ">"), from: nameEnd) ?? html.count
+        let end = ends.end(from: nameEnd)
         let value = html.attribute("src", from: nameEnd, to: end)
         if let value { append(value, .script, of: html, to: &scripts) }
         next.script = value?.upperBound ?? end
       } else if open >= next.link, let nameEnd = html.tagName("link", at: open) {
-        guard let end = html.next(UInt8(ascii: ">"), from: nameEnd) else {
-          next.link = html.count
+        let end = ends.end(from: nameEnd)
+        guard end < html.count else {
+          next.link = end
           continue
         }
         if let link = linkReference(in: html, from: nameEnd, to: end) { links.append(link) }
         next.link = end
       } else if open >= next.media, let (nameEnd, kind) = mediaTag(at: open, in: html) {
-        let end = html.next(UInt8(ascii: ">"), from: nameEnd) ?? html.count
+        let end = ends.end(from: nameEnd)
         let value = html.attribute("src", from: nameEnd, to: end)
         if let value { append(value, kind, of: html, to: &media) }
         next.media = value?.upperBound ?? end
