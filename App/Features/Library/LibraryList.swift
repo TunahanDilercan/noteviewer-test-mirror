@@ -41,7 +41,8 @@ struct LibraryList: View {
 
   private func row(_ note: NoteSummary) -> some View {
     NoteRow(
-      note: note, hasHandwriting: model.hasHandwriting(note), hasReminder: model.hasReminder(note)
+      note: note, hasHandwriting: model.hasHandwriting(note),
+      hasReminder: model.hasReminder(note), isSelected: router.selectedNoteID == note.id
     )
     .tag(note.id)
     // Not the destructive role: the row would slide away before the answer.

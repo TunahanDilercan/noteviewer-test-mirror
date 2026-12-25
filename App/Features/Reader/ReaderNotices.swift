@@ -25,25 +25,29 @@ struct ReaderCrashCard: View {
 /// Shown above a note that asks for online content, which the reader does not load.
 /// Its AI can put everything into the file; the button copies what to ask for.
 struct ReaderOnlineNotice: View {
+  @Environment(\.horizontalSizeClass) private var sizeClass
+  @Environment(\.dynamicTypeSize) private var typeSize
   @State private var didCopy = false
 
   var body: some View {
-    // Side by side where one line has room for both.
-    ViewThatFits(in: .horizontal) {
-      HStack(spacing: Spacing.m) {
-        notice
-        Spacer(minLength: 0)
-        copyButton
-      }
-      VStack(alignment: .leading, spacing: 0) {
-        notice
-        copyButton
-      }
+    layout {
+      notice
+        .frame(maxWidth: .infinity, alignment: .leading)
+      copyButton
     }
     .frame(maxWidth: .infinity, alignment: .leading)
     .padding(.horizontal, Spacing.m)
     .padding(.vertical, Spacing.xs)
-    .background(.bar)
+    // Not the see-through bar: a dark note under it would make the text hard to read.
+    .background(Color(uiColor: .secondarySystemBackground), ignoresSafeAreaEdges: .all)
+  }
+
+  /// Side by side on a wide screen. The same two views in both, so a new text size changes
+  /// them in place.
+  private var layout: AnyLayout {
+    sizeClass == .regular && !typeSize.isAccessibilitySize
+      ? AnyLayout(HStackLayout(spacing: Spacing.m))
+      : AnyLayout(VStackLayout(alignment: .leading, spacing: 0))
   }
 
   private var notice: some View {

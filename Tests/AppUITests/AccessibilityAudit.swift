@@ -107,10 +107,22 @@ enum AccessibilityAudit {
     {
       return true
     }
-    // The support address is an email address: VoiceOver reads it, and no wording could
-    // replace it. Only that one element.
+    // An email address and library names such as "Chart.js": VoiceOver reads them, and no
+    // wording could replace them. Only those elements.
     if issue.auditType == .sufficientElementDescription,
-      issue.element?.identifier == "support.address"
+      ["support.address", "licenses.name"].contains(issue.element?.identifier)
+    {
+      return true
+    }
+    // Text inside a note is the note's own; the app shows it as it came.
+    if issue.auditType == .hitRegion,
+      issue.detailedDescription.contains("WebAccessibilityObjectWrapper")
+    {
+      return true
+    }
+    // The system's search field shortens its prompt at large sizes; it cannot wrap.
+    if issue.auditType == .textClipped,
+      issue.detailedDescription.contains("UISearchBarTextField")
     {
       return true
     }

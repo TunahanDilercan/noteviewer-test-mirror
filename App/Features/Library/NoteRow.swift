@@ -9,6 +9,8 @@ struct NoteRow: View {
   let note: NoteSummary
   var hasHandwriting = false
   var hasReminder = false
+  /// The open note on iPad: its row is gray, and gray text on it is too faint to read.
+  var isSelected = false
 
   var body: some View {
     HStack(spacing: Spacing.s) {
@@ -23,7 +25,7 @@ struct NoteRow: View {
         HStack(spacing: Spacing.xs) {
           Text(note.recency, format: .relative(presentation: .named))
             .font(.subheadline)
-            .foregroundStyle(.secondary)
+            .foregroundStyle(detail)
           if let folder = note.folder {
             // Not a Label: a list row gives its title its own color and wide spacing.
             HStack(spacing: Spacing.xxs) {
@@ -32,7 +34,7 @@ struct NoteRow: View {
               Text(verbatim: folder)
             }
             .font(.subheadline)
-            .foregroundStyle(.secondary)
+            .foregroundStyle(detail)
             .lineLimit(1)
           }
           if hasHandwriting {
@@ -42,7 +44,7 @@ struct NoteRow: View {
           }
           if hasReminder {
             Image(systemName: "bell.fill")
-              .foregroundStyle(.secondary)
+              .foregroundStyle(detail)
               .accessibilityLabel(Text(.Library.hasReminder))
           }
           if note.isFavorite {
@@ -52,7 +54,7 @@ struct NoteRow: View {
           }
           if note.requiresNetwork {
             Image(systemName: "wifi")
-              .foregroundStyle(.secondary)
+              .foregroundStyle(detail)
               .accessibilityLabel(Text(.Library.needsNetwork))
           }
         }
@@ -66,6 +68,8 @@ struct NoteRow: View {
     .padding(.vertical, Spacing.xxs)
     .accessibilityElement(children: .combine)
   }
+
+  private var detail: Color { isSelected ? .primary : .secondary }
 }
 
 /// The note title, or a localized "Untitled note" when the document has none.

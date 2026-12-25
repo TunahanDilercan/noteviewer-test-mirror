@@ -8,12 +8,14 @@ struct LicensesScreen: View {
 
   var body: some View {
     ScrollView {
-      LazyVStack(alignment: .leading, spacing: Spacing.xl) {
+      // Not lazy: that left the end of the screen empty until the first scroll.
+      VStack(alignment: .leading, spacing: Spacing.xl) {
         ForEach(licenses) { license in
           Text(verbatim: license.name)
             .font(.headline)
             .fixedSize(horizontal: false, vertical: true)
             .accessibilityAddTraits(.isHeader)
+            .accessibilityIdentifier("licenses.name")
           // One text per paragraph, so VoiceOver reads them one by one.
           ForEach(Array(license.paragraphs.enumerated()), id: \.offset) { _, paragraph in
             Text(verbatim: paragraph)

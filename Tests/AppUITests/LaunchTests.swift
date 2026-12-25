@@ -95,6 +95,8 @@ final class LaunchTests: XCTestCase {
     try XCTSkipUnless(UIDevice.current.userInterfaceIdiom == .pad, "iPad layout only")
     let app = launch(language: "en", locale: "en_US")
     XCUIDevice.shared.orientation = .landscapeLeft
+    // The next test's app would start on its side, and its pictures would be cut off.
+    defer { XCUIDevice.shared.orientation = .portrait }
     XCTAssertTrue(app.staticTexts["No notes yet"].waitForExistence(timeout: 30))
     XCTAssertTrue(app.staticTexts["library.emptySidebar"].waitForExistence(timeout: 30))
     XCTAssertTrue(app.buttons["library.openNote"].isHittable, "ways to start, not an empty area")

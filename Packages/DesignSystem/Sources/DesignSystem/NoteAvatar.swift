@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// Typographic avatar for a note row: up to two initials on a tinted rounded square.
 /// Decorative only; hidden from VoiceOver because the row already reads the title.
@@ -19,7 +20,10 @@ public struct NoteAvatar: View {
       .lineLimit(1)
       .minimumScaleFactor(0.5)
       .frame(width: size, height: size)
+      // The tint lies on the screen's own color, never on the gray of a selected row: there
+      // the letters would be too faint.
       .background(Color.accentColor.opacity(0.15), in: .rect(cornerRadius: size * 0.28))
+      .background(Color(uiColor: .systemBackground), in: .rect(cornerRadius: size * 0.28))
       .accessibilityHidden(true)
   }
 
