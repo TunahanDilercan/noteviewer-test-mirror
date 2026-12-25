@@ -20,6 +20,7 @@ struct NoteRowTests {
     let style = Date.RelativeFormatStyle(
       presentation: .named, locale: Locale(identifier: language))
     let text = NoteRow.shownDate(.now.addingTimeInterval(-8)).formatted(style)
-    #expect(!text.contains(where: \.isNumber), "\(text)")
+    let hasNumber = text.contains { $0.isNumber }
+    #expect(!hasNumber, "\(text)")
   }
 }
