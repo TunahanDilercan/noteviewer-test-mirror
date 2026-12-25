@@ -27,6 +27,7 @@ struct ReaderMoreMenu: View {
       Section {
         if let shareMarked { ShareMarkedButton(action: shareMarked) }
         FavoriteButton(isFavorite: isFavorite, action: actions.toggleFavorite)
+        RenameNoteButton(action: actions.rename)
         MoveToFolderButton(action: actions.move)
         reminder
       } header: {

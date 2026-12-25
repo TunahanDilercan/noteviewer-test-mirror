@@ -14,8 +14,12 @@ public struct NoteMeta: Codable, Equatable, Sendable {
   public var createdAt: Date
   public var deliveryID: UUID?
   public var folder: String?
+  /// `PreparedDocument.guessedEncoding`, by its number.
+  public var guessedEncoding: UInt?
 
-  public init(_ summary: NoteSummary, deliveryID: UUID?) {
+  public init(
+    _ summary: NoteSummary, deliveryID: UUID?, guessedEncoding: String.Encoding? = nil
+  ) {
     id = summary.id
     title = summary.title
     source = summary.source
@@ -26,6 +30,7 @@ public struct NoteMeta: Codable, Equatable, Sendable {
     createdAt = summary.createdAt
     self.deliveryID = deliveryID
     folder = summary.folder
+    self.guessedEncoding = guessedEncoding?.rawValue
   }
 
   public var summary: NoteSummary {
@@ -117,8 +122,11 @@ public struct NoteFileStore: Sendable {
 
   // MARK: - Writing
 
-  /// Atomically creates the note directory with all three files.
-  public func create(id: UUID, original: Data, render: String, meta: NoteMeta) throws {
+  /// Atomically creates the note directory with all three files, and its handwriting when
+  /// it comes from a backup.
+  public func create(
+    id: UUID, original: Data, render: String, meta: NoteMeta, ink: [String: Data] = [:]
+  ) throws {
     let fileManager = FileManager.default
     let staging = stagingRoot.appending(path: id.uuidString, directoryHint: .isDirectory)
     try? fileManager.removeItem(at: staging)
@@ -128,6 +136,8 @@ public struct NoteFileStore: Sendable {
     try Data(render.utf8).write(to: staging.appending(path: Self.renderName), options: .atomic)
     try Self.encoder.encode(meta).write(
       to: staging.appending(path: Self.metaName), options: .atomic)
+    let inkFolder = staging.appending(path: Self.inkDirectoryName, directoryHint: .isDirectory)
+    try Self.write(ink, to: inkFolder)
 
     try fileManager.createDirectory(at: root, withIntermediateDirectories: true)
     try fileManager.moveItem(at: staging, to: directory(for: id))
@@ -136,9 +146,16 @@ public struct NoteFileStore: Sendable {
   /// Rebuilds the render copy from the stored original (a lost or unreadable render
   /// file, or a `SandboxPreparer.version` bump). The original itself is never touched.
   public func regenerateRender(id: UUID, fallbackEncodings: [String.Encoding]) throws {
+    let known = Self.encodings((try? meta(id: id))?.guessedEncoding)
     let prepared = try DocumentPreparer.prepare(
-      .file(original(id: id), filename: nil), fallbackEncodings: fallbackEncodings)
+      .file(original(id: id), filename: nil), fallbackEncodings: known + fallbackEncodings)
     try replaceRender(id: id, with: prepared.render)
+  }
+
+  /// A stored encoding, if it is one this system has.
+  static func encodings(_ stored: UInt?) -> [String.Encoding] {
+    let encoding = stored.map(String.Encoding.init(rawValue:))
+    return String.availableStringEncodings.filter { $0 == encoding }
   }
 
   /// Whether a render copy exists but was made by an older `SandboxPreparer` version.
@@ -303,7 +320,7 @@ public struct NoteFileStore: Sendable {
     return false
   }
 
-  private var stagingRoot: URL { root.appending(path: ".staging", directoryHint: .isDirectory) }
+  var stagingRoot: URL { root.appending(path: ".staging", directoryHint: .isDirectory) }
   private var trashRoot: URL { root.appending(path: ".trash", directoryHint: .isDirectory) }
 
   static var encoder: JSONEncoder {

@@ -104,6 +104,19 @@ struct ProAccessTests {
     #expect(!pro.canUseProFeatures)
   }
 
+  @Test("The offer is told apart from a purchase, and an owner is not offered anything")
+  func offerIsReported() async {
+    let store = FakeStore()
+    let pro = access(store)
+    var told: [Bool] = []
+    pro.onOffer = { told.append($0) }
+    pro.wasShown()
+    await pro.loadProduct()
+    #expect(await pro.purchase() == .purchased)
+    pro.wasShown()
+    #expect(told == [false, true])
+  }
+
   @Test("Buy unlocks Pro; a new launch finds it; Restore finds it after reinstalling")
   func purchaseAndRestore() async throws {
     let store = FakeStore()

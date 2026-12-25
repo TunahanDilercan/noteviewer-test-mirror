@@ -5,6 +5,10 @@ import SwiftUI
 struct SupportScreen: View {
   @Environment(\.dismiss) private var dismiss
   let contacts: SupportContacts
+  /// What the app counted on this device (`UsageCounts.report`), empty at first.
+  var usageReport = ""
+  /// Never remembered: each email is a new decision.
+  @State private var includesCounts = false
 
   var body: some View {
     NavigationStack {
@@ -14,6 +18,7 @@ struct SupportScreen: View {
         VStack(alignment: .leading, spacing: Spacing.xl) {
           privacy
           feedback
+          licenses
           Text(.Support.version(contacts.version))
             .font(.footnote)
             .fixedSize(horizontal: false, vertical: true)
@@ -60,7 +65,7 @@ struct SupportScreen: View {
 
   @ViewBuilder
   private var feedback: some View {
-    if let mail = contacts.mail, let url = mail.url {
+    if let mail = contacts.mail, let url = mail.url(adding: includesCounts ? usageReport : "") {
       VStack(alignment: .leading, spacing: Spacing.m) {
         Link(destination: url) {
           actionLabel(.Support.sendFeedback, symbol: "envelope")
@@ -75,8 +80,45 @@ struct SupportScreen: View {
         Text(.Support.feedbackMessage)
           .font(.footnote)
           .fixedSize(horizontal: false, vertical: true)
+        if !usageReport.isEmpty { usageCounts }
       }
     }
+  }
+
+  /// What would be added is on screen, word for word, before the email is even opened.
+  private var usageCounts: some View {
+    VStack(alignment: .leading, spacing: Spacing.s) {
+      Toggle(isOn: $includesCounts) {
+        Text(.Support.includeCounts)
+          .fixedSize(horizontal: false, vertical: true)
+      }
+      .accessibilityIdentifier("support.includeCounts")
+      Text(.Support.includeCountsMessage)
+        .font(.footnote)
+        .fixedSize(horizontal: false, vertical: true)
+      if includesCounts {
+        VStack(alignment: .leading, spacing: Spacing.xs) {
+          ForEach(usageReport.split(separator: "\n"), id: \.self) { line in
+            Text(verbatim: String(line))
+              .fixedSize(horizontal: false, vertical: true)
+          }
+        }
+        .font(.footnote)
+        .monospacedDigit()
+        .accessibilityElement(children: .combine)
+        .accessibilityIdentifier("support.counts")
+      }
+    }
+  }
+
+  private var licenses: some View {
+    NavigationLink {
+      LicensesScreen()
+    } label: {
+      actionLabel(.Support.licenses, symbol: "doc.text")
+    }
+    .buttonStyle(.bordered)
+    .accessibilityIdentifier("support.licenses")
   }
 
   private func actionLabel(_ title: LocalizedStringResource, symbol: String) -> some View {
@@ -91,8 +133,10 @@ struct SupportScreen: View {
 }
 
 extension View {
-  func supportSheet(isPresented: Binding<Bool>) -> some View {
-    sheet(isPresented: isPresented) { SupportScreen(contacts: SupportContacts()) }
+  func supportSheet(isPresented: Binding<Bool>, usage: UsageLog) -> some View {
+    sheet(isPresented: isPresented) {
+      SupportScreen(contacts: SupportContacts(), usageReport: usage.counts.report)
+    }
   }
 }
 

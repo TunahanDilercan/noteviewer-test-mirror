@@ -98,6 +98,16 @@ struct LibraryToolbar: ToolbarContent {
       }
       .accessibilityIdentifier("library.menuLinkHelp")
       Button {
+        router.isBackupPresented = true
+      } label: {
+        Label {
+          Text(.Backup.title)
+        } icon: {
+          Image(systemName: "externaldrive")
+        }
+      }
+      .accessibilityIdentifier("library.menuBackup")
+      Button {
         router.isSupportPresented = true
       } label: {
         Label {

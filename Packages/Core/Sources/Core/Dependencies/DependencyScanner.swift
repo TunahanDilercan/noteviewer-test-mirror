@@ -52,6 +52,12 @@ public enum KnownLibrary: String, CaseIterable, Sendable {
   }
 }
 
+/// Online content a note cannot show (`DependencyScanner.missingContent(in:)`).
+public struct MissingContent: Equatable, Sendable {
+  public let libraries: Set<KnownLibrary>
+  public let hasOther: Bool
+}
+
 /// Lists external resources a note references (scripts, styles, fonts, images, frames,
 /// ES module imports). Inline `data:`/`blob:` and in-page anchors are not dependencies.
 public enum DependencyScanner {
@@ -93,6 +99,15 @@ public enum DependencyScanner {
   /// Whether opening the note fully would need the network.
   public static func requiresNetwork(_ dependencies: [ExternalDependency]) -> Bool {
     dependencies.contains(where: \.isRemote)
+  }
+
+  /// What a render copy still asks for: libraries the app does not carry, by name, and
+  /// whether there is anything else.
+  public static func missingContent(in render: String) -> MissingContent {
+    let remote = scan(render).filter(\.isRemote)
+    return MissingContent(
+      libraries: Set(remote.compactMap(\.library)),
+      hasOther: remote.contains { $0.library == nil })
   }
 
   // MARK: - Helpers

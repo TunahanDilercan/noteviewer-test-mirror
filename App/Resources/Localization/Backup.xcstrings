@@ -1,0 +1,5022 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "added" : {
+      "comment" : "Result of restoring. %lld is how many notes were added.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notas bygevoeg: %lld"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "የተጨመሩ ማስታወሻዎች፦ %lld"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ملاحظات أُضيفت: %lld"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Əlavə edilən qeydlər: %lld"
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Дададзена нататак: %lld"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Добавени бележки: %lld"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "যোগ করা নোট: %lld"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dodane bilješke: %lld"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notes afegides: %lld"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Přidané poznámky: %lld"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tilføjede noter: %lld"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hinzugefügte Notizen: %lld"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Σημειώσεις που προστέθηκαν: %lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notes added: %lld"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notas añadidas: %lld"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notas agregadas: %lld"
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lisatud märkmeid: %lld"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gehitutako oharrak: %lld"
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یادداشت‌های افزوده‌شده: %lld"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lisätyt muistiinpanot: %lld"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mga idinagdag na note: %lld"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notes ajoutées : %lld"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notes ajoutées : %lld"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notas engadidas: %lld"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ઉમેરેલી નોંધો: %lld"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "פתקים שנוספו: %lld"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "जोड़े गए नोट्स: %lld"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dodane bilješke: %lld"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hozzáadott jegyzetek: %lld"
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ավելացված նշումներ՝ %lld"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Catatan ditambahkan: %lld"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Glósum bætt við: %lld"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Note aggiunte: %lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "追加したノート：%lld"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "დამატებული ჩანაწერები: %lld"
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Қосылған жазбалар: %lld"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "កំណត់ចំណាំដែលបានបន្ថែម៖ %lld"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಸೇರಿಸಿದ ಟಿಪ್ಪಣಿಗಳು: %lld"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "추가된 노트: %lld"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ບັນທຶກທີ່ເພີ່ມ: %lld"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pridėta užrašų: %lld"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pievienotās piezīmes: %lld"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Додадени белешки: %lld"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ചേർത്ത കുറിപ്പുകൾ: %lld"
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Нэмсэн тэмдэглэл: %lld"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "जोडलेल्या नोट्स: %lld"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nota ditambah: %lld"
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ထည့်ပြီးသော မှတ်စု − %lld"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notater lagt til: %lld"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "थपिएका नोट: %lld"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notities toegevoegd: %lld"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଯୋଡ଼ାଯାଇଥିବା ନୋଟ୍: %lld"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਜੋੜੇ ਗਏ ਨੋਟ: %lld"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dodane notatki: %lld"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notas adicionadas: %lld"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notas adicionadas: %lld"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notițe adăugate: %lld"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Добавлено заметок: %lld"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "එක් කළ සටහන්: %lld"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pridané poznámky: %lld"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dodani zapiski: %lld"
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Shënime të shtuara: %lld"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Додате белешке: %lld"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tillagda anteckningar: %lld"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Madokezo yaliyoongezwa: %lld"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "சேர்க்கப்பட்ட குறிப்புகள்: %lld"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "చేర్చిన నోట్స్: %lld"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "โน้ตที่เพิ่ม: %lld"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Eklenen not: %lld"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Додано нотаток: %lld"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "شامل کیے گئے نوٹس: %lld"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Qo‘shilgan qaydlar: %lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ghi chú đã thêm: %lld"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "已添加的笔记：%lld"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "已加入的筆記：%lld"
+          }
+        }
+      }
+    },
+    "failed" : {
+      "comment" : "Result of a backup or of restoring. %lld is how many notes could not be read.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kon nie gelees word nie: %lld"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ሊነበቡ ያልቻሉ፦ %lld"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تعذرت قراءتها: %lld"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Oxuna bilməyən: %lld"
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Не ўдалося прачытаць: %lld"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Не можаха да се прочетат: %lld"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "পড়া যায়নি: %lld"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nije se moglo pročitati: %lld"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "No s’han pogut llegir: %lld"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nešlo přečíst: %lld"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kunne ikke læses: %lld"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nicht lesbar: %lld"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Δεν διαβάστηκαν: %lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couldn’t be read: %lld"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "No se pudieron leer: %lld"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "No se pudieron leer: %lld"
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ei saanud lugeda: %lld"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ezin izan dira irakurri: %lld"
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "خوانده نشدند: %lld"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ei voitu lukea: %lld"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hindi mabasa: %lld"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Illisibles : %lld"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Illisibles : %lld"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Non se puideron ler: %lld"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "વાંચી શકાઈ નહીં: %lld"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "לא ניתן היה לקרוא: %lld"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "पढ़े नहीं जा सके: %lld"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nije se moglo pročitati: %lld"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nem olvasható: %lld"
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Չհաջողվեց կարդալ՝ %lld"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tidak dapat dibaca: %lld"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ekki hægt að lesa: %lld"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Non leggibili: %lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "読み込めなかったノート：%lld"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ვერ წაიკითხა: %lld"
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Оқылмады: %lld"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "មិនអាចអានបាន៖ %lld"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಓದಲಾಗಲಿಲ್ಲ: %lld"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "읽을 수 없는 노트: %lld"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ອ່ານບໍ່ໄດ້: %lld"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nepavyko perskaityti: %lld"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nevarēja nolasīt: %lld"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Не можеа да се прочитаат: %lld"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "വായിക്കാനാകാത്തവ: %lld"
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Уншиж чадаагүй: %lld"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "वाचता आल्या नाहीत: %lld"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tidak dapat dibaca: %lld"
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ဖတ်၍မရပါ − %lld"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kunne ikke leses: %lld"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "पढ्न सकिएन: %lld"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Niet leesbaar: %lld"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ପଢ଼ିହେଲା ନାହିଁ: %lld"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਪੜ੍ਹੇ ਨਹੀਂ ਜਾ ਸਕੇ: %lld"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie udało się odczytać: %lld"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Não puderam ser lidas: %lld"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Não foi possível ler: %lld"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nu au putut fi citite: %lld"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Не удалось прочитать: %lld"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "කියවිය නොහැකි විය: %lld"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nedalo sa prečítať: %lld"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ni bilo mogoče prebrati: %lld"
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nuk u lexuan dot: %lld"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Није могло да се прочита: %lld"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gick inte att läsa: %lld"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hayakuweza kusomwa: %lld"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "படிக்க முடியாதவை: %lld"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "చదవలేకపోయినవి: %lld"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "อ่านไม่ได้: %lld"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Okunamayan: %lld"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Не вдалося прочитати: %lld"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پڑھے نہیں جا سکے: %lld"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "O‘qib bo‘lmadi: %lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Không đọc được: %lld"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "无法读取：%lld"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "無法讀取：%lld"
+          }
+        }
+      }
+    },
+    "kept" : {
+      "comment" : "Result of restoring. %lld is how many notes of the backup were on the device already.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Reeds hier: %lld"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ቀድሞ እዚህ ያሉ፦ %lld"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "موجودة هنا من قبل: %lld"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Artıq burada olan: %lld"
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ужо былі тут: %lld"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Вече бяха тук: %lld"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "আগে থেকেই এখানে: %lld"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Već su bile ovdje: %lld"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ja eren aquí: %lld"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Už tu byly: %lld"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Var her allerede: %lld"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bereits vorhanden: %lld"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Υπήρχαν ήδη εδώ: %lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Already here: %lld"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ya estaban aquí: %lld"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ya estaban aquí: %lld"
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Olid juba siin: %lld"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lehendik hemen: %lld"
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "از قبل اینجا بودند: %lld"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Olivat jo täällä: %lld"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nandito na: %lld"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Déjà présentes : %lld"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Déjà présentes : %lld"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Xa estaban aquí: %lld"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "પહેલેથી અહીં છે: %lld"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "כבר היו כאן: %lld"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "पहले से मौजूद: %lld"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Već su bile ovdje: %lld"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Már itt voltak: %lld"
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Արդեն այստեղ էին՝ %lld"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sudah ada di sini: %lld"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Voru hér fyrir: %lld"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Già presenti: %lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "すでにあるノート：%lld"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "უკვე აქ იყო: %lld"
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Осында бұрыннан бар: %lld"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "មាននៅទីនេះរួចហើយ៖ %lld"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಈಗಾಗಲೇ ಇಲ್ಲಿವೆ: %lld"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "이미 있는 노트: %lld"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ມີຢູ່ນີ້ແລ້ວ: %lld"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jau buvo čia: %lld"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jau bija šeit: %lld"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Веќе беа тука: %lld"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഇവിടെ ഉണ്ടായിരുന്നവ: %lld"
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Аль хэдийн энд байсан: %lld"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "आधीच इथे आहेत: %lld"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sudah ada di sini: %lld"
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ဤနေရာတွင် ရှိပြီးသား − %lld"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Var her allerede: %lld"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "पहिल्यै यहाँ थिए: %lld"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Al aanwezig: %lld"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ପୂର୍ବରୁ ଏଠାରେ ଅଛି: %lld"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਪਹਿਲਾਂ ਹੀ ਇੱਥੇ ਹਨ: %lld"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Już tu były: %lld"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Já estavam aqui: %lld"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Já estavam aqui: %lld"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Erau deja aici: %lld"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Уже были здесь: %lld"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "දැනටමත් මෙහි ඇත: %lld"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Už tu boli: %lld"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Že tukaj: %lld"
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ishin tashmë këtu: %lld"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Већ су биле овде: %lld"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fanns redan här: %lld"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tayari yapo hapa: %lld"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ஏற்கனவே உள்ளவை: %lld"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ఇప్పటికే ఉన్నవి: %lld"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "มีอยู่แล้ว: %lld"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zaten burada olan: %lld"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Уже були тут: %lld"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پہلے سے موجود: %lld"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Avvaldan shu yerda: %lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Đã có ở đây: %lld"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "已有的笔记：%lld"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "已有的筆記：%lld"
+          }
+        }
+      }
+    },
+    "makeAction" : {
+      "comment" : "Button: makes the backup file and opens the share sheet.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Rugsteun notas"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ማስታወሻዎችን ምትኬ አስቀምጥ"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "نسخ الملاحظات احتياطيًا"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Qeydlərin nüsxəsini çıxar"
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Стварыць копію нататак"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Архивиране на бележките"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "নোট ব্যাকআপ করুন"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Napravi kopiju bilješki"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fes una còpia de les notes"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zálohovat poznámky"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sikkerhedskopier noter"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notizen sichern"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Δημιουργία αντιγράφου"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back Up Notes"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hacer copia de las notas"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hacer copia de las notas"
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Varunda märkmed"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Egin oharren babeskopia"
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پشتیبان‌گیری از یادداشت‌ها"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Varmuuskopioi muistiinpanot"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I-back Up ang mga Note"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sauvegarder les notes"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sauvegarder les notes"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Facer copia das notas"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "નોંધોનો બૅકઅપ લો"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "גיבוי הפתקים"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "नोट्स का बैकअप लें"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Izradi kopiju bilješki"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jegyzetek mentése"
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Պատճենել նշումները"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Cadangkan Catatan"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Taka afrit af glósum"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Esegui backup delle note"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ノートをバックアップ"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ჩანაწერების ასლის შექმნა"
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Жазбалардың көшірмесін жасау"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "បម្រុងទុកកំណត់ចំណាំ"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಟಿಪ್ಪಣಿಗಳನ್ನು ಬ್ಯಾಕಪ್ ಮಾಡಿ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "노트 백업"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ສຳຮອງບັນທຶກ"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kurti užrašų kopiją"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dublēt piezīmes"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Направи копија од белешките"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "കുറിപ്പുകൾ ബാക്കപ്പ് ചെയ്യൂ"
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Тэмдэглэлээ нөөцлөх"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "नोट्सचा बॅकअप घ्या"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sandarkan Nota"
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "မှတ်စုများကို အရန်သိမ်းရန်"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sikkerhetskopier notater"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "नोटको ब्याकअप लिनुहोस्"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Maak reservekopie van notities"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ନୋଟ୍ ବ୍ୟାକଅପ୍ କରନ୍ତୁ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਨੋਟਾਂ ਦਾ ਬੈਕਅੱਪ ਲਓ"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Utwórz kopię notatek"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fazer Backup das Notas"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fazer cópia das notas"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Creați backup pentru notițe"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Создать копию заметок"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "සටහන් උපස්ථ කරන්න"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zálohovať poznámky"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Varnostno kopiraj zapiske"
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bëj kopje të shënimeve"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Направи копију бележака"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Säkerhetskopiera anteckningar"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hifadhi Nakala ya Madokezo"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "குறிப்புகளைக் காப்புப்பிரதி எடு"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "నోట్స్ బ్యాకప్ చేయండి"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "สำรองข้อมูลโน้ต"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notları Yedekle"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Створити копію нотаток"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "نوٹس کا بیک اپ لیں"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Qaydlardan nusxa olish"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sao lưu ghi chú"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "备份笔记"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "備份筆記"
+          }
+        }
+      }
+    },
+    "makeFailed" : {
+      "comment" : "Shown when the backup file could not be made.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Die rugsteun kon nie gemaak word nie. Kyk of jou toestel vry spasie het en probeer weer."
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ምትኬውን መፍጠር አልተቻለም። መሣሪያዎ ነፃ ቦታ እንዳለው ያረጋግጡና እንደገና ይሞክሩ።"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تعذر إنشاء النسخة الاحتياطية. تأكد من وجود مساحة فارغة على جهازك ثم أعد المحاولة."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nüsxə yaradıla bilmədi. Cihazda boş yer olduğunu yoxlayıb yenidən cəhd edin."
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Не ўдалося стварыць копію. Праверце, ці ёсць на прыладзе вольнае месца, і паўтарыце спробу."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Копието не можа да бъде създадено. Проверете дали има свободно място на устройството и опитайте отново."
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ব্যাকআপ তৈরি করা যায়নি। ডিভাইসে খালি জায়গা আছে কি না দেখে আবার চেষ্টা করুন।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopija nije napravljena. Provjerite ima li na uređaju slobodnog prostora i pokušajte ponovo."
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "No s’ha pogut fer la còpia. Comprova que el dispositiu tingui espai lliure i torna-ho a provar."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zálohu se nepodařilo vytvořit. Zkontrolujte, zda je v zařízení volné místo, a zkuste to znovu."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sikkerhedskopien kunne ikke laves. Kontrollér, at der er ledig plads på enheden, og prøv igen."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Das Backup konnte nicht erstellt werden. Prüfe, ob auf dem Gerät Speicherplatz frei ist, und versuche es erneut."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Δεν ήταν δυνατή η δημιουργία αντιγράφου. Ελέγξτε αν υπάρχει ελεύθερος χώρος στη συσκευή και δοκιμάστε ξανά."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The backup couldn’t be made. Check that your device has free space, then try again."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "No se pudo hacer la copia. Comprueba que haya espacio libre en el dispositivo e inténtalo de nuevo."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "No se pudo hacer la copia. Verifica que haya espacio libre en el dispositivo e inténtalo de nuevo."
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Varukoopiat ei saanud teha. Kontrolli, kas seadmes on vaba ruumi, ja proovi uuesti."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ezin izan da babeskopia egin. Egiaztatu gailuan leku librea dagoela eta saiatu berriro."
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "نسخهٔ پشتیبان ساخته نشد. مطمئن شوید دستگاه فضای خالی دارد و دوباره امتحان کنید."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Varmuuskopiota ei voitu tehdä. Tarkista, että laitteessa on vapaata tilaa, ja yritä uudelleen."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hindi nagawa ang backup. Tiyaking may bakanteng espasyo ang device, pagkatapos ay subukan ulit."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "La sauvegarde n’a pas pu être créée. Vérifiez l’espace libre sur l’appareil, puis réessayez."
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "La sauvegarde n’a pas pu être créée. Vérifiez l’espace libre sur l’appareil, puis réessayez."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Non se puido facer a copia. Comproba que o dispositivo teña espazo libre e téntao de novo."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "બૅકઅપ બની શક્યો નહીં. ડિવાઇસમાં ખાલી જગ્યા છે કે નહીં તે જુઓ અને ફરી પ્રયાસ કરો."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "לא ניתן היה ליצור את הגיבוי. יש לוודא שיש מקום פנוי במכשיר ולנסות שוב."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "बैकअप नहीं बन सका। देखें कि डिवाइस में खाली जगह है, फिर दोबारा कोशिश करें।"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopija se nije mogla izraditi. Provjerite ima li na uređaju slobodnog prostora i pokušajte ponovno."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "A mentés nem sikerült. Ellenőrizze, van-e szabad hely az eszközön, majd próbálja újra."
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Չհաջողվեց ստեղծել պատճենը։ Ստուգեք՝ արդյոք սարքում ազատ տեղ կա, և նորից փորձեք։"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Cadangan tidak dapat dibuat. Pastikan perangkat memiliki ruang kosong, lalu coba lagi."
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ekki tókst að gera afritið. Athugaðu hvort laust pláss sé í tækinu og reyndu aftur."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Impossibile creare il backup. Controlla che ci sia spazio libero sul dispositivo, poi riprova."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "バックアップを作成できませんでした。デバイスの空き容量を確認してから、もう一度お試しください。"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ასლი ვერ შეიქმნა. შეამოწმეთ, არის თუ არა მოწყობილობაზე თავისუფალი ადგილი, და სცადეთ ხელახლა."
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Көшірме жасалмады. Құрылғыда бос орын бар екенін тексеріп, қайталап көріңіз."
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "មិនអាចបម្រុងទុកបានទេ។ សូមពិនិត្យមើលថាឧបករណ៍មានទំហំទំនេរ រួចព្យាយាមម្ដងទៀត។"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಬ್ಯಾಕಪ್ ಮಾಡಲಾಗಲಿಲ್ಲ. ಸಾಧನದಲ್ಲಿ ಖಾಲಿ ಜಾಗವಿದೆಯೇ ಎಂದು ನೋಡಿ, ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "백업을 만들 수 없습니다. 기기의 여유 공간을 확인한 후 다시 시도하세요."
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ສ້າງໄຟລ໌ສຳຮອງບໍ່ໄດ້. ກວດເບິ່ງວ່າອຸປະກອນມີພື້ນທີ່ຫວ່າງ ແລ້ວລອງໃໝ່."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nepavyko sukurti kopijos. Patikrinkite, ar įrenginyje yra laisvos vietos, ir bandykite dar kartą."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dublējumu neizdevās izveidot. Pārbaudiet, vai ierīcē ir brīva vieta, un mēģiniet vēlreiz."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Копијата не можеше да се направи. Проверете дали уредот има слободен простор и обидете се повторно."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ബാക്കപ്പ് ഉണ്ടാക്കാനായില്ല. ഉപകരണത്തിൽ ഒഴിഞ്ഞ സ്ഥലമുണ്ടോ എന്നു നോക്കി വീണ്ടും ശ്രമിക്കൂ."
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Нөөц хуулбар үүсгэж чадсангүй. Төхөөрөмжид сул зай байгаа эсэхийг шалгаад дахин оролдоно уу."
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "बॅकअप तयार करता आला नाही. डिव्हाइसवर मोकळी जागा आहे का ते पाहा आणि पुन्हा प्रयत्न करा."
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sandaran tidak dapat dibuat. Pastikan peranti anda mempunyai ruang kosong, kemudian cuba lagi."
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "အရန်မသိမ်းနိုင်ပါ။ စက်တွင် နေရာလွတ်ရှိမရှိ စစ်ပြီး ထပ်စမ်းကြည့်ပါ။"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sikkerhetskopien kunne ikke lages. Sjekk at enheten har ledig plass, og prøv igjen."
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ब्याकअप बनाउन सकिएन। डिभाइसमा खाली ठाउँ छ कि छैन हेरेर फेरि प्रयास गर्नुहोस्।"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "De reservekopie kon niet worden gemaakt. Controleer of er ruimte vrij is op je apparaat en probeer het opnieuw."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ବ୍ୟାକଅପ୍ କରିହେଲା ନାହିଁ। ଡିଭାଇସରେ ଖାଲି ସ୍ଥାନ ଅଛି କି ନାହିଁ ଦେଖି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਬੈਕਅੱਪ ਨਹੀਂ ਬਣ ਸਕਿਆ। ਦੇਖੋ ਕਿ ਡੀਵਾਈਸ ਵਿੱਚ ਖਾਲੀ ਥਾਂ ਹੈ, ਫਿਰ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie udało się utworzyć kopii. Sprawdź, czy na urządzeniu jest wolne miejsce, i spróbuj ponownie."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Não foi possível fazer o backup. Verifique se há espaço livre no dispositivo e tente novamente."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Não foi possível fazer a cópia. Verifique se há espaço livre no dispositivo e tente novamente."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Backupul nu a putut fi creat. Verificați dacă dispozitivul are spațiu liber, apoi încercați din nou."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Не удалось создать копию. Проверьте, есть ли на устройстве свободное место, и повторите попытку."
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "උපස්ථය සෑදිය නොහැකි විය. උපාංගයේ ඉඩ තිබේදැයි බලා නැවත උත්සාහ කරන්න."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zálohu sa nepodarilo vytvoriť. Skontrolujte, či je v zariadení voľné miesto, a skúste to znova."
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopije ni bilo mogoče ustvariti. Preverite, ali je v napravi dovolj prostora, in poskusite znova."
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopja rezervë nuk u krijua dot. Kontrollo nëse pajisja ka hapësirë të lirë dhe provo përsëri."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Копија није направљена. Проверите да ли на уређају има слободног простора и покушајте поново."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Säkerhetskopian kunde inte skapas. Kontrollera att enheten har ledigt utrymme och försök igen."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nakala rudufu haikuweza kutengenezwa. Hakikisha kifaa kina nafasi, kisha ujaribu tena."
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "காப்புப்பிரதியை உருவாக்க முடியவில்லை. சாதனத்தில் காலி இடம் உள்ளதா எனப் பார்த்து மீண்டும் முயலவும்."
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "బ్యాకప్ చేయడం కుదరలేదు. పరికరంలో ఖాళీ స్థలం ఉందో లేదో చూసి మళ్లీ ప్రయత్నించండి."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ไม่สามารถสำรองข้อมูลได้ ตรวจสอบว่าอุปกรณ์มีพื้นที่ว่าง แล้วลองอีกครั้ง"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Yedek oluşturulamadı. Aygıtında boş alan olduğundan emin olup yeniden dene."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Не вдалося створити копію. Перевірте, чи є на пристрої вільне місце, і спробуйте ще раз."
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "بیک اپ نہیں بن سکا۔ دیکھیں کہ ڈیوائس میں خالی جگہ ہے، پھر دوبارہ کوشش کریں۔"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nusxa yaratilmadi. Qurilmada bo‘sh joy borligini tekshirib, qayta urinib ko‘ring."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Không thể tạo bản sao lưu. Hãy kiểm tra dung lượng trống trên thiết bị rồi thử lại."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "无法创建备份。请确认设备有可用空间，然后重试。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "無法製作備份。請確認裝置有可用空間，然後再試一次。"
+          }
+        }
+      }
+    },
+    "message" : {
+      "comment" : "Explains the backup. “Files” is Apple’s Files app.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Stoor jou notas, vouers en handskrif in een lêer. Hou dit in Files of stuur dit na jou ander toestel."
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ማስታወሻዎችዎን፣ አቃፊዎችዎን እና የእጅ ጽሑፍዎን በአንድ ፋይል ያስቀምጡ። በFiles መተግበሪያ ውስጥ ያቆዩት ወይም ወደ ሌላ መሣሪያዎ ይላኩት።"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "احفظ ملاحظاتك ومجلداتك وكتابتك بخط اليد في ملف واحد. احتفظ به في تطبيق الملفات أو أرسله إلى جهازك الآخر."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Qeydlərinizi, qovluqlarınızı və əl yazınızı bir faylda saxlayın. Onu Fayllar tətbiqində saxlayın və ya digər cihazınıza göndərin."
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Захавайце нататкі, папкі і рукапісны тэкст у адным файле. Трымайце яго ў «Файлах» або адпраўце на іншую прыладу."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Запазете бележките, папките и ръкописния текст в един файл. Дръжте го във „Файлове“ или го изпратете на другото си устройство."
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "আপনার নোট, ফোল্ডার ও হাতের লেখা একটি ফাইলে রাখুন। ফাইলটি Files অ্যাপে রাখুন বা আপনার অন্য ডিভাইসে পাঠান।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sačuvajte bilješke, foldere i rukopis u jednom fajlu. Čuvajte ga u aplikaciji Files ili ga pošaljite na drugi uređaj."
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Desa les notes, les carpetes i l’escriptura a mà en un sol fitxer. Guarda’l a Fitxers o envia’l a l’altre dispositiu."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Uložte poznámky, složky a rukopis do jednoho souboru. Uchovejte ho v aplikaci Soubory nebo ho pošlete na své druhé zařízení."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gem dine noter, mapper og din håndskrift i ét arkiv. Opbevar det i Arkiver, eller send det til din anden enhed."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sichere deine Notizen, Ordner und Handschrift in einer Datei. Bewahre sie in „Dateien“ auf oder sende sie an dein anderes Gerät."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Αποθηκεύστε σημειώσεις, φακέλους και χειρόγραφα σε ένα αρχείο. Κρατήστε το στα Αρχεία ή στείλτε το στην άλλη συσκευή σας."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save your notes, folders and handwriting in one file. Keep it in Files or send it to your other device."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Guarda tus notas, carpetas y escritura a mano en un solo archivo. Consérvalo en Archivos o envíalo a tu otro dispositivo."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Guarda tus notas, carpetas y escritura a mano en un solo archivo. Consérvalo en Archivos o envíalo a tu otro dispositivo."
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Salvesta märkmed, kaustad ja käsikiri ühte faili. Hoia seda rakenduses Failid või saada oma teise seadmesse."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gorde oharrak, karpetak eta eskuz idatzitakoa fitxategi bakarrean. Eduki Fitxategiak aplikazioan edo bidali beste gailura."
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یادداشت‌ها، پوشه‌ها و دست‌نوشته‌هایتان را در یک فایل ذخیره کنید. آن را در برنامهٔ فایل‌ها نگه دارید یا به دستگاه دیگرتان بفرستید."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tallenna muistiinpanot, kansiot ja käsinkirjoitus yhteen tiedostoon. Säilytä sitä Tiedostot-apissa tai lähetä se toiselle laitteellesi."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I-save sa isang file ang iyong mga note, folder at sulat-kamay. Itago ito sa Files o ipadala sa iba mong device."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Enregistrez vos notes, vos dossiers et votre écriture dans un seul fichier. Gardez-le dans Fichiers ou envoyez-le à votre autre appareil."
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Enregistrez vos notes, vos dossiers et votre écriture dans un seul fichier. Gardez-le dans Fichiers ou envoyez-le à votre autre appareil."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Garda as notas, os cartafoles e a escritura a man nun só ficheiro. Consérvao en Ficheiros ou envíao ao teu outro dispositivo."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "તમારી નોંધો, ફોલ્ડર અને હસ્તલેખન એક ફાઇલમાં સાચવો. તેને Files ઍપમાં રાખો અથવા તમારા બીજા ડિવાઇસ પર મોકલો."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "שמירת הפתקים, התיקיות וכתב היד בקובץ אחד. אפשר להשאיר אותו ב״קבצים״ או לשלוח אותו למכשיר אחר."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "अपने नोट्स, फ़ोल्डर और लिखावट एक फ़ाइल में सहेजें। इसे Files ऐप में रखें या अपने दूसरे डिवाइस पर भेजें।"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Spremite bilješke, mape i rukopis u jednu datoteku. Čuvajte je u aplikaciji Datoteke ili je pošaljite na drugi uređaj."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mentse a jegyzeteit, mappáit és kézírását egyetlen fájlba. Tartsa a Fájlok appban, vagy küldje át a másik eszközére."
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Պահեք ձեր նշումները, պանակները և ձեռագիրը մեկ ֆայլում։ Պահեք այն Files հավելվածում կամ ուղարկեք ձեր մյուս սարքին։"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Simpan catatan, folder, dan tulisan tanganmu dalam satu file. Simpan di File atau kirim ke perangkatmu yang lain."
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vistaðu glósur, möppur og handskrift í einni skrá. Geymdu hana í Files eða sendu hana í hitt tækið þitt."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Salva note, cartelle e scrittura a mano in un unico file. Conservalo in File o invialo all’altro tuo dispositivo."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ノート、フォルダ、手書きを1つのファイルに保存します。「ファイル」アプリに保管するか、別のデバイスに送信できます。"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "შეინახეთ ჩანაწერები, საქაღალდეები და ხელნაწერი ერთ ფაილში. დატოვეთ ის Files აპში ან გაგზავნეთ სხვა მოწყობილობაზე."
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Жазбаларыңызды, қалталарыңызды және қолжазбаңызды бір файлға сақтаңыз. Оны «Файлдар» қолданбасында ұстаңыз немесе басқа құрылғыңызға жіберіңіз."
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "រក្សាទុកកំណត់ចំណាំ ថត និងអក្សរដៃរបស់អ្នកក្នុងឯកសារតែមួយ។ ទុកវាក្នុងកម្មវិធី Files ឬផ្ញើវាទៅឧបករណ៍ផ្សេងទៀតរបស់អ្នក។"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ನಿಮ್ಮ ಟಿಪ್ಪಣಿಗಳು, ಫೋಲ್ಡರ್‌ಗಳು ಮತ್ತು ಕೈಬರಹವನ್ನು ಒಂದೇ ಫೈಲ್‌ನಲ್ಲಿ ಉಳಿಸಿ. ಅದನ್ನು Files ಆ್ಯಪ್‌ನಲ್ಲಿ ಇಡಿ ಅಥವಾ ನಿಮ್ಮ ಇನ್ನೊಂದು ಸಾಧನಕ್ಕೆ ಕಳುಹಿಸಿ."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "노트, 폴더, 손글씨를 파일 하나에 저장합니다. ‘파일’ 앱에 보관하거나 다른 기기로 보내세요."
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ເກັບບັນທຶກ, ໂຟນເດີ ແລະ ລາຍມືຂອງທ່ານໄວ້ໃນໄຟລ໌ດຽວ. ເກັບມັນໄວ້ໃນແອັບ Files ຫຼື ສົ່ງໄປອຸປະກອນອື່ນຂອງທ່ານ."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Išsaugokite užrašus, aplankus ir ranka rašytą tekstą viename faile. Laikykite jį programoje „Failai“ arba siųskite į kitą įrenginį."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Saglabājiet piezīmes, mapes un rokrakstu vienā failā. Glabājiet to lietotnē Faili vai nosūtiet uz citu savu ierīci."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Зачувајте ги белешките, папките и ракописот во една датотека. Чувајте ја во „Датотеки“ или испратете ја на другиот уред."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "നിങ്ങളുടെ കുറിപ്പുകളും ഫോൾഡറുകളും കൈയെഴുത്തും ഒരൊറ്റ ഫയലിൽ സൂക്ഷിക്കുക. അത് Files ആപ്പിൽ വയ്ക്കുക, അല്ലെങ്കിൽ മറ്റൊരു ഉപകരണത്തിലേക്ക് അയയ്ക്കുക."
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Тэмдэглэл, хавтас, гар бичмэлээ нэг файлд хадгал. Түүнийг Files аппад хадгалах эсвэл нөгөө төхөөрөмж рүүгээ илгээгээрэй."
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "तुमच्या नोट्स, फोल्डर आणि हस्ताक्षर एका फाइलमध्ये जतन करा. ती Files ॲपमध्ये ठेवा किंवा तुमच्या दुसऱ्या डिव्हाइसवर पाठवा."
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Simpan nota, folder dan tulisan tangan anda dalam satu fail. Simpan dalam app Fail atau hantar ke peranti anda yang lain."
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "သင့်မှတ်စု၊ ဖိုင်တွဲနှင့် လက်ရေးများကို ဖိုင်တစ်ခုတည်းတွင် သိမ်းပါ။ Files အက်ပ်တွင် ထားပါ သို့မဟုတ် သင့်အခြားစက်သို့ ပို့ပါ။"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lagre notatene, mappene og håndskriften din i én fil. Ha den i Filer eller send den til den andre enheten din."
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "आफ्ना नोट, फोल्डर र हस्तलेखन एउटै फाइलमा सुरक्षित गर्नुहोस्। यसलाई Files एपमा राख्नुहोस् वा आफ्नो अर्को डिभाइसमा पठाउनुहोस्।"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bewaar je notities, mappen en handschrift in één bestand. Zet het in Bestanden of stuur het naar je andere apparaat."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଆପଣଙ୍କ ନୋଟ୍, ଫୋଲ୍ଡର୍ ଏବଂ ହସ୍ତାକ୍ଷର ଗୋଟିଏ ଫାଇଲରେ ରଖନ୍ତୁ। ଏହାକୁ Files ଆପରେ ରଖନ୍ତୁ କିମ୍ବା ଆପଣଙ୍କ ଅନ୍ୟ ଡିଭାଇସକୁ ପଠାନ୍ତୁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਆਪਣੇ ਨੋਟ, ਫ਼ੋਲਡਰ ਅਤੇ ਲਿਖਾਈ ਇੱਕ ਫ਼ਾਈਲ ਵਿੱਚ ਰੱਖੋ। ਇਸ ਨੂੰ Files ਐਪ ਵਿੱਚ ਰੱਖੋ ਜਾਂ ਆਪਣੇ ਦੂਜੇ ਡੀਵਾਈਸ ’ਤੇ ਭੇਜੋ।"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zapisz notatki, foldery i pismo odręczne w jednym pliku. Zachowaj go w aplikacji Pliki lub wyślij na drugie urządzenie."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Salve suas notas, pastas e escrita à mão em um só arquivo. Guarde-o no app Arquivos ou envie para seu outro dispositivo."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Guarde as notas, as pastas e a escrita à mão num só ficheiro. Mantenha-o em Ficheiros ou envie-o para o seu outro dispositivo."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Salvați notițele, dosarele și scrisul de mână într-un singur fișier. Păstrați-l în Fișiere sau trimiteți-l pe celălalt dispozitiv."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сохраните заметки, папки и рукописный текст в одном файле. Храните его в приложении «Файлы» или отправьте на другое устройство."
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ඔබේ සටහන්, ෆෝල්ඩර සහ අත් අකුරු එක් ගොනුවක සුරකින්න. එය Files යෙදුමේ තබා ගන්න, නැතහොත් ඔබේ අනෙක් උපාංගයට යවන්න."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Uložte poznámky, priečinky a rukopis do jedného súboru. Uchovajte ho v aplikácii Súbory alebo ho pošlite na svoje druhé zariadenie."
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Shranite zapiske, mape in rokopis v eno datoteko. Hranite jo v aplikaciji Datoteke ali jo pošljite v drugo napravo."
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ruaj shënimet, dosjet dhe shkrimin e dorës në një skedar të vetëm. Mbaje te Files ose dërgoje te pajisja jote tjetër."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сачувајте белешке, фасцикле и рукопис у једној датотеци. Чувајте је у апликацији Датотеке или је пошаљите на други уређај."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Spara dina anteckningar, mappar och din handskrift i en enda fil. Ha den i Filer eller skicka den till din andra enhet."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hifadhi madokezo, folda na mwandiko wako katika faili moja. Iweke kwenye programu ya Faili au uitume kwenye kifaa chako kingine."
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "உங்கள் குறிப்புகள், கோப்புறைகள், கையெழுத்து அனைத்தையும் ஒரே கோப்பில் சேமிக்கவும். அதை Files ஆப்பில் வைக்கவும் அல்லது உங்கள் மற்ற சாதனத்திற்கு அனுப்பவும்."
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "మీ నోట్స్, ఫోల్డర్‌లు, చేతిరాతను ఒకే ఫైల్‌లో సేవ్ చేయండి. దాన్ని Files యాప్‌లో ఉంచండి లేదా మీ మరో పరికరానికి పంపండి."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "บันทึกโน้ต โฟลเดอร์ และลายมือของคุณไว้ในไฟล์เดียว เก็บไว้ในแอปไฟล์หรือส่งไปยังอุปกรณ์อีกเครื่องของคุณ"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Notlarını, klasörlerini ve el yazını tek dosyada sakla. Dosyalar’da tut veya diğer aygıtına gönder."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Збережіть нотатки, папки й рукописний текст в одному файлі. Зберігайте його в «Файлах» або надішліть на інший пристрій."
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اپنے نوٹس، فولڈر اور ہاتھ کی لکھائی ایک فائل میں محفوظ کریں۔ اسے Files ایپ میں رکھیں یا اپنے دوسرے ڈیوائس پر بھیجیں۔"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Qaydlar, jildlar va qo‘lyozmangizni bitta faylda saqlang. Uni Fayllar ilovasida saqlang yoki boshqa qurilmangizga yuboring."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lưu ghi chú, thư mục và chữ viết tay vào một tệp. Giữ tệp trong ứng dụng Tệp hoặc gửi sang thiết bị khác của bạn."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "将笔记、文件夹和手写内容保存在一个文件中。你可以把它存到“文件”App，或发送到另一台设备。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "將筆記、檔案夾和手寫內容儲存在一個檔案中。你可以把它放在「檔案」App，或傳送到另一部裝置。"
+          }
+        }
+      }
+    },
+    "notABackup" : {
+      "comment" : "Shown when the chosen file cannot be restored.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hierdie lêer is nie ’n rugsteun van hierdie app nie, of dit is beskadig."
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ይህ ፋይል የዚህ መተግበሪያ ምትኬ አይደለም ወይም ተበላሽቷል።"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "هذا الملف ليس نسخة احتياطية من هذا التطبيق، أو أنه تالف."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu fayl bu tətbiqin nüsxəsi deyil və ya zədələnib."
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Гэты файл не з’яўляецца копіяй з гэтай праграмы або пашкоджаны."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Този файл не е копие от това приложение или е повреден."
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "এই ফাইলটি এই অ্যাপের ব্যাকআপ নয়, অথবা এটি নষ্ট হয়ে গেছে।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ovaj fajl nije kopija iz ove aplikacije ili je oštećen."
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aquest fitxer no és una còpia d’aquesta app o està malmès."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tento soubor není záloha z této aplikace, nebo je poškozený."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Arkivet er ikke en sikkerhedskopi fra denne app, eller det er beskadiget."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Diese Datei ist kein Backup dieser App oder sie ist beschädigt."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Αυτό το αρχείο δεν είναι αντίγραφο αυτής της εφαρμογής ή έχει καταστραφεί."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This file isn’t a backup from this app, or it’s damaged."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Este archivo no es una copia de esta app o está dañado."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Este archivo no es una copia de esta app o está dañado."
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "See fail pole selle rakenduse varukoopia või on rikutud."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fitxategi hau ez da aplikazio honen babeskopia bat, edo hondatuta dago."
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "این فایل نسخهٔ پشتیبان این برنامه نیست یا آسیب دیده است."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tämä tiedosto ei ole tämän apin varmuuskopio tai se on vioittunut."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hindi backup ng app na ito ang file, o sira ito."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ce fichier n’est pas une sauvegarde de cette app, ou il est endommagé."
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ce fichier n’est pas une sauvegarde de cette app, ou il est endommagé."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Este ficheiro non é unha copia desta app ou está danado."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "આ ફાઇલ આ ઍપનો બૅકઅપ નથી અથવા બગડી ગઈ છે."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "הקובץ הזה אינו גיבוי של היישום הזה, או שהוא פגום."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "यह फ़ाइल इस ऐप का बैकअप नहीं है या ख़राब हो गई है।"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ova datoteka nije kopija iz ove aplikacije ili je oštećena."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ez a fájl nem ennek az appnak a mentése, vagy megsérült."
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Այս ֆայլը այս հավելվածի պատճեն չէ կամ վնասված է։"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "File ini bukan cadangan dari app ini, atau sudah rusak."
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Þessi skrá er ekki afrit úr þessu forriti eða hún er skemmd."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Questo file non è un backup di quest’app oppure è danneggiato."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "このファイルはこのアプリのバックアップではないか、破損しています。"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ეს ფაილი ამ აპის ასლი არ არის ან დაზიანებულია."
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Бұл файл осы қолданбаның көшірмесі емес немесе зақымдалған."
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ឯកសារនេះមិនមែនជាឯកសារបម្រុងទុករបស់កម្មវិធីនេះទេ ឬវាខូច។"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಈ ಫೈಲ್ ಈ ಆ್ಯಪ್‌ನ ಬ್ಯಾಕಪ್ ಅಲ್ಲ ಅಥವಾ ಹಾಳಾಗಿದೆ."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "이 파일은 이 앱의 백업이 아니거나 손상되었습니다."
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ໄຟລ໌ນີ້ບໍ່ແມ່ນໄຟລ໌ສຳຮອງຂອງແອັບນີ້ ຫຼື ເສຍຫາຍ."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Šis failas nėra šios programos kopija arba yra sugadintas."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Šis fails nav šīs lietotnes dublējums, vai arī tas ir bojāts."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Оваа датотека не е копија од оваа апликација или е оштетена."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഈ ഫയൽ ഈ ആപ്പിന്റെ ബാക്കപ്പ് അല്ല, അല്ലെങ്കിൽ കേടായതാണ്."
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Энэ файл нь энэ аппын нөөц хуулбар биш эсвэл гэмтсэн байна."
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ही फाइल या ॲपचा बॅकअप नाही किंवा ती खराब झाली आहे."
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fail ini bukan sandaran daripada app ini atau sudah rosak."
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ဤဖိုင်သည် ဤအက်ပ်၏ အရန်ဖိုင် မဟုတ်ပါ သို့မဟုတ် ပျက်စီးနေသည်။"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Denne filen er ikke en sikkerhetskopi fra denne appen, eller den er skadet."
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "यो फाइल यस एपको ब्याकअप होइन वा बिग्रिएको छ।"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dit bestand is geen reservekopie van deze app, of het is beschadigd."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଏହି ଫାଇଲ୍ ଏହି ଆପର ବ୍ୟାକଅପ୍ ନୁହେଁ କିମ୍ବା ନଷ୍ଟ ହୋଇଯାଇଛି।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਇਹ ਫ਼ਾਈਲ ਇਸ ਐਪ ਦਾ ਬੈਕਅੱਪ ਨਹੀਂ ਹੈ ਜਾਂ ਖ਼ਰਾਬ ਹੋ ਗਈ ਹੈ।"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ten plik nie jest kopią z tej aplikacji lub jest uszkodzony."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Este arquivo não é um backup deste app ou está danificado."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Este ficheiro não é uma cópia desta app ou está danificado."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Acest fișier nu este un backup al acestei aplicații sau este deteriorat."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Этот файл не является копией из этого приложения или повреждён."
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "මෙම ගොනුව මෙම යෙදුමේ උපස්ථයක් නොවේ, නැතහොත් හානි වී ඇත."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tento súbor nie je záloha z tejto aplikácie alebo je poškodený."
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ta datoteka ni kopija iz te aplikacije ali pa je poškodovana."
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ky skedar nuk është kopje rezervë e këtij aplikacioni ose është i dëmtuar."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ова датотека није копија из ове апликације или је оштећена."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Filen är inte en säkerhetskopia från den här appen, eller så är den skadad."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Faili hii si nakala rudufu ya programu hii, au imeharibika."
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "இந்தக் கோப்பு இந்த ஆப்பின் காப்புப்பிரதி அல்ல அல்லது சேதமடைந்துள்ளது."
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ఈ ఫైల్ ఈ యాప్ బ్యాకప్ కాదు లేదా పాడైంది."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ไฟล์นี้ไม่ใช่ข้อมูลสำรองของแอปนี้ หรือไฟล์เสียหาย"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu dosya bu uygulamanın yedeği değil veya bozulmuş."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Цей файл не є копією з цієї програми або його пошкоджено."
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یہ فائل اس ایپ کا بیک اپ نہیں ہے یا خراب ہو چکی ہے۔"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu fayl shu ilovaning nusxasi emas yoki shikastlangan."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tệp này không phải bản sao lưu của ứng dụng này hoặc đã bị hỏng."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "此文件不是本 App 的备份，或者已损坏。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "此檔案不是本 App 的備份，或已損毀。"
+          }
+        }
+      }
+    },
+    "restoreAction" : {
+      "comment" : "Button: asks for a backup file and adds its notes.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Herstel rugsteun"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ምትኬን መልስ"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "استعادة نسخة احتياطية"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nüsxəni bərpa et"
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Аднавіць з копіі"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Възстановяване от копие"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ব্যাকআপ ফিরিয়ে আনুন"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vrati iz kopije"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Restaura la còpia"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obnovit ze zálohy"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gendan sikkerhedskopi"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Backup wiederherstellen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Επαναφορά αντιγράφου"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore Backup"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Restaurar copia"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Restaurar copia"
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Taasta varukoopia"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Leheneratu babeskopia"
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "بازیابی نسخهٔ پشتیبان"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Palauta varmuuskopio"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "I-restore ang Backup"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Restaurer une sauvegarde"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Restaurer une sauvegarde"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Restaurar copia"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "બૅકઅપ રિસ્ટોર કરો"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "שחזור גיבוי"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "बैकअप रीस्टोर करें"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vrati iz kopije"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Visszaállítás mentésből"
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Վերականգնել պատճենից"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pulihkan Cadangan"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Endurheimta afrit"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ripristina backup"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "バックアップを復元"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ასლიდან აღდგენა"
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Көшірмені қалпына келтіру"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ស្ដារឯកសារបម្រុងទុក"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಬ್ಯಾಕಪ್ ಮರುಸ್ಥಾಪಿಸಿ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "백업 복원"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ກູ້ຄືນໄຟລ໌ສຳຮອງ"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Atkurti iš kopijos"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Atjaunot no dublējuma"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Врати од копија"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ബാക്കപ്പ് പുനഃസ്ഥാപിക്കൂ"
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Нөөцөөс сэргээх"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "बॅकअप रिस्टोअर करा"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pulihkan Sandaran"
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "အရန်ဖိုင်မှ ပြန်ယူရန်"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gjenopprett sikkerhetskopi"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ब्याकअप फिर्ता ल्याउनुहोस्"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zet reservekopie terug"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ବ୍ୟାକଅପ୍ ଫେରାଇ ଆଣନ୍ତୁ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਬੈਕਅੱਪ ਰੀਸਟੋਰ ਕਰੋ"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Odtwórz kopię"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Restaurar Backup"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Restaurar cópia"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Restaurați din backup"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Восстановить из копии"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "උපස්ථය ප්‍රතිසාධනය කරන්න"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obnoviť zo zálohy"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obnovi iz kopije"
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Rikthe kopjen rezervë"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Врати из копије"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Återskapa säkerhetskopia"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Rejesha Nakala Rudufu"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "காப்புப்பிரதியை மீட்டெடு"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "బ్యాకప్‌ను పునరుద్ధరించండి"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "กู้คืนข้อมูลสำรอง"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Yedeği Geri Yükle"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Відновити з копії"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "بیک اپ بحال کریں"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nusxani tiklash"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Khôi phục bản sao lưu"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "恢复备份"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "回復備份"
+          }
+        }
+      }
+    },
+    "restoreMessage" : {
+      "comment" : "Under the restore button: nothing on the device is replaced.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Herstel voeg die notas by wat ontbreek. Notas wat reeds hier is, verander nie."
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "መመለስ የጎደሉትን ማስታወሻዎች ይጨምራል። እዚህ ያሉት አይቀየሩም።"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تضيف الاستعادة الملاحظات الناقصة. أما الملاحظات الموجودة هنا فلا تتغير."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bərpa zamanı çatışmayan qeydlər əlavə olunur. Burada olan qeydlər dəyişmir."
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Пры аднаўленні дадаюцца нататкі, якіх не хапае. Тыя, што ўжо тут, не мяняюцца."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Възстановяването добавя липсващите бележки. Тези, които вече са тук, не се променят."
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ফিরিয়ে আনলে যে নোটগুলি নেই সেগুলি যোগ হয়। এখানে থাকা নোট বদলায় না।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vraćanje dodaje bilješke koje nedostaju. One koje su već ovdje ne mijenjaju se."
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "En restaurar s’afegeixen les notes que falten. Les que ja són aquí no canvien."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obnovení přidá chybějící poznámky. Ty, které už tu jsou, se nezmění."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gendannelse tilføjer de noter, der mangler. Noter, der allerede er her, ændres ikke."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Beim Wiederherstellen werden fehlende Notizen hinzugefügt. Vorhandene Notizen bleiben unverändert."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Η επαναφορά προσθέτει όσες σημειώσεις λείπουν. Όσες υπάρχουν ήδη εδώ δεν αλλάζουν."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restoring adds the notes that are missing. Notes already here aren’t changed."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Al restaurar se añaden las notas que faltan. Las que ya están aquí no cambian."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Al restaurar se agregan las notas que faltan. Las que ya están aquí no cambian."
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Taastamisel lisatakse puuduvad märkmed. Siin juba olevad märkmed ei muutu."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Leheneratzean falta diren oharrak gehitzen dira. Hemen daudenak ez dira aldatzen."
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "بازیابی، یادداشت‌هایی را که نیستند اضافه می‌کند. یادداشت‌های موجود تغییر نمی‌کنند."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Palautus lisää puuttuvat muistiinpanot. Täällä jo olevat eivät muutu."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Idinadagdag ng pag-restore ang mga note na wala rito. Hindi nababago ang mga nandito na."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "La restauration ajoute les notes manquantes. Celles déjà présentes ne sont pas modifiées."
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "La restauration ajoute les notes manquantes. Celles déjà présentes ne sont pas modifiées."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ao restaurar engádense as notas que faltan. As que xa están aquí non cambian."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "રિસ્ટોર કરવાથી ખૂટતી નોંધો ઉમેરાય છે. અહીં હોય એ નોંધો બદલાતી નથી."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "השחזור מוסיף את הפתקים החסרים. פתקים שכבר נמצאים כאן לא משתנים."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "रीस्टोर करने पर सिर्फ़ वे नोट्स जुड़ते हैं जो यहाँ नहीं हैं। मौजूद नोट्स नहीं बदलते।"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vraćanje dodaje bilješke koje nedostaju. One koje su već ovdje ne mijenjaju se."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "A visszaállítás hozzáadja a hiányzó jegyzeteket. A már itt lévők nem változnak."
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Վերականգնելիս ավելանում են պակասող նշումները։ Այստեղ եղածները չեն փոխվում։"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pemulihan menambahkan catatan yang belum ada. Catatan yang sudah ada tidak berubah."
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Endurheimt bætir við glósum sem vantar. Glósur sem eru hér nú þegar breytast ekki."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Il ripristino aggiunge le note mancanti. Quelle già presenti non cambiano."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "復元すると、足りないノートだけが追加されます。すでにあるノートは変更されません。"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "აღდგენისას ემატება ჩანაწერები, რომლებიც აკლია. აქ უკვე არსებული არ იცვლება."
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Қалпына келтіргенде жоқ жазбалар қосылады. Осында бар жазбалар өзгермейді."
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ការស្ដារនឹងបន្ថែមកំណត់ចំណាំដែលបាត់។ កំណត់ចំណាំដែលមាននៅទីនេះមិនផ្លាស់ប្ដូរទេ។"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಮರುಸ್ಥಾಪಿಸಿದಾಗ ಇಲ್ಲದ ಟಿಪ್ಪಣಿಗಳು ಸೇರುತ್ತವೆ. ಇಲ್ಲಿರುವ ಟಿಪ್ಪಣಿಗಳು ಬದಲಾಗುವುದಿಲ್ಲ."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "복원하면 없는 노트만 추가됩니다. 이미 있는 노트는 바뀌지 않습니다."
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ການກູ້ຄືນຈະເພີ່ມບັນທຶກທີ່ຂາດໄປ. ບັນທຶກທີ່ມີຢູ່ນີ້ແລ້ວຈະບໍ່ປ່ຽນແປງ."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Atkuriant pridedami trūkstami užrašai. Čia jau esantys užrašai nekeičiami."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Atjaunojot tiek pievienotas trūkstošās piezīmes. Šeit jau esošās netiek mainītas."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Враќањето ги додава белешките што недостасуваат. Оние што веќе се тука не се менуваат."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "പുനഃസ്ഥാപിക്കുമ്പോൾ ഇല്ലാത്ത കുറിപ്പുകൾ ചേർക്കും. ഇവിടെയുള്ള കുറിപ്പുകൾ മാറില്ല."
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сэргээхэд дутуу тэмдэглэлүүд нэмэгдэнэ. Энд байгаа тэмдэглэл өөрчлөгдөхгүй."
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "रिस्टोअर केल्यावर नसलेल्या नोट्स जोडल्या जातात. इथे असलेल्या नोट्स बदलत नाहीत."
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pemulihan menambah nota yang tiada. Nota yang sudah ada di sini tidak berubah."
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ပြန်ယူလျှင် မရှိသေးသော မှတ်စုများကို ထည့်ပေးသည်။ ဤနေရာရှိပြီးသား မှတ်စုများ မပြောင်းပါ။"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gjenoppretting legger til notatene som mangler. Notater som allerede er her, endres ikke."
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "फिर्ता ल्याउँदा नभएका नोट थपिन्छन्। यहाँ भएका नोट बदलिँदैनन्।"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bij het terugzetten worden ontbrekende notities toegevoegd. Notities die er al zijn, veranderen niet."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଫେରାଇ ଆଣିଲେ ନଥିବା ନୋଟ୍ ଯୋଡ଼ାଯାଏ। ଏଠାରେ ଥିବା ନୋଟ୍ ବଦଳେ ନାହିଁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਰੀਸਟੋਰ ਕਰਨ ’ਤੇ ਉਹ ਨੋਟ ਜੁੜਦੇ ਹਨ ਜੋ ਇੱਥੇ ਨਹੀਂ ਹਨ। ਇੱਥੇ ਮੌਜੂਦ ਨੋਟ ਨਹੀਂ ਬਦਲਦੇ।"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Odtwarzanie dodaje brakujące notatki. Te, które już tu są, się nie zmienią."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "A restauração adiciona as notas que faltam. As que já estão aqui não mudam."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "O restauro adiciona as notas em falta. As que já estão aqui não mudam."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Restaurarea adaugă notițele care lipsesc. Cele care sunt deja aici nu se schimbă."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "При восстановлении добавляются недостающие заметки. Те, что уже есть, не меняются."
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ප්‍රතිසාධනයෙන් අඩු සටහන් එක් වේ. දැනටමත් මෙහි ඇති සටහන් වෙනස් නොවේ."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obnovenie pridá chýbajúce poznámky. Tie, ktoré tu už sú, sa nezmenia."
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Obnovitev doda manjkajoče zapiske. Tisti, ki so že tukaj, se ne spremenijo."
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Rikthimi shton shënimet që mungojnë. Ato që janë tashmë këtu nuk ndryshojnë."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Враћање додаје белешке које недостају. Оне које су већ овде не мењају се."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Anteckningar som saknas läggs till. De som redan finns här ändras inte."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kurejesha huongeza madokezo yanayokosekana. Yaliyopo hapa hayabadiliki."
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "மீட்டெடுக்கும்போது இல்லாத குறிப்புகள் சேர்க்கப்படும். இங்கே உள்ள குறிப்புகள் மாறாது."
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "పునరుద్ధరిస్తే లేని నోట్స్ చేర్చబడతాయి. ఇక్కడ ఉన్న నోట్స్ మారవు."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "การกู้คืนจะเพิ่มโน้ตที่ขาดหายไป โน้ตที่มีอยู่แล้วจะไม่เปลี่ยนแปลง"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Geri yükleme, eksik notları ekler. Burada olan notlar değişmez."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Під час відновлення додаються відсутні нотатки. Ті, що вже тут, не змінюються."
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "بحال کرنے سے وہ نوٹس شامل ہوتے ہیں جو یہاں نہیں۔ موجود نوٹس نہیں بدلتے۔"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tiklashda yetishmayotgan qaydlar qo‘shiladi. Bu yerda bor qaydlar o‘zgarmaydi."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Khi khôi phục, các ghi chú còn thiếu được thêm vào. Ghi chú đã có ở đây không thay đổi."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "恢复时会添加缺少的笔记，已有的笔记不会改变。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "回復時會加入缺少的筆記，已有的筆記不會更動。"
+          }
+        }
+      }
+    },
+    "title" : {
+      "comment" : "Menu item and title of the sheet that saves all notes in one file and brings them back.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Rugsteun"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ምትኬ"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "نسخة احتياطية"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ehtiyat nüsxə"
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Рэзервовая копія"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Резервно копие"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ব্যাকআপ"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sigurnosna kopija"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Còpia de seguretat"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Záloha"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sikkerhedskopi"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Backup"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Αντίγραφο ασφαλείας"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copia de seguridad"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copia de seguridad"
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Varukoopia"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Babeskopia"
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "نسخهٔ پشتیبان"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Varmuuskopio"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Backup"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sauvegarde"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sauvegarde"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Copia de seguranza"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "બૅકઅપ"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "גיבוי"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "बैकअप"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sigurnosna kopija"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Biztonsági mentés"
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Պահուստային պատճեն"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Cadangan"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Öryggisafrit"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Backup"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "バックアップ"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "სარეზერვო ასლი"
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сақтық көшірме"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ឯកសារបម្រុងទុក"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಬ್ಯಾಕಪ್"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "백업"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ໄຟລ໌ສຳຮອງ"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Atsarginė kopija"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dublējums"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Резервна копија"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ബാക്കപ്പ്"
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Нөөц хуулбар"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "बॅकअप"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sandaran"
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "အရန်သိမ်းဆည်းမှု"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sikkerhetskopi"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ब्याकअप"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Reservekopie"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ବ୍ୟାକଅପ୍"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਬੈਕਅੱਪ"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopia zapasowa"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Backup"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Cópia de segurança"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Backup"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Резервная копия"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "උපස්ථය"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Záloha"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Varnostna kopija"
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kopje rezervë"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Резервна копија"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Säkerhetskopia"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nakala Rudufu"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "காப்புப்பிரதி"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "బ్యాకప్"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ข้อมูลสำรอง"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Yedek"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Резервна копія"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "بیک اپ"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zaxira nusxa"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bản sao lưu"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "备份"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "備份"
+          }
+        }
+      }
+    },
+    "withoutAnswers" : {
+      "comment" : "Result of a backup or of restoring. %lld is how many notes are there, but without the quiz answers that were saved in them.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sonder gestoorde antwoorde: %lld"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "የተቀመጡ መልሶች የሌሏቸው፦ %lld"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "بدون إجابات محفوظة: %lld"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Saxlanılmış cavabları olmayan: %lld"
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Без захаваных адказаў: %lld"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Без запазени отговори: %lld"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "সংরক্ষিত উত্তর ছাড়া: %lld"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bez sačuvanih odgovora: %lld"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sense respostes desades: %lld"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bez uložených odpovědí: %lld"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Uden gemte svar: %lld"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ohne gespeicherte Antworten: %lld"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Χωρίς αποθηκευμένες απαντήσεις: %lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Without saved answers: %lld"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sin respuestas guardadas: %lld"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sin respuestas guardadas: %lld"
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Salvestatud vastusteta: %lld"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gordetako erantzunik gabe: %lld"
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "بدون پاسخ‌های ذخیره‌شده: %lld"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ilman tallennettuja vastauksia: %lld"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Walang naka-save na sagot: %lld"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sans réponses enregistrées : %lld"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sans réponses enregistrées : %lld"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sen respostas gardadas: %lld"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "સાચવેલા જવાબો વિનાની: %lld"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ללא תשובות שמורות: %lld"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "बिना सहेजे गए जवाबों के: %lld"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bez spremljenih odgovora: %lld"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mentett válaszok nélkül: %lld"
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Առանց պահված պատասխանների՝ %lld"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tanpa jawaban tersimpan: %lld"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Án vistaðra svara: %lld"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Senza risposte salvate: %lld"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "保存された解答なし：%lld"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "შენახული პასუხების გარეშე: %lld"
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Сақталған жауаптары жоқ: %lld"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "គ្មានចម្លើយដែលបានរក្សាទុក៖ %lld"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಉಳಿಸಿದ ಉತ್ತರಗಳಿಲ್ಲದವು: %lld"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "저장된 답변 없음: %lld"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ບໍ່ມີຄຳຕອບທີ່ບັນທຶກໄວ້: %lld"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Be išsaugotų atsakymų: %lld"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bez saglabātām atbildēm: %lld"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Без зачувани одговори: %lld"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "സൂക്ഷിച്ച ഉത്തരങ്ങൾ ഇല്ലാത്തവ: %lld"
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Хадгалсан хариултгүй: %lld"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "जतन केलेल्या उत्तरांशिवाय: %lld"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tanpa jawapan yang disimpan: %lld"
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "သိမ်းထားသော အဖြေ မပါသည်များ − %lld"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Uten lagrede svar: %lld"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "सुरक्षित उत्तर बिना: %lld"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zonder bewaarde antwoorden: %lld"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ସଂରକ୍ଷିତ ଉତ୍ତର ବିନା: %lld"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਸੰਭਾਲੇ ਜਵਾਬਾਂ ਤੋਂ ਬਿਨਾਂ: %lld"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bez zapisanych odpowiedzi: %lld"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sem respostas salvas: %lld"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sem respostas guardadas: %lld"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Fără răspunsuri salvate: %lld"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Без сохранённых ответов: %lld"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "සුරැකි පිළිතුරු නැති: %lld"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bez uložených odpovedí: %lld"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Brez shranjenih odgovorov: %lld"
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pa përgjigje të ruajtura: %lld"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Без сачуваних одговора: %lld"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Utan sparade svar: %lld"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bila majibu yaliyohifadhiwa: %lld"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "சேமித்த பதில்கள் இல்லாதவை: %lld"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "సేవ్ చేసిన సమాధానాలు లేనివి: %lld"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ไม่มีคำตอบที่บันทึกไว้: %lld"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kayıtlı cevapları olmayan: %lld"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Без збережених відповідей: %lld"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "محفوظ جوابات کے بغیر: %lld"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Saqlangan javoblarsiz: %lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Không có câu trả lời đã lưu: %lld"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "未包含已保存的答案：%lld"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "未包含已儲存的答案：%lld"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

@@ -5,6 +5,7 @@ import TipKit
 /// What the library can do with the note that is open.
 struct ReaderNoteActions {
   let toggleFavorite: () -> Void
+  let rename: () -> Void
   let move: () -> Void
   let delete: () -> Void
   let reminderFailed: (ReviewReminders.Outcome) -> Void

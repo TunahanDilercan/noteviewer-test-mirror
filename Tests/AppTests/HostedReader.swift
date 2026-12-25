@@ -10,13 +10,16 @@ import WebKit
 /// The app's reader (`NoteWebView`, as `ReaderScreen` configures it) in a window.
 @MainActor
 final class HostedReader {
-  let noteID = UUID()
+  let noteID: UUID
   let controller = ReaderController()
   private(set) var events: [ReaderEvent] = []
   private let window: UIWindow
   private let folder: URL
 
-  init(html: String, style: UIUserInterfaceStyle = .light) async throws {
+  init(
+    html: String, noteID: UUID = UUID(), style: UIUserInterfaceStyle = .light
+  ) async throws {
+    self.noteID = noteID
     folder = FileManager.default.temporaryDirectory.appending(path: "Malicious-\(UUID())")
     try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
     let render = folder.appending(path: "render.html")

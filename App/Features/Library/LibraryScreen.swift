@@ -69,8 +69,13 @@ struct LibraryScreen: View {
         try await model.move(note, to: folder)
       }
     }
-    .sheet(isPresented: $router.isPasteSheetPresented) {
-      PasteImportSheet { text in await model.importPasted(text) }
+    .sheet(
+      isPresented: $router.isPasteSheetPresented,
+      onDismiss: { router.pastesOwnPromptReply = false }
+    ) {
+      PasteImportSheet { text in
+        await model.importPasted(text, from: router.pastesOwnPromptReply ? .ownPrompt : .pasted)
+      }
     }
     .sheet(
       isPresented: $router.isAIPromptSheetPresented,
@@ -84,22 +89,27 @@ struct LibraryScreen: View {
     .sheet(isPresented: $router.isWelcomePresented, onDismiss: welcomeEnded) {
       WelcomeSheet { router.firstNotePlace = $0 }
     }
-    .supportSheet(isPresented: $router.isSupportPresented)
+    .supportSheet(isPresented: $router.isSupportPresented, usage: dependencies.usage)
+    .sheet(isPresented: $router.isBackupPresented) {
+      BackupScreen(dependencies: dependencies) { changed in
+        // Opened again, the note shows the handwriting that came back.
+        if let id = router.selectedNoteID, changed.contains(id) { router.selectedNoteID = nil }
+        await model.reload()
+      }
+    }
     .linkHelpAlert(isPresented: $isLinkHelpPresented, router: router)
     .userFacingErrorAlert($router.presentedError)
     .reminderPermissionAlert(isPresented: $router.isReminderPermissionMissing)
     .modifier(RatingPrompt(router: router, model: model, dependencies: dependencies))
-    .deleteNoteAlert($router.deletingNote) { note in
-      Task { await model.delete(note.id) }
-    }
+    .modifier(NoteAlerts(router: router, model: model))
     .onChange(of: dependencies.deletedNotes.latest) { _, deletion in
       guard let deletion else { return }
       Task { await model.noteWasDeleted(deletion.noteID) }
     }
     .onChange(of: opener?.pendingFiles.count ?? 0) { importOpenedFiles() }
-    // A reminder was tapped, also the one that launched the app.
-    .onChange(of: ReminderTaps.shared.openedNote, initial: true) { openRemindedNote() }
-    .onChange(of: model.hasLoaded) { openRemindedNote() }
+    // A reminder, a search result or the shortcut, also the one that launched the app.
+    .onChange(of: NoteRequests.shared.waiting, initial: true) { openRequestedNote() }
+    .onChange(of: model.hasLoaded) { openRequestedNote() }
     // A note arrived from another app meanwhile: it comes first, not the questions.
     .onChange(of: model.notes.isEmpty) { _, isEmpty in
       if !isEmpty { router.isWelcomePresented = false }
@@ -129,11 +139,11 @@ struct LibraryScreen: View {
     }
     .onChange(of: scenePhase) { _, phase in
       if phase == .active {
-        if let id = router.unopenedReminder {
-          router.unopenedReminder = nil
-          ReminderTaps.shared.openedNote = id
+        if let request = router.unopenedRequest {
+          router.unopenedRequest = nil
+          NoteRequests.shared.waiting = request
         }
-        openRemindedNote()
+        openRequestedNote()
         importOpenedFiles()
         Task { await model.refresh() }
         Task { await dependencies.pro.refresh() }
@@ -164,20 +174,20 @@ struct LibraryScreen: View {
     }
   }
 
-  private func openRemindedNote() {
+  private func openRequestedNote() {
     // Only the window in use takes it.
-    guard scenePhase == .active, model.hasLoaded, let id = ReminderTaps.shared.openedNote
+    guard scenePhase == .active, model.hasLoaded, let request = NoteRequests.shared.waiting
     else { return }
-    ReminderTaps.shared.openedNote = nil
+    NoteRequests.shared.waiting = nil
     Task {
-      // Another window may have added it.
-      let isKnown = model.note(id: id) != nil
+      // Another window may have added it, or opened another one since.
+      let isKnown = model.note(for: request) != nil && request != .last
       let isCurrent = isKnown ? true : await model.reload()
-      if model.note(id: id) != nil {
-        router.show(id)
+      if let note = model.note(for: request) {
+        router.show(note.id)
       } else if !isCurrent {
         // The library could not be read now: tried again when the app becomes active.
-        router.unopenedReminder = id
+        router.unopenedRequest = request
       }
     }
   }
@@ -211,6 +221,7 @@ struct LibraryScreen: View {
   private func actions(for note: NoteSummary) -> ReaderNoteActions {
     ReaderNoteActions(
       toggleFavorite: { Task { await model.toggleFavorite(note) } },
+      rename: { router.renamingNote = note },
       move: { router.movingNote = note },
       delete: { router.deletingNote = note },
       reminderFailed: { outcome in

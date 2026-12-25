@@ -18,6 +18,21 @@ struct FavoriteButton: View {
   }
 }
 
+struct RenameNoteButton: View {
+  let action: () -> Void
+
+  var body: some View {
+    Button(action: action) {
+      Label {
+        Text(.Library.rename)
+      } icon: {
+        Image(systemName: "pencil")
+      }
+    }
+    .accessibilityIdentifier("note.rename")
+  }
+}
+
 struct MoveToFolderButton: View {
   let action: () -> Void
 

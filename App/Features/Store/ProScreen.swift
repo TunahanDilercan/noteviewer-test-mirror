@@ -54,6 +54,7 @@ struct ProScreen: View {
         }
       }
     }
+    .onAppear { store.wasShown() }
     // Separate tasks: a store that is slow to say what is owned does not hold back the price.
     .task { await store.refresh() }
     .task {

@@ -229,6 +229,7 @@ struct ReaderScreen: View {
       phase = .unavailable
     }
     try? await dependencies.repository.update(id: note.id, .opened(at: .now))
+    dependencies.usage.count { $0.opened(note.id) }
   }
 
   /// A note with handwriting opens showing it, on the page written last. Interactive
@@ -412,6 +413,7 @@ struct ReaderScreen: View {
   private func offer(_ pdf: Data, filename: String) async {
     do {
       exportedPDF = ExportedFile(url: try await PDFExportLocation.write(pdf, filename: filename))
+      dependencies.usage.madePDF()
     } catch {
       // The description would name the file, which is the note's title.
       Logger.app.error("PDF export failed: \(error.logCode, privacy: .public)")

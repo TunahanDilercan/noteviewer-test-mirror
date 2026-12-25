@@ -40,7 +40,7 @@ enum ReaderRepair {
   }
 }
 
-/// Where an exported PDF is written before the share sheet takes it.
+/// Where an exported PDF or a backup is written before the share sheet takes it.
 enum PDFExportLocation {
   private static let prefix = "PDF-"
   /// This launch's exports share one folder, which its cleanup leaves alone.
@@ -57,6 +57,20 @@ enum PDFExportLocation {
       .appending(path: UUID().uuidString, directoryHint: .isDirectory)
     try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
     return folder.appending(path: filename)
+  }
+
+  /// The newest file of this launch, for UI tests.
+  static func newest(withExtension type: String) -> URL? {
+    let folder = FileManager.default.temporaryDirectory.appending(
+      path: "\(prefix)\(launch.uuidString)")
+    let found = FileManager.default.enumerator(
+      at: folder, includingPropertiesForKeys: [.contentModificationDateKey])
+    func date(_ url: URL) -> Date {
+      let values = try? url.resourceValues(forKeys: [.contentModificationDateKey])
+      return values?.contentModificationDate ?? .distantPast
+    }
+    return found?.compactMap { $0 as? URL }.filter { $0.pathExtension == type }
+      .max { date($0) < date($1) }
   }
 
   /// Removes the PDFs of earlier launches: copies of the user's notes that nothing needs

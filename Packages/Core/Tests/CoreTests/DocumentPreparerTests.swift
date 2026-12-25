@@ -138,4 +138,16 @@ struct DocumentPreparerTests {
       try DocumentPreparer.prepare(.file(Data(), filename: nil))
     }
   }
+
+  @Test("An encoding only guessed from the user's language is remembered")
+  func guessedEncoding() throws {
+    let page = "<!DOCTYPE html><html><body>ışık ve güneş</body></html>"
+    let bytes = try #require(page.data(using: .windowsCP1254))
+    let turkish = try DocumentPreparer.prepare(
+      .file(bytes, filename: nil), fallbackEncodings: [.windowsCP1254])
+    #expect(turkish.guessedEncoding == .windowsCP1254)
+    #expect(try DocumentPreparer.prepare(.text(page)).guessedEncoding == nil)
+    #expect(
+      try DocumentPreparer.prepare(.file(Data(page.utf8), filename: nil)).guessedEncoding == nil)
+  }
 }

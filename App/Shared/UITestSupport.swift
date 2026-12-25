@@ -108,4 +108,11 @@ enum UITestSupport {
   static var restoreDelay: Duration? {
     isInMemory && arguments.contains("-UITestSlowRestore") ? .seconds(3) : nil
   }
+
+  /// `-UITestLatestBackup`: Restore takes the newest backup this launch made, instead of
+  /// asking for a file in the system's picker, which a test cannot rely on.
+  static func latestBackup() -> URL? {
+    guard isInMemory, arguments.contains("-UITestLatestBackup") else { return nil }
+    return PDFExportLocation.newest(withExtension: "zip")
+  }
 }

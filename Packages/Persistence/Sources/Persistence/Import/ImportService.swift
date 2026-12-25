@@ -135,7 +135,8 @@ public actor ImportService {
       do {
         try files.create(
           id: id, original: prepared.original, render: prepared.render,
-          meta: NoteMeta(summary, deliveryID: deliveryID))
+          meta: NoteMeta(
+            summary, deliveryID: deliveryID, guessedEncoding: prepared.guessedEncoding))
       } catch {
         return .failure(.storage)
       }

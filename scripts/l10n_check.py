@@ -4,7 +4,8 @@
 Checks, per key:
   * a translator comment exists
   * every language in Config/languages.json has a non-empty value
-  * format placeholders (%@, %lld, %1$@ ...) match the development language
+  * format placeholders (%@, %lld, %1$@, ${applicationName} ...) match the development
+    language
   * no "stale" entries
   * a right-to-left text that starts with a Latin word or a filled-in value starts with
     U+200F, else the whole sentence is laid out from the left
@@ -31,7 +32,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SEARCH_DIRS = ["App", "ShareExtension", "Packages"]
 SKIP_PARTS = {".build", "DerivedData", "build"}
 PLACEHOLDER = re.compile(
-    r"%(?:\d+\$)?[-+ #0]*\d*(?:\.\d+)?(?:hh|h|ll|l|q|z|t|j)?[@dDiuUxXoOfFeEgGcCsSpaA]"
+    r"\$\{\w+\}|%(?:\d+\$)?[-+ #0]*\d*(?:\.\d+)?(?:hh|h|ll|l|q|z|t|j)?[@dDiuUxXoOfFeEgGcCsSpaA]"
 )
 
 # Text -> the buttons it names. A wrong name sends the reader looking for a missing button.

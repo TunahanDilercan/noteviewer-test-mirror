@@ -20,6 +20,9 @@ public struct PreparedDocument: Sendable, Equatable {
   public var language: String?
   /// Whether the render copy still asks for something the app does not carry.
   public var requiresNetwork: Bool
+  /// Set when the file does not say its encoding and the user's language decided it.
+  /// Kept with the note, so it is read the same way after the language changed.
+  public var guessedEncoding: String.Encoding?
 }
 
 /// Decides whether input can become a note and prepares it (decode → find the document
@@ -34,12 +37,14 @@ public enum DocumentPreparer {
     let text: String
     let rawBytes: Data?
     let filename: String?
+    var guessedEncoding: String.Encoding?
 
     switch payload {
     case .file(let data, let name):
-      text = try DocumentDecoder.decode(
-        data, fallbackEncodings: fallbackEncodings, maxBytes: maxBytes
-      ).text
+      let decoded = try DocumentDecoder.decode(
+        data, fallbackEncodings: fallbackEncodings, maxBytes: maxBytes)
+      text = decoded.text
+      if decoded.source == .fallback { guessedEncoding = decoded.encoding }
       rawBytes = data
       filename = name
     case .text(let value):
@@ -71,7 +76,8 @@ public enum DocumentPreparer {
       title: DocumentInspector.title(of: document, fallbackFilename: filename) ?? "",
       filename: filename,
       language: DocumentInspector.language(of: document),
-      requiresNetwork: DependencyScanner.requiresNetwork(DependencyScanner.scan(render))
+      requiresNetwork: DependencyScanner.requiresNetwork(DependencyScanner.scan(render)),
+      guessedEncoding: guessedEncoding
     )
   }
 

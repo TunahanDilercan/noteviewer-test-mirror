@@ -31,6 +31,7 @@
     "chartjs/chart.umd.min.js": "372b48e7d4d88925b6209150e6089664f6fa8665bddf265d9996498c4d9f1f2f",
     "chartjs/LICENSE": "41a84aa2caba645f966a18d9c2056b73e6d3a81d80bc0046bc0011a2634d4cce",
     "katex/contrib/auto-render.min.js": "e5372d199bcdae8b4de71d0f7ceba72a4ba12774a27c60a6f1f77d03b3228ee4",
+    "katex/contrib/LICENSE-mhchem": "85a96e449252f06dddcaa0a41f4db92eb239110908620b96eb4fe8b8c1fd27e7",
     "katex/contrib/mhchem.min.js": "aaf20145c0b8ecd450ccf6eb0cebece2f77d8e6a02c30d291f28c1167b57b2df",
     "katex/fonts/KaTeX_AMS-Regular.woff2": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308",
     "katex/fonts/KaTeX_Caligraphic-Bold.woff2": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c",

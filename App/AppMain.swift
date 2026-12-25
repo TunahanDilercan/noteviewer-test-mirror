@@ -1,4 +1,5 @@
 import Core
+import CoreSpotlight
 import SwiftUI
 import TipKit
 
@@ -18,6 +19,11 @@ struct HTMLAIViewerApp: App {
     // A window opened for one note carries its id; the first window has none.
     WindowGroup(for: UUID.self) { $noteID in
       LibraryRootView(opener: opener, windowNoteID: $noteID)
+        .onContinueUserActivity(CSSearchableItemActionType) { activity in
+          if let id = SystemSearchIndex.noteID(in: activity) {
+            NoteRequests.shared.waiting = .note(id)
+          }
+        }
     }
   }
 }

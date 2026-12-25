@@ -14,6 +14,19 @@ struct DependencyScannerTests {
     #expect(DependencyScanner.requiresNetwork(deps))
   }
 
+  @Test("What is missing is told by library name, and only that there is something else")
+  func missingContent() {
+    let missing = DependencyScanner.missingContent(
+      in: """
+        <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+        <img src="https://example.com/a.png"><img src="local.png">
+        """)
+    #expect(missing == MissingContent(libraries: [.mermaid], hasOther: true))
+    #expect(
+      DependencyScanner.missingContent(in: "<img src='local.png'>")
+        == MissingContent(libraries: [], hasOther: false))
+  }
+
   @Test("Ignores data URIs, anchors and preconnect hints")
   func ignoresNonDependencies() {
     let urls = DependencyScanner.scan(Fixtures.cdnSite).map(\.url)

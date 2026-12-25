@@ -1,4 +1,4 @@
-# KaTeX 0.16.47 (MIT, see LICENSE)
+# KaTeX 0.16.47 (MIT, see LICENSE; its mhchem extension Apache 2.0, see contrib/LICENSE-mhchem)
 
 Unmodified files from https://registry.npmjs.org/katex/-/katex-0.16.47.tgz
 (`package/dist`, WOFF2 fonts only), package integrity

@@ -107,6 +107,42 @@ struct LibraryModelTests {
     #expect(firstWindow.folders.count == 3)
   }
 
+  @Test("A new name is trimmed, kept and searchable; an empty one changes nothing")
+  func rename() async throws {
+    let untouched = note("Derivatives")
+    let named = note("Document")
+    let model = await makeModel([named, untouched])
+
+    await model.rename(named, to: "  Mitosis\n")
+    #expect(Set(model.notes.map(\.title)) == ["Mitosis", "Derivatives"])
+    model.searchText = "mito"
+    #expect(model.visibleNotes.map(\.id) == [named.id])
+
+    let renamed = try #require(model.note(id: named.id))
+    await model.rename(renamed, to: "   ")
+    #expect(model.note(id: named.id)?.title == "Mitosis")
+
+    await model.rename(renamed, to: String(repeating: "a", count: 500))
+    #expect(model.note(id: named.id)?.title.count == DocumentInspector.maxTitleLength)
+  }
+
+  @Test("A name that could not be saved is not shown, and the user is told")
+  func failedRename() async {
+    let kept = note("Document")
+    let working = AppDependencies.inMemory([kept])
+    let router = AppRouter()
+    let model = LibraryModel(
+      dependencies: AppDependencies(
+        repository: ReadOnlyRepository(notes: [kept]), files: working.files, inbox: nil,
+        pro: working.pro, reminders: working.reminders),
+      router: router)
+    await model.reload()
+
+    await model.rename(kept, to: "Mitosis")
+    #expect(router.presentedError != nil)
+    #expect(model.notes.map(\.title) == ["Document"])
+  }
+
   @Test("A star that could not be saved is not shown, and the user is told")
   func failedFavorite() async throws {
     let plain = note("Mitosis")

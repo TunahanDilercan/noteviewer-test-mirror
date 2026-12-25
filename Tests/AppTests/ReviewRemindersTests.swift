@@ -14,6 +14,7 @@ struct ReviewRemindersTests {
     var allows = true
     var asked = 0
     var pending: [String: Date] = [:]
+    var titles: [String: String] = [:]
 
     func requestPermission() async -> Bool {
       asked += 1
@@ -21,6 +22,7 @@ struct ReviewRemindersTests {
     }
     func add(identifier: String, title: String, body: String, date: Date) async throws {
       pending[identifier] = date
+      titles[identifier] = title
     }
     func remove(identifier: String) { pending[identifier] = nil }
     func pendingDates() async -> [String: Date] { pending }
@@ -41,6 +43,24 @@ struct ReviewRemindersTests {
     reminders.remove(noteID: id)
     #expect(center.pending.isEmpty)
     #expect(reminders.dates[id] == nil)
+  }
+
+  @Test("A renamed note's reminder keeps its time; a note without one gets none")
+  func renamed() async {
+    let center = FakeCenter()
+    let reminders = ReviewReminders(center: center)
+    let id = UUID()
+    #expect(await reminders.remind(noteID: id, title: "Document", after: .week) == .set)
+    let date = reminders.dates[id]
+
+    await reminders.rename(noteID: id, title: "Mitosis")
+    #expect(Array(center.titles.values) == ["Mitosis"])
+    #expect(reminders.dates[id] == date)
+    #expect(center.pending.values.first == date)
+    #expect(center.asked == 1, "renaming asks for nothing")
+
+    await reminders.rename(noteID: UUID(), title: "Meiosis")
+    #expect(center.pending.count == 1)
   }
 
   @Test("Without permission nothing looks set")

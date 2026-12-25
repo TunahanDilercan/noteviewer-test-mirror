@@ -52,6 +52,7 @@ struct LibraryList: View {
         OpenInNewWindowButton { openWindow(value: note.id) }
       }
       favoriteButton(note)
+      RenameNoteButton { router.renamingNote = note }
       moveButton(note)
       deleteButton(note, role: .destructive)
     }

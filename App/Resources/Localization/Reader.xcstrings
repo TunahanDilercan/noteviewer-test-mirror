@@ -18241,6 +18241,462 @@
         }
       }
     },
+    "onlineFixPrompt" : {
+      "comment" : "Text the user copies from the notice about blocked online content and sends to the AI that made the page. Keep 'HTML', 'CSS' and 'JavaScript' untranslated. Plain imperative voice addressed to the AI.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hierdie HTML-bladsy laai lêers van die internet af, daarom ontbreek dele daarvan wanneer dit vanlyn oopgemaak word. Herskryf dit as een volledige HTML-lêer met alles daarin: CSS, JavaScript, lettertipes en prente. Moenie die inhoud, die vrae of die ontwerp verander nie."
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ይህ የHTML ገጽ ፋይሎችን ከኢንተርኔት ይጭናል፣ ስለዚህ ከመስመር ውጭ ሲከፈት የተወሰኑ ክፍሎቹ ይጎድላሉ። ሁሉንም ነገር በውስጡ የያዘ አንድ ሙሉ የHTML ፋይል አድርገህ እንደገና ጻፈው፦ CSS፣ JavaScript፣ ፊደላት እና ምስሎች። ይዘቱን፣ ጥያቄዎቹን ወይም ንድፉን አትቀይር።"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تحمّل صفحة HTML هذه ملفات من الإنترنت، لذلك تنقصها أجزاء عند فتحها بلا اتصال. أعد كتابتها كملف HTML واحد كامل يحتوي على كل شيء: CSS وJavaScript والخطوط والصور. لا تغيّر المحتوى ولا الأسئلة ولا التصميم."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu HTML səhifəsi internetdən fayllar yükləyir, ona görə oflayn açanda bəzi hissələri çatışmır. Onu hər şeyi içində olan tək və tam HTML faylı kimi yenidən yaz: CSS, JavaScript, şriftlər və şəkillər. Məzmunu, sualları və dizaynı dəyişmə."
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Гэта HTML-старонка загружае файлы з інтэрнэту, таму без сеткі частка яе змесціва адсутнічае. Перапішы яе як адзін поўны HTML-файл, у якім ёсць усё: CSS, JavaScript, шрыфты і выявы. Не змяняй змест, пытанні і дызайн."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Тази HTML страница зарежда файлове от интернет, затова при отваряне офлайн липсват части от нея. Напиши я отново като един пълен HTML файл, в който има всичко: CSS, JavaScript, шрифтове и изображения. Не променяй съдържанието, въпросите или дизайна."
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "এই HTML পেজটি ইন্টারনেট থেকে ফাইল লোড করে, তাই অফলাইনে খুললে এর কিছু অংশ দেখা যায় না। এটিকে একটি সম্পূর্ণ HTML ফাইল হিসেবে আবার লেখো, যার ভেতরে সবকিছু থাকবে: CSS, JavaScript, ফন্ট ও ছবি। বিষয়বস্তু, প্রশ্ন বা ডিজাইন বদলাবে না।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ova HTML stranica učitava fajlove s interneta, pa joj dijelovi nedostaju kada se otvori van mreže. Napiši je ponovo kao jedan potpun HTML fajl u kojem je sve: CSS, JavaScript, fontovi i slike. Nemoj mijenjati sadržaj, pitanja ni dizajn."
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aquesta pàgina HTML carrega fitxers d’internet i, per això, li falten parts quan s’obre sense connexió. Reescriu-la com un únic fitxer HTML complet amb tot a dins: CSS, JavaScript, tipus de lletra i imatges. No canviïs el contingut, les preguntes ni el disseny."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tato stránka HTML načítá soubory z internetu, takže při otevření offline její části chybí. Přepiš ji do jednoho úplného souboru HTML, který obsahuje všechno: CSS, JavaScript, písma i obrázky. Neměň obsah, otázky ani vzhled."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Denne HTML-side henter filer fra internettet, så dele af den mangler, når den åbnes offline. Skriv den om til én komplet HTML-fil med det hele i: CSS, JavaScript, skrifttyper og billeder. Du må ikke ændre indholdet, spørgsmålene eller designet."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Diese HTML-Seite lädt Dateien aus dem Internet. Deshalb fehlen Teile, wenn sie offline geöffnet wird. Schreibe sie als eine einzige, vollständige HTML-Datei neu, die alles enthält: CSS, JavaScript, Schriften und Bilder. Ändere weder den Inhalt noch die Fragen oder die Gestaltung."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Αυτή η σελίδα HTML φορτώνει αρχεία από το διαδίκτυο, γι’ αυτό λείπουν τμήματά της όταν ανοίγει εκτός σύνδεσης. Ξαναγράψε την ως ένα πλήρες αρχείο HTML με όλα μέσα: CSS, JavaScript, γραμματοσειρές και εικόνες. Μην αλλάξεις το περιεχόμενο, τις ερωτήσεις ή τη σχεδίαση."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This HTML page loads files from the internet, so parts of it are missing when it is opened offline. Rewrite it as one complete HTML file with everything inside: all CSS, JavaScript, fonts and images. Don’t change the content, the questions or the design."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Esta página HTML carga archivos de internet, así que le faltan partes cuando se abre sin conexión. Reescríbela como un único archivo HTML completo con todo dentro: CSS, JavaScript, fuentes e imágenes. No cambies el contenido, las preguntas ni el diseño."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Esta página HTML carga archivos de internet, por eso le faltan partes cuando se abre sin conexión. Reescríbela como un solo archivo HTML completo con todo adentro: CSS, JavaScript, fuentes e imágenes. No cambies el contenido, las preguntas ni el diseño."
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "See HTML-leht laadib faile internetist, seega puuduvad võrguühenduseta avamisel mõned osad. Kirjuta see ümber üheks terviklikuks HTML-failiks, milles on kõik sees: CSS, JavaScript, fondid ja pildid. Ära muuda sisu, küsimusi ega kujundust."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "HTML orri honek Internetetik kargatzen ditu fitxategiak, eta horregatik zatiak falta zaizkio konexiorik gabe irekitzean. Idatzi berriro HTML fitxategi bakar eta oso gisa, dena barruan duela: CSS, JavaScript, letra-tipoak eta irudiak. Ez aldatu edukia, galderak edo diseinua."
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "این صفحهٔ HTML فایل‌هایی را از اینترنت بارگیری می‌کند، برای همین وقتی آفلاین باز شود بخش‌هایی از آن نیست. آن را به‌شکل یک فایل HTML کامل بازنویسی کن که همه‌چیز داخلش باشد: CSS، JavaScript، فونت‌ها و تصویرها. محتوا، سؤال‌ها و طراحی را تغییر نده."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tämä HTML-sivu lataa tiedostoja internetistä, joten osa siitä puuttuu, kun se avataan offline-tilassa. Kirjoita se uudelleen yhdeksi täydelliseksi HTML-tiedostoksi, jossa on kaikki mukana: CSS, JavaScript, fontit ja kuvat. Älä muuta sisältöä, kysymyksiä tai ulkoasua."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Naglo-load ng mga file mula sa internet ang HTML page na ito, kaya may mga bahaging kulang kapag binuksan nang offline. Isulat itong muli bilang iisang kumpletong HTML file na nasa loob ang lahat: CSS, JavaScript, mga font at larawan. Huwag baguhin ang nilalaman, mga tanong o disenyo."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Cette page HTML charge des fichiers depuis Internet, il en manque donc des parties quand elle est ouverte hors ligne. Réécris-la en un seul fichier HTML complet qui contient tout : CSS, JavaScript, polices et images. Ne change ni le contenu, ni les questions, ni le design."
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Cette page HTML charge des fichiers depuis Internet, alors il en manque des parties quand elle est ouverte hors ligne. Réécris-la en un seul fichier HTML complet qui contient tout : CSS, JavaScript, polices et images. Ne change ni le contenu, ni les questions, ni le design."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Esta páxina HTML carga ficheiros de internet, por iso lle faltan partes cando se abre sen conexión. Reescríbea como un único ficheiro HTML completo con todo dentro: CSS, JavaScript, tipos de letra e imaxes. Non cambies o contido, as preguntas nin o deseño."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "આ HTML પેજ ઇન્ટરનેટ પરથી ફાઇલો લોડ કરે છે, તેથી ઑફલાઇન ખોલવાથી તેના કેટલાક ભાગ દેખાતા નથી. તેને એક જ સંપૂર્ણ HTML ફાઇલ તરીકે ફરીથી લખ, જેમાં બધું અંદર હોય: CSS, JavaScript, ફૉન્ટ અને ચિત્રો. સામગ્રી, પ્રશ્નો કે ડિઝાઇન બદલીશ નહીં."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "דף ה‑HTML הזה טוען קבצים מהאינטרנט, ולכן חסרים בו חלקים כשפותחים אותו ללא חיבור. יש לכתוב אותו מחדש כקובץ HTML אחד ומלא שהכול נמצא בתוכו: CSS, JavaScript, גופנים ותמונות. אין לשנות את התוכן, השאלות או העיצוב."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "यह HTML पेज इंटरनेट से फ़ाइलें लोड करता है, इसलिए ऑफ़लाइन खोलने पर इसके कुछ हिस्से नहीं दिखते। इसे एक पूरी HTML फ़ाइल के रूप में दोबारा लिखो, जिसमें सब कुछ अंदर हो: CSS, JavaScript, फ़ॉन्ट और तस्वीरें। सामग्री, सवाल या डिज़ाइन मत बदलो।"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ova HTML stranica učitava datoteke s interneta pa joj dijelovi nedostaju kada se otvori izvan mreže. Napiši je ponovno kao jednu potpunu HTML datoteku u kojoj je sve: CSS, JavaScript, fontovi i slike. Nemoj mijenjati sadržaj, pitanja ni dizajn."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ez a HTML-oldal az internetről tölt be fájlokat, ezért offline megnyitva hiányoznak részei. Írd át egyetlen teljes HTML-fájllá, amelyben minden benne van: a CSS, a JavaScript, a betűtípusok és a képek. Ne változtass a tartalmon, a kérdéseken és a megjelenésen."
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Այս HTML էջը ֆայլեր է բեռնում համացանցից, այդ պատճառով առանց կապի բացելիս դրա մասերը պակասում են։ Վերաշարադրիր այն որպես մեկ ամբողջական HTML ֆայլ, որի մեջ ամեն ինչ կա՝ CSS, JavaScript, տառատեսակներ և պատկերներ։ Մի՛ փոխիր բովանդակությունը, հարցերը կամ ձևավորումը։"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Halaman HTML ini memuat file dari internet, sehingga ada bagian yang hilang saat dibuka offline. Tulis ulang menjadi satu file HTML lengkap yang berisi semuanya: CSS, JavaScript, font, dan gambar. Jangan ubah isi, pertanyaan, atau desainnya."
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Þessi HTML-síða sækir skrár af netinu og því vantar hluta hennar þegar hún er opnuð án nettengingar. Endurskrifaðu hana sem eina heila HTML-skrá með öllu inni í: CSS, JavaScript, letri og myndum. Ekki breyta efninu, spurningunum eða útlitinu."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Questa pagina HTML carica file da internet, quindi ne mancano delle parti quando viene aperta offline. Riscrivila come un unico file HTML completo con tutto all’interno: CSS, JavaScript, font e immagini. Non cambiare il contenuto, le domande o la grafica."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "このHTMLページはインターネットからファイルを読み込むため、オフラインで開くと一部が表示されません。CSS、JavaScript、フォント、画像をすべて含む、1つの完全なHTMLファイルに書き直してください。内容、問題、デザインは変えないでください。"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ეს HTML გვერდი ფაილებს ინტერნეტიდან ტვირთავს, ამიტომ ოფლაინ გახსნისას მისი ნაწილები აკლია. გადაწერე ერთ სრულ HTML ფაილად, რომელშიც ყველაფერი იქნება: CSS, JavaScript, შრიფტები და სურათები. არ შეცვალო შინაარსი, კითხვები და დიზაინი."
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Бұл HTML беті файлдарды интернеттен жүктейді, сондықтан офлайн ашқанда кейбір бөліктері жетіспейді. Оны бәрі ішінде болатын бір толық HTML файлы етіп қайта жаз: CSS, JavaScript, қаріптер мен суреттер. Мазмұнын, сұрақтарын және дизайнын өзгертпе."
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ទំព័រ HTML នេះផ្ទុកឯកសារពីអ៊ីនធឺណិត ដូច្នេះវាខ្វះផ្នែកខ្លះនៅពេលបើកក្រៅបណ្ដាញ។ សូមសរសេរវាឡើងវិញជាឯកសារ HTML ពេញលេញតែមួយ ដែលមានអ្វីៗទាំងអស់នៅខាងក្នុង៖ CSS, JavaScript, ពុម្ពអក្សរ និងរូបភាព។ កុំប្ដូរខ្លឹមសារ សំណួរ ឬការរចនា។"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಈ HTML ಪುಟವು ಇಂಟರ್ನೆಟ್‌ನಿಂದ ಫೈಲ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡುತ್ತದೆ, ಆದ್ದರಿಂದ ಆಫ್‌ಲೈನ್‌ನಲ್ಲಿ ತೆರೆದಾಗ ಕೆಲವು ಭಾಗಗಳು ಕಾಣಿಸುವುದಿಲ್ಲ. CSS, JavaScript, ಫಾಂಟ್‌ಗಳು ಮತ್ತು ಚಿತ್ರಗಳು ಎಲ್ಲವೂ ಒಳಗೇ ಇರುವ ಒಂದೇ ಸಂಪೂರ್ಣ HTML ಫೈಲ್ ಆಗಿ ಇದನ್ನು ಮತ್ತೆ ಬರೆ. ವಿಷಯ, ಪ್ರಶ್ನೆಗಳು ಅಥವಾ ವಿನ್ಯಾಸವನ್ನು ಬದಲಾಯಿಸಬೇಡ."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "이 HTML 페이지는 인터넷에서 파일을 불러오기 때문에 오프라인으로 열면 일부가 보이지 않습니다. CSS, JavaScript, 글꼴, 이미지를 모두 포함한 하나의 완전한 HTML 파일로 다시 작성해 주세요. 내용, 문제, 디자인은 바꾸지 마세요."
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ໜ້າ HTML ນີ້ໂຫຼດໄຟລ໌ຈາກອິນເຕີເນັດ, ດັ່ງນັ້ນບາງສ່ວນຈຶ່ງຂາດໄປເມື່ອເປີດແບບອອບລາຍ. ຈົ່ງຂຽນໃໝ່ເປັນໄຟລ໌ HTML ທີ່ຄົບຖ້ວນໄຟລ໌ດຽວ ເຊິ່ງມີທຸກຢ່າງຢູ່ຂ້າງໃນ: CSS, JavaScript, ຟອນ ແລະ ຮູບພາບ. ຢ່າປ່ຽນເນື້ອຫາ, ຄຳຖາມ ຫຼື ການອອກແບບ."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Šis HTML puslapis įkelia failus iš interneto, todėl atidarius neprisijungus trūksta jo dalių. Perrašyk jį kaip vieną išsamų HTML failą, kuriame yra viskas: CSS, „JavaScript“, šriftai ir vaizdai. Nekeisk turinio, klausimų ar dizaino."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Šī HTML lapa ielādē failus no interneta, tāpēc, atverot bezsaistē, trūkst tās daļu. Pārraksti to kā vienu pilnīgu HTML failu, kurā ir viss: CSS, JavaScript, fonti un attēli. Nemaini saturu, jautājumus vai dizainu."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Оваа HTML-страница вчитува датотеки од интернет, па ѝ недостигаат делови кога се отвора без интернет. Напиши ја одново како една целосна HTML-датотека во која има сè: CSS, JavaScript, фонтови и слики. Не менувај ја содржината, прашањата или дизајнот."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഈ HTML പേജ് ഇന്റർനെറ്റിൽ നിന്ന് ഫയലുകൾ ലോഡ് ചെയ്യുന്നു, അതിനാൽ ഓഫ്‌ലൈനിൽ തുറക്കുമ്പോൾ ചില ഭാഗങ്ങൾ കാണില്ല. CSS, JavaScript, ഫോണ്ടുകൾ, ചിത്രങ്ങൾ എന്നിവയെല്ലാം ഉള്ളിലുള്ള ഒരൊറ്റ പൂർണ്ണ HTML ഫയലായി ഇത് വീണ്ടും എഴുതുക. ഉള്ളടക്കമോ ചോദ്യങ്ങളോ ഡിസൈനോ മാറ്റരുത്."
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Энэ HTML хуудас файлуудаа интернэтээс ачаалдаг тул офлайн нээхэд зарим хэсэг нь дутуу харагдана. Үүнийг бүх зүйл нь дотроо байх нэг бүтэн HTML файл болгон дахин бич: CSS, JavaScript, фонт, зураг. Агуулга, асуулт, дизайныг бүү өөрчил."
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "हे HTML पेज इंटरनेटवरून फाइल लोड करते, त्यामुळे ऑफलाइन उघडल्यावर त्याचे काही भाग दिसत नाहीत. ते एकाच संपूर्ण HTML फाइलमध्ये पुन्हा लिही, ज्यात सर्व काही असेल: CSS, JavaScript, फॉन्ट आणि चित्रे. मजकूर, प्रश्न किंवा डिझाइन बदलू नकोस."
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Halaman HTML ini memuatkan fail daripada internet, jadi ada bahagian yang hilang apabila dibuka di luar talian. Tulis semula sebagai satu fail HTML lengkap yang mengandungi semuanya: CSS, JavaScript, fon dan imej. Jangan ubah kandungan, soalan atau reka bentuknya."
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ဤ HTML စာမျက်နှာသည် အင်တာနက်မှ ဖိုင်များကို ဖွင့်ယူသောကြောင့် အော့ဖ်လိုင်းဖွင့်လျှင် အချို့အပိုင်းများ ပျောက်နေသည်။ CSS၊ JavaScript၊ ဖောင့်နှင့် ပုံများ အားလုံးပါဝင်သော ပြည့်စုံသည့် HTML ဖိုင်တစ်ခုတည်းအဖြစ် ပြန်ရေးပေးပါ။ အကြောင်းအရာ၊ မေးခွန်းများနှင့် ဒီဇိုင်းကို မပြောင်းပါနှင့်။"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Denne HTML-siden laster inn filer fra internett, så deler av den mangler når den åpnes uten nett. Skriv den om til én komplett HTML-fil med alt inni: CSS, JavaScript, skrifter og bilder. Ikke endre innholdet, spørsmålene eller designet."
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "यो HTML पृष्ठले इन्टरनेटबाट फाइलहरू लोड गर्छ, त्यसैले अफलाइन खोल्दा यसका केही भाग देखिँदैनन्। यसलाई सबै कुरा भित्रै भएको एउटै पूर्ण HTML फाइलका रूपमा फेरि लेख: CSS, JavaScript, फन्ट र तस्बिरहरू। सामग्री, प्रश्न वा डिजाइन नबदल।"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Deze HTML-pagina laadt bestanden van internet, dus er ontbreken delen als je hem offline opent. Herschrijf hem als één compleet HTML-bestand met alles erin: CSS, JavaScript, lettertypen en afbeeldingen. Verander de inhoud, de vragen en het ontwerp niet."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଏହି HTML ପୃଷ୍ଠା ଇଣ୍ଟରନେଟରୁ ଫାଇଲ୍ ଲୋଡ୍ କରେ, ତେଣୁ ଅଫଲାଇନରେ ଖୋଲିଲେ ଏହାର କିଛି ଅଂଶ ଦେଖାଯାଏ ନାହିଁ। ଏହାକୁ ଗୋଟିଏ ସମ୍ପୂର୍ଣ୍ଣ HTML ଫାଇଲ୍ ଭାବେ ପୁଣି ଲେଖ, ଯାହା ଭିତରେ ସବୁକିଛି ଥିବ: CSS, JavaScript, ଫଣ୍ଟ ଏବଂ ଛବି। ବିଷୟବସ୍ତୁ, ପ୍ରଶ୍ନ କିମ୍ବା ଡିଜାଇନ୍ ବଦଳାଅ ନାହିଁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਇਹ HTML ਪੰਨਾ ਇੰਟਰਨੈੱਟ ਤੋਂ ਫ਼ਾਈਲਾਂ ਲੋਡ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਆਫ਼ਲਾਈਨ ਖੋਲ੍ਹਣ ’ਤੇ ਇਸ ਦੇ ਕੁਝ ਹਿੱਸੇ ਨਹੀਂ ਦਿਸਦੇ। ਇਸ ਨੂੰ ਇੱਕੋ ਪੂਰੀ HTML ਫ਼ਾਈਲ ਵਜੋਂ ਦੁਬਾਰਾ ਲਿਖ, ਜਿਸ ਵਿੱਚ ਸਭ ਕੁਝ ਅੰਦਰ ਹੋਵੇ: CSS, JavaScript, ਫੌਂਟ ਅਤੇ ਤਸਵੀਰਾਂ। ਸਮੱਗਰੀ, ਸਵਾਲ ਜਾਂ ਡਿਜ਼ਾਈਨ ਨਾ ਬਦਲ।"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ta strona HTML wczytuje pliki z internetu, więc po otwarciu offline brakuje jej części. Napisz ją od nowa jako jeden kompletny plik HTML, który zawiera wszystko: CSS, JavaScript, czcionki i obrazy. Nie zmieniaj treści, pytań ani wyglądu."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Esta página HTML carrega arquivos da internet, por isso faltam partes quando ela é aberta offline. Reescreva-a como um único arquivo HTML completo com tudo dentro: CSS, JavaScript, fontes e imagens. Não mude o conteúdo, as perguntas nem o design."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Esta página HTML carrega ficheiros da internet, por isso faltam partes quando é aberta offline. Reescreve-a como um único ficheiro HTML completo com tudo lá dentro: CSS, JavaScript, tipos de letra e imagens. Não alteres o conteúdo, as perguntas nem o design."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Această pagină HTML încarcă fișiere de pe internet, așa că îi lipsesc părți când este deschisă offline. Rescrie-o ca un singur fișier HTML complet, cu totul în interior: CSS, JavaScript, fonturi și imagini. Nu schimba conținutul, întrebările sau designul."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Эта HTML-страница загружает файлы из интернета, поэтому без сети часть её содержимого не видна. Перепиши её как один полный HTML-файл, в котором есть всё: CSS, JavaScript, шрифты и изображения. Не меняй содержание, вопросы и дизайн."
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "මෙම HTML පිටුව අන්තර්ජාලයෙන් ගොනු පූරණය කරයි, ඒ නිසා නොබැඳිව විවෘත කළ විට එහි කොටස් අඩුයි. CSS, JavaScript, අකුරු සහ රූප යන සියල්ල ඇතුළත ඇති එක් සම්පූර්ණ HTML ගොනුවක් ලෙස එය නැවත ලියන්න. අන්තර්ගතය, ප්‍රශ්න හෝ සැලසුම වෙනස් කරන්න එපා."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Táto stránka HTML načítava súbory z internetu, takže pri otvorení offline jej časti chýbajú. Prepíš ju do jedného úplného súboru HTML, ktorý obsahuje všetko: CSS, JavaScript, písma aj obrázky. Nemeň obsah, otázky ani vzhľad."
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ta stran HTML nalaga datoteke iz interneta, zato ji deli manjkajo, ko jo odpreš brez povezave. Napiši jo znova kot eno popolno datoteko HTML, v kateri je vse: CSS, JavaScript, pisave in slike. Ne spreminjaj vsebine, vprašanj ali oblike."
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kjo faqe HTML ngarkon skedarë nga interneti, prandaj i mungojnë pjesë kur hapet pa lidhje. Rishkruaje si një skedar të vetëm e të plotë HTML me gjithçka brenda: CSS, JavaScript, shkronjat dhe figurat. Mos ndrysho përmbajtjen, pyetjet apo dizajnin."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ова HTML страница учитава датотеке са интернета, па јој делови недостају када се отвори ван мреже. Напиши је поново као једну потпуну HTML датотеку у којој је све: CSS, JavaScript, фонтови и слике. Немој да мењаш садржај, питања ни дизајн."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Den här HTML-sidan hämtar filer från internet, så delar av den saknas när den öppnas offline. Skriv om den som en enda komplett HTML-fil med allt i: CSS, JavaScript, typsnitt och bilder. Ändra inte innehållet, frågorna eller designen."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ukurasa huu wa HTML hupakia faili kutoka kwenye intaneti, kwa hiyo sehemu zake hukosekana unapofunguliwa bila mtandao. Uandike upya kama faili moja kamili ya HTML yenye kila kitu ndani: CSS, JavaScript, fonti na picha. Usibadilishe maudhui, maswali au muundo."
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "இந்த HTML பக்கம் இணையத்திலிருந்து கோப்புகளை ஏற்றுகிறது, அதனால் ஆஃப்லைனில் திறக்கும்போது சில பகுதிகள் இருக்காது. CSS, JavaScript, எழுத்துருக்கள், படங்கள் என எல்லாம் உள்ளே இருக்கும் ஒரே முழுமையான HTML கோப்பாக இதை மீண்டும் எழுது. உள்ளடக்கம், கேள்விகள், வடிவமைப்பு எதையும் மாற்றாதே."
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ఈ HTML పేజీ ఇంటర్నెట్ నుండి ఫైళ్లను లోడ్ చేస్తుంది, అందుకే ఆఫ్‌లైన్‌లో తెరిచినప్పుడు కొన్ని భాగాలు కనిపించవు. CSS, JavaScript, ఫాంట్‌లు, చిత్రాలు అన్నీ లోపలే ఉండే ఒకే పూర్తి HTML ఫైల్‌గా దీన్ని మళ్లీ రాయి. విషయం, ప్రశ్నలు లేదా డిజైన్‌ను మార్చవద్దు."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "หน้า HTML นี้โหลดไฟล์จากอินเทอร์เน็ต บางส่วนจึงหายไปเมื่อเปิดแบบออฟไลน์ ช่วยเขียนใหม่เป็นไฟล์ HTML ที่สมบูรณ์ไฟล์เดียวซึ่งมีทุกอย่างอยู่ข้างใน ทั้ง CSS, JavaScript, ฟอนต์ และรูปภาพ อย่าเปลี่ยนเนื้อหา คำถาม หรือดีไซน์"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu HTML sayfası internetten dosya yüklüyor, bu yüzden çevrimdışı açılınca bazı bölümleri eksik kalıyor. Sayfayı, bütün CSS, JavaScript, yazı tipi ve görselleri içinde olan tek ve eksiksiz bir HTML dosyası olarak yeniden yaz. İçeriği, soruları ve tasarımı değiştirme."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ця HTML-сторінка завантажує файли з інтернету, тому без мережі частини вмісту бракує. Перепиши її як один повний HTML-файл, у якому є все: CSS, JavaScript, шрифти й зображення. Не змінюй вміст, запитання та дизайн."
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یہ HTML صفحہ انٹرنیٹ سے فائلیں لوڈ کرتا ہے، اس لیے آف لائن کھولنے پر اس کے کچھ حصے نظر نہیں آتے۔ اسے ایک ہی مکمل HTML فائل کی صورت میں دوبارہ لکھو جس میں سب کچھ اندر ہو: CSS، JavaScript، فونٹ اور تصویریں۔ مواد، سوالات یا ڈیزائن نہ بدلو۔"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu HTML sahifa internetdan fayllar yuklaydi, shuning uchun oflayn ochilganda ayrim qismlari yetishmaydi. Uni hammasi ichida bo‘lgan bitta to‘liq HTML fayl qilib qayta yoz: CSS, JavaScript, shriftlar va rasmlar. Mazmuni, savollari va dizaynini o‘zgartirma."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Trang HTML này tải tệp từ internet nên bị thiếu một số phần khi mở ngoại tuyến. Hãy viết lại thành một tệp HTML hoàn chỉnh có sẵn mọi thứ bên trong: CSS, JavaScript, phông chữ và hình ảnh. Đừng thay đổi nội dung, câu hỏi hay thiết kế."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "这个 HTML 页面会从互联网加载文件，因此离线打开时会缺少部分内容。请把它重写为一个完整的 HTML 文件，并把所有 CSS、JavaScript、字体和图片都放在文件里。不要改变内容、题目或设计。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "這個 HTML 頁面會從網際網路載入檔案，因此離線打開時會缺少部分內容。請把它改寫成一個完整的 HTML 檔案，並把所有 CSS、JavaScript、字體和圖片都放在檔案裡。不要更改內容、題目或設計。"
+          }
+        }
+      }
+    },
     "openAction" : {
       "comment" : "Button: open the link.",
       "extractionState" : "manual",

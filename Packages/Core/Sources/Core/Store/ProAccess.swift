@@ -63,6 +63,10 @@ public final class ProAccess {
   /// Loaded for display; nil while loading or when the store is unreachable.
   public private(set) var product: StoreProduct?
 
+  /// Told when the offer was shown and when it was bought here, to count both on the
+  /// device (`UsageCounts`).
+  @ObservationIgnored public var onOffer: (@MainActor (_ wasBought: Bool) -> Void)?
+
   @ObservationIgnored private let backend: any PurchaseBackend
   @ObservationIgnored private var refreshVersion = 0
   // Lives as long as the access; the loop ends when `self` is gone.
@@ -100,10 +104,16 @@ public final class ProAccess {
     product = await backend.product(id: productID)
   }
 
+  /// The offer is on screen. Not counted for someone who owns it already.
+  public func wasShown() {
+    if !ownsPro { onOffer?(false) }
+  }
+
   public func purchase() async -> PurchaseOutcome {
     guard isEnabled, product != nil else { return .unavailable }
     switch await backend.purchase(productID: productID) {
     case .verified:
+      onOffer?(true)
       await refresh()
       return .purchased
     case .unverified, .failed:

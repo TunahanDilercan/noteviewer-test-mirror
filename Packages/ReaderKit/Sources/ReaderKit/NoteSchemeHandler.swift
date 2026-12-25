@@ -24,7 +24,7 @@ public final class NoteSchemeHandler: NSObject {
   }
 
   /// Where a bundled library file is; the name comes from `OfflineLibrary.file(atPath:)`.
-  static func libraryURL(_ name: String) -> URL? {
+  nonisolated static func libraryURL(_ name: String) -> URL? {
     Bundle.module.resourceURL?.appending(path: "OfflineLibraries").appending(path: name)
   }
 

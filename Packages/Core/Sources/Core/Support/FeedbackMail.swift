@@ -17,12 +17,18 @@ public struct FeedbackMail: Equatable, Sendable {
 
   /// A `mailto:` link with the subject and the first lines filled in. Nil without a usable
   /// address.
-  public var url: URL? {
+  public var url: URL? { url(adding: "") }
+
+  /// The same link with more lines at the end, which the user chose to add and has read
+  /// (`UsageCounts.report`).
+  public func url(adding report: String) -> URL? {
+    let lines = [app, system, device] + (report.isEmpty ? [] : [""])
+    let added = report.split(separator: "\n").map(String.init)
     let parts = address.split(separator: "@", omittingEmptySubsequences: false)
     guard parts.count == 2, parts.allSatisfy({ !$0.isEmpty }),
       let recipient = Self.encoded(address, alsoAllowing: "@"),
       let subject = Self.encoded(app),
-      let body = Self.encoded("\r\n\r\n\r\n\(app)\r\n\(system)\r\n\(device)")
+      let body = Self.encoded("\r\n\r\n\r\n" + (lines + added).joined(separator: "\r\n"))
     else { return nil }
     return URL(string: "mailto:\(recipient)?subject=\(subject)&body=\(body)")
   }

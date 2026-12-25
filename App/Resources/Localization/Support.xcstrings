@@ -457,6 +457,1374 @@
         }
       }
     },
+    "includeCounts" : {
+      "comment" : "Switch above the feedback button, off at first: adds how often things worked to the email.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sluit gebruikstellings in"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "የአጠቃቀም ቁጥሮችን አካትት"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تضمين أعداد الاستخدام"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "İstifadə saylarını əlavə et"
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Дадаць лічбы выкарыстання"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Добавяне на брой използвания"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ব্যবহারের সংখ্যা যোগ করুন"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dodaj brojeve korištenja"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Inclou xifres d’ús"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Přidat počty použití"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Medtag brugstal"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nutzungszahlen hinzufügen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Προσθήκη αριθμών χρήσης"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Include Usage Counts"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Incluir recuento de uso"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Incluir conteo de uso"
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lisa kasutusarvud"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gehitu erabilera-kopuruak"
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "افزودن تعداد استفاده"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lisää käyttömäärät"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Isama ang Bilang ng Paggamit"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Inclure les chiffres d’utilisation"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Inclure les chiffres d’utilisation"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Incluír números de uso"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "વપરાશના આંકડા ઉમેરો"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "צירוף נתוני שימוש"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "इस्तेमाल के आँकड़े शामिल करें"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Uključi brojke korištenja"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Használati számok hozzáadása"
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ավելացնել օգտագործման թվերը"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sertakan Jumlah Penggunaan"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Láta notkunartölur fylgja"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Includi numeri di utilizzo"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "使用回数を含める"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "გამოყენების რიცხვების დამატება"
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Пайдалану сандарын қосу"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "រួមបញ្ចូលចំនួនការប្រើប្រាស់"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಬಳಕೆಯ ಸಂಖ್ಯೆಗಳನ್ನು ಸೇರಿಸಿ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "사용 횟수 포함"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ລວມຈຳນວນການນຳໃຊ້"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pridėti naudojimo skaičius"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Iekļaut lietojuma skaitļus"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Додај броеви за користење"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഉപയോഗ എണ്ണം ചേർക്കൂ"
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Хэрэглээний тоог нэмэх"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "वापराचे आकडे जोडा"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sertakan Kiraan Penggunaan"
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "အသုံးပြုမှု အရေအတွက် ထည့်ရန်"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ta med brukstall"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "प्रयोगका सङ्ख्या समावेश गर्नुहोस्"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gebruiksaantallen toevoegen"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ବ୍ୟବହାର ସଂଖ୍ୟା ଯୋଡ଼ନ୍ତୁ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਵਰਤੋਂ ਦੀ ਗਿਣਤੀ ਸ਼ਾਮਲ ਕਰੋ"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dołącz liczby użycia"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Incluir números de uso"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Incluir números de utilização"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Includeți cifrele de utilizare"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Добавить счётчики использования"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "භාවිත සංඛ්‍යා ඇතුළත් කරන්න"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pridať počty použitia"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Dodaj številke uporabe"
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Përfshi numrat e përdorimit"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Додај бројеве коришћења"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ta med användningssiffror"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Jumuisha Idadi ya Matumizi"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "பயன்பாட்டு எண்ணிக்கையைச் சேர்"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "వినియోగ సంఖ్యలను చేర్చండి"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "รวมจำนวนการใช้งาน"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kullanım Sayılarını Ekle"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Додати лічильники використання"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "استعمال کی تعداد شامل کریں"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Foydalanish sonlarini qo‘shish"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kèm số lần sử dụng"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "包含使用次数"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "包含使用次數"
+          }
+        }
+      }
+    },
+    "includeCountsMessage" : {
+      "comment" : "Under the switch that adds usage counts to the feedback email. The numbers themselves are listed below it.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Net getalle, soos hoeveel notas jy bygevoeg het en hoeveel lêers nie oopgemaak het nie. Niks word gestuur totdat jy die e-pos stuur nie."
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ቁጥሮች ብቻ፣ ለምሳሌ ስንት ማስታወሻዎች እንደታከሉ እና ስንት ፋይሎች እንዳልተከፈቱ። ኢሜይሉ እስኪላክ ድረስ ምንም አይላክም።"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "أرقام فقط، مثل عدد الملاحظات المضافة وعدد الملفات التي لم تُفتح. لا يُرسل أي شيء حتى ترسل البريد الإلكتروني."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Yalnız rəqəmlər, məsələn, neçə qeyd əlavə etdiyiniz və neçə faylın açılmadığı. Siz e-məktubu göndərənə qədər heç nə göndərilmir."
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Толькі лічбы, напрыклад колькі нататак вы дадалі і колькі файлаў не адкрылася. Нічога не адпраўляецца, пакуль вы не адправіце ліст."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Само числа, например колко бележки сте добавили и колко файла не са се отворили. Нищо не се изпраща, докато не изпратите имейла."
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "শুধু সংখ্যা, যেমন কতগুলো নোট যোগ করেছেন আর কতগুলো ফাইল খোলেনি। আপনি ইমেল না পাঠানো পর্যন্ত কিছুই পাঠানো হয় না।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Samo brojevi, na primjer koliko je bilješki dodano i koliko se fajlova nije otvorilo. Ništa se ne šalje dok ne pošaljete e-mail."
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Només números, com ara quantes notes has afegit i quants fitxers no s’han obert. No s’envia res fins que no envies el correu."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pouze čísla, například kolik poznámek jste přidali a kolik souborů se neotevřelo. Dokud e-mail neodešlete, nic se neodesílá."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kun tal, for eksempel hvor mange noter du har tilføjet, og hvor mange filer der ikke kunne åbnes. Intet sendes, før du sender e-mailen."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nur Zahlen, zum Beispiel wie viele Notizen du hinzugefügt hast und wie viele Dateien sich nicht öffnen ließen. Nichts wird gesendet, bis du die E-Mail sendest."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Μόνο αριθμοί, π.χ. πόσες σημειώσεις προσθέσατε και πόσα αρχεία δεν άνοιξαν. Δεν αποστέλλεται τίποτα μέχρι να στείλετε το email."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only numbers, such as how many notes you added and how many files didn’t open. Nothing is sent until you send the email."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Solo números, como cuántas notas añadiste y cuántos archivos no se abrieron. No se envía nada hasta que envíes el correo."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Solo números, como cuántas notas agregaste y cuántos archivos no se abrieron. No se envía nada hasta que envíes el correo."
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ainult arvud, näiteks mitu märget lisasite ja mitu faili ei avanenud. Midagi ei saadeta enne, kui saadate e-kirja."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zenbakiak soilik, adibidez zenbat ohar gehitu dituzun eta zenbat fitxategi ez diren ireki. Ez da ezer bidaltzen mezu elektronikoa bidali arte."
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "فقط عدد، مثلاً چند یادداشت افزوده‌اید و چند فایل باز نشده است. تا وقتی ایمیل را نفرستید، چیزی فرستاده نمی‌شود."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vain lukuja, esimerkiksi montako muistiinpanoa lisäsit ja montako tiedostoa ei auennut. Mitään ei lähetetä ennen kuin lähetät sähköpostin."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mga numero lang, gaya ng kung ilang note ang idinagdag mo at ilang file ang hindi nabuksan. Walang ipinapadala hangga’t hindi mo ipinapadala ang email."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Uniquement des chiffres, comme le nombre de notes ajoutées et de fichiers qui ne se sont pas ouverts. Rien n’est envoyé tant que vous n’envoyez pas l’e-mail."
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Uniquement des chiffres, comme le nombre de notes ajoutées et de fichiers qui ne se sont pas ouverts. Rien n’est envoyé tant que vous n’envoyez pas le courriel."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Só números, como cantas notas engadiches e cantos ficheiros non se abriron. Non se envía nada ata que envíes o correo."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ફક્ત આંકડા, જેમ કે તમે કેટલી નોંધ ઉમેરી અને કેટલી ફાઇલો ખૂલી નહીં. તમે ઇમેઇલ ન મોકલો ત્યાં સુધી કંઈ મોકલાતું નથી."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "מספרים בלבד, למשל כמה פתקים נוספו וכמה קבצים לא נפתחו. דבר לא נשלח עד לשליחת האימייל."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "सिर्फ़ संख्याएँ, जैसे आपने कितने नोट जोड़े और कितनी फ़ाइलें नहीं खुलीं। जब तक आप ईमेल नहीं भेजते, कुछ नहीं भेजा जाता।"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Samo brojke, na primjer koliko je bilješki dodano i koliko se datoteka nije otvorilo. Ništa se ne šalje dok ne pošaljete e-mail."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Csak számok, például hány jegyzetet adtál hozzá, és hány fájl nem nyílt meg. Semmi sem kerül elküldésre, amíg el nem küldöd az e-mailt."
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Միայն թվեր, օրինակ՝ քանի նշում եք ավելացրել և քանի ֆայլ չի բացվել։ Ոչինչ չի ուղարկվում, մինչև չուղարկեք նամակը։"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hanya angka, seperti berapa catatan yang kamu tambahkan dan berapa file yang tidak terbuka. Tidak ada yang dikirim sampai kamu mengirim email."
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Aðeins tölur, til dæmis hve mörgum glósum þú bættir við og hve margar skrár opnuðust ekki. Ekkert er sent fyrr en þú sendir tölvupóstinn."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Solo numeri, ad esempio quante note hai aggiunto e quanti file non si sono aperti. Non viene inviato nulla finché non invii l’email."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "追加したノートの数や開けなかったファイルの数など、数字だけです。メールを送信するまで何も送られません。"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "მხოლოდ რიცხვები, მაგალითად, რამდენი ჩანაწერი დაამატეთ და რამდენი ფაილი არ გაიხსნა. არაფერი იგზავნება, სანამ წერილს არ გაგზავნით."
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Тек сандар, мысалы, қанша жазба қосқаныңыз және қанша файл ашылмағаны. Хатты жібермейінше ештеңе жіберілмейді."
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "មានតែលេខប៉ុណ្ណោះ ដូចជាអ្នកបានបន្ថែមកំណត់ចំណាំប៉ុន្មាន និងឯកសារប៉ុន្មានមិនបានបើក។ គ្មានអ្វីត្រូវបានផ្ញើទេ រហូតដល់អ្នកផ្ញើអ៊ីមែល។"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಕೇವಲ ಸಂಖ್ಯೆಗಳು, ಉದಾಹರಣೆಗೆ ನೀವು ಎಷ್ಟು ಟಿಪ್ಪಣಿಗಳನ್ನು ಸೇರಿಸಿದ್ದೀರಿ ಮತ್ತು ಎಷ್ಟು ಫೈಲ್‌ಗಳು ತೆರೆಯಲಿಲ್ಲ. ನೀವು ಇಮೇಲ್ ಕಳುಹಿಸುವವರೆಗೆ ಏನನ್ನೂ ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "추가한 노트 수, 열리지 않은 파일 수 같은 숫자만 포함됩니다. 이메일을 보내기 전에는 아무것도 전송되지 않습니다."
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ມີແຕ່ຕົວເລກ ເຊັ່ນ: ທ່ານເພີ່ມບັນທຶກຈັກອັນ ແລະ ມີຈັກໄຟລ໌ທີ່ເປີດບໍ່ໄດ້. ຈະບໍ່ມີຫຍັງຖືກສົ່ງຈົນກວ່າທ່ານຈະສົ່ງອີເມວ."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tik skaičiai, pavyzdžiui, kiek užrašų pridėjote ir kiek failų neatsidarė. Niekas nesiunčiama, kol neišsiunčiate laiško."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tikai skaitļi, piemēram, cik piezīmju pievienojāt un cik failu neatvērās. Nekas netiek sūtīts, kamēr nenosūtāt e-pastu."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Само броеви, на пример колку белешки сте додале и колку датотеки не се отворија. Ништо не се испраќа додека не ја испратите е-поштата."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "സംഖ്യകൾ മാത്രം, ഉദാഹരണത്തിന് എത്ര കുറിപ്പുകൾ ചേർത്തു, എത്ര ഫയലുകൾ തുറന്നില്ല. നിങ്ങൾ ഇമെയിൽ അയയ്ക്കുന്നതുവരെ ഒന്നും അയയ്ക്കില്ല."
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Зөвхөн тоо, жишээ нь хэдэн тэмдэглэл нэмсэн, хэдэн файл нээгдээгүй. Та имэйлээ илгээх хүртэл юу ч илгээгдэхгүй."
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "फक्त आकडे, जसे की तुम्ही किती नोट्स जोडल्या आणि किती फाइल उघडल्या नाहीत. तुम्ही ईमेल पाठवेपर्यंत काहीही पाठवले जात नाही."
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hanya nombor, seperti berapa nota yang anda tambah dan berapa fail yang tidak dapat dibuka. Tiada apa-apa dihantar sehingga anda menghantar e-mel."
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "မှတ်စုမည်မျှ ထည့်ခဲ့သည်၊ ဖိုင်မည်မျှ မပွင့်ခဲ့သည် စသည့် ဂဏန်းများသာ ဖြစ်သည်။ သင် အီးမေးလ် မပို့မချင်း မည်သည့်အရာမျှ မပို့ပါ။"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bare tall, for eksempel hvor mange notater du har lagt til og hvor mange filer som ikke lot seg åpne. Ingenting sendes før du sender e-posten."
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "सङ्ख्या मात्र, जस्तै तपाईंले कति नोट थप्नुभयो र कति फाइल खुलेनन्। तपाईंले इमेल नपठाएसम्म केही पठाइँदैन।"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Alleen getallen, zoals hoeveel notities je hebt toegevoegd en hoeveel bestanden niet opengingen. Er wordt niets verstuurd totdat je de e-mail verstuurt."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "କେବଳ ସଂଖ୍ୟା, ଯେପରି ଆପଣ କେତୋଟି ନୋଟ୍ ଯୋଡ଼ିଛନ୍ତି ଏବଂ କେତୋଟି ଫାଇଲ୍ ଖୋଲିଲା ନାହିଁ। ଆପଣ ଇମେଲ୍ ପଠାଇବା ପର୍ଯ୍ୟନ୍ତ କିଛି ପଠାଯାଏ ନାହିଁ।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਸਿਰਫ਼ ਗਿਣਤੀ, ਜਿਵੇਂ ਤੁਸੀਂ ਕਿੰਨੇ ਨੋਟ ਜੋੜੇ ਅਤੇ ਕਿੰਨੀਆਂ ਫ਼ਾਈਲਾਂ ਨਹੀਂ ਖੁੱਲ੍ਹੀਆਂ। ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਈਮੇਲ ਨਹੀਂ ਭੇਜਦੇ, ਕੁਝ ਨਹੀਂ ਭੇਜਿਆ ਜਾਂਦਾ।"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tylko liczby, na przykład ile notatek dodano i ile plików się nie otworzyło. Nic nie zostanie wysłane, dopóki nie wyślesz wiadomości."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Só números, como quantas notas você adicionou e quantos arquivos não abriram. Nada é enviado até você enviar o e-mail."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Apenas números, como quantas notas adicionou e quantos ficheiros não abriram. Nada é enviado até enviar o e-mail."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Doar cifre, de exemplu câte notițe ați adăugat și câte fișiere nu s-au deschis. Nu se trimite nimic până când nu trimiteți e-mailul."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Только числа, например сколько заметок вы добавили и сколько файлов не открылось. Ничего не отправляется, пока вы не отправите письмо."
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "සංඛ්‍යා පමණි, උදාහරණයක් ලෙස ඔබ සටහන් කීයක් එක් කළාද, ගොනු කීයක් විවෘත නොවූවාද යන්න. ඔබ ඊමේල් එක යවන තුරු කිසිවක් යවන්නේ නැත."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Iba čísla, napríklad koľko poznámok ste pridali a koľko súborov sa neotvorilo. Kým e-mail neodošlete, nič sa neodosiela."
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Samo številke, na primer koliko zapiskov je bilo dodanih in koliko datotek se ni odprlo. Nič se ne pošlje, dokler ne pošljete e-pošte."
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vetëm numra, p.sh. sa shënime shtuat dhe sa skedarë nuk u hapën. Asgjë nuk dërgohet derisa të dërgoni email-in."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Само бројеви, на пример колико је бележака додато и колико се датотека није отворило. Ништа се не шаље док не пошаљете имејл."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bara siffror, till exempel hur många anteckningar du har lagt till och hur många filer som inte gick att öppna. Inget skickas förrän du skickar mejlet."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nambari tu, kama vile umeongeza madokezo mangapi na faili ngapi hazikufunguka. Hakuna kinachotumwa hadi utume barua pepe."
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "எண்கள் மட்டுமே, எ.கா. எத்தனை குறிப்புகளைச் சேர்த்தீர்கள், எத்தனை கோப்புகள் திறக்கவில்லை. நீங்கள் மின்னஞ்சலை அனுப்பும் வரை எதுவும் அனுப்பப்படாது."
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "సంఖ్యలు మాత్రమే, ఉదాహరణకు మీరు ఎన్ని నోట్స్ జోడించారు, ఎన్ని ఫైళ్లు తెరుచుకోలేదు. మీరు ఈమెయిల్ పంపే వరకు ఏదీ పంపబడదు."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "มีเฉพาะตัวเลข เช่น เพิ่มโน้ตไปกี่รายการ และมีไฟล์ที่เปิดไม่ได้กี่ไฟล์ จะไม่มีการส่งอะไรจนกว่าคุณจะส่งอีเมล"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Yalnızca sayılar: örneğin kaç not eklediğin, kaç dosyanın açılmadığı. E-postayı sen göndermeden hiçbir şey gönderilmez."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Лише числа, наприклад скільки нотаток ви додали і скільки файлів не відкрилося. Нічого не надсилається, доки ви не надішлете лист."
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "صرف اعداد، جیسے آپ نے کتنے نوٹ شامل کیے اور کتنی فائلیں نہیں کھلیں۔ جب تک آپ ای میل نہیں بھیجتے، کچھ نہیں بھیجا جاتا۔"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Faqat sonlar, masalan, nechta eslatma qo‘shganingiz va nechta fayl ochilmagani. Xatni yubormaguningizcha hech narsa yuborilmaydi."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Chỉ có con số, ví dụ bạn đã thêm bao nhiêu ghi chú và bao nhiêu tệp không mở được. Không có gì được gửi cho đến khi bạn gửi email."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "只有数字，例如你添加了多少笔记、有多少文件无法打开。在你发送邮件之前，不会发送任何内容。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "只有數字，例如你加入了多少筆記、有多少檔案無法打開。在你傳送郵件之前，不會傳送任何內容。"
+          }
+        }
+      }
+    },
+    "licenses" : {
+      "comment" : "Button and title: the license texts of the open source software inside the app.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Oopbronlisensies"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "የክፍት ምንጭ ፈቃዶች"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تراخيص المصادر المفتوحة"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Açıq mənbə lisenziyaları"
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ліцэнзіі адкрытага коду"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Лицензи за отворен код"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ওপেন সোর্স লাইসেন্স"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licence otvorenog koda"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Llicències de codi obert"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licence open source"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Open source-licenser"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Open-Source-Lizenzen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Άδειες ανοιχτού κώδικα"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Open Source Licenses"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licencias de código abierto"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licencias de código abierto"
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Avatud lähtekoodi litsentsid"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kode irekiko lizentziak"
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "مجوزهای متن‌باز"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Avoimen lähdekoodin lisenssit"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Mga Lisensya ng Open Source"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licences open source"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licences de logiciels libres"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licenzas de código aberto"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ઓપન સોર્સ લાઇસન્સ"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "רישיונות קוד פתוח"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ओपन सोर्स लाइसेंस"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licencije otvorenog koda"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nyílt forráskódú licencek"
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Բաց կոդի արտոնագրեր"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lisensi Sumber Terbuka"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Leyfi fyrir opinn hugbúnað"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licenze open source"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "オープンソースライセンス"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ღია კოდის ლიცენზიები"
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ашық код лицензиялары"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "អាជ្ញាបណ្ណកូដចំហ"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಮುಕ್ತ ಮೂಲ ಪರವಾನಗಿಗಳು"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "오픈 소스 라이선스"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ໃບອະນຸຍາດໂອເພນຊອດ"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Atvirojo kodo licencijos"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Atvērtā koda licences"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Лиценци за отворен код"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഓപ്പൺ സോഴ്‌സ് ലൈസൻസുകൾ"
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Нээлттэй эхийн лиценз"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "मुक्त स्रोत परवाने"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lesen Sumber Terbuka"
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "အိုးပင်းဆော့စ် လိုင်စင်များ"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Lisenser for åpen kildekode"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "खुला स्रोत इजाजतपत्र"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Opensourcelicenties"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଓପନ୍ ସୋର୍ସ ଲାଇସେନ୍ସ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਓਪਨ ਸੋਰਸ ਲਾਇਸੰਸ"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licencje open source"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licenças de código aberto"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licenças de código aberto"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licențe open source"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Лицензии открытого ПО"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "විවෘත මූලාශ්‍ර බලපත්‍ර"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licencie open source"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licence odprte kode"
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licencat me burim të hapur"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Лиценце отвореног кода"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Licenser för öppen källkod"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Leseni za Programu Huria"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "திறந்த மூல உரிமங்கள்"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ఓపెన్ సోర్స్ లైసెన్స్‌లు"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "สัญญาอนุญาตโอเพนซอร์ส"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Açık Kaynak Lisansları"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ліцензії відкритого коду"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اوپن سورس لائسنس"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ochiq kod litsenziyalari"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Giấy phép nguồn mở"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "开源许可"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "開放原始碼授權"
+          }
+        }
+      }
+    },
     "privacyMessage" : {
       "comment" : "What happens to the user's notes, quiz answers and handwriting: stored on the device, the developer never gets them. Sentence.",
       "extractionState" : "manual",

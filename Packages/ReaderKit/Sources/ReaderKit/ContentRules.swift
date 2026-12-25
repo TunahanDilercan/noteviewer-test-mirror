@@ -80,6 +80,18 @@ public enum NoteWebData {
     try await WKWebsiteDataStore.remove(forIdentifier: noteID)
   }
 
+  /// What the note's page saved, in WebKit's own format, for a backup.
+  public static func answers(for noteID: UUID) async throws -> Data {
+    startWebKit()
+    return try await store(for: noteID).fetchData(of: [WKWebsiteDataTypeLocalStorage])
+  }
+
+  /// Puts them back, for a note no page has open.
+  public static func restoreAnswers(_ data: Data, for noteID: UUID) async throws {
+    startWebKit()
+    try await store(for: noteID).restoreData(data)
+  }
+
   private static let removalAttempts = 10
 
   /// Listing and removing stores do not start WebKit themselves and crash the app when no

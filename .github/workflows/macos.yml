@@ -31,6 +31,7 @@ jobs:
             only: >-
               HTMLAIViewerUITests/LaunchTests HTMLAIViewerUITests/InkTests
               HTMLAIViewerUITests/DeleteNoteTests HTMLAIViewerUITests/LibraryUnavailableTests
+              HTMLAIViewerUITests/NoteCareTests HTMLAIViewerUITests/BackupTests
           - name: iphone-ui-2
             only: >-
               HTMLAIViewerUITests/ReaderTests HTMLAIViewerUITests/ReadAndShareTests
@@ -44,7 +45,8 @@ jobs:
               HTMLAIViewerUITests/AIPromptTests HTMLAIViewerUITests/DeleteNoteTests
               HTMLAIViewerUITests/ExternalLinkTests HTMLAIViewerUITests/InkTests
               HTMLAIViewerUITests/LaunchTests HTMLAIViewerUITests/LibraryUnavailableTests
-              HTMLAIViewerUITests/ProTests
+              HTMLAIViewerUITests/ProTests HTMLAIViewerUITests/NoteCareTests
+              HTMLAIViewerUITests/BackupTests
           - name: ipad-ui-2
             only: none
             ipad: >-

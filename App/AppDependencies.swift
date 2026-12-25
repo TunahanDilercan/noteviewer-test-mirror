@@ -15,6 +15,7 @@ final class AppDependencies {
   let importer: ImportService
   let deleter: NoteDeleter
   let reconciler: Reconciler
+  let backup: LibraryBackup
   let inbox: InboxService?
   let pro: ProStore
   /// One lock for every import, delete and reconciliation in the process (all windows).
@@ -25,22 +26,32 @@ final class AppDependencies {
   let inkMarks = InkMarks()
   let deletedNotes = DeletedNotes()
   let reminders: ReviewReminders
+  let usage: UsageLog
+  /// Nil for throwaway storage: tests and previews leave nothing in the system's search.
+  let searchIndex: NoteSearchIndex?
 
   init(
     repository: any NoteRepository, files: NoteFileStore, inbox: InboxService?,
-    pro: ProStore, reminders: ReviewReminders
+    pro: ProStore, reminders: ReviewReminders, usage: UsageLog = UsageLog(),
+    searchIndex: NoteSearchIndex? = nil
   ) {
     self.repository = repository
     self.files = files
     self.inbox = inbox
     self.pro = pro
     self.reminders = reminders
+    self.usage = usage
+    self.searchIndex = searchIndex
     importer = ImportService(repository: repository, files: files, lock: storageLock)
     deleter = NoteDeleter(repository: repository, files: files, lock: storageLock)
     reconciler = Reconciler(
       repository: repository, files: files, lock: storageLock,
       fallbackEncodings: DocumentDecoder.legacyFallbacks(
         forLanguageCode: Locale.current.language.languageCode?.identifier))
+    backup = LibraryBackup(repository: repository, files: files, lock: storageLock)
+    pro.onOffer = { [usage] wasBought in
+      usage.count { if wasBought { $0.boughtPro() } else { $0.showedPro() } }
+    }
   }
 
   /// Launch reconciliation, once per process: a second iPad window waits for the first
@@ -86,7 +97,10 @@ final class AppDependencies {
   func inkSession(for noteID: UUID) -> InkSession {
     if let session = inkSessions[noteID] { return session }
     let session = InkSession(noteID: noteID, store: inkStore(for: noteID))
-    session.onHasWritingChange = { [inkMarks] in inkMarks.set($0, for: noteID) }
+    session.onHasWritingChange = { [inkMarks, usage] hasWriting in
+      inkMarks.set(hasWriting, for: noteID)
+      if hasWriting { usage.count { $0.wrote(on: noteID) } }
+    }
     inkSessions[noteID] = session
     return session
   }
@@ -141,7 +155,20 @@ final class AppDependencies {
     }
     closeInkSession(for: noteID)
     reminders.remove(noteID: noteID)
+    usage.count { $0.forget(noteID) }
     deletedNotes.announce(noteID)
+  }
+
+  /// Writes every open note's last strokes to disk.
+  func flushInk() async {
+    for session in inkSessions.values { await session.flush() }
+  }
+
+  /// Handwriting came back from a backup. A note that was here without any may have a
+  /// session that knows of none; the next one reads it from disk.
+  func inkWasRestored(added: [UUID], completed: Set<UUID>) async {
+    for id in completed { closeInkSession(for: id) }
+    await loadInkMarks(for: added + completed)
   }
 
   private func closeInkSession(for noteID: UUID) {
@@ -182,7 +209,9 @@ final class AppDependencies {
         files: files,
         inbox: groupID.flatMap(InboxService.appGroup),
         pro: pro,
-        reminders: ReviewReminders(center: SystemReminderCenter())
+        reminders: ReviewReminders(center: SystemReminderCenter()),
+        usage: UsageLog(defaults: .standard),
+        searchIndex: NoteSearchIndex(index: SystemSearchIndex())
       )
       Task { await dependencies.removeLeftoverAnswers() }
       return dependencies

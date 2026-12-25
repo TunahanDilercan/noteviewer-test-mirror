@@ -70,6 +70,13 @@ final class LibraryModel {
     id.flatMap { id in notes.first { $0.id == id } }
   }
 
+  func note(for request: NoteRequests.Request) -> NoteSummary? {
+    switch request {
+    case .note(let id): note(id: id)
+    case .last: lastOpenedNote
+    }
+  }
+
   // MARK: - Lifecycle
 
   /// First launch work: repair storage, pick up share-extension deliveries, load.
@@ -104,6 +111,7 @@ final class LibraryModel {
     var isCurrent = true
     do {
       notes = try await dependencies.repository.allNotes()
+      dependencies.searchIndex?.update(notes)
     } catch {
       isCurrent = false
       Logger.app.error("Loading notes failed: \(error.localizedDescription, privacy: .public)")
@@ -132,6 +140,7 @@ final class LibraryModel {
     do {
       file = try await FileLoader.load(url, maxBytes: DocumentDecoder.defaultMaxBytes)
     } catch let error as CoreError {
+      dependencies.usage.count { $0.failed(error) }
       router.present(UserFacingError(error))
       return .rejected
     } catch {
@@ -165,7 +174,7 @@ final class LibraryModel {
     // A fixed delivery id: the importer maps it to one note, so tapping again (or twice
     // quickly) opens the existing sample instead of adding copies. Deleted, it can
     // be added again.
-    _ = await finishImport(
+    _ = await save(
       ImportRequest(
         payload: .file(file.data, filename: nil), source: .sample,
         deliveryID: Self.sampleDeliveryID))
@@ -179,27 +188,29 @@ final class LibraryModel {
     ))
 
   /// Returns whether the paste became a note (the sheet closes only then).
-  func importPasted(_ text: String) async -> Bool {
-    await finishImport(ImportRequest(payload: .text(text), source: .paste))
-  }
-
-  private func finishImport(_ request: ImportRequest) async -> Bool {
-    await save(request) == .saved
+  func importPasted(_ text: String, from origin: UsageCounts.Origin = .pasted) async -> Bool {
+    await save(ImportRequest(payload: .text(text), source: .paste), from: origin) == .saved
   }
 
   /// Content errors are permanent (shown, never retried); storage errors are temporary.
-  private func save(_ request: ImportRequest) async -> OpenedFileOutcome {
+  private func save(
+    _ request: ImportRequest, from origin: UsageCounts.Origin? = nil
+  ) async -> OpenedFileOutcome {
     do {
       let note = try await dependencies.importer.importNote(request)
       await reload()
       router.selectedNoteID = note.id
+      dependencies.usage.added(
+        note, from: origin ?? UsageCounts.Origin(request.source), files: dependencies.files)
       return .saved
     } catch {
       switch error {
       case .content(let reason):
+        dependencies.usage.count { $0.failed(reason) }
         router.present(UserFacingError(reason))
         return .rejected
       case .storage:
+        dependencies.usage.count { $0.failedToStore() }
         router.present(.storageFailure)
         return .retryLater
       }
@@ -218,6 +229,10 @@ final class LibraryModel {
       )
       if result.inboxUnreadable { Logger.app.error("Share inbox cannot be listed") }
     }
+    for note in result.imported {
+      dependencies.usage.added(note, from: .received, files: dependencies.files)
+    }
+    for reason in result.rejected { dependencies.usage.count { $0.failed(reason) } }
     // The extension already said the note was sent; a permanent rejection must not vanish.
     if let reason = result.rejected.first {
       router.present(UserFacingError(reason))
@@ -243,6 +258,23 @@ final class LibraryModel {
     try await dependencies.repository.update(id: note.id, .folder(target, limit: limit))
     await reload()
     if case .folder(let current) = filter, !folders.contains(current) { filter = .all }
+  }
+
+  /// The name in the library only; the note's own file is never changed. An empty name
+  /// keeps the one it has.
+  func rename(_ note: NoteSummary, to title: String) async {
+    let title = String(
+      title.trimmingCharacters(in: .whitespacesAndNewlines)
+        .prefix(DocumentInspector.maxTitleLength))
+    guard !title.isEmpty, title != note.title else { return }
+    do {
+      try await dependencies.repository.update(id: note.id, .title(title))
+      await dependencies.reminders.rename(noteID: note.id, title: title)
+    } catch {
+      Logger.app.error("Rename failed: \(error.logCode, privacy: .public)")
+      router.present(.storageFailure)
+    }
+    await reload()
   }
 
   func toggleFavorite(_ note: NoteSummary) async {

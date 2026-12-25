@@ -49,7 +49,16 @@ final class ReviewReminders {
   /// A note has one reminder: a new one replaces it.
   func remind(noteID: UUID, title: String, after delay: ReviewDelay) async -> Outcome {
     guard await center.requestPermission() else { return .notAllowed }
-    let date = delay.date()
+    return await set(noteID: noteID, title: title, date: delay.date())
+  }
+
+  /// A waiting reminder calls the note by its new name, at the same time.
+  func rename(noteID: UUID, title: String) async {
+    guard let date = nextDate(for: noteID) else { return }
+    _ = await set(noteID: noteID, title: title, date: date)
+  }
+
+  private func set(noteID: UUID, title: String, date: Date) async -> Outcome {
     do {
       try await center.add(
         identifier: ReminderIdentifier.make(noteID), title: title,
@@ -126,17 +135,15 @@ struct SystemReminderCenter: ReminderCenter {
   }
 }
 
-/// The note of a tapped reminder, until a library opens it. Listens from the very start of
-/// the app: the tap that launched it is delivered before the library is open.
-@Observable
+/// Opens the note of a tapped reminder. Listens from the very start of the app: the tap
+/// that launched it is delivered before the library is open.
 @MainActor
 final class ReminderTaps {
   static let shared = ReminderTaps()
-  var openedNote: UUID?
-  @ObservationIgnored private var handler: ReminderTapHandler?
+  private var handler: ReminderTapHandler?
 
   func listen() {
-    let handler = ReminderTapHandler { [weak self] id in self?.openedNote = id }
+    let handler = ReminderTapHandler { NoteRequests.shared.waiting = .note($0) }
     self.handler = handler
     UNUserNotificationCenter.current().delegate = handler
   }
