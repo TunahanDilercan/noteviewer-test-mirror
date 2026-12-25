@@ -11,9 +11,41 @@ enum AccessibilityAudit {
     on app: XCUIApplication, overSheet: Bool = false,
     file: StaticString = #filePath, line: UInt = #line
   ) throws {
-    var problems: [String] = []
+    var problems = try Self.problems(on: app, for: .all, overSheet: overSheet)
+    if problems.contains(where: { $0.type == .dynamicType }) {
+      // The audit changes the text size and measures how the text grew; on a busy simulator
+      // it can measure too early (run 51645305583: text that had grown, reported once). Text
+      // that really does not grow is reported every time.
+      let again = try Self.problems(on: app, for: .dynamicType, overSheet: overSheet)
+      problems.removeAll { problem in
+        problem.type == .dynamicType && !again.contains { $0.message == problem.message }
+      }
+    }
+    if !problems.isEmpty {
+      let screenshot = XCTAttachment(screenshot: app.screenshot())
+      screenshot.name = "accessibility-audit"
+      screenshot.lifetime = .keepAlways
+      XCTContext.runActivity(named: "Accessibility audit failure") { activity in
+        activity.add(screenshot)
+      }
+      XCTFail(
+        "Accessibility audit:\n" + problems.map(\.message).joined(separator: "\n"),
+        file: file, line: line)
+    }
+  }
+
+  private struct Problem {
+    let type: XCUIAccessibilityAuditType
+    let message: String
+  }
+
+  @MainActor
+  private static func problems(
+    on app: XCUIApplication, for types: XCUIAccessibilityAuditType, overSheet: Bool
+  ) throws -> [Problem] {
+    var problems: [Problem] = []
     let visible = visibleArea(in: app)
-    try app.performAccessibilityAudit { issue in
+    try app.performAccessibilityAudit(for: types) { issue in
       if isAccepted(issue) { return true }
       if issue.auditType == .contrast, let element = issue.element,
         !visible.contains(element.frame)
@@ -33,19 +65,12 @@ enum AccessibilityAudit {
         .filter { !$0.isEmpty }
         .joined(separator: " / ")
       let type = element.map { String(describing: $0.elementType) } ?? "?"
-      problems.append(
-        "\(issue.compactDescription) — \(type) [\(identity)] — \(issue.detailedDescription)")
+      let message =
+        "\(issue.compactDescription) — \(type) [\(identity)] — \(issue.detailedDescription)"
+      problems.append(Problem(type: issue.auditType, message: message))
       return true
     }
-    if !problems.isEmpty {
-      let screenshot = XCTAttachment(screenshot: app.screenshot())
-      screenshot.name = "accessibility-audit"
-      screenshot.lifetime = .keepAlways
-      XCTContext.runActivity(named: "Accessibility audit failure") { activity in
-        activity.add(screenshot)
-      }
-      XCTFail("Accessibility audit:\n" + problems.joined(separator: "\n"), file: file, line: line)
-    }
+    return problems
   }
 
   /// Where content is fully drawn: the window, below the navigation bars, inside the

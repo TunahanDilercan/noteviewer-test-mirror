@@ -18,6 +18,14 @@ struct PaperColourTests {
     """
   }
 
+  private static func dark(_ content: String) -> String {
+    """
+    <!DOCTYPE html><html><head><title>Dark</title><style>
+    body { margin: 0; font: 30px sans-serif; background: #101010; color: #ffffff }
+    </style></head><body>\(content)</body></html>
+    """
+  }
+
   private func firstPage(
     of html: String, style: UIUserInterfaceStyle = .light, before script: String? = nil
   ) async throws -> PagePixels {
@@ -65,6 +73,56 @@ struct PaperColourTests {
     let dark = page.rows(with: PagePixels.dark)
     #expect(dark > 5, "the words can be read")
     #expect(dark < 60, "the page is not dark: \(dark) rows")
+  }
+
+  /// Many notes set their colours on a box around everything, not on the body.
+  @Test("A dark box around the whole note is white paper too")
+  func darkWrapperIsWhitePaper() async throws {
+    let page = try await firstPage(
+      of: Self.dark("<div style='background: #0f172a; color: #e2e8f0'><p>Words to read</p></div>"))
+    let dark = page.rows(with: PagePixels.dark)
+    #expect(dark > 5 && dark < 60, "dark words on white paper: \(dark) rows")
+  }
+
+  /// A title with a gradient has transparent letters over a background.
+  @Test("A title with a gradient can be read on paper")
+  func gradientTitleCanBeRead() async throws {
+    let page = try await firstPage(
+      of: Self.dark(
+        """
+        <h1 style="background: linear-gradient(90deg, #f0f, #0ff); color: transparent;
+          -webkit-background-clip: text; -webkit-text-fill-color: transparent">Cells</h1>
+        <p style="font-size: 1px">Small words that are not seen in the count</p>
+        """))
+    #expect(page.rows(with: PagePixels.dark) > 15)
+  }
+
+  @Test("Coloured words of a dark note keep their colour in a darker shade")
+  func colouredWordsKeepTheirColour() async throws {
+    let page = try await firstPage(
+      of: Self.dark("<p>Words to read</p><p style='color: #4ade80'>Right answer</p>"))
+    #expect(page.rows(with: { $0 < 90 && $1 > 90 && $1 < 170 && $2 < 110 }) > 5)
+  }
+
+  /// White lines on white paper would not be seen.
+  @Test("A drawing of a dark note stays on its dark background")
+  func drawingKeepsItsBackground() async throws {
+    let page = try await firstPage(
+      of: Self.dark(
+        """
+        <p>Words to read</p><svg width="200" height="150" viewBox="0 0 200 150">
+        <rect x="20" y="50" width="100" height="50" fill="#ff0000"/></svg>
+        """))
+    #expect(page.rows(with: PagePixels.dark) > 100)
+    #expect(page.rows(with: PagePixels.red) > 30)
+  }
+
+  @Test("A light note with a few white words in a coloured box keeps the box")
+  func fewLightWordsAreNotADarkNote() async throws {
+    let page = try await firstPage(
+      of: Self.note(".box { color: #fff }").replacing(
+        "<div class=\"box\"></div>", with: "<div class=\"box\">A</div>"))
+    #expect(page.rows(with: PagePixels.red) > 40)
   }
 
   @Test("A note that follows the dark mode of the device is light on paper, with its colours")

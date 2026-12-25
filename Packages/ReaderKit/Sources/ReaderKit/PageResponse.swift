@@ -49,42 +49,9 @@ extension WKWebView {
     }
     """
 
-  /// Keeps the note's own colours on paper. Print leaves backgrounds out to save ink, and
-  /// with them go boxes, highlights, the colour of a chosen answer and bars drawn in CSS.
-  ///
-  /// A note designed dark stays without them: print then gives dark text on white paper,
-  /// which is what a pen needs. One that only follows the dark mode of the device is
-  /// always light on paper and keeps its colours. Call it when the page has settled.
-  func keepsColoursOnPaper() async {
-    _ = await finishes(Self.keepColours, within: .seconds(1))
-  }
-
-  /// The style sheet is not an element, so the note's scripts are not told of a change, and
-  /// `:where` lets the note's own rule win.
-  static let keepColours = """
-    if (globalThis.keepsColours) return true;
-    // Painted, because a colour can be written as rgb(), oklch() and more.
-    const context = document.createElement('canvas').getContext('2d');
-    context.fillStyle = getComputedStyle(document.body).color;
-    context.fillRect(0, 0, 1, 1);
-    const [red, green, blue] = context.getImageData(0, 0, 1, 1).data;
-    const isLightText = (red * 299 + green * 587 + blue * 114) / 1000 > 150;
-    const followsDevice = matchMedia('(prefers-color-scheme: dark)').matches
-      && (document.querySelector('meta[name="color-scheme"][content*="light"]') !== null
-        || Array.from(document.querySelectorAll('style'), style => style.textContent)
-          .some(css => /prefers-color-scheme|color-scheme:[^;}]*light/.test(css)));
-    if (isLightText && !followsDevice) return true;
-    const sheet = new CSSStyleSheet();
-    sheet.replaceSync(`@media print { :where(:root) {
-      -webkit-print-color-adjust: exact; print-color-adjust: exact } }`);
-    document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet];
-    globalThis.keepsColours = true;
-    return true;
-    """
-
   /// Runs the body of an async function in the app's own script world.
   /// - Returns: whether it ended without an error within the limit.
-  private func finishes(_ body: String, within limit: Duration) async -> Bool {
+  func finishes(_ body: String, within limit: Duration) async -> Bool {
     await withCheckedContinuation { continuation in
       let reply = Reply(continuation)
       callAsyncJavaScript(body, arguments: [:], in: nil, in: .defaultClient) { result in
