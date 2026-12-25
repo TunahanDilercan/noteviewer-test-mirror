@@ -1,0 +1,59 @@
+# The release build for a real device, unsigned: other compiler settings than the tests use
+# (optimised, no debug code). Started by `sync.sh --archive`, before a signed build that
+# costs minutes.
+name: archive
+
+on:
+  push:
+    branches: [archive]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: archive
+  cancel-in-progress: true
+
+jobs:
+  archive:
+    runs-on: macos-26
+    timeout-minutes: 40
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare
+        run: |
+          ls -d /Applications/Xcode_*.app
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -n 1)"
+          xcodebuild -version
+          HOMEBREW_NO_AUTO_UPDATE=1 brew install xcodegen
+          xcodegen generate
+          python3 scripts/patch_known_regions.py HTMLAIViewer.xcodeproj/project.pbxproj
+      - name: Archive
+        run: |
+          set -o pipefail
+          mkdir -p build
+          xcodebuild archive -project HTMLAIViewer.xcodeproj -scheme HTMLAIViewer \
+            -configuration Release -destination 'generic/platform=iOS' \
+            -archivePath build/App.xcarchive CODE_SIGNING_ALLOWED=NO \
+            | tee build/archive.log | grep -E "error:|warning:|ARCHIVE" || true
+          grep -q "ARCHIVE SUCCEEDED" build/archive.log
+      - name: Contents
+        run: |
+          app="$(ls -d build/App.xcarchive/Products/Applications/*.app)"
+          du -sh "$app"
+          ls "$app" "$app/PlugIns"
+          for info in "$app/Info.plist" "$app/PlugIns/ShareExtension.appex/Info.plist"; do
+            /usr/bin/plutil -p "$info" | grep -E "CFBundle(Identifier|ShortVersionString|Version|DisplayName|IconName)|MinimumOS|DTXcode|NonExempt|UIDeviceFamily|RequiresFullScreen"
+          done
+          ls -d "$app"/*.lproj | wc -l
+          find "$app" -name PrivacyInfo.xcprivacy
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: report-archive
+          retention-days: 7
+          if-no-files-found: ignore
+          path: build/archive.log
