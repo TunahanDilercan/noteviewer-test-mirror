@@ -87,6 +87,8 @@ targets:
           - Products.storekit
       - path: Tests/AppTests/Products.storekit
         buildPhase: resources
+      - path: samples/showcase/11-kalp-3b.html
+        buildPhase: resources
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: $(BUNDLE_ID_PREFIX).tests

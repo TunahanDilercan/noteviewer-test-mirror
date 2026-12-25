@@ -24,10 +24,13 @@ jobs:
       matrix:
         include:
           - name: poster-iphone
-            only: HTMLAIViewerTests/PosterNoteTests
+            only: >-
+              HTMLAIViewerTests/PosterNoteTests HTMLAIViewerTests/HeartNoteTests
+              HTMLAIViewerTests/InkZoomTests HTMLAIViewerTests/MarkedPDFTests
+              HTMLAIViewerTests/InkPageOverlayTests HTMLAIViewerTests/PagedPDFTests
           - name: poster-ipad
             only: none
-            ipad: HTMLAIViewerTests/PosterNoteTests
+            ipad: HTMLAIViewerTests/PosterNoteTests HTMLAIViewerTests/HeartNoteTests
     defaults:
       run:
         shell: bash

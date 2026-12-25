@@ -52,14 +52,20 @@ final class InkController {
 /// Opens on a given page. `go(to:)` has no effect before the view has a size, so the
 /// page is shown at the first layout, once: later layouts (rotation) keep the user's place.
 ///
-/// The page can be zoomed from the width of the view up to `closestZoom` times that. When
-/// the view gets another width, a page that filled it fills it again, and a zoomed one
-/// stays as close as it was.
+/// The page can be zoomed from the width of the view up to `closestZoom` times that, and a
+/// poster also out until all of it shows and in until its small print can be written on.
+/// When the view gets another width, a page that filled it fills it again, and a zoomed
+/// one stays as close as it was.
 final class InkPDFView: PDFView {
   static let closestZoom: CGFloat = 5
+  /// Every page can be brought at least this close (screen points per page point).
+  static let closestScale: CGFloat = 2
+  /// Paper is narrower than this, posters are wider (`PosterPage.narrowest`).
+  static let widestPaper: CGFloat = 900
 
   var initialPage: Int?
   private var fittedWidth: CGFloat = 0
+  private var fittedScale: CGFloat = 1
 
   /// Only the canvases take the focus (`InkCanvasView`).
   override var canBecomeFirstResponder: Bool { false }
@@ -77,16 +83,26 @@ final class InkPDFView: PDFView {
     let fit = scaleFactorForSizeToFit
     guard fit > 0 else { return }
     // Until the user zooms, the view itself follows its width.
-    let zoom = autoScales || fittedWidth == 0 ? 1 : scaleFactor / minScaleFactor
+    let zoom = autoScales || fittedWidth == 0 ? 1 : scaleFactor / fittedScale
     fittedWidth = bounds.width
-    maxScaleFactor = fit * Self.closestZoom
-    minScaleFactor = fit
-    if zoom > 1.01 {
-      scaleFactor = fit * min(zoom, Self.closestZoom)
+    fittedScale = fit
+    maxScaleFactor = max(fit * Self.closestZoom, Self.closestScale)
+    minScaleFactor = min(fit, wholePosterScale ?? fit)
+    if abs(zoom - 1) > 0.01 {
+      scaleFactor = min(max(fit * zoom, minScaleFactor), maxScaleFactor)
     } else {
       scaleFactor = fit
       autoScales = true
     }
+  }
+
+  /// Shows a poster from its top to its bottom edge; nil for paper.
+  private var wholePosterScale: CGFloat? {
+    guard let document, document.pageCount == 1,
+      let size = document.existingPage(at: 0)?.bounds(for: .mediaBox).size,
+      size.width > Self.widestPaper, size.height > 0
+    else { return nil }
+    return bounds.height * 0.97 / size.height
   }
 }
 

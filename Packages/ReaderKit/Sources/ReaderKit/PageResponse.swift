@@ -53,7 +53,7 @@ extension WKWebView {
   /// - Returns: whether it ended without an error within the limit.
   func finishes(_ body: String, within limit: Duration) async -> Bool {
     await withCheckedContinuation { continuation in
-      let reply = Reply(continuation)
+      let reply = Reply<Bool>(continuation)
       callAsyncJavaScript(body, arguments: [:], in: nil, in: .defaultClient) { result in
         reply.send((try? result.get()) != nil)
       }
@@ -67,14 +67,14 @@ extension WKWebView {
 
 /// Resumes once, with whichever answer comes first.
 @MainActor
-private final class Reply {
-  private var continuation: CheckedContinuation<Bool, Never>?
+final class Reply<Answer: Sendable> {
+  private var continuation: CheckedContinuation<Answer, Never>?
 
-  init(_ continuation: CheckedContinuation<Bool, Never>) {
+  init(_ continuation: CheckedContinuation<Answer, Never>) {
     self.continuation = continuation
   }
 
-  func send(_ answer: Bool) {
+  func send(_ answer: Answer) {
     continuation?.resume(returning: answer)
     continuation = nil
   }

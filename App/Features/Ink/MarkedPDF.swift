@@ -24,6 +24,9 @@ enum MarkedPDFError: Error, Equatable {
 enum MarkedPDF {
   /// Ink image resolution: 3 pixels per page point (about 216 dpi).
   static let inkScale: CGFloat = 3
+  /// Ink is drawn in squares of this many points, each about 26 MB: the ink of a whole
+  /// poster in one picture would take hundreds.
+  static let tileSide: CGFloat = 850
 
   /// - Parameter drawing: a page's ink in page points (what the user sees, saved or
   ///   not), or nil when the page has none.
@@ -45,12 +48,11 @@ enum MarkedPDF {
     }
     let data = UIGraphicsPDFRenderer(bounds: .zero).pdfData { context in
       for (page, ink) in pages {
-        // An A4 page's ink image is about 18 MB: each is freed before the next page.
         autoreleasepool {
           let rect = CGRect(origin: .zero, size: page.bounds(for: .mediaBox).size)
           context.beginPage(withBounds: rect, pageInfo: [:])
           drawPage(page, height: rect.height, in: context.cgContext)
-          if let ink { inkImage(ink, in: rect).draw(in: rect) }
+          if let ink { draw(ink, on: rect) }
         }
       }
     }
@@ -65,6 +67,18 @@ enum MarkedPDF {
     context.scaleBy(x: 1, y: -1)
     page.draw(with: .mediaBox, to: context)
     context.restoreGState()
+  }
+
+  /// Squares without ink are left out.
+  private static func draw(_ ink: PKDrawing, on page: CGRect) {
+    for top in stride(from: 0, to: page.height, by: tileSide) {
+      for left in stride(from: 0, to: page.width, by: tileSide) {
+        let tile = CGRect(x: left, y: top, width: tileSide, height: tileSide).intersection(page)
+        guard ink.strokes.contains(where: { $0.renderBounds.intersects(tile) }) else { continue }
+        // Each picture is freed before the next.
+        autoreleasepool { inkImage(ink, in: tile).draw(in: tile) }
+      }
+    }
   }
 
   /// Shared pages are white paper: the ink is rendered as in light mode, otherwise

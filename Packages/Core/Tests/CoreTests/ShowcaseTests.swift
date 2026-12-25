@@ -3,7 +3,7 @@ import Testing
 
 @testable import Core
 
-/// `samples/showcase`: ten notes that use what a page can do. Each has to come in through
+/// `samples/showcase`: eleven notes that use what a page can do. Each has to come in through
 /// the real import path, work without a network and give text for a quiz.
 @Suite("Showcase notes")
 struct ShowcaseTests {
@@ -15,9 +15,9 @@ struct ShowcaseTests {
       .sorted { $0.lastPathComponent < $1.lastPathComponent }
   }()
 
-  @Test("All ten are there")
+  @Test("All of them are there")
   func count() {
-    #expect(Self.files.count == 10)
+    #expect(Self.files.count == 11)
   }
 
   @Test("Opens offline, in Turkish, with a title and text to learn from", arguments: files)

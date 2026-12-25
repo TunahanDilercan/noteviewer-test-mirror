@@ -65,7 +65,7 @@ public final class ReaderController {
   }
 
   /// Renders the note as a paginated PDF (A4 or US Letter), like printing it, once it
-  /// has finished drawing itself.
+  /// has finished drawing itself. A poster becomes one page of its own size.
   /// Nil when there is no web view, the page is loading or does not answer, or the
   /// layout produced no pages (or far too many).
   public func pagedPDF(paper: PaperSize = .preferred()) async -> Data? {
@@ -74,6 +74,9 @@ public final class ReaderController {
     await webView.keepsColoursOnPaper()
     // The wait can end because the page is stuck or was left.
     guard await webView.responds(), !webView.isLoading else { return nil }
+    if let size = await webView.posterSize(), let poster = await webView.posterPDF(size) {
+      return poster
+    }
     return PagedPDFRenderer.render(webView, paper: paper)
   }
 

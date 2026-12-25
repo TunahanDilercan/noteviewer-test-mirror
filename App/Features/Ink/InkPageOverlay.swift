@@ -9,6 +9,13 @@ final class InkPageOverlay: UIView {
   /// Ink is drawn anew up to this many screen points per page point. Closer than that it
   /// is enlarged: a whole page at such a size would take too much memory.
   static let sharpestScale: CGFloat = 4
+  /// For a poster that is less: its canvas gets no larger than this many square points.
+  static let largestCanvas: CGFloat = 16_000_000
+
+  static func sharpestScale(for pageSize: CGSize) -> CGFloat {
+    let area = pageSize.width * pageSize.height
+    return area > 0 ? min(sharpestScale, (largestCanvas / area).squareRoot()) : sharpestScale
+  }
 
   let pageIndex: Int
   let canvas = InkCanvasView()
@@ -63,7 +70,7 @@ final class InkPageOverlay: UIView {
     let laidOut = bounds.width / pageSize.width
     let onScreen = window == nil ? laidOut : convert(bounds, to: nil).width / pageSize.width
     guard onScreen > 0 else { return }
-    let sharp = min(onScreen, Self.sharpestScale)
+    let sharp = min(onScreen, Self.sharpestScale(for: pageSize))
     let size = CGSize(width: pageSize.width * sharp, height: pageSize.height * sharp)
     let fit = CGAffineTransform(scaleX: laidOut / sharp, y: laidOut / sharp)
     let center = CGPoint(x: bounds.midX, y: bounds.midY)

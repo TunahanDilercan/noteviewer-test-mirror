@@ -19,6 +19,7 @@ public final class ReaderCoordinator: NSObject {
   private var dialogs = DialogLimiter()
   /// Routes the user's taps on outside links past WebKit (see `ClickGuard`).
   let clickGuard = ClickGuard()
+  private var posterCheck: Task<Void, Never>?
 
   init(parent: NoteWebView) {
     self.parent = parent
@@ -126,6 +127,14 @@ extension ReaderCoordinator: WKNavigationDelegate {
   private func finish(_ webView: WKWebView) {
     clickGuard.handOutToken(to: webView)
     parent.onEvent(.loaded)
+    posterCheck?.cancel()
+    posterCheck = Task { [weak webView] in
+      // Once more a little later: a script may put the page together after it has loaded.
+      for pause in [Duration.zero, .seconds(1.5)] {
+        guard (try? await Task.sleep(for: pause)) != nil, let webView else { return }
+        if await webView.showsWholePoster() { return }
+      }
+    }
   }
 
   /// A load replaced before it showed anything (the page reloaded itself) is not a
