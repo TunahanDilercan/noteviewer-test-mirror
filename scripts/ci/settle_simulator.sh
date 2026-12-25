@@ -13,6 +13,11 @@ udid="${1##*id=}"
 
 xcrun simctl boot "$udid" 2>/dev/null
 scripts/ci/limit.sh 12 xcrun simctl bootstatus "$udid" >/dev/null || exit 0
+# CLEAN_STATUS_BAR=1: the same time, full battery and signal on every picture.
+if [[ "${CLEAN_STATUS_BAR:-0}" == 1 ]]; then
+  xcrun simctl status_bar "$udid" override --time "9:41" --dataNetwork wifi --wifiMode active \
+    --wifiBars 3 --cellularMode active --cellularBars 4 --batteryState charged --batteryLevel 100
+fi
 limit="${SETTLE_LOAD:-40}"
 end=$((SECONDS + 60 * minutes))
 calm=0

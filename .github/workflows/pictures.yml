@@ -1,0 +1,78 @@
+# Pictures of the app in the languages named below, to look at or to put in a frame.
+# Started by `sync.sh --pictures`. Tests nothing else.
+name: pictures
+
+on:
+  push:
+    branches: [pictures]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pictures
+  cancel-in-progress: true
+
+jobs:
+  pictures:
+    name: ${{ matrix.name }}
+    runs-on: macos-26
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: pictures-iphone
+            only: HTMLAIViewerUITests/StorePictureTests
+          - name: pictures-ipad
+            only: none
+            ipad: HTMLAIViewerUITests/StorePictureTests
+    defaults:
+      run:
+        shell: bash
+    env:
+      ONLY_TESTING: ${{ matrix.only }}
+      IPAD_ONLY: ${{ matrix.ipad }}
+      TEST_RUNNER_STORE_LANGUAGES: en tr de
+      CLEAN_STATUS_BAR: 1
+      UI_LIMIT: 40
+      SETTLE_MINUTES: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare
+        run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -n 1)"
+          HOMEBREW_NO_AUTO_UPDATE=1 brew install xcodegen
+          chmod +x scripts/ci/*.sh
+          xcodegen generate
+          python3 scripts/patch_known_regions.py HTMLAIViewer.xcodeproj/project.pbxproj
+      - name: Build and test (iPhone)
+        run: scripts/ci/test_iphone.sh
+      - name: UI tests (iPad)
+        if: matrix.ipad
+        run: scripts/ci/test_ipad.sh
+      - name: Export pictures
+        if: ${{ !cancelled() }}
+        run: |
+          for bundle in AppTests UITests iPadTests; do
+            [ -d "build/$bundle.xcresult" ] || continue
+            mkdir -p "build/attachments/$bundle"
+            xcrun xcresulttool export attachments --path "build/$bundle.xcresult" \
+              --output-path "build/attachments/$bundle" || true
+            xcrun xcresulttool get test-results summary --path "build/$bundle.xcresult" \
+              > "build/$bundle.summary.json" || true
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: report-${{ matrix.name }}
+          retention-days: 7
+          if-no-files-found: ignore
+          path: |
+            build/*.md
+            build/*.txt
+            build/*.log
+            build/*.summary.json
+            build/attachments/**/*.png
+            build/attachments/**/*.txt
+            build/attachments/**/manifest.json

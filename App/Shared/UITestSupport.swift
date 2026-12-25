@@ -41,7 +41,8 @@ enum UITestSupport {
   /// `-UITestSeedFolders`: three notes in folders A, B, C plus one unfiled note, so the
   /// free folder limit can be reached from the UI.
   static var seededNotes: [NoteSummary] {
-    guard isInMemory, arguments.contains("-UITestSeedFolders") else { return [] }
+    guard isInMemory else { return [] }
+    guard arguments.contains("-UITestSeedFolders") else { return listedNotes }
     return [
       NoteSummary(title: "Folder A Note", source: .paste, byteSize: 1, folder: "A"),
       NoteSummary(title: "Folder B Note", source: .paste, byteSize: 1, folder: "B"),
@@ -49,6 +50,27 @@ enum UITestSupport {
       NoteSummary(title: "Unfiled Note", source: .paste, byteSize: 1),
     ]
   }
+
+  /// `-UITestSeedNotes <base64>`: a library to take pictures of, one note per line as
+  /// "title|folder", added a few hours apart. The notes have no page to open.
+  private static var listedNotes: [NoteSummary] {
+    guard let index = arguments.firstIndex(of: "-UITestSeedNotes"),
+      arguments.indices.contains(index + 1),
+      let data = Data(base64Encoded: arguments[index + 1])
+    else { return [] }
+    let lines = String(decoding: data, as: UTF8.self).split(separator: "\n")
+    return lines.enumerated().map { offset, line in
+      let parts = line.split(separator: "|").map(String.init)
+      return NoteSummary(
+        title: parts.first ?? "", source: .paste, byteSize: 1,
+        createdAt: .now.addingTimeInterval(-7_200 * Double(1 + offset * offset * 4)),
+        isFavorite: offset == 1, folder: parts.count > 1 ? parts[1] : nil)
+    }
+  }
+
+  /// `-UITestHandwriting`: the first page gets handwriting when writing starts
+  /// (`UITestHandwriting`).
+  static var writesByHand: Bool { isInMemory && arguments.contains("-UITestHandwriting") }
 
   /// `-UITestBreakRender`: deletes the imported note's render copy, so the reader's load
   /// failure and its Reload repair can be tested.
