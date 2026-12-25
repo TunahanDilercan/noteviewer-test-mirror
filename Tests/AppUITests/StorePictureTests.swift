@@ -40,6 +40,7 @@ final class StorePictureTests: ScreenTourCase {
   @MainActor
   private func writing(in language: String) {
     let app = openSample(in: language, extra: ["-UITestHandwriting"])
+    let title = app.webViews.staticTexts.firstMatch.label
     toggleSidebar(in: app)
     app.writeMode.tap()
     let strokes = app.descendants(matching: .any)["ink.strokes"].firstMatch
@@ -59,8 +60,8 @@ final class StorePictureTests: ScreenTourCase {
       XCTAssertTrue(app.buttons["library.add"].waitForExistence(timeout: 30))
       pause()
       picture(of: app, "store-\(language)-3-library")
-      // The note opened last is the first one.
-      app.cells.firstMatch.tap()
+      // By its title: the first cell is the "Today" heading.
+      app.cells.staticTexts[title].firstMatch.tap()
       XCTAssertTrue(app.writeMode.waitUntilSelected(), "opens showing the writing")
     }
 

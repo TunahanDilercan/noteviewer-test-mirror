@@ -23,15 +23,11 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: ink-iphone
-            only: >-
-              HTMLAIViewerTests/InkZoomTests HTMLAIViewerTests/InkPageOverlayTests
-              HTMLAIViewerTests/MultiPageInkTests HTMLAIViewerTests/MarkedPDFTests
-              HTMLAIViewerTests/WritingPlaceTests HTMLAIViewerTests/OpenedFileTests
-              HTMLAIViewerUITests/InkTests
-          - name: ink-ipad
+          - name: poster-iphone
+            only: HTMLAIViewerTests/PosterNoteTests
+          - name: poster-ipad
             only: none
-            ipad: HTMLAIViewerUITests/InkTests
+            ipad: HTMLAIViewerTests/PosterNoteTests
     defaults:
       run:
         shell: bash
