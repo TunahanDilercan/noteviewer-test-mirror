@@ -31,6 +31,8 @@ enum HTMLEntities {
     guard let letter = body.first, let accent = accents[String(body.dropFirst())] else {
       return nil
     }
+    // `&sdot;`, `&odot;` and `&tdot;` are signs, not letters with a dot.
+    if accent == "\u{307}", !"cegizCEGIZ".contains(letter) { return nil }
     let composed = "\(letter)\(accent)".precomposedStringWithCanonicalMapping
     return composed.unicodeScalars.count == 1 ? composed : nil
   }
@@ -49,7 +51,8 @@ enum HTMLEntities {
     "shy": "\u{AD}", "euro": "\u{20AC}", "sect": "\u{A7}", "bdquo": "\u{201E}",
     "amp": "&", "lt": "<", "gt": ">", "quot": "\"", "apos": "'", "nbsp": "\u{00A0}",
     "ndash": "\u{2013}", "mdash": "\u{2014}", "hellip": "\u{2026}", "bull": "\u{2022}",
-    "middot": "\u{00B7}", "lsquo": "\u{2018}", "rsquo": "\u{2019}", "ldquo": "\u{201C}",
+    "middot": "\u{00B7}", "sdot": "\u{22C5}", "odot": "\u{2299}", "lsquo": "\u{2018}",
+    "rsquo": "\u{2019}", "ldquo": "\u{201C}",
     "rdquo": "\u{201D}", "laquo": "\u{00AB}", "raquo": "\u{00BB}", "copy": "\u{00A9}",
     "reg": "\u{00AE}", "trade": "\u{2122}", "deg": "\u{00B0}", "times": "\u{00D7}",
     "divide": "\u{00F7}", "plusmn": "\u{00B1}", "minus": "\u{2212}", "le": "\u{2264}",

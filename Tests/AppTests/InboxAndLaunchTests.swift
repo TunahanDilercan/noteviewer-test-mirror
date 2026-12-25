@@ -72,6 +72,23 @@ struct InboxAndLaunchTests {
     #expect(Set(model.notes.map(\.title)) == ["Here", "Shared"])
   }
 
+  @Test("The last note is the shared one that is still coming in, a known note opens at once")
+  func lastNoteWaitsForShares() async throws {
+    let inbox = temporaryInbox()
+    let here = NoteSummary(
+      title: "Here", source: .paste, byteSize: 1, createdAt: Date(timeIntervalSince1970: 0))
+    let dependencies = AppDependencies.inMemory([here], inbox: inbox)
+    let model = LibraryModel(dependencies: dependencies, router: AppRouter())
+    await model.start()
+    let html = "<!DOCTYPE html><html><head><title>Shared</title></head><body>x</body></html>"
+    try inbox.deliver(Data(html.utf8), kind: .file, filename: "shared.html")
+
+    let known = await model.find(.note(here.id))
+    #expect(known.note?.title == "Here" && known.isCurrent && model.notes.count == 1)
+    let last = await model.find(.last)
+    #expect(last.note?.title == "Shared" && last.isCurrent)
+  }
+
   @Test("Two windows starting together share one reconciliation run")
   func reconciliationRunsOnce() async throws {
     let dependencies = AppDependencies.inMemory()

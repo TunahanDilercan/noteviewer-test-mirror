@@ -77,6 +77,14 @@ final class LibraryModel {
     }
   }
 
+  /// The note a reminder, a search result or the shortcut asks for. The last one is known
+  /// only once shared notes are in; at launch the list shows before that.
+  func find(_ request: NoteRequests.Request) async -> (note: NoteSummary?, isCurrent: Bool) {
+    if request != .last, let note = note(for: request) { return (note, true) }
+    let isCurrent = await refresh()
+    return (note(for: request), isCurrent)
+  }
+
   // MARK: - Lifecycle
 
   /// First launch work: repair storage, load, pick up share-extension deliveries.
@@ -104,11 +112,14 @@ final class LibraryModel {
     dependencies.reminders.nextDate(for: note.id) != nil
   }
 
-  /// Imports pending share-extension deliveries, then reloads the list.
-  func refresh() async {
+  /// Imports pending share-extension deliveries, then reloads the list. Returns whether
+  /// the list is up to date now.
+  @discardableResult
+  func refresh() async -> Bool {
     await processInbox()
-    await reload()
+    let isCurrent = await reload()
     await dependencies.reminders.refresh()
+    return isCurrent
   }
 
   /// Returns whether the list is up to date now.

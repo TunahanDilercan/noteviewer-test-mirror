@@ -7,6 +7,7 @@ struct ReaderNoteActions {
   let toggleFavorite: () -> Void
   let rename: () -> Void
   let move: () -> Void
+  let makeQuiz: () -> Void
   let delete: () -> Void
   let reminderFailed: (ReviewReminders.Outcome) -> Void
 }

@@ -33,6 +33,16 @@ struct ReaderMoreMenu: View {
       } header: {
         if let title { Text(verbatim: title) }
       }
+      Section {
+        Button(action: actions.makeQuiz) {
+          Label {
+            Text(.Import.quizTitle)
+          } icon: {
+            Image(systemName: "checklist")
+          }
+        }
+        .accessibilityIdentifier("reader.makeQuiz")
+      }
       if !isWriting { pageActions }
       DeleteNoteButton(action: actions.delete)
         .accessibilityIdentifier("reader.delete")

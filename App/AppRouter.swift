@@ -11,6 +11,8 @@ final class AppRouter {
   var isFileImporterPresented = false
   var isPasteSheetPresented = false
   var isAIPromptSheetPresented = false
+  /// The note a quiz is being made from.
+  var quizNote: NoteSummary?
   /// Set by the AI prompt sheet; the paste sheet opens once that sheet is gone,
   /// because SwiftUI presents only one sheet at a time.
   var opensPasteAfterAIPrompt = false
@@ -55,7 +57,7 @@ final class AppRouter {
     isFileImporterPresented || isPasteSheetPresented || isAIPromptSheetPresented
       || isProSheetPresented || isSupportPresented || isBackupPresented || isWelcomePresented
       || isReminderPermissionMissing
-      || movingNote != nil || renamingNote != nil || deletingNote != nil
+      || quizNote != nil || movingNote != nil || renamingNote != nil || deletingNote != nil
       || presentedError != nil
   }
 
@@ -68,6 +70,7 @@ final class AppRouter {
     isSupportPresented = false
     isBackupPresented = false
     isWelcomePresented = false
+    quizNote = nil
     movingNote = nil
     renamingNote = nil
     selectedNoteID = noteID

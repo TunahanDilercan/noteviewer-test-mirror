@@ -39,6 +39,40 @@ final class AIPromptTests: XCTestCase {
     XCTAssertTrue(app.webViews.staticTexts["From AI"].waitForExistence(timeout: 60))
   }
 
+  /// Open note → More → the note's text and the prompt → the reply becomes a second note.
+  @MainActor
+  func testQuizFromANote() throws {
+    let html =
+      "<!DOCTYPE html><html><head><title>Cells</title></head><body><p>Mitosis makes two cells."
+      + "</p></body></html>"
+    let app = launch(extra: ["-UITestImportHTML", Data(html.utf8).base64EncodedString()])
+    XCTAssertTrue(
+      app.webViews.staticTexts["Mitosis makes two cells."].waitForExistence(timeout: 60))
+    app.buttons["reader.more"].firstMatch.tap()
+    let item = app.buttons["reader.makeQuiz"]
+    XCTAssertTrue(item.waitForExistence(timeout: 30))
+    item.tap()
+
+    let text = app.textViews["quiz.text"]
+    scrollUntilHittable(text, in: app)
+    expectation(
+      for: NSPredicate(format: "value CONTAINS %@", "Mitosis makes two cells."), evaluatedWith: text
+    )
+    waitForExpectations(timeout: 20)
+    try AccessibilityAudit.run(on: app, overSheet: true)
+
+    let copy = app.buttons["aiPrompt.copy"]
+    scrollUntilHittable(copy, in: app)
+    copy.tap()
+    expectation(for: NSPredicate(format: "label == %@", "Prompt Copied"), evaluatedWith: copy)
+    waitForExpectations(timeout: 20)
+
+    let pasteReply = app.buttons["aiPrompt.pasteReply"]
+    scrollUntilHittable(pasteReply, in: app)
+    pasteReply.tap()
+    XCTAssertTrue(app.textViews["paste.editor"].waitForExistence(timeout: 30))
+  }
+
   /// Closing the screen does not open the paste sheet.
   @MainActor
   func testCloseReturnsToLibrary() throws {

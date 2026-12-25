@@ -40,10 +40,34 @@ public struct ReadableText: Equatable, Sendable {
       "track", "wbr",
     ]
 
-    /// Elements that may go without an end tag: the next one of their kind ends them.
+    /// Elements whose content is no HTML: only their own end tag counts in it.
+    private static let code: [StaticString] = ["script", "style", "title", "iframe", "noscript"]
+    /// Elements that may go without an end tag.
     private static let endless: [StaticString] = [
       "p", "li", "dt", "dd", "tr", "td", "th", "option",
     ]
+    /// Elements that others stand in. Their end tag also ends an open paragraph or cell.
+    private static let containers: [StaticString] = [
+      "ul", "ol", "menu", "dl", "table", "select", "div", "section", "article", "main", "aside",
+      "nav", "header", "footer", "details", "figure", "blockquote", "form", "fieldset", "dialog",
+      "body", "html",
+    ]
+    private static let rows: [StaticString] = ["tr", "tbody", "thead", "tfoot"]
+    private static let entries: [StaticString] = ["li", "dt", "dd", "td", "th"]
+    /// These end a paragraph too, like the containers, rows and entries.
+    private static let blocks: [StaticString] = [
+      "h1", "h2", "h3", "h4", "h5", "h6", "hr", "p", "pre", "address", "figcaption",
+    ]
+
+    private struct Tag {
+      let name: Range<Int>
+      let isEnd: Bool
+      /// The first byte after its `>`.
+      let end: Int
+      let isHidden: Bool
+      /// `<svg/>`. HTML follows it in drawings only.
+      let isClosed: Bool
+    }
 
     let html: HTMLBytes
     let limit: Int
@@ -71,26 +95,19 @@ public struct ReadableText: Equatable, Sendable {
     /// Reads what opens at `open` and returns where reading goes on.
     private mutating func afterTag(at open: Int) -> Int {
       if html.has("<!--", at: open) { return afterComment(from: open + 4) }
-      let first = open + 1
-      guard first < html.count else { return html.count }
-      let isEnd = html[first] == UInt8(ascii: "/")
-      let start = isEnd ? first + 1 : first
-      guard start < html.count, isLetter(html[start]) else {
-        if isEnd || html[first] == UInt8(ascii: "!") || html[first] == UInt8(ascii: "?") {
-          return html.next(UInt8(ascii: ">"), from: first).map { $0 + 1 } ?? html.count
+      guard let tag = tag(at: open) else {
+        let next = open + 1
+        if ["</", "<!", "<?"].contains(where: { html.has($0, at: open) }) {
+          return html.next(UInt8(ascii: ">"), from: next).map { $0 + 1 } ?? html.count
         }
         bytes.append(html[open])  // "3 < 5"
-        return first
+        return next
       }
-      var nameEnd = start
-      while nameEnd < html.count, isNamePart(html[nameEnd]) { nameEnd += 1 }
-      let name = start..<nameEnd
-      let tag = closing(from: nameEnd)
-      if !isEnd {
-        if contains(Self.silent, name) { return afterElement(name, from: tag.end) }
-        if tag.isHidden, !contains(Self.void, name) { return afterElement(name, from: tag.end) }
+      let isSilent = contains(Self.silent, tag.name)
+      if !tag.isEnd, isSilent || (tag.isHidden && !contains(Self.void, tag.name)) {
+        return afterElement(tag)
       }
-      separate(name, isEnd: isEnd)
+      separate(tag.name, isEnd: tag.isEnd)
       return tag.end
     }
 
@@ -104,51 +121,126 @@ public struct ReadableText: Equatable, Sendable {
       if !isEnd, contains(["li"], name) { bytes.append(contentsOf: [0x2D, 0x20]) }
     }
 
-    /// The end of a tag; a `>` inside quotes is not it.
-    private func closing(from start: Int) -> (end: Int, isHidden: Bool) {
+    private func tag(at open: Int) -> Tag? {
+      guard open + 1 < html.count else { return nil }
+      let isEnd = html[open + 1] == UInt8(ascii: "/")
+      let start = isEnd ? open + 2 : open + 1
+      guard start < html.count, isLetter(html[start]) else { return nil }
       var index = start
+      while index < html.count, isNamePart(html[index]) { index += 1 }
+      let name = start..<index
       var isHidden = false
+      /// The last byte that is no space.
+      var last = html[index - 1]
       while index < html.count {
         let byte = html[index]
-        if byte == UInt8(ascii: ">") { return (index + 1, isHidden) }
-        if byte.isQuote {
+        if byte == UInt8(ascii: ">") {
+          let isClosed = last == UInt8(ascii: "/")
+          return Tag(
+            name: name, isEnd: isEnd, end: index + 1, isHidden: isHidden, isClosed: isClosed)
+        }
+        // A `>` in a quoted value is not the end. A quote anywhere else is only a letter.
+        if byte.isQuote, last == UInt8(ascii: "=") {
           guard let quote = html.next(byte, from: index + 1) else { break }
+          last = byte
           index = quote + 1
           continue
         }
-        if html.has("hidden", at: index), index > start, html[index - 1].isSpace {
+        if last != UInt8(ascii: "="), html[index - 1].isSpace, html.has("hidden", at: index) {
           let after = index + 6
-          let isWhole = after >= html.count || !isNamePart(html[after])
-          isHidden = isHidden || isWhole
+          isHidden = isHidden || after >= html.count || !isNamePart(html[after])
         }
+        if !byte.isSpace { last = byte }
         index += 1
       }
-      return (html.count, isHidden)
+      return Tag(name: name, isEnd: isEnd, end: html.count, isHidden: isHidden, isClosed: false)
     }
 
     /// Where the element ends, others of the same name inside it included. One without an
     /// end goes on to the end of the page, as in a browser.
-    private func afterElement(_ name: Range<Int>, from start: Int) -> Int {
-      let isCode = contains(["script", "style", "title", "iframe"], name)
-      let isEndless = contains(Self.endless, name)
+    private func afterElement(_ element: Tag) -> Int {
+      if contains(Self.code, element.name) { return afterCode(element) }
+      if contains(Self.endless, element.name) { return afterEndless(element) }
+      let isDrawing = contains(["svg"], element.name)
+      if isDrawing, element.isClosed { return element.end }
       var depth = 1
-      var index = start
-      while let open = html.next(UInt8(ascii: "<"), from: index) {
-        index = open + 1
-        guard index < html.count else { break }
-        if !isCode, html.has("<!--", at: open) {
-          index = afterComment(from: open + 4)
-        } else if html[index] == UInt8(ascii: "/"), isSame(name, at: index + 1) {
-          depth -= 1
-          let end = html.next(UInt8(ascii: ">"), from: index).map { $0 + 1 } ?? html.count
-          if depth == 0 { return end }
-          index = end
-        } else if !isCode, isSame(name, at: index) {
-          if isEndless { return open }
-          depth += 1
+      var index = element.end
+      while let (_, tag) = nextTag(from: index) {
+        index = tag.end
+        if !tag.isEnd, isDrawing && tag.isClosed { continue }
+        if isSame(tag.name, element.name) {
+          depth += tag.isEnd ? -1 : 1
+          if depth == 0 { return tag.end }
+        } else if !tag.isEnd, contains(Self.code, tag.name) {
+          index = afterCode(tag)
         }
       }
       return html.count
+    }
+
+    /// Where a paragraph, entry, row or cell ends: at its own end tag, or where the next
+    /// one starts, or where what it stands in ends.
+    private func afterEndless(_ element: Tag) -> Int {
+      /// How many containers are open inside it.
+      var inside = 0
+      var index = element.end
+      while let (open, tag) = nextTag(from: index) {
+        index = tag.end
+        if inside == 0 {
+          if tag.isEnd, isSame(tag.name, element.name) { return tag.end }
+          if ends(element.name, before: tag) { return open }
+        }
+        if contains(Self.containers, tag.name) {
+          inside += tag.isEnd ? -1 : 1
+        } else if !tag.isEnd, contains(Self.code, tag.name) {
+          index = afterCode(tag)
+        }
+      }
+      return html.count
+    }
+
+    private func ends(_ name: Range<Int>, before tag: Tag) -> Bool {
+      let isParagraph = contains(["p"], name)
+      if contains(Self.containers, tag.name) { return tag.isEnd || isParagraph }
+      if contains(Self.rows, tag.name) { return !contains(["li", "dt", "dd"], name) }
+      if contains(Self.entries, tag.name) {
+        if isParagraph { return true }
+        if tag.isEnd || contains(Self.rows, name) { return false }
+        let isItem = contains(["li"], name)
+        return isItem == contains(["li"], tag.name)
+      }
+      if contains(["option", "optgroup"], tag.name) { return contains(["option"], name) }
+      return isParagraph && !tag.isEnd && contains(Self.blocks, tag.name)
+    }
+
+    /// Where a script or another element with no HTML in it ends.
+    private func afterCode(_ element: Tag) -> Int {
+      var index = element.end
+      while let open = html.next(UInt8(ascii: "<"), from: index) {
+        index = open + 1
+        guard index < html.count, html[index] == UInt8(ascii: "/") else { continue }
+        let end = index + 1 + element.name.count
+        guard end <= html.count, end == html.count || !isNamePart(html[end]) else { continue }
+        if isSame((index + 1)..<end, element.name) {
+          return html.next(UInt8(ascii: ">"), from: end).map { $0 + 1 } ?? html.count
+        }
+      }
+      return html.count
+    }
+
+    /// The next tag that is not in a comment.
+    private func nextTag(from start: Int) -> (open: Int, tag: Tag)? {
+      var index = start
+      while let open = html.next(UInt8(ascii: "<"), from: index) {
+        if html.has("<!--", at: open) {
+          index = afterComment(from: open + 4)
+        } else if let tag = tag(at: open) {
+          return (open, tag)
+        } else {
+          index = open + 1
+        }
+      }
+      return nil
     }
 
     private func afterComment(from start: Int) -> Int {
@@ -166,12 +258,9 @@ public struct ReadableText: Equatable, Sendable {
       byte.isWordPart || byte == UInt8(ascii: "-")
     }
 
-    private func isSame(_ name: Range<Int>, at offset: Int) -> Bool {
-      let end = offset + name.count
-      guard end <= html.count, end == html.count || !isNamePart(html[end]) else { return false }
-      return name.indices.allSatisfy {
-        html[$0] | 0x20 == html[offset + $0 - name.lowerBound] | 0x20
-      }
+    private func isSame(_ one: Range<Int>, _ other: Range<Int>) -> Bool {
+      one.count == other.count
+        && zip(one, other).allSatisfy { html[$0] | 0x20 == html[$1] | 0x20 }
     }
 
     private func contains(_ names: [StaticString], _ name: Range<Int>) -> Bool {

@@ -47,6 +47,38 @@ struct ReadableTextTests {
     #expect(text("<head><title>t</title><meta charset=utf-8><body>a<p hidden>no<p>b") == "a\nb")
   }
 
+  @Test(
+    "A hidden part ends where a browser ends it",
+    arguments: [
+      ("<ul><li hidden>no<ul><li>no</li></ul>no</li><li>b</ul>", "- b"),
+      ("<ul><li>a<li hidden>no</ul><p>b</p>", "- a\nb"),
+      ("<div><p hidden>no</div>b", "b"),
+      ("<p hidden>no<h2>b</h2>", "b"),
+      ("<table><tr><td>a<td hidden>no<tr><td>b</table>", "a\nb"),
+      ("<table><tr hidden><td>no</td><td>no<table><tr><td>no</table></tr></table>b", "b"),
+      ("<table><tbody><tr hidden><td>no</tbody><tbody><tr><td>b</table>", "b"),
+      ("<dl><dt>a<dd hidden>no<dt>b</dl>", "a\nb"),
+      ("<select><option>a<option hidden>no</select>b", "a\nb"),
+      ("<div hidden><script>s='</div>'</script>no</div>b", "b"),
+      ("<div hidden><script>s='<div>'</script>no</div>b", "b"),
+      ("<div hidden><i title='</div>'>no</i></div>b", "b"),
+    ])
+  func hiddenEnds(html: String, expected: String) {
+    #expect(text(html) == expected)
+  }
+
+  @Test("A drawing without an end tag hides nothing that follows")
+  func closedDrawing() {
+    #expect(text("a<svg id=\"c\"/><p>b</p>") == "a\nb")
+    #expect(text("a<svg><svg/><style/><path/></svg><p>b</p><svg></svg>c") == "a\nb\nc")
+  }
+
+  @Test("A quote too many ends with its tag")
+  func strayQuotes() {
+    #expect(text("<div class=\"box\"\">a</div><p class=\"x\">b</p>") == "a\nb")
+    #expect(text("<p title = 'a > no'>a</p><p it's>b</p><p title='x' hidden>no</p>") == "a\nb")
+  }
+
   @Test("The text of the quiz site is there, its code is not")
   func quizSite() {
     let text = text(Fixtures.quizSite)
@@ -59,6 +91,8 @@ struct ReadableTextTests {
     let html =
       "Pr&uuml;fung &ccedil;ok &Idot;&inodot;&scedil;&gbreve; Stra&szlig;e &eacute;t&eacute; &foo;"
     #expect(text(html) == "Prüfung çok İışğ Straße été &foo;")
+    // Signs of maths, no letters with a dot.
+    #expect(text("m &sdot; a &odot; &tdot; &zdot;&Cdot;") == "m ⋅ a ⊙ &tdot; żĊ")
   }
 
   @Test("A page that ends in the middle still gives what came before")
@@ -84,7 +118,7 @@ struct ReadableTextTests {
     "Unfinished and repeated tags take no longer than others",
     arguments: [
       "<", "<p ", "<p hidden>", "<!--", "<script>", "<div \"", "</p", "<svg><svg>", "&amp;",
-      "<a '>",
+      "<a '>", "<svg/>", "<li hidden>", "<td hidden><ul>", "<div hidden><script>",
     ])
   func staysInProportion(piece: String) {
     let html = String(repeating: piece, count: 2_000_000 / piece.utf8.count)

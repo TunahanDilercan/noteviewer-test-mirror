@@ -102,6 +102,7 @@ struct LibraryScreen: View {
     .reminderPermissionAlert(isPresented: $router.isReminderPermissionMissing)
     .modifier(RatingPrompt(router: router, model: model, dependencies: dependencies))
     .modifier(NoteAlerts(router: router, model: model))
+    .modifier(QuizPromptPresenter(router: router, files: dependencies.files))
     .onChange(of: dependencies.deletedNotes.latest) { _, deletion in
       guard let deletion else { return }
       Task { await model.noteWasDeleted(deletion.noteID) }
@@ -181,9 +182,8 @@ struct LibraryScreen: View {
     NoteRequests.shared.waiting = nil
     Task {
       // Another window may have added it, or opened another one since.
-      let isKnown = model.note(for: request) != nil && request != .last
-      let isCurrent = isKnown ? true : await model.reload()
-      if let note = model.note(for: request) {
+      let (note, isCurrent) = await model.find(request)
+      if let note {
         router.show(note.id)
       } else if !isCurrent {
         // The library could not be read now: tried again when the app becomes active.
@@ -223,6 +223,7 @@ struct LibraryScreen: View {
       toggleFavorite: { Task { await model.toggleFavorite(note) } },
       rename: { router.renamingNote = note },
       move: { router.movingNote = note },
+      makeQuiz: { router.quizNote = note },
       delete: { router.deletingNote = note },
       reminderFailed: { outcome in
         if outcome == .notAllowed {
