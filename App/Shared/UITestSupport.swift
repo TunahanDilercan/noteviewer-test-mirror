@@ -117,7 +117,7 @@ enum UITestSupport {
     hasOpenedFile = true
     let folder = FileManager.default.temporaryDirectory
       .appending(path: "UITestOpen-\(UUID().uuidString)", directoryHint: .isDirectory)
-    let url = folder.appending(path: "Opened Lesson.html")
+    let url = folder.appending(path: openedFileName + ".html")
     do {
       try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
       try data.write(to: url)
@@ -125,6 +125,14 @@ enum UITestSupport {
       return nil
     }
     return url
+  }
+
+  /// `-UITestOpenName <name>`: what the opened file is called.
+  private static var openedFileName: String {
+    guard let index = arguments.firstIndex(of: "-UITestOpenName"),
+      arguments.indices.contains(index + 1)
+    else { return "Opened Lesson" }
+    return arguments[index + 1]
   }
 
   /// `-UITestOpenPath <path>` does the same with a file of the Mac the simulator runs on, for

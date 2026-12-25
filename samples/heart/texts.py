@@ -1,6 +1,8 @@
 """One text file per language: texts/<language>.txt, 70 lines in a fixed order. `python -I -X utf8 texts.py` checks all."""
-import pathlib, re, sys
+import pathlib, sys
 HERE = pathlib.Path(__file__).parent
+sys.path.insert(0, str(HERE.parents[1] / 'scripts'))
+from alphabets import mixed_words
 UI = 'title hint stageLabel canvasLabel cut names flow startQuiz showMe listTitle turnLeft turnRight pathTitle pathText trapTitle trapText disclaimer credit'.split()
 PARTS = [('rightAtrium', 'Atrium dextrum'), ('tricuspid', 'Valva tricuspidalis'), ('rightVentricle', 'Ventriculus dexter'), ('pulmonaryValve', 'Valva trunci pulmonalis'),
          ('pulmonaryTrunk', 'Truncus pulmonalis'), ('pulmonaryVeins', 'Venae pulmonales'), ('leftAtrium', 'Atrium sinistrum'), ('mitral', 'Valva mitralis'),
@@ -40,11 +42,20 @@ def load(lang):
     assert len(set(names)) == 18, f'{lang}: two parts share a name'
     return note
 
+def library(lang):
+    """The other notes in the pictures of the library, one a line as "title|folder" (`-UITestSeedNotes`)."""
+    rows = {r[0].strip(): r[1:] for r in (l.split('|') for l in (HERE / 'library.txt').read_text(encoding='utf-8').splitlines() if l and l[0] != '#')}
+    notes = [[x.strip() for x in n.split(' / ')] for n in rows[ALIAS.get(lang, lang)]]
+    assert len(notes) == 5 and all(len(n) == 2 and all(n) for n in notes), f'{lang}: library.txt'
+    return '\n'.join('|'.join(n) for n in notes)
+
 if __name__ == '__main__':
     english = load('en'); bad = 0
     for f in sorted((HERE / 'texts').glob('*.txt')):
-        try: n = load(f.stem)
-        except AssertionError as e: print('ERROR', e); bad += 1; continue
+        try:
+            n = load(f.stem)
+            wrong = mixed_words(f.read_text(encoding='utf-8') + library(f.stem)); assert not wrong, f'{f.stem}: two alphabets in {wrong}'
+        except (AssertionError, KeyError) as e: print('ERROR', e); bad += 1; continue
         same = [k for k in UI[:-1] + JS if f.stem != 'en' and (n.get(k) or n['js'][k]) == (english.get(k) or english['js'][k])]
         long = [p[0] for p in n['js']['parts'].values() if len(p[0]) > 34]
         print(f.stem, 'ok', *(['same as English:', *same] if same else []), *(['long names:', *long] if long else []))

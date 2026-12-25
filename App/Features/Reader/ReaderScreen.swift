@@ -116,6 +116,9 @@ struct ReaderScreen: View {
         // The live page stays loaded underneath, so returning to it keeps quiz answers,
         // scripts and the reading position exactly as they were.
         webView(rules: rules)
+          // The page's own colour goes on behind the home indicator; WebKit keeps its text
+          // and its fixed bars above it.
+          .ignoresSafeArea(.container, edges: .bottom)
           .overlay {
             if hasLoadFailed {
               ReaderLoadFailedCard(isRepairing: isRepairing) {

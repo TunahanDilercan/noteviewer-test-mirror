@@ -3,24 +3,6 @@ import XCTest
 /// Takes the pictures the store pages are made from, in the languages named
 /// (`TEST_RUNNER_STORE_LANGUAGES="en tr de"`). An ordinary run skips it.
 final class StorePictureTests: ScreenTourCase {
-  /// Title and folder of the notes in the library. Other languages show the English ones.
-  private static let libraries: [String: [(title: String, folder: String)]] = [
-    "en": [
-      ("Photosynthesis", "Biology"), ("Derivatives: the Slope of a Curve", "Math"),
-      ("Logic Gates", "Computing"), ("The First 36 Elements", "Chemistry"),
-      ("Supply and Demand", "Economics"),
-    ],
-    "tr": [
-      ("Fotosentez", "Biyoloji"), ("Türev: Teğetin Eğimi", "Matematik"),
-      ("Mantık Kapıları", "Bilişim"), ("İlk 36 Element", "Kimya"), ("Arz ve Talep", "Ekonomi"),
-    ],
-    "de": [
-      ("Fotosynthese", "Biologie"), ("Ableitung: Steigung einer Kurve", "Mathe"),
-      ("Logikgatter", "Informatik"), ("Die ersten 36 Elemente", "Chemie"),
-      ("Angebot und Nachfrage", "Wirtschaft"),
-    ],
-  ]
-
   @MainActor
   func testPicturesInNamedLanguages() throws {
     let named = ProcessInfo.processInfo.environment["STORE_LANGUAGES"] ?? ""
@@ -31,7 +13,7 @@ final class StorePictureTests: ScreenTourCase {
         try answer(in: language)
         try write(in: language)
         try library(in: language)
-        darkPage(in: language)
+        try darkPage(in: language)
       }
     }
   }
@@ -41,10 +23,7 @@ final class StorePictureTests: ScreenTourCase {
   private func answer(in language: String) throws {
     let app = try openHeart(in: language, extra: ["-UITestHideSidebar"])
     let page = app.webViews.firstMatch
-    // The stage's buttons come first: cut, names (iPad only) and blood flow; then the quiz.
-    let isPad = UIDevice.current.userInterfaceIdiom == .pad
-    page.buttons.element(boundBy: isPad ? 3 : 2).tap()
-    pause()
+    startQuiz(on: page)
     let heart = page.images.firstMatch
     XCTAssertTrue(heart.waitForExistence(timeout: 15))
     heart.coordinate(withNormalizedOffset: CGVector(dx: 0.63, dy: 0.5)).tap()
@@ -52,13 +31,22 @@ final class StorePictureTests: ScreenTourCase {
     picture(of: app, "store-\(language)-1-answer")
   }
 
+  /// The stage's own buttons can be on or off, which makes them switches: the first plain
+  /// button starts the quiz, and the quiz opens the cut heart.
+  @MainActor
+  private func startQuiz(on page: XCUIElement) {
+    let start = page.buttons.firstMatch
+    XCTAssertTrue(start.waitForExistence(timeout: 15))
+    start.tap()
+    pause()
+  }
+
   /// The cut heart written on, then the share sheet with the PDF.
   @MainActor
   private func write(in language: String) throws {
     let app = try openHeart(
       in: language, extra: ["-UITestHideSidebar", "-UITestHandwriting", "-UITestHeart"])
-    app.webViews.firstMatch.buttons.element(boundBy: 0).tap()
-    pause()
+    startQuiz(on: app.webViews.firstMatch)
     app.writeMode.tap()
     let strokes = app.descendants(matching: .any)["ink.strokes"].firstMatch
     XCTAssertTrue(strokes.waitForExistence(timeout: 60))
@@ -88,20 +76,13 @@ final class StorePictureTests: ScreenTourCase {
     picture(of: app, "store-\(language)-3-library")
   }
 
-  /// The sample note in the dark.
+  /// The way of the blood, in the dark.
   @MainActor
-  private func darkPage(in language: String) {
-    let app = launch(
-      ["-UITestSeedNotes", seeds(for: language), "-UITestDark"], language: language,
-      locale: language)
-    let add = app.buttons["library.add"]
-    XCTAssertTrue(add.waitForExistence(timeout: 60))
-    XCTAssertTrue(app.cells.firstMatch.waitForExistence(timeout: 30))
-    add.tap()
-    let sample = app.buttons["library.menuSample"]
-    XCTAssertTrue(sample.waitForExistence(timeout: 30))
-    sample.tap()
-    XCTAssertTrue(app.webViews.staticTexts.firstMatch.waitForExistence(timeout: 60))
+  private func darkPage(in language: String) throws {
+    let app = try openHeart(in: language, extra: ["-UITestHideSidebar", "-UITestDark"])
+    let switches = app.webViews.firstMatch.switches
+    XCTAssertGreaterThanOrEqual(switches.count, 2, "cut open, names on a wide screen, blood flow")
+    switches.element(boundBy: switches.count - 1).tap()
     pause()
     picture(of: app, "store-\(language)-5-dark")
   }
@@ -110,22 +91,31 @@ final class StorePictureTests: ScreenTourCase {
   /// notes with `samples/heart/build_all.py` and names their folder.
   @MainActor
   private func openHeart(in language: String, extra: [String] = []) throws -> XCUIApplication {
-    let folder = try XCTUnwrap(
-      ProcessInfo.processInfo.environment["HEART_NOTES"], "no folder of heart notes named")
-    let path = "\(folder)/\(language).html"
+    let path = try "\(folder())/\(language).html"
     XCTAssertTrue(FileManager.default.fileExists(atPath: path), "no heart note: \(path)")
-    let app = launch(
-      ["-UITestSeedNotes", seeds(for: language), "-UITestOpenPath", path] + extra,
+    let app = try launch(
+      [
+        "-UITestSeedNotes", seeds(for: language), "-UITestOpenPath", path,
+        "-UITestOpenName", text("title", in: language),
+      ] + extra,
       language: language, locale: language)
     XCTAssertTrue(app.webViews.buttons.firstMatch.waitForExistence(timeout: 60))
     pause()
     return app
   }
 
-  private func seeds(for language: String) -> String {
-    let notes = Self.libraries[language] ?? Self.libraries["en"] ?? []
-    let lines = notes.map { "\($0.title)|\($0.folder)" }.joined(separator: "\n")
-    return Data(lines.utf8).base64EncodedString()
+  /// The other notes in the library, written beside the heart notes.
+  private func seeds(for language: String) throws -> String {
+    try Data(text("library", in: language).utf8).base64EncodedString()
+  }
+
+  private func text(_ kind: String, in language: String) throws -> String {
+    try String(contentsOfFile: "\(folder())/\(language).\(kind).txt", encoding: .utf8)
+  }
+
+  private func folder() throws -> String {
+    try XCTUnwrap(
+      ProcessInfo.processInfo.environment["HEART_NOTES"], "no folder of heart notes named")
   }
 
   /// Animations end and previews load before the picture.

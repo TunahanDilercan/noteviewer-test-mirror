@@ -1,0 +1,46 @@
+# Notes beside the heart in the pictures of the library: title / folder, five for each language.
+en | Photosynthesis / Biology | Derivatives: the Slope of a Curve / Math | Logic Gates / Computing | The First 36 Elements / Chemistry | Supply and Demand / Economics
+tr | Fotosentez / Biyoloji | Türev: Teğetin Eğimi / Matematik | Mantık Kapıları / Bilişim | İlk 36 Element / Kimya | Arz ve Talep / Ekonomi
+de | Fotosynthese / Biologie | Ableitung: Steigung einer Kurve / Mathe | Logikgatter / Informatik | Die ersten 36 Elemente / Chemie | Angebot und Nachfrage / Wirtschaft
+es | Fotosíntesis / Biología | Derivadas: la pendiente de una curva / Matemáticas | Puertas lógicas / Informática | Los primeros 36 elementos / Química | Oferta y demanda / Economía
+fr | La photosynthèse / Biologie | Dérivées : la pente d’une courbe / Maths | Portes logiques / Informatique | Les 36 premiers éléments / Chimie | L’offre et la demande / Économie
+it | Fotosintesi / Biologia | Derivate: la pendenza di una curva / Matematica | Porte logiche / Informatica | I primi 36 elementi / Chimica | Domanda e offerta / Economia
+pt-BR | Fotossíntese / Biologia | Derivadas: a inclinação de uma curva / Matemática | Portas lógicas / Informática | Os primeiros 36 elementos / Química | Oferta e demanda / Economia
+pt-PT | Fotossíntese / Biologia | Derivadas: o declive de uma curva / Matemática | Portas lógicas / Informática | Os primeiros 36 elementos / Química | Oferta e procura / Economia
+ca | Fotosíntesi / Biologia | Derivades: el pendent d’una corba / Matemàtiques | Portes lògiques / Informàtica | Els primers 36 elements / Química | Oferta i demanda / Economia
+nl | Fotosynthese / Biologie | Afgeleiden: de helling van een kromme / Wiskunde | Logische poorten / Informatica | De eerste 36 elementen / Scheikunde | Vraag en aanbod / Economie
+sv | Fotosyntes / Biologi | Derivata: kurvans lutning / Matematik | Logiska grindar / Datorteknik | De första 36 grundämnena / Kemi | Utbud och efterfrågan / Ekonomi
+da | Fotosyntese / Biologi | Differentialkvotient: kurvens hældning / Matematik | Logiske porte / Informatik | De første 36 grundstoffer / Kemi | Udbud og efterspørgsel / Økonomi
+nb | Fotosyntese / Biologi | Derivasjon: stigningen til en kurve / Matematikk | Logiske porter / Informatikk | De første 36 grunnstoffene / Kjemi | Tilbud og etterspørsel / Økonomi
+fi | Fotosynteesi / Biologia | Derivaatta: käyrän jyrkkyys / Matematiikka | Logiikkaportit / Tietotekniikka | Ensimmäiset 36 alkuainetta / Kemia | Kysyntä ja tarjonta / Taloustieto
+pl | Fotosynteza / Biologia | Pochodna: nachylenie krzywej / Matematyka | Bramki logiczne / Informatyka | Pierwsze 36 pierwiastków / Chemia | Popyt i podaż / Ekonomia
+cs | Fotosyntéza / Biologie | Derivace: sklon křivky / Matematika | Logická hradla / Informatika | Prvních 36 prvků / Chemie | Nabídka a poptávka / Ekonomie
+sk | Fotosyntéza / Biológia | Derivácia: sklon krivky / Matematika | Logické hradlá / Informatika | Prvých 36 prvkov / Chémia | Ponuka a dopyt / Ekonómia
+hu | Fotoszintézis / Biológia | Derivált: a görbe meredeksége / Matek | Logikai kapuk / Informatika | Az első 36 elem / Kémia | Kereslet és kínálat / Közgazdaságtan
+ro | Fotosinteza / Biologie | Derivata: panta unei curbe / Matematică | Porți logice / Informatică | Primele 36 de elemente / Chimie | Cererea și oferta / Economie
+hr | Fotosinteza / Biologija | Derivacija: nagib krivulje / Matematika | Logička vrata / Informatika | Prvih 36 elemenata / Kemija | Ponuda i potražnja / Ekonomija
+sl | Fotosinteza / Biologija | Odvod: naklon krivulje / Matematika | Logična vrata / Računalništvo | Prvih 36 elementov / Kemija | Ponudba in povpraševanje / Ekonomija
+ru | Фотосинтез / Биология | Производная: наклон кривой / Математика | Логические элементы / Информатика | Первые 36 элементов / Химия | Спрос и предложение / Экономика
+uk | Фотосинтез / Біологія | Похідна: нахил кривої / Математика | Логічні елементи / Інформатика | Перші 36 елементів / Хімія | Попит і пропозиція / Економіка
+el | Φωτοσύνθεση / Βιολογία | Παράγωγος: η κλίση μιας καμπύλης / Μαθηματικά | Λογικές πύλες / Πληροφορική | Τα πρώτα 36 στοιχεία / Χημεία | Προσφορά και ζήτηση / Οικονομικά
+ja | 光合成 / 生物 | 微分：曲線の傾き / 数学 | 論理ゲート / 情報 | 最初の36元素 / 化学 | 需要と供給 / 経済
+ko | 광합성 / 생물 | 미분: 곡선의 기울기 / 수학 | 논리 게이트 / 정보 | 처음 36개 원소 / 화학 | 수요와 공급 / 경제
+zh-Hans | 光合作用 / 生物 | 导数：曲线的斜率 / 数学 | 逻辑门 / 信息技术 | 前36种元素 / 化学 | 供给与需求 / 经济
+zh-Hant | 光合作用 / 生物 | 導數：曲線的斜率 / 數學 | 邏輯閘 / 資訊 | 前36種元素 / 化學 | 供給與需求 / 經濟
+vi | Quang hợp / Sinh học | Đạo hàm: độ dốc của đường cong / Toán | Cổng logic / Tin học | 36 nguyên tố đầu tiên / Hóa học | Cung và cầu / Kinh tế
+th | การสังเคราะห์ด้วยแสง / ชีววิทยา | อนุพันธ์: ความชันของเส้นโค้ง / คณิตศาสตร์ | ลอจิกเกต / คอมพิวเตอร์ | ธาตุ 36 ตัวแรก / เคมี | อุปสงค์และอุปทาน / เศรษฐศาสตร์
+id | Fotosintesis / Biologi | Turunan: kemiringan kurva / Matematika | Gerbang logika / Informatika | 36 unsur pertama / Kimia | Permintaan dan penawaran / Ekonomi
+ms | Fotosintesis / Biologi | Pembezaan: kecerunan lengkung / Matematik | Get logik / Sains Komputer | 36 unsur pertama / Kimia | Permintaan dan penawaran / Ekonomi
+hi | प्रकाश संश्लेषण / जीव विज्ञान | अवकलज: वक्र की ढलान / गणित | लॉजिक गेट / कंप्यूटर | पहले 36 तत्व / रसायन विज्ञान | माँग और आपूर्ति / अर्थशास्त्र
+ar | البناء الضوئي / الأحياء | المشتقة: ميل المنحنى / الرياضيات | البوابات المنطقية / الحاسوب | أول 36 عنصرًا / الكيمياء | العرض والطلب / الاقتصاد
+he | פוטוסינתזה / ביולוגיה | נגזרת: שיפוע העקומה / מתמטיקה | שערים לוגיים / מחשבים | 36 היסודות הראשונים / כימיה | היצע וביקוש / כלכלה
+bn | সালোকসংশ্লেষণ / জীববিজ্ঞান | অন্তরজ: বক্ররেখার ঢাল / গণিত | লজিক গেট / কম্পিউটার | প্রথম ৩৬টি মৌল / রসায়ন | চাহিদা ও জোগান / অর্থনীতি
+mr | प्रकाशसंश्लेषण / जीवशास्त्र | अवकलज: वक्राचा उतार / गणित | लॉजिक गेट / संगणक | पहिली 36 मूलद्रव्ये / रसायनशास्त्र | मागणी आणि पुरवठा / अर्थशास्त्र
+ta | ஒளிச்சேர்க்கை / உயிரியல் | வகைக்கெழு: வளைவின் சாய்வு / கணிதம் | தருக்க வாயில்கள் / கணினி | முதல் 36 தனிமங்கள் / வேதியியல் | தேவை மற்றும் அளிப்பு / பொருளியல்
+te | కిరణజన్య సంయోగక్రియ / జీవశాస్త్రం | అవకలజం: వక్రరేఖ వాలు / గణితం | లాజిక్ గేట్లు / కంప్యూటర్ | మొదటి 36 మూలకాలు / రసాయన శాస్త్రం | డిమాండ్, సరఫరా / అర్థశాస్త్రం
+kn | ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ / ಜೀವಶಾಸ್ತ್ರ | ಅವಕಲನ: ವಕ್ರರೇಖೆಯ ಇಳಿಜಾರು / ಗಣಿತ | ಲಾಜಿಕ್ ಗೇಟ್‌ಗಳು / ಕಂಪ್ಯೂಟರ್ | ಮೊದಲ 36 ಧಾತುಗಳು / ರಸಾಯನಶಾಸ್ತ್ರ | ಬೇಡಿಕೆ ಮತ್ತು ಪೂರೈಕೆ / ಅರ್ಥಶಾಸ್ತ್ರ
+ml | പ്രകാശസംശ്ലേഷണം / ജീവശാസ്ത്രം | അവകലജം: വക്രത്തിന്റെ ചരിവ് / ഗണിതം | ലോജിക് ഗേറ്റുകൾ / കമ്പ്യൂട്ടർ | ആദ്യത്തെ 36 മൂലകങ്ങൾ / രസതന്ത്രം | ചോദനവും പ്രദാനവും / സാമ്പത്തികശാസ്ത്രം
+gu | પ્રકાશસંશ્લેષણ / જીવવિજ્ઞાન | વિકલિત: વક્રનો ઢાળ / ગણિત | લૉજિક ગેટ / કમ્પ્યુટર | પહેલાં 36 તત્ત્વો / રસાયણવિજ્ઞાન | માંગ અને પુરવઠો / અર્થશાસ્ત્ર
+pa | ਪ੍ਰਕਾਸ਼ ਸੰਸਲੇਸ਼ਣ / ਜੀਵ ਵਿਗਿਆਨ | ਡੈਰੀਵੇਟਿਵ: ਵਕਰ ਦੀ ਢਲਾਣ / ਗਣਿਤ | ਲੌਜਿਕ ਗੇਟ / ਕੰਪਿਊਟਰ | ਪਹਿਲੇ 36 ਤੱਤ / ਰਸਾਇਣ ਵਿਗਿਆਨ | ਮੰਗ ਅਤੇ ਪੂਰਤੀ / ਅਰਥ ਸ਼ਾਸਤਰ
+or | ଆଲୋକଶ୍ଳେଷଣ / ଜୀବବିଜ୍ଞାନ | ଅବକଳନ: ବକ୍ରରେଖାର ଢାଲୁ / ଗଣିତ | ଲଜିକ୍ ଗେଟ୍ / କମ୍ପ୍ୟୁଟର | ପ୍ରଥମ 36 ମୌଳିକ / ରସାୟନ ବିଜ୍ଞାନ | ଚାହିଦା ଓ ଯୋଗାଣ / ଅର୍ଥନୀତି
+ur | ضیائی تالیف / حیاتیات | مشتق: منحنی کی ڈھلوان / ریاضی | لاجک گیٹ / کمپیوٹر | پہلے 36 عناصر / کیمیا | طلب اور رسد / معاشیات

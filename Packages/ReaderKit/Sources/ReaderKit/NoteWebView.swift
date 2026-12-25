@@ -99,7 +99,9 @@ public final class ReaderController {
     guard let scrollView = webView?.scrollView, scrollView.bounds.height > 0,
       scrollView.contentSize.height > 0
     else { return .notReady }
-    let maxY = max(0, scrollView.contentSize.height - scrollView.bounds.height)
+    // The end of the page scrolls clear of the home indicator, which covers the view's edge.
+    let bottom = scrollView.adjustedContentInset.bottom
+    let maxY = max(0, scrollView.contentSize.height + bottom - scrollView.bounds.height)
     let y = min(CGFloat(offset), maxY)
     scrollView.setContentOffset(CGPoint(x: scrollView.contentOffset.x, y: y), animated: false)
     return Double(y) >= offset - 1 ? .reached : .stoppedShort(at: Double(y))

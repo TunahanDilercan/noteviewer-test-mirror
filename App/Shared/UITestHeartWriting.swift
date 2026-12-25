@@ -7,20 +7,20 @@ extension UITestHandwriting {
   static func heart(pageWidth width: CGFloat) -> PKDrawing {
     let yellow = UIColor(red: 1, green: 0.84, blue: 0.2, alpha: 1)
     let white = UIColor.white
-    // Around the mitral valve, a little open, as drawn in one go.
+    // Around the left ventricle, which the question on the page asks for, a little open.
     let ring = stride(from: -2.2, through: 4.4, by: 0.14).map { (angle: CGFloat) -> CGPoint in
       let drift: CGFloat = 1 + 0.014 * angle
-      return onHeart(0.592 + 0.062 * drift * cos(angle), 0.578 + 0.066 * drift * sin(angle))
+      return onHeart(0.645 + 0.082 * drift * cos(angle), 0.578 + 0.112 * drift * sin(angle))
     }
     var strokes = [stroke(ring, color: yellow, width: 3.6)]
     // An arrow to it from the free space on the right.
     let shaft = stride(from: 0, through: 1, by: 0.08).map { (step: CGFloat) -> CGPoint in
-      onHeart(0.87 - 0.2 * step, 0.8 - 0.17 * step - 0.03 * sin(step * .pi))
+      onHeart(0.885 - 0.14 * step, 0.8 - 0.16 * step - 0.03 * sin(step * .pi))
     }
     strokes.append(stroke(shaft, color: yellow, width: 3.6))
-    let barbs: [(CGFloat, CGFloat)] = [(0.716, 0.632), (0.688, 0.69)]
+    let barbs: [(CGFloat, CGFloat)] = [(0.79, 0.638), (0.763, 0.695)]
     for end in barbs {
-      let head = filled([onHeart(end.0, end.1), onHeart(0.668, 0.63)], step: 0.2)
+      let head = filled([onHeart(end.0, end.1), onHeart(0.742, 0.636)], step: 0.2)
       strokes.append(stroke(head, color: yellow, width: 3.6))
     }
     strokes += oxygen(color: white)

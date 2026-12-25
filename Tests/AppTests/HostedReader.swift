@@ -37,7 +37,8 @@ final class HostedReader {
       controller: controller,
       reloadToken: 0, resolveRender: { _ in render },
       onEvent: { [weak self] event in self?.events.append(event) })
-    window.rootViewController = UIHostingController(rootView: reader)
+    window.rootViewController = UIHostingController(
+      rootView: reader.ignoresSafeArea(.container, edges: .bottom))
     window.makeKeyAndVisible()
   }
 
@@ -48,6 +49,13 @@ final class HostedReader {
     window.rootViewController = nil
     try? FileManager.default.removeItem(at: folder)
   }
+}
+
+/// Keeps a picture of the page with the test's results, to look at.
+@MainActor
+func attachPicture(of webView: WKWebView, named name: String) async throws {
+  let picture = try await webView.takeSnapshot(configuration: nil)
+  Attachment.record(try #require(picture.pngData()), named: name)
 }
 
 extension WKWebView {

@@ -120,11 +120,6 @@ struct HeartNoteTests {
     // The simulator draws without a graphics chip; a device is measured by hand (P4).
     #expect(times.count == 3 && times[0] <= 50)
   }
-
-  private func attachPicture(of webView: WKWebView, named name: String) async throws {
-    let picture = try await webView.takeSnapshot(configuration: nil)
-    Attachment.record(try #require(picture.pngData()), named: name)
-  }
 }
 
 private final class BundleMark {}

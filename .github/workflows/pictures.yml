@@ -14,28 +14,31 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # The languages to take, a few for each Mac: `scripts/ci/store_languages.txt`.
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      groups: ${{ steps.groups.outputs.groups }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: groups
+        run: python3 scripts/ci/store_groups.py >> "$GITHUB_OUTPUT"
   pictures:
-    name: ${{ matrix.name }}
+    needs: plan
+    name: ${{ matrix.device }} ${{ matrix.languages }}
     runs-on: macos-26
-    timeout-minutes: 60
+    timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - name: pictures-iphone
-            only: HTMLAIViewerUITests/StorePictureTests
-          - name: pictures-ipad
-            only: none
-            ipad: HTMLAIViewerUITests/StorePictureTests
+        device: [iPhone, iPad]
+        languages: ${{ fromJSON(needs.plan.outputs.groups) }}
     defaults:
       run:
         shell: bash
     env:
-      ONLY_TESTING: ${{ matrix.only }}
-      IPAD_ONLY: ${{ matrix.ipad }}
-      TEST_RUNNER_STORE_LANGUAGES: en tr de ar
+      LANGUAGES: ${{ matrix.languages }}
       CLEAN_STATUS_BAR: 1
-      UI_LIMIT: 40
       SETTLE_MINUTES: 12
     steps:
       - uses: actions/checkout@v4
@@ -44,30 +47,19 @@ jobs:
           sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -n 1)"
           HOMEBREW_NO_AUTO_UPDATE=1 brew install xcodegen
           chmod +x scripts/ci/*.sh
-          python3 samples/heart/build_all.py build/heart
+          python3 samples/heart/build_all.py build/heart $LANGUAGES
           echo "TEST_RUNNER_HEART_NOTES=$PWD/build/heart" >> "$GITHUB_ENV"
           xcodegen generate
           python3 scripts/patch_known_regions.py HTMLAIViewer.xcodeproj/project.pbxproj
-      - name: Build and test (iPhone)
-        run: scripts/ci/test_iphone.sh
-      - name: UI tests (iPad)
-        if: matrix.ipad
-        run: scripts/ci/test_ipad.sh
-      - name: Export pictures
-        if: ${{ !cancelled() }}
-        run: |
-          for bundle in AppTests UITests iPadTests; do
-            [ -d "build/$bundle.xcresult" ] || continue
-            mkdir -p "build/attachments/$bundle"
-            xcrun xcresulttool export attachments --path "build/$bundle.xcresult" \
-              --output-path "build/attachments/$bundle" || true
-            xcrun xcresulttool get test-results summary --path "build/$bundle.xcresult" \
-              > "build/$bundle.summary.json" || true
-          done
+      - name: Take the pictures
+        run: scripts/ci/store_pictures.sh "${{ matrix.device }}" $LANGUAGES
+      - name: Number of the report
+        if: always()
+        run: echo "REPORT=${{ matrix.device }}-${LANGUAGES// /_}" >> "$GITHUB_ENV"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: report-${{ matrix.name }}
+          name: report-${{ env.REPORT }}
           retention-days: 7
           if-no-files-found: ignore
           path: |

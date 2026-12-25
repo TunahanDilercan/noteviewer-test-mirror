@@ -28,9 +28,12 @@ jobs:
               HTMLAIViewerTests/PosterNoteTests HTMLAIViewerTests/HeartNoteTests
               HTMLAIViewerTests/InkZoomTests HTMLAIViewerTests/MarkedPDFTests
               HTMLAIViewerTests/InkPageOverlayTests HTMLAIViewerTests/PagedPDFTests
+              HTMLAIViewerTests/ReaderEdgeTests HTMLAIViewerUITests/ReadAndShareTests
           - name: poster-ipad
             only: none
-            ipad: HTMLAIViewerTests/PosterNoteTests HTMLAIViewerTests/HeartNoteTests
+            ipad: >-
+              HTMLAIViewerTests/PosterNoteTests HTMLAIViewerTests/HeartNoteTests
+              HTMLAIViewerTests/ReaderEdgeTests HTMLAIViewerUITests/ReadAndShareTests
     defaults:
       run:
         shell: bash

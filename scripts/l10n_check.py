@@ -28,6 +28,8 @@ import sys
 import unicodedata
 from pathlib import Path
 
+from alphabets import mixed_words
+
 ROOT = Path(__file__).resolve().parent.parent
 SEARCH_DIRS = ["App", "ShareExtension", "Packages"]
 SKIP_PARTS = {".build", "DerivedData", "build"}
@@ -151,6 +153,8 @@ def check_catalog(path: Path, dev: str, languages: list[str], strict: bool) -> t
                         warnings += 1
                 if lang in RIGHT_TO_LEFT and key not in UNMARKED and needs_direction_mark(value):
                     error(f"{where} starts from the left, put U+200F in front")
+                if strange := mixed_words(value):
+                    error(f"{where} has two alphabets in {strange}")
                 if placeholders(value) != expected:
                     error(f"{where} placeholders {placeholders(value)} != {expected}")
     return errors, warnings

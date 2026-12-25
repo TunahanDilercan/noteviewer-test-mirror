@@ -1,0 +1,2 @@
+# Languages the next pictures run takes (`sync.sh --pictures`).
+tr ar
