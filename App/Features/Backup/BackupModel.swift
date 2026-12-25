@@ -44,7 +44,8 @@ final class BackupModel {
       let url = try PDFExportLocation.makeURL(filename: Self.filename(now: now))
       file = url
       let result = try await backup.make(at: url, now: now) { id in
-        withAnswers.contains(id) ? try await NoteWebData.answers(for: id) : nil
+        guard withAnswers.contains(id) else { return nil }
+        return try await NoteWebData.answers(for: id)
       }
       outcome = .made(failed: result.failed, withoutAnswers: result.withoutAnswers)
       return url

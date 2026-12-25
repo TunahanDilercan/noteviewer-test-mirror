@@ -1,6 +1,7 @@
 import Core
 import CoreSpotlight
 import Foundation
+import Persistence
 import UniformTypeIdentifiers
 import os
 
