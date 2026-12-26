@@ -26,10 +26,10 @@ jobs:
           - name: share-iphone
             only: >-
               HTMLAIViewerTests/ShareIntakeTests HTMLAIViewerTests/IncomingFileTests
-              HTMLAIViewerUITests/ShareExtensionTests
+              HTMLAIViewerUITests/ShareExtensionTests HTMLAIViewerUITests/InkTests
           - name: share-ipad
             only: none
-            ipad: HTMLAIViewerUITests/ShareExtensionTests
+            ipad: HTMLAIViewerUITests/ShareExtensionTests HTMLAIViewerUITests/InkTests
     defaults:
       run:
         shell: bash

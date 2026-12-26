@@ -102,6 +102,14 @@ enum UITestSupport {
     isInMemory && arguments.contains("-UITestSeedRecoveredInk")
   }
 
+  /// `-UITestFullDisk`: the disk has no room for handwriting for a few seconds after the
+  /// first stroke (`UITestInkSeed`), so the "not saved" bar and Try Again can be tested.
+  static var fillsDisk: Bool { isInMemory && arguments.contains("-UITestFullDisk") }
+
+  /// `-UITestOtherWindow`: another window has just written three strokes on page 1, so the
+  /// first stroke made here meets them (`UITestInkSeed`).
+  static var hasOtherWindow: Bool { isInMemory && arguments.contains("-UITestOtherWindow") }
+
   /// `-UITestStoreFailsOnce`: the first attempt to open the library fails, as a full or
   /// damaged store would; Try Again opens it.
   @MainActor private static var storeFailuresLeft =

@@ -167,6 +167,65 @@ final class InkTests: XCTestCase {
     expectStrokes("4", in: app, "kept after closing and reopening the note")
   }
 
+  /// No room on the disk: the stroke stays on the page, the reader is told, and Try Again
+  /// saves it once there is room.
+  @MainActor
+  func testWritingOnAFullDiskIsReportedAndSavedLater() throws {
+    let app = launch(extra: ["-UITestFullDisk"])
+    openSample(in: app)
+    drawStroke(on: startWriting(in: app))
+    let retry = app.buttons["ink.retry"]
+    XCTAssertTrue(retry.waitForExistence(timeout: 30), "said that it is not saved")
+    expectStrokes("1", in: app, "still on the page")
+    attachScreenshot(of: app, named: "ink-not-saved")
+
+    sleep(8)  // Room again; nothing is tried until the reader asks.
+    XCTAssertTrue(retry.exists, "never reported as saved by itself")
+    retry.tap()
+    XCTAssertTrue(retry.waitForNonExistence(timeout: 30), "saved")
+    // Trying again puts the bar away for a moment even when it fails.
+    XCTAssertFalse(retry.waitForExistence(timeout: 4), "and it stays saved")
+    expectStrokes("1", in: app)
+  }
+
+  /// Two windows wrote on the same page. Whichever writing is kept, the other one is there
+  /// to be recovered (its menu is in the bar on iPad).
+  @MainActor
+  func testKeepMineAfterAnotherWindowWrote() throws {
+    try chooseAfterAnotherWindowWrote("ink.keepMine", kept: "1", recovered: "3")
+  }
+
+  @MainActor
+  func testUseOtherAfterAnotherWindowWrote() throws {
+    try chooseAfterAnotherWindowWrote("ink.useOther", kept: "3", recovered: "1")
+  }
+
+  @MainActor
+  private func chooseAfterAnotherWindowWrote(
+    _ choice: String, kept: String, recovered: String
+  ) throws {
+    let app = launch(extra: ["-UITestOtherWindow"])
+    openSample(in: app)
+    drawStroke(on: startWriting(in: app))
+    let button = app.buttons[choice]
+    XCTAssertTrue(button.waitForExistence(timeout: 30), "asked which writing to keep")
+    expectStrokes("1", in: app, "nothing changes before the choice")
+    attachScreenshot(of: app, named: "\(choice)-question")
+
+    button.tap()
+    XCTAssertTrue(button.waitForNonExistence(timeout: 30), "answered")
+    expectStrokes(kept, in: app, "the chosen writing")
+    XCTAssertFalse(app.buttons["ink.retry"].exists, "saved")
+    guard UIDevice.current.userInterfaceIdiom == .pad else { return }
+    let recover = app.buttons["ink.recover"]
+    XCTAssertTrue(recover.waitForExistence(timeout: 30), "the other one was not thrown away")
+    recover.tap()
+    let pageOne = app.buttons["ink.recover.0"]
+    XCTAssertTrue(pageOne.waitForExistence(timeout: 30))
+    pageOne.tap()
+    expectStrokes(recovered, in: app, "the other writing")
+  }
+
   // MARK: - Helpers
 
   @MainActor

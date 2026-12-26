@@ -113,7 +113,8 @@ final class AppDependencies {
   private func inkStore(for noteID: UUID) -> InkStore {
     let original = files.originalURL(for: noteID).path(percentEncoded: false)
     return InkStore(
-      directory: files.inkDirectory(for: noteID), isBlank: PKDrawing.isBlank,
+      directory: files.inkDirectory(for: noteID), fileSystem: UITestInkSeed.disk(),
+      isBlank: PKDrawing.isBlank,
       isReadable: { (try? PKDrawing(data: $0)) != nil },
       noteExists: { FileManager.default.fileExists(atPath: original) })
   }
