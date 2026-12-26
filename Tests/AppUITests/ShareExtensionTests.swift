@@ -25,8 +25,16 @@ final class ShareExtensionTests: XCTestCase {
 
     // The extension's screen is a process of its own, shown inside the app.
     let saved = app.descendants(matching: .any)["share.saved"].firstMatch
-    XCTAssertTrue(saved.waitForExistence(timeout: 60), "saved for the app")
+    let isSaved = saved.waitForExistence(timeout: 60)
     picture(of: app, "share-saved")
+    if !isSaved, app.buttons["share.retry"].exists {
+      // Tells a file that comes late from one that never comes.
+      app.buttons["share.retry"].tap()
+      let isSavedNow = saved.waitForExistence(timeout: 30)
+      picture(of: app, "share-tried-again")
+      XCTFail("not saved at once; after Try Again: \(isSavedNow)")
+    }
+    XCTAssertTrue(isSaved, "saved for the app")
     app.buttons["Done"].firstMatch.tap()
 
     // The real library, which the extension wrote for; the first launch used another one.

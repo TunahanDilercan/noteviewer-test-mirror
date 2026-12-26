@@ -1,4 +1,5 @@
 import Core
+import CoreTransferable
 import Foundation
 import Persistence
 import Testing
@@ -53,6 +54,41 @@ struct ShareIntakeTests {
     await share.start(with: [item(text("Look at this!"), file(page("Cells"), name: "cells.html"))])
     #expect(share.state == .saved(except: nil))
     #expect(try inbox.readyDeliveries().count == 1)
+  }
+
+  @Test("The app's own Share button hands over a file the extension can read")
+  func ownShareButton() async throws {
+    let original = page("From a friend")
+    let url = FileManager.default.temporaryDirectory.appending(path: "\(UUID().uuidString).html")
+    try original.write(to: url)
+    let provider = NSItemProvider()
+    provider.register(NoteFile(url: url, filename: "Cells.html"))
+    let share = ShareModel(inbox: inbox)
+
+    await share.start(with: [item(provider)])
+
+    #expect(share.state == .saved(except: nil))
+    let delivery = try #require(try inbox.readyDeliveries().first)
+    #expect(try delivery.payload() == original)
+  }
+
+  @Test("An app that hands over only the address of its file, or only a string")
+  func otherWaysToShare() async throws {
+    let original = page("Address")
+    let url = FileManager.default.temporaryDirectory.appending(path: "\(UUID().uuidString).html")
+    try original.write(to: url)
+    let address = NSItemProvider(item: url as NSURL, typeIdentifier: UTType.html.identifier)
+    let string = String(decoding: page("String"), as: UTF8.self)
+    let words = NSItemProvider(
+      item: string as NSString, typeIdentifier: UTType.plainText.identifier)
+
+    for provider in [address, words] {
+      let share = ShareModel(inbox: inbox)
+      await share.start(with: [item(provider)])
+      #expect(share.state == .saved(except: nil))
+    }
+    let saved = try inbox.readyDeliveries().map { try $0.payload() }
+    #expect(Set(saved) == [original, Data(string.utf8)])
   }
 
   // MARK: - Several files

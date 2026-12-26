@@ -17,3 +17,6 @@ scripts/ci/timed.sh "UI tests (iPad)" scripts/ci/run_tests.sh "${UI_LIMIT:-40}" 
   -project "${PROJECT:-HTMLAIViewer.xcodeproj}" -scheme "${SCHEME:-HTMLAIViewer}" \
   -destination "$DEST" -derivedDataPath build/DerivedData \
   "${selected[@]}" CODE_SIGNING_ALLOWED=NO
+status=$?
+scripts/ci/share_log.sh "$DEST" build/share-ipad.log
+exit "$status"

@@ -25,14 +25,11 @@ jobs:
         include:
           - name: share-iphone
             only: >-
-              HTMLAIViewerTests/ShareIntakeTests HTMLAIViewerTests/InboxAndLaunchTests
-              HTMLAIViewerTests/WaitingSharesTests HTMLAIViewerUITests/ShareExtensionTests
-              HTMLAIViewerUITests/LaunchTests
+              HTMLAIViewerTests/ShareIntakeTests HTMLAIViewerUITests/ShareExtensionTests
           - name: share-ipad
             only: none
             ipad: >-
-              HTMLAIViewerUITests/ShareExtensionTests HTMLAIViewerUITests/ReadAndShareTests
-              HTMLAIViewerUITests/LaunchTests
+              HTMLAIViewerUITests/ShareExtensionTests
           - name: release-iphone
             release: iPhone
           - name: release-ipad

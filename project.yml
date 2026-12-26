@@ -91,6 +91,7 @@ targets:
         buildPhase: resources
       # A test cannot load an extension: its files without a screen are compiled in here.
       - path: ShareExtension/ShareIntake.swift
+      - path: ShareExtension/SharedContent.swift
       - path: ShareExtension/ShareModel.swift
     settings:
       base:

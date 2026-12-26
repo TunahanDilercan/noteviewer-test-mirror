@@ -82,11 +82,12 @@ enum ShareIntake {
     var hasUnread = false
     for provider in item.providers {
       for type in [UTType.html, .plainText] where provider.offers(type) {
-        guard let data = try? await loadData(provider, type: type) else {
-          hasUnread = true
-          continue
-        }
         do {
+          guard let data = try await SharedContent.load(provider, type: type, maxBytes: maxBytes)
+          else {
+            hasUnread = true
+            continue
+          }
           let payload = try await decoded(data, type: type, name: provider.suggestedName)
           try await validate(payload)
           return payload
@@ -161,19 +162,6 @@ enum ShareIntake {
   private static func htmlName(_ name: String) -> String {
     let lowered = name.lowercased()
     return lowered.hasSuffix(".html") || lowered.hasSuffix(".htm") ? name : name + ".html"
-  }
-
-  @MainActor
-  private static func loadData(_ provider: NSItemProvider, type: UTType) async throws -> Data {
-    try await withCheckedThrowingContinuation { continuation in
-      _ = provider.loadDataRepresentation(for: type) { data, error in
-        if let data {
-          continuation.resume(returning: data)
-        } else {
-          continuation.resume(throwing: error ?? ShareIntakeError.nothingSupported)
-        }
-      }
-    }
   }
 }
 

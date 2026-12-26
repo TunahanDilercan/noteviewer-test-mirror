@@ -41,4 +41,5 @@ if ((${#UI[@]})); then
   scripts/ci/timed.sh "UI tests (iPhone)" scripts/ci/run_tests.sh "${UI_LIMIT:-40}" \
     build/UITests.xcresult xcodebuild test-without-building "${COMMON[@]}" "${UI[@]}" || status=1
 fi
+scripts/ci/share_log.sh "$DEST" build/share-iphone.log
 exit "$status"
