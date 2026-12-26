@@ -11,7 +11,7 @@ public enum SandboxPreparer {
   /// libraries (`OfflineLibrary`). 4: Turkish text in a PDF can be searched and copied.
   /// 5: Bulgarian text too. 6: Serbian. 7: bundled Chart.js and Tailwind.
   /// 8: headings stay whole and with their text.
-  public static let version = 8
+  public static let version = 9
 
   /// Names the prefix version inside the render copy.
   public static var marker: String { "<meta name=\"note-sandbox\" content=\"\(version)\">" }
@@ -24,11 +24,10 @@ public enum SandboxPreparer {
   /// ids) win.
   ///
   /// In Turkish and Azerbaijani the system font draws "i" with a glyph of its own that a
-  /// PDF does not name: "bir" came out as "b!r" when searched or copied. Without a
-  /// locale the font uses the plain "i", which looks the same. `lang` still counts for
-  /// capitals: "istanbul" becomes "İSTANBUL", where `-webkit-locale:"en"` on a page
-  /// without `lang` gives "ISTANBUL". Turning the font's `locl` feature off does nothing
-  /// (22 variants measured in the simulator, run 51417845150).
+  /// PDF does not name: "bir" came out as "b!r" when searched or copied. With the script
+  /// named as Cyrillic the font uses the plain "i", which looks the same, and the language
+  /// still counts for capitals: "istanbul" becomes "İSTANBUL". `-webkit-locale:auto` did
+  /// both on iOS 26, on iOS 27 it gives "ISTANBUL" (runs 51417845150 and 51942033815).
   ///
   /// In Bulgarian the font has shapes of its own for many Cyrillic letters, and the whole
   /// text came out as signs. In Serbian it is one letter, "\u{431}". A PDF shows the general
@@ -36,7 +35,8 @@ public enum SandboxPreparer {
   public static let printRule =
     "<style media=\"print\">svg,img,canvas,video,figure,table,pre,blockquote,"
     + "h1,h2,h3,h4,h5,h6{break-inside:avoid}"
-    + ":lang(tr),:lang(az),:lang(bg),:lang(sr){-webkit-locale:auto}</style>"
+    + ":lang(tr){-webkit-locale:\"tr-Cyrl\"}:lang(az){-webkit-locale:\"az-Cyrl\"}"
+    + ":lang(bg),:lang(sr){-webkit-locale:auto}</style>"
 
   /// Whether a render copy was made by this version. `head` is the start of the file;
   /// the prefix sits within the first few hundred bytes.

@@ -78,8 +78,8 @@ struct PagedPDFTests {
       #expect(
         pages.contains { page in group.allSatisfy(page.contains) }, "\(group): \(pages)")
     }
-    let last = try #require(pages.last)
-    #expect(!last.isEmpty, "no empty sheet at the end of \(pages.count)")
+    // The last line of the footer alone took a third sheet in 60 of 75 languages.
+    #expect(pages.count == 2, "\(pages.count) sheets")
   }
 
   /// What a student searches or copies in the exported PDF. In the scripts below a letter
@@ -129,6 +129,8 @@ struct PagedPDFTests {
     arguments: [
       (#"<html lang="tr"><body>"#, "</body>"),
       (#"<html lang="en"><body><div lang="tr">"#, "</div></body>"),
+      (#"<html lang="tr-TR"><body>"#, "</body>"),
+      (#"<html lang="az"><body>"#, "</body>"),
     ])
   func turkishLetters(start: String, end: String) async throws {
     let html = """

@@ -90,8 +90,10 @@ struct SandboxPreparerTests {
   @Test("Turkish letters stay letters in a PDF; the page on screen is left alone")
   func turkishTextInPDF() throws {
     let out = SandboxPreparer.prepare(Fixtures.quizSite)
-    let rule = ":lang(tr),:lang(az),:lang(bg),:lang(sr){-webkit-locale:auto}"
+    let rule =
+      ":lang(tr){-webkit-locale:\"tr-Cyrl\"}:lang(az){-webkit-locale:\"az-Cyrl\"}"
+      + ":lang(bg),:lang(sr){-webkit-locale:auto}"
     #expect(SandboxPreparer.printRule.contains(rule))
-    #expect(out.components(separatedBy: "-webkit-locale").count == 2, "only in the print rule")
+    #expect(out.components(separatedBy: "-webkit-locale").count == 4, "only in the print rule")
   }
 }

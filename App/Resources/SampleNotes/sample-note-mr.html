@@ -49,7 +49,7 @@
   }
   footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.9rem; }
   /* On paper pages: a heading stays with its text, a question with its answers. */
-  @media print { section { break-inside: avoid; } .retry { display: none; } }
+  @media print { section { break-inside: avoid; } .retry { display: none; } main { padding-bottom: 0; } footer { margin-top: 1rem; break-inside: avoid; } }
 </style>
 </head>
 <body>
