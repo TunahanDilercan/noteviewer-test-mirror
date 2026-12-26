@@ -124,9 +124,11 @@ enum AccessibilityAudit {
     }
     // The shadow of the glass toolbar falls behind this text, and the audit takes the
     // shadow for the background. On iOS 27 it also reported black license text on a white
-    // sheet (run 51942033815). Both are measured here instead.
+    // sheet (run 51942033815), and black text on the light gray sidebar of an iPad, 17:1 in
+    // its own picture (run 52003877688). They are measured here instead.
     if issue.auditType == .contrast, let element = issue.element,
-      element.identifier == "reader.onlineNotice" || element.identifier.hasPrefix("licenses."),
+      ["reader.onlineNotice", "library.emptySidebar"].contains(element.identifier)
+        || element.identifier.hasPrefix("licenses."),
       element.isHittable,
       let contrast = PixelContrast.lowest(in: element.screenshot().image)
     {

@@ -23,13 +23,16 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: menus-iphone
+          - name: heart-iphone
             only: >-
-              HTMLAIViewerUITests/AIPromptTests/testQuizFromANote HTMLAIViewerUITests/NoteCareTests/testRenamedNoteIsNamedInTheReader HTMLAIViewerUITests/ReaderNoticeTests HTMLAIViewerUITests/ProTests/testProScreenWithLongStringsPassesAudit HTMLAIViewerUITests/InkTests/testWritingWhileZoomedIsKept
-          - name: menus-ipad
+              HTMLAIViewerTests/HeartSampleTests HTMLAIViewerTests/HeartNoteTests
+              HTMLAIViewerTests/SampleNoteTests HTMLAIViewerTests/TrialNoteTests HTMLAIViewerUITests/ReadAndShareTests
+          - name: heart-ipad
             only: none
-            ipad: >-
-              HTMLAIViewerUITests/AIPromptTests/testQuizFromANote HTMLAIViewerUITests/NoteCareTests/testRenamedNoteIsNamedInTheReader HTMLAIViewerUITests/ReaderNoticeTests HTMLAIViewerUITests/ProTests/testProScreenWithLongStringsPassesAudit HTMLAIViewerUITests/InkTests/testWritingWhileZoomedIsKept HTMLAIViewerUITests/LaunchTests/testDoubleLengthStringsPassAccessibilityAudit HTMLAIViewerUITests/WaitingShareNoticeTests
+            ipad: HTMLAIViewerUITests/ReadAndShareTests
+          # The build that goes to the store has no trial notes.
+          - name: release-iphone
+            release: iPhone
     defaults:
       run:
         shell: bash
