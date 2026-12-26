@@ -26,6 +26,8 @@ final class LibraryModel {
   private(set) var isRetryingShares = false
   /// The note being deleted: closing it is not "leaving a note" (`RatingPrompt`).
   private(set) var deletingID: UUID?
+  /// More ready-made notes, in builds for testers only.
+  private(set) var trialNotes: [TrialNote] = []
   var searchText = ""
   var filter: LibraryFilter = .all
 
@@ -100,6 +102,7 @@ final class LibraryModel {
     }
     await refresh()
     await dependencies.loadInkMarks(for: notes.map(\.id))
+    trialNotes = await TrialNote.all()
   }
 
   /// The note has handwriting on it (the pencil mark in its row).
@@ -198,6 +201,16 @@ final class LibraryModel {
       return
     }
     await addSample(page, id: Self.heartDeliveryID)
+  }
+
+  func importTrial(_ note: TrialNote) async {
+    guard
+      let file = try? await FileLoader.load(note.url, maxBytes: DocumentDecoder.defaultMaxBytes)
+    else {
+      router.present(.storageFailure)
+      return
+    }
+    await addSample(file.data, id: note.deliveryID)
   }
 
   /// A fixed delivery id: the importer maps it to one note, so tapping again (or twice

@@ -36,6 +36,12 @@ targets:
         excludes:
           - Info.plist
           - "*.entitlements"
+      # Notes for testers; TRIAL_NOTES (Config/Base.xcconfig) keeps them out of the store build.
+      - path: samples/showcase
+        excludes:
+          - "01-*.html"
+          - "11-*.html"
+        buildPhase: resources
     settings:
       base:
         PRODUCT_NAME: HTMLAIViewer

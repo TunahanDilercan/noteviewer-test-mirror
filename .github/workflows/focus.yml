@@ -26,10 +26,13 @@ jobs:
           - name: heart-iphone
             only: >-
               HTMLAIViewerTests/HeartSampleTests HTMLAIViewerTests/HeartNoteTests
-              HTMLAIViewerTests/SampleNoteTests HTMLAIViewerUITests/ReadAndShareTests
+              HTMLAIViewerTests/SampleNoteTests HTMLAIViewerTests/TrialNoteTests HTMLAIViewerUITests/ReadAndShareTests
           - name: heart-ipad
             only: none
             ipad: HTMLAIViewerUITests/ReadAndShareTests
+          # The build that goes to the store has no trial notes.
+          - name: release-iphone
+            release: iPhone
     defaults:
       run:
         shell: bash

@@ -2,7 +2,12 @@
 
 #include "Identifiers.xcconfig"
 #include "Version.xcconfig"
-// CI writes CURRENT_PROJECT_VERSION here; optional include keeps local builds working.
+// The Turkish notes for testers (samples/showcase). Only debug and beta builds carry them.
+TRIAL_NOTES = NO
+LEFT_OUT_TRIAL_NOTES_NO = 0?-*.html 10-*.html
+EXCLUDED_SOURCE_FILE_NAMES = $(LEFT_OUT_TRIAL_NOTES_$(TRIAL_NOTES))
+// CI writes CURRENT_PROJECT_VERSION, and TRIAL_NOTES for a beta, here;
+// optional include keeps local builds working.
 #include? "BuildNumber.xcconfig"
 
 // Platform

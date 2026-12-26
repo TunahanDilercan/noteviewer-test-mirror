@@ -59,6 +59,14 @@ def build_settings():
     expect("TRUEPREDICATE" not in rule, "the extension takes everything")
 
 
+def trial_notes():
+    base = read("Config/Base.xcconfig")
+    expect(setting("Config/Base.xcconfig", "TRIAL_NOTES") == "NO", "the store build carries trial notes")
+    expect("TRIAL_NOTES" not in read("Config/Release.xcconfig"), "Release switches trial notes")
+    expect(base.index("TRIAL_NOTES = NO") < base.index("BuildNumber.xcconfig\""),
+           "a beta cannot switch the trial notes on")
+
+
 def toolchain():
     tested = re.search(r"^VERSION=(\S+)$", read("scripts/ci/select_xcode.sh"), re.M).group(1)
     signing = next(p for p in ROOT.glob("*.yaml") if "\n  beta:\n" in p.read_text(encoding="utf-8"))
@@ -183,7 +191,7 @@ def pictures(folder):
 
 def main():
     arguments = sys.argv[1:]
-    for check in (build_settings, toolchain, privacy, hidden_features, texts):
+    for check in (build_settings, trial_notes, toolchain, privacy, hidden_features, texts):
         check()
     if "--offline" not in arguments:
         addresses()

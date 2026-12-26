@@ -101,6 +101,10 @@ final class ReviewPathTests: XCTestCase {
       app.buttons["library.add"].firstMatch.tap()
       let item = app.buttons["library.menuSample"].firstMatch
       XCTAssertTrue(item.waitForExistence(timeout: Self.patience))
+      XCTAssertTrue(app.buttons["library.menuHeart"].exists)
+      #if !DEBUG
+      XCTAssertFalse(app.buttons["library.menuTrial"].exists, "Turkish notes for testers")
+      #endif
       item.tap()
     }
     XCTAssertTrue(app.navigationBars[Self.sample].waitForExistence(timeout: Self.patience))

@@ -85,6 +85,7 @@ struct LibraryToolbar: ToolbarContent {
         }
       }
       .accessibilityIdentifier("library.menuHeart")
+      if !model.trialNotes.isEmpty { trialMenu }
     } label: {
       Label {
         Text(.Library.addMenu)
@@ -93,6 +94,25 @@ struct LibraryToolbar: ToolbarContent {
       }
     }
     .accessibilityIdentifier("library.add")
+  }
+
+  private var trialMenu: some View {
+    Menu {
+      ForEach(model.trialNotes) { note in
+        Button {
+          Task { await model.importTrial(note) }
+        } label: {
+          Text(verbatim: note.title)
+        }
+      }
+    } label: {
+      Label {
+        Text(.Library.moreSamples)
+      } icon: {
+        Image(systemName: "books.vertical")
+      }
+    }
+    .accessibilityIdentifier("library.menuTrial")
   }
 
   private var moreMenu: some View {

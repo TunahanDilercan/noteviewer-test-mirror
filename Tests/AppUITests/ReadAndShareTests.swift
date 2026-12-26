@@ -54,6 +54,28 @@ final class ReadAndShareTests: XCTestCase {
     XCTAssertEqual(app.cells.staticTexts.matching(identifier: "The heart").count, 1)
   }
 
+  /// Builds for testers carry nine more notes, in a menu of their own.
+  @MainActor
+  func testTrialNoteOpensFromItsMenu() throws {
+    let app = launch()
+    app.buttons["library.add"].tap()
+    let menu = app.buttons["library.menuTrial"]
+    XCTAssertTrue(menu.waitForExistence(timeout: 30))
+    XCTAssertEqual(menu.label, "More Samples")
+    menu.tap()
+    let title = "Türev: Teğetin Eğimi"
+    let note = app.buttons[title].firstMatch
+    XCTAssertTrue(note.waitForExistence(timeout: 30))
+    let list = XCTAttachment(screenshot: app.screenshot())
+    list.name = "trial-notes"
+    list.lifetime = .keepAlways
+    add(list)
+    note.tap()
+    XCTAssertTrue(app.webViews.firstMatch.waitForExistence(timeout: 60), "the note")
+    showLibrary(in: app)
+    XCTAssertEqual(app.cells.staticTexts.matching(identifier: title).count, 1)
+  }
+
   /// With notes in the library, Open Note comes first in the Add menu.
   @MainActor
   func testOpenNoteStaysInAddMenuWhenLibraryHasNotes() throws {
