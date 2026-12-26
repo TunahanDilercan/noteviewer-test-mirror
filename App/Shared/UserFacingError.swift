@@ -62,6 +62,10 @@ extension UserFacingError {
   static let openFailure = UserFacingError(
     title: .Errors.unreadableTitle, message: .Errors.openFailedMessage, recovery: .dismiss)
 
+  /// The note behind a link did not come: no internet, or it is gone.
+  static let linkFailure = UserFacingError(
+    title: .Errors.linkFailedTitle, message: .Errors.linkFailedMessage, recovery: .dismiss)
+
   /// Writing the note's files or record failed.
   static let storageFailure = UserFacingError(
     title: .Errors.storageTitle, message: .Errors.storageMessage, recovery: .dismiss)

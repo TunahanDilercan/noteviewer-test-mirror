@@ -26,6 +26,11 @@ final class LibraryModel {
   private(set) var isRetryingShares = false
   /// The note being deleted: closing it is not "leaving a note" (`RatingPrompt`).
   private(set) var deletingID: UUID?
+  /// A note is on its way from a link.
+  private(set) var isReceivingLink = false
+  @ObservationIgnored var loadSharedNote: @MainActor (SharedNoteLink) async throws -> Data = {
+    try await SharedNoteLoader().load($0)
+  }
   /// More ready-made notes, in builds for testers only.
   private(set) var trialNotes: [TrialNote] = []
   var searchText = ""
@@ -76,12 +81,14 @@ final class LibraryModel {
     switch request {
     case .note(let id): note(id: id)
     case .last: lastOpenedNote
+    case .link: nil
     }
   }
 
   /// The note a reminder, a search result or the shortcut asks for. The last one is known
   /// only once shared notes are in; at launch the list shows before that.
   func find(_ request: NoteRequests.Request) async -> (note: NoteSummary?, isCurrent: Bool) {
+    if case .link(let link) = request { return (await receive(link), true) }
     if request != .last, let note = note(for: request) { return (note, true) }
     let isCurrent = await refresh()
     return (note(for: request), isCurrent)
@@ -232,6 +239,29 @@ final class LibraryModel {
       0x5A, 0x3D, 0x1E, 0x00, 0x7C, 0x0B, 0x4F, 0x5E,
       0x9A, 0x11, 0x5A, 0x3B, 0x1E, 0x00, 0x00, 0x02
     ))
+
+  /// The note behind a link: the one it already became, or fetched and added now.
+  private func receive(_ link: SharedNoteLink) async -> NoteSummary? {
+    isReceivingLink = true
+    defer { isReceivingLink = false }
+    if let note = try? await dependencies.repository.note(deliveryID: link.deliveryID) {
+      await reload()
+      return note
+    }
+    let page: Data
+    do {
+      page = try await loadSharedNote(link)
+    } catch {
+      Logger.app.error("Shared note: \(error.logCode, privacy: .public)")
+      router.present((error as? CoreError).map { UserFacingError($0) } ?? .linkFailure)
+      return nil
+    }
+    _ = await save(
+      ImportRequest(
+        payload: .file(page, filename: link.code + ".html"), source: .openIn,
+        deliveryID: link.deliveryID))
+    return nil
+  }
 
   /// Returns whether the paste became a note (the sheet closes only then).
   func importPasted(_ text: String, from origin: UsageCounts.Origin = .pasted) async -> Bool {

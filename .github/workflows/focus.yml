@@ -23,16 +23,10 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: heart-iphone
+          - name: links-iphone
             only: >-
-              HTMLAIViewerTests/HeartSampleTests HTMLAIViewerTests/HeartNoteTests
-              HTMLAIViewerTests/SampleNoteTests HTMLAIViewerTests/TrialNoteTests HTMLAIViewerUITests/ReadAndShareTests
-          - name: heart-ipad
-            only: none
-            ipad: HTMLAIViewerUITests/ReadAndShareTests
-          # The build that goes to the store has no trial notes.
-          - name: release-iphone
-            release: iPhone
+              HTMLAIViewerTests/SharedNoteLoaderTests HTMLAIViewerTests/OpenedFileTests
+              HTMLAIViewerTests/LibraryModelTests
     defaults:
       run:
         shell: bash

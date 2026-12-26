@@ -75,6 +75,9 @@ struct LibraryScreen: View {
 
   var body: some View {
     columns
+      .overlay {
+        if model.isReceivingLink { ReceivingNoteView() }
+      }
       .fileImporter(
         isPresented: $router.isFileImporterPresented,
         allowedContentTypes: [.html, .plainText]
@@ -219,7 +222,8 @@ struct LibraryScreen: View {
     }
     if WelcomeRule.shouldAsk(
       wasAskedBefore: wasWelcomeAsked, noteCount: model.notes.count,
-      isOpeningFile: !(opener?.pendingFiles.isEmpty ?? true),
+      isOpeningFile: !(opener?.pendingFiles.isEmpty ?? true) || model.isReceivingLink
+        || NoteRequests.shared.waiting != nil,
       hasWaitingShares: model.hasWaitingShares)
     {
       router.isWelcomePresented = true

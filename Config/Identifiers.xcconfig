@@ -9,3 +9,8 @@ DEVELOPMENT_TEAM =
 // Two slashes start a comment here, so write the address as https:/$()/example.com/privacy
 PRIVACY_POLICY_URL =
 SUPPORT_EMAIL =
+
+// A tapped link https://HOST PATH code/ opens in the app (docs/31). The site answers for it in
+// .well-known/apple-app-site-association.
+SHARED_NOTE_HOST = notes.example.com
+SHARED_NOTE_PATH = /n/

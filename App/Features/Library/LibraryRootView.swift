@@ -29,7 +29,11 @@ struct LibraryRootView: View {
     }
     .preferredColorScheme(UITestSupport.isDark ? .dark : nil)
     .onOpenURL { url in
-      if url.isFileURL { opener.receive(file: url) }
+      if url.isFileURL {
+        opener.receive(file: url)
+      } else if let link = SharedNoteLink(url) {
+        NoteRequests.shared.waiting = .link(link)
+      }
     }
     .task {
       if let url = UITestSupport.takeOpenedFile() { opener.receive(file: url) }

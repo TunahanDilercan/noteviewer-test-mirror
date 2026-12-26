@@ -55,6 +55,15 @@ if [[ $# -ge 1 ]]; then
       fail=1
     fi
   done
+  # Without it a tapped link to a note opens the browser, and nothing says why.
+  LINKS="applinks:$(read_setting Config/Identifiers.xcconfig SHARED_NOTE_HOST)"
+  ents="$(codesign -d --entitlements :- "$APP" 2>/dev/null || true)"
+  if grep -qF "<string>$LINKS</string>" <<<"$ents"; then
+    echo "ok   signed entitlements contain $LINKS"
+  else
+    echo "FAIL signed entitlements missing $LINKS"
+    fail=1
+  fi
 fi
 
 exit "$fail"

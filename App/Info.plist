@@ -8,6 +8,10 @@
 	<key>ProStoreEnabled</key>
 	<string>$(PRO_STORE_ENABLED)</string>
 	<!-- Read by SupportContacts; empty means the row is not shown. -->
+	<key>SharedNoteHost</key>
+	<string>$(SHARED_NOTE_HOST)</string>
+	<key>SharedNotePath</key>
+	<string>$(SHARED_NOTE_PATH)</string>
 	<key>PrivacyPolicyURL</key>
 	<string>$(PRIVACY_POLICY_URL)</string>
 	<key>SupportEmail</key>

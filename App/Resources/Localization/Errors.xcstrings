@@ -3193,6 +3193,918 @@
         }
       }
     },
+    "linkFailedMessage" : {
+      "comment" : "Alert message under “Can’t open this link”. The note behind the link is fetched from the internet.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Gaan jou internetverbinding na en tik weer op die skakel. As dit nie help nie, bestaan die nota dalk nie meer nie."
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "የበይነመረብ ግንኙነትዎን ያረጋግጡና አገናኙን እንደገና ይንኩ። አሁንም ካልተከፈተ ማስታወሻው ተወግዶ ሊሆን ይችላል።"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تحقق من اتصالك بالإنترنت ثم اضغط على الرابط مرة أخرى. إذا لم يفتح، فربما أُزيلت الملاحظة."
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "İnternet bağlantınızı yoxlayın və keçidə yenidən toxunun. Yenə açılmasa, qeyd silinmiş ola bilər."
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Праверце падключэнне да інтэрнэту і зноў націсніце спасылку. Калі гэта не дапаможа, магчыма, нататкі ўжо няма."
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Проверете интернет връзката си и докоснете връзката отново. Ако това не помогне, бележката може вече да не съществува."
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "আপনার ইন্টারনেট সংযোগ দেখে লিঙ্কটিতে আবার ট্যাপ করুন। তাতেও না খুললে নোটটি হয়তো সরিয়ে ফেলা হয়েছে।"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Provjerite internetsku vezu i ponovo dodirnite link. Ako to ne pomogne, bilješka možda više ne postoji."
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Comprova la connexió a internet i torna a tocar l’enllaç. Si no s’obre, pot ser que la nota ja no existeixi."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Zkontrolujte připojení k internetu a klepněte na odkaz znovu. Pokud to nepomůže, poznámka už možná neexistuje."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tjek din internetforbindelse, og tryk på linket igen. Hvis det ikke hjælper, findes noten måske ikke længere."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Prüfe deine Internetverbindung und tippe noch einmal auf den Link. Wenn das nicht hilft, gibt es die Notiz vielleicht nicht mehr."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ελέγξτε τη σύνδεσή σας στο διαδίκτυο και αγγίξτε ξανά τον σύνδεσμο. Αν δεν ανοίξει, η σημείωση ίσως δεν υπάρχει πια."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Check your internet connection and tap the link again. If that doesn’t help, the note may no longer be there."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Comprueba tu conexión a internet y vuelve a tocar el enlace. Si no se abre, puede que la nota ya no exista."
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Revisa tu conexión a internet y vuelve a tocar el enlace. Si no se abre, es posible que la nota ya no exista."
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kontrolli internetiühendust ja puuduta linki uuesti. Kui see ei aita, ei pruugi märget enam olemas olla."
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Egiaztatu interneteko konexioa eta sakatu berriro esteka. Hala ere irekitzen ez bada, baliteke oharra kendu izana."
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اتصال اینترنت خود را بررسی کنید و دوباره روی پیوند ضربه بزنید. اگر باز نشد، شاید یادداشت حذف شده باشد."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tarkista internetyhteys ja napauta linkkiä uudelleen. Jos se ei auta, muistiinpanoa ei ehkä enää ole."
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tingnan ang koneksiyon mo sa internet at i-tap ulit ang link. Kung ayaw pa rin, baka tinanggal na ang note."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vérifiez votre connexion internet et touchez à nouveau le lien. Si cela ne suffit pas, la note n’existe peut-être plus."
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Vérifiez votre connexion Internet et touchez de nouveau le lien. Si cela ne suffit pas, la note n’existe peut-être plus."
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Comproba a conexión a internet e toca de novo a ligazón. Se non abre, pode que a nota xa non exista."
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "તમારું ઇન્ટરનેટ કનેક્શન તપાસો અને લિંક પર ફરી ટૅપ કરો. તો પણ ન ખૂલે, તો નોટ કદાચ દૂર કરવામાં આવી હશે."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "כדאי לבדוק את החיבור לאינטרנט ולהקיש שוב על הקישור. אם זה לא עוזר, ייתכן שהפתק כבר לא קיים."
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "अपना इंटरनेट कनेक्शन जाँचें और लिंक पर फिर टैप करें। फिर भी न खुले, तो हो सकता है कि नोट हटा दिया गया हो।"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Provjerite internetsku vezu i ponovno dodirnite poveznicu. Ako to ne pomogne, bilješka možda više ne postoji."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ellenőrizd az internetkapcsolatot, és koppints újra a hivatkozásra. Ha ez sem segít, a jegyzet talán már nem létezik."
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ստուգեք ինտերնետ կապը և նորից հպեք հղմանը։ Եթե դա չօգնի, նշումը գուցե այլևս գոյություն չունի։"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Periksa koneksi internetmu, lalu ketuk lagi tautannya. Jika tetap tidak terbuka, catatannya mungkin sudah dihapus."
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Athugaðu nettenginguna og ýttu aftur á tengilinn. Ef það dugar ekki er glósan kannski ekki lengur til."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Controlla la connessione a internet e tocca di nuovo il link. Se non basta, la nota potrebbe non esistere più."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "インターネット接続を確認して、もう一度リンクをタップしてください。それでも開けない場合は、ノートが削除された可能性があります。"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "შეამოწმეთ ინტერნეტკავშირი და ბმულს ხელახლა შეეხეთ. თუ მაინც არ გაიხსნა, ჩანაწერი შესაძლოა წაშლილია."
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Интернет байланысын тексеріп, сілтемені қайта түртіңіз. Сонда да ашылмаса, жазба жойылған болуы мүмкін."
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "សូមពិនិត្យការតភ្ជាប់អ៊ីនធឺណិតរបស់អ្នក រួចចុចតំណម្ដងទៀត។ ប្រសិនបើនៅតែបើកមិនបាន កំណត់ចំណាំនេះអាចត្រូវបានលុបហើយ។"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ, ಲಿಂಕ್ ಅನ್ನು ಮತ್ತೆ ಟ್ಯಾಪ್ ಮಾಡಿ. ಆಗಲೂ ತೆರೆಯದಿದ್ದರೆ, ಟಿಪ್ಪಣಿಯನ್ನು ತೆಗೆದುಹಾಕಿರಬಹುದು."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "인터넷 연결을 확인하고 링크를 다시 탭하세요. 그래도 열리지 않으면 노트가 삭제되었을 수 있습니다."
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ກວດເບິ່ງການເຊື່ອມຕໍ່ອິນເຕີເນັດຂອງທ່ານ ແລ້ວແຕະລິ້ງອີກຄັ້ງ. ຖ້າຍັງເປີດບໍ່ໄດ້, ບັນທຶກອາດຈະຖືກລຶບໄປແລ້ວ."
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Patikrinkite interneto ryšį ir dar kartą palieskite nuorodą. Jei tai nepadeda, užrašo galbūt nebėra."
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pārbaudiet interneta savienojumu un vēlreiz pieskarieties saitei. Ja tas nepalīdz, piezīmes, iespējams, vairs nav."
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Проверете ја интернет-врската и повторно допрете на линкот. Ако тоа не помогне, белешката можеби веќе не постои."
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഇന്റർനെറ്റ് കണക്ഷൻ പരിശോധിച്ച് ലിങ്കിൽ വീണ്ടും ടാപ്പ് ചെയ്യൂ. എന്നിട്ടും തുറക്കുന്നില്ലെങ്കിൽ, കുറിപ്പ് നീക്കം ചെയ്തിട്ടുണ്ടാകാം."
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Интернэт холболтоо шалгаад холбоос дээр дахин дарна уу. Тэгээд ч нээгдэхгүй бол тэмдэглэлийг устгасан байж магадгүй."
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "तुमचे इंटरनेट कनेक्शन तपासा आणि लिंकवर पुन्हा टॅप करा. तरीही न उघडल्यास नोट काढून टाकलेली असू शकते."
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Semak sambungan internet anda dan ketik pautan itu sekali lagi. Jika masih tidak terbuka, nota itu mungkin telah dibuang."
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "သင့်အင်တာနက် ချိတ်ဆက်မှုကို စစ်ဆေးပြီး လင့်ခ်ကို ထပ်နှိပ်ပါ။ ထိုသို့လုပ်၍ မပွင့်သေးပါက မှတ်စုကို ဖယ်ရှားလိုက်ပြီ ဖြစ်နိုင်ပါသည်။"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sjekk internettforbindelsen og trykk på lenken igjen. Hvis det ikke hjelper, finnes kanskje ikke notatet lenger."
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "आफ्नो इन्टरनेट जडान जाँचेर लिङ्कमा फेरि ट्याप गर्नुहोस्। तैपनि नखुले नोट हटाइएको हुन सक्छ।"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Controleer je internetverbinding en tik nog eens op de link. Helpt dat niet, dan bestaat de notitie misschien niet meer."
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଆପଣଙ୍କ ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ଯାଞ୍ଚ କରି ଲିଙ୍କ୍‌ରେ ପୁଣି ଟାପ୍ କରନ୍ତୁ। ତଥାପି ନ ଖୋଲିଲେ, ନୋଟ୍‌ଟି ହୁଏତ ହଟାଇ ଦିଆଯାଇଛି।"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਆਪਣਾ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਜਾਂਚੋ ਅਤੇ ਲਿੰਕ ’ਤੇ ਦੁਬਾਰਾ ਟੈਪ ਕਰੋ। ਜੇ ਫਿਰ ਵੀ ਨਾ ਖੁੱਲ੍ਹੇ, ਤਾਂ ਹੋ ਸਕਦਾ ਹੈ ਕਿ ਨੋਟ ਹਟਾ ਦਿੱਤਾ ਗਿਆ ਹੋਵੇ।"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Sprawdź połączenie z internetem i stuknij link ponownie. Jeśli to nie pomoże, notatka może już nie istnieć."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Verifique sua conexão com a internet e toque no link novamente. Se não abrir, talvez a nota não exista mais."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Verifique a sua ligação à internet e toque novamente no link. Se não abrir, a nota pode já não existir."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Verificați conexiunea la internet și atingeți din nou linkul. Dacă nu se deschide, este posibil ca notița să nu mai existe."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Проверьте подключение к интернету и коснитесь ссылки ещё раз. Если это не поможет, возможно, заметки уже нет."
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ඔබේ අන්තර්ජාල සම්බන්ධතාව පරීක්ෂා කර සබැඳිය නැවත තට්ටු කරන්න. එවිටත් විවෘත නොවේ නම්, සටහන ඉවත් කර තිබිය හැකිය."
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Skontrolujte pripojenie k internetu a klepnite na odkaz znova. Ak to nepomôže, poznámka už možno neexistuje."
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Preverite internetno povezavo in se znova dotaknite povezave. Če to ne pomaga, zapiska morda ni več."
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kontrollo lidhjen me internetin dhe prek përsëri lidhjen. Nëse nuk hapet as atëherë, shënimi mund të jetë hequr."
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Проверите интернет везу и поново додирните линк. Ако то не помогне, белешка можда више не постоји."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kontrollera internetanslutningen och tryck på länken igen. Om det inte hjälper finns anteckningen kanske inte längre kvar."
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Angalia muunganisho wako wa intaneti kisha uguse kiungo tena. Kisipofunguka, huenda dokezo limeondolewa."
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "உங்கள் இணைய இணைப்பைச் சரிபார்த்து, இந்த இணைப்பை மீண்டும் தட்டவும். அப்போதும் திறக்கவில்லை என்றால், குறிப்பு அகற்றப்பட்டிருக்கலாம்."
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "మీ ఇంటర్నెట్ కనెక్షన్‌ను చూసుకుని, లింక్‌ను మళ్ళీ నొక్కండి. అప్పటికీ తెరుచుకోకపోతే, నోట్‌ను తీసివేసి ఉండవచ్చు."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วแตะลิงก์อีกครั้ง หากยังเปิดไม่ได้ โน้ตอาจถูกลบไปแล้ว"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "İnternet bağlantını kontrol edip bağlantıya yeniden dokun. Yine açılmazsa not kaldırılmış olabilir."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Перевірте підключення до інтернету й торкніться посилання ще раз. Якщо це не допоможе, можливо, нотатки вже немає."
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اپنا انٹرنیٹ کنکشن دیکھیں اور لنک پر دوبارہ ٹیپ کریں۔ پھر بھی نہ کھلے تو ہو سکتا ہے کہ نوٹ ہٹا دیا گیا ہو۔"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Internet aloqasini tekshirib, havolaga yana bosing. Shunda ham ochilmasa, qayd o‘chirilgan bo‘lishi mumkin."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hãy kiểm tra kết nối internet rồi chạm lại vào liên kết. Nếu vẫn không mở được, có thể ghi chú đã bị xóa."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "请检查网络连接，然后再次轻点链接。如果仍然打不开，这篇笔记可能已被移除。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "請檢查網路連線，然後再次點一下連結。如果仍然無法打開，這篇筆記可能已被移除。"
+          }
+        }
+      }
+    },
+    "linkFailedTitle" : {
+      "comment" : "Alert title: a tapped link to a shared note could not be opened (no internet, or the note is gone).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "af" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hierdie skakel kan nie oopgemaak word nie"
+          }
+        },
+        "am" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ይህን አገናኝ መክፈት አይቻልም"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "لا يمكن فتح هذا الرابط"
+          }
+        },
+        "az" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu keçidi açmaq mümkün deyil"
+          }
+        },
+        "be" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Немагчыма адкрыць гэту спасылку"
+          }
+        },
+        "bg" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Тази връзка не може да бъде отворена"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "এই লিঙ্কটি খোলা যাচ্ছে না"
+          }
+        },
+        "bs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ovaj link se ne može otvoriti"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "No es pot obrir aquest enllaç"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tento odkaz nelze otevřít"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Linket kan ikke åbnes"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Link kann nicht geöffnet werden"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Δεν είναι δυνατό το άνοιγμα αυτού του συνδέσμου"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Can’t open this link"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "No se puede abrir este enlace"
+          }
+        },
+        "es-419" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "No se puede abrir este enlace"
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Seda linki ei saa avada"
+          }
+        },
+        "eu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ezin da esteka hau ireki"
+          }
+        },
+        "fa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "این پیوند باز نمی‌شود"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Linkkiä ei voida avata"
+          }
+        },
+        "fil" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Hindi mabuksan ang link na ito"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Impossible d’ouvrir ce lien"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Impossible d’ouvrir ce lien"
+          }
+        },
+        "gl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Non se pode abrir esta ligazón"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "આ લિંક ખોલી શકાતી નથી"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "לא ניתן לפתוח את הקישור הזה"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "यह लिंक खुल नहीं सकता"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Poveznicu nije moguće otvoriti"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ez a hivatkozás nem nyitható meg"
+          }
+        },
+        "hy" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Հնարավոր չէ բացել այս հղումը"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tidak dapat membuka tautan ini"
+          }
+        },
+        "is" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Ekki er hægt að opna þennan tengil"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Impossibile aprire il link"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "このリンクを開けません"
+          }
+        },
+        "ka" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ამ ბმულის გახსნა შეუძლებელია"
+          }
+        },
+        "kk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Бұл сілтемені ашу мүмкін емес"
+          }
+        },
+        "km" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "មិនអាចបើកតំណនេះបានទេ"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ಈ ಲಿಂಕ್ ಅನ್ನು ತೆರೆಯಲು ಆಗುತ್ತಿಲ್ಲ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "이 링크를 열 수 없습니다"
+          }
+        },
+        "lo" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ເປີດລິ້ງນີ້ບໍ່ໄດ້"
+          }
+        },
+        "lt" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Šios nuorodos atidaryti negalima"
+          }
+        },
+        "lv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Šo saiti nevar atvērt"
+          }
+        },
+        "mk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Оваа врска не може да се отвори"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ഈ ലിങ്ക് തുറക്കാനാവുന്നില്ല"
+          }
+        },
+        "mn" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Энэ холбоосыг нээж болохгүй байна"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ही लिंक उघडता येत नाही"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Pautan ini tidak dapat dibuka"
+          }
+        },
+        "my" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ဤလင့်ခ်ကို ဖွင့်၍မရပါ"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kan ikke åpne lenken"
+          }
+        },
+        "ne" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "यो लिङ्क खोल्न सकिँदैन"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Deze link kan niet worden geopend"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ଏହି ଲିଙ୍କ୍ ଖୋଲାଯାଇପାରୁନାହିଁ"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ਇਹ ਲਿੰਕ ਖੋਲ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Nie można otworzyć tego linku"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Não é possível abrir este link"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Não é possível abrir esta ligação"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Acest link nu poate fi deschis"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Не удаётся открыть эту ссылку"
+          }
+        },
+        "si" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "මෙම සබැඳිය විවෘත කළ නොහැකිය"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Tento odkaz sa nedá otvoriť"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Te povezave ni mogoče odpreti"
+          }
+        },
+        "sq" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kjo lidhje nuk hapet dot"
+          }
+        },
+        "sr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Овај линк не може да се отвори"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Länken kan inte öppnas"
+          }
+        },
+        "sw" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Kiungo hiki hakifunguki"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "இந்த இணைப்பைத் திறக்க முடியவில்லை"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ఈ లింక్‌ను తెరవడం సాధ్యం కాదు"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ไม่สามารถเปิดลิงก์นี้ได้"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu bağlantı açılamıyor"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Не вдається відкрити це посилання"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یہ لنک نہیں کھل سکتا"
+          }
+        },
+        "uz" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Bu havolani ochib bo‘lmaydi"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "Không thể mở liên kết này"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "无法打开此链接"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "無法打開這個連結"
+          }
+        }
+      }
+    },
     "markdownMessage" : {
       "comment" : "The content is Markdown text. Tells the user to ask their AI tool to convert it to one HTML file. Keep 'Markdown' untranslated.",
       "extractionState" : "manual",
