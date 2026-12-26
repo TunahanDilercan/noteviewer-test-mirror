@@ -14,6 +14,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+LOWEST_XCODE = 27  # Apple refuses uploads built with an older one from April 2027 (ITMS-90725)
 STORE_VERSION = "1.0"  # the version App Store Connect waits for
 NOTES_LIMIT = 4000
 SIZES = {"iphone": (1320, 2868), "ipad": (2064, 2752)}
@@ -56,6 +57,19 @@ def build_settings():
            "Info.plist and languages.json name different languages")
     rule = str(extension["NSExtension"]["NSExtensionAttributes"]["NSExtensionActivationRule"])
     expect("TRUEPREDICATE" not in rule, "the extension takes everything")
+
+
+def toolchain():
+    tested = re.search(r"^VERSION=(\S+)$", read("scripts/ci/select_xcode.sh"), re.M).group(1)
+    signing = next(p for p in ROOT.glob("*.yaml") if "\n  beta:\n" in p.read_text(encoding="utf-8"))
+    beta = signing.read_text(encoding="utf-8").split("\n  beta:\n", 1)[1]
+    signed = re.search(r"^ +xcode: (\S+)$", beta, re.M).group(1)
+    expect(signed == tested, f"signed with Xcode {signed}, tested with {tested}")
+    expect(int(signed.split(".")[0]) >= LOWEST_XCODE, f"Xcode {signed} is too old for the store")
+    for path in sorted((ROOT / "scripts/public").glob("*.yml")):
+        text = path.read_text(encoding="utf-8")
+        if path.name != "pictures.yml" and "xcodegen generate" in text:
+            expect("select_xcode.sh" in text, f"{path.name} chooses its own Xcode")
 
 
 def privacy():
@@ -169,7 +183,7 @@ def pictures(folder):
 
 def main():
     arguments = sys.argv[1:]
-    for check in (build_settings, privacy, hidden_features, texts):
+    for check in (build_settings, toolchain, privacy, hidden_features, texts):
         check()
     if "--offline" not in arguments:
         addresses()

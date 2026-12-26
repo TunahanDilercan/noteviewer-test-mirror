@@ -16,7 +16,7 @@ concurrency:
 jobs:
   tour:
     name: ${{ matrix.name }}
-    runs-on: macos-26
+    runs-on: xcode-27
     timeout-minutes: 60
     strategy:
       fail-fast: false
@@ -53,7 +53,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Prepare
         run: |
-          sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -n 1)"
+          bash scripts/ci/select_xcode.sh
           HOMEBREW_NO_AUTO_UPDATE=1 brew install xcodegen
           chmod +x scripts/ci/*.sh
           xcodegen generate
