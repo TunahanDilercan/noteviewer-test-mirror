@@ -22,24 +22,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - name: measure
+            only: HTMLAIViewerTests/PaperMeasureTests
           - name: tour-iphone
-            only: HTMLAIViewerUITests/ScreenTourTests HTMLAIViewerUITests/SupportTests
-          - name: pages
-            only: >-
-              HTMLAIViewerTests/FormulaNoteTests HTMLAIViewerTests/WritingPlaceTests HTMLAIViewerTests/PagedPDFTests
-              HTMLAIViewerTests/MultiPageInkTests
-              HTMLAIViewerTests/LibraryModelTests
-              HTMLAIViewerUITests/InkTests/testInkOnSampleSurvivesReopenAndStaysEditable
-              HTMLAIViewerUITests/ReadAndShareTests/testWritingAndBackKeepsThePlace
+            only: HTMLAIViewerUITests/ScreenTourTests/testTourArabic
           - name: tour-ipad
             only: none
             ipad: true
-          - name: languages-1
-            only: HTMLAIViewerUITests/LanguageTourTests
-            languages: tr es pt-BR fr it pl uk
-          - name: languages-2
-            only: HTMLAIViewerUITests/LanguageTourTests
-            languages: id nl sv cs hu ro zh-Hant
     defaults:
       run:
         shell: bash

@@ -10,6 +10,7 @@ struct NoteRow: View {
   var hasHandwriting = false
   var hasReminder = false
   /// The open note on iPad: its row is gray, and gray text on it is too faint to read.
+  /// With a keyboard attached it has the accent colour (`RowInk`).
   var isSelected = false
 
   var body: some View {
@@ -41,7 +42,7 @@ struct NoteRow: View {
           }
           if hasHandwriting {
             Image(systemName: "pencil.and.scribble")
-              .foregroundStyle(.tint)
+              .foregroundStyle(RowInk(.tint))
               .accessibilityLabel(Text(.Library.hasHandwriting))
           }
           if hasReminder {
@@ -51,7 +52,7 @@ struct NoteRow: View {
           }
           if note.isFavorite {
             Image(systemName: "star.fill")
-              .foregroundStyle(.yellow)
+              .foregroundStyle(RowInk(Color.yellow))
               .accessibilityLabel(Text(.Library.isFavorite))
           }
           if note.requiresNetwork {
@@ -63,7 +64,7 @@ struct NoteRow: View {
         .imageScale(.small)
       }
       // The selected row of an iPad sidebar tints its text; the tinted date was too faint to read.
-      .foregroundStyle(Color.primary, Color.secondary)
+      .foregroundStyle(RowInk(Color.primary), RowInk(Color.secondary))
       // Every separator starts at the title, whatever badges the row has.
       .alignmentGuide(.listRowSeparatorLeading) { $0[.leading] }
     }
@@ -77,7 +78,7 @@ struct NoteRow: View {
     now.timeIntervalSince(date) < 60 ? now : date
   }
 
-  private var detail: Color { isSelected ? .primary : .secondary }
+  private var detail: RowInk { RowInk(isSelected ? Color.primary : Color.secondary) }
 }
 
 /// The note title, or a localized "Untitled note" when the document has none.

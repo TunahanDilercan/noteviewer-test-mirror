@@ -25,13 +25,21 @@ class ScreenTourCase: XCTestCase {
     sample.tap()
     XCTAssertTrue(filled.webViews.staticTexts.firstMatch.waitForExistence(timeout: 60))
     picture(of: filled, "\(name)-5-page")
+    try checkOpenNoteRow(in: filled)
     filled.buttons["reader.more"].firstMatch.tap()
     XCTAssertTrue(filled.buttons["reader.delete"].waitForExistence(timeout: 30))
     picture(of: filled, "\(name)-6-more")
+    // On an iPhone the end of the menu can lie below its edge.
+    if UIDevice.current.userInterfaceIdiom == .pad {
+      XCTAssertTrue(filled.buttons["reader.reset"].exists, "a page action, to compare with")
+    }
     filled.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.9)).tap()
     XCTAssertTrue(filled.writeMode.waitForExistence(timeout: 30))
     filled.writeMode.tap()
     XCTAssertTrue(filled.writeMode.waitUntilSelected(), "the writing screen opens")
+    XCTAssertTrue(
+      filled.descendants(matching: .any)["ink.document"].firstMatch
+        .waitForExistence(timeout: 30), "the pages to write on")
     _ = filled.staticTexts["ink.hint"].waitForExistence(timeout: 10)
     picture(of: filled, "\(name)-7-write")
     filled.buttons["reader.more"].firstMatch.tap()
@@ -39,7 +47,23 @@ class ScreenTourCase: XCTestCase {
     picture(of: filled, "\(name)-8-write-more")
     XCTAssertFalse(filled.keyboards.firstMatch.exists, "no keyboard over the page")
     XCTAssertFalse(
-      filled.buttons["reader.exportPDF"].exists, "page actions are not offered while writing")
+      filled.buttons["reader.reset"].exists, "page actions are not offered while writing")
+  }
+
+  /// The row of the open note in the iPad sidebar is gray, or has the accent colour when a
+  /// keyboard is attached. Its text has to be readable on both.
+  @MainActor
+  private func checkOpenNoteRow(in app: XCUIApplication) throws {
+    guard UIDevice.current.userInterfaceIdiom == .pad else { return }
+    let picture = try XCTUnwrap(app.cells.firstMatch.screenshot().image.cgImage)
+    // The middle of the row: beside the picture of the note, inside the rounded edge.
+    let size = CGSize(width: picture.width, height: picture.height)
+    let text = CGRect(
+      x: size.width * 0.32, y: size.height * 0.1, width: size.width * 0.36,
+      height: size.height * 0.8)
+    let middle = UIImage(cgImage: try XCTUnwrap(picture.cropping(to: text)))
+    let contrast = try XCTUnwrap(PixelContrast.lowest(in: middle))
+    XCTAssertGreaterThanOrEqual(contrast, 4.5, "the open note in the sidebar")
   }
 
   @MainActor

@@ -1,8 +1,8 @@
 import XCTest
 
-/// The reader's Page | Write switch. A segmented control shows its segments to tests as
-/// buttons from left to right; their labels are translated, so they are found by position.
-/// In a right-to-left language the first segment is the last button.
+/// The reader's Page | Write switch. The labels are translated, so the segments are found by
+/// their place on the screen: in a right-to-left language Page is on the right. The order of
+/// the buttons does not say it, iOS 26 lists them from left to right and iOS 27 as they are read.
 extension XCUIApplication {
   @MainActor var pageMode: XCUIElement { modeSegment(0) }
   @MainActor var writeMode: XCUIElement { modeSegment(1) }
@@ -10,8 +10,11 @@ extension XCUIApplication {
   @MainActor
   private func modeSegment(_ index: Int) -> XCUIElement {
     let isMirrored = ["(ar)", "(fa)", "(he)", "(ur)"].contains(where: launchArguments.contains)
-    return segmentedControls["reader.mode"].buttons
-      .element(boundBy: isMirrored ? 1 - index : index)
+    let segments = segmentedControls["reader.mode"].buttons
+    _ = segments.element(boundBy: 1).waitForExistence(timeout: 30)
+    let first = segments.element(boundBy: 0).frame.minX
+    let isFirstLeft = first < segments.element(boundBy: 1).frame.minX
+    return segments.element(boundBy: isFirstLeft == isMirrored ? 1 - index : index)
   }
 }
 

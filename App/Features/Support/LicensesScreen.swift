@@ -17,10 +17,13 @@ struct LicensesScreen: View {
             .accessibilityAddTraits(.isHeader)
             .accessibilityIdentifier("licenses.name")
           // One text per paragraph, so VoiceOver reads them one by one.
-          ForEach(Array(license.paragraphs.enumerated()), id: \.offset) { _, paragraph in
+          ForEach(Array(license.paragraphs.enumerated()), id: \.offset) { index, paragraph in
             Text(verbatim: paragraph)
               .font(.footnote)
               .fixedSize(horizontal: false, vertical: true)
+              // Two licenses share whole paragraphs: without a name of its own, a test takes
+              // the one below the screen for the one on it.
+              .accessibilityIdentifier("licenses.\(license.name).\(index)")
           }
         }
       }
