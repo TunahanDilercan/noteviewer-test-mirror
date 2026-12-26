@@ -33,6 +33,10 @@ jobs:
             ipad: >-
               HTMLAIViewerUITests/ShareExtensionTests HTMLAIViewerUITests/ReadAndShareTests
               HTMLAIViewerUITests/LaunchTests
+          - name: release-iphone
+            release: iPhone
+          - name: release-ipad
+            release: iPad
     defaults:
       run:
         shell: bash
@@ -51,14 +55,20 @@ jobs:
           xcodegen generate
           python3 scripts/patch_known_regions.py HTMLAIViewer.xcodeproj/project.pbxproj
       - name: Build and test (iPhone)
+        if: ${{ !matrix.release }}
         run: scripts/ci/test_iphone.sh
+      - name: The App Review steps on the Release build
+        if: matrix.release
+        env:
+          DEVICE: ${{ matrix.release }}
+        run: scripts/ci/test_release.sh
       - name: UI tests (iPad)
         if: matrix.ipad
         run: scripts/ci/test_ipad.sh
       - name: Export pictures
         if: ${{ !cancelled() }}
         run: |
-          for bundle in AppTests UITests iPadTests; do
+          for bundle in AppTests UITests iPadTests ReleaseTests; do
             [ -d "build/$bundle.xcresult" ] || continue
             mkdir -p "build/attachments/$bundle"
             xcrun xcresulttool export attachments --path "build/$bundle.xcresult" \

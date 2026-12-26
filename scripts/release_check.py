@@ -122,6 +122,11 @@ def texts():
     shown = english()
     for name in re.findall(r'"([^"\n]+)"', notes.group(1) if notes else ""):
         expect(name in shown, f'review notes name "{name}", the app does not show it')
+    # SharedFileName leaves this much room: 255 bytes less 180, ".pdf" and " (2)".
+    reader = json.loads(read("App/Resources/Localization/Reader.xcstrings"))["strings"]
+    for code, entry in reader["inkMarkedFilename"]["localizations"].items():
+        added = len(entry["stringUnit"]["value"].replace("%@", "").encode())
+        expect(added <= 67, f"inkMarkedFilename in {code}: {added} bytes make the name too long")
     # Prices and "free" belong in no store text while nothing is sold.
     for path in store_pages():
         expect(not re.search(r"\$\s?\d|\d\s?[€₺£¥]", path.read_text(encoding="utf-8")),

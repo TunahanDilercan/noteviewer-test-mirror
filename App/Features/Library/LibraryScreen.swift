@@ -57,8 +57,11 @@ struct LibraryScreen: View {
     if let note = model.note(id: router.selectedNoteID) {
       // One reader per note: switching notes side by side on iPad saves the old
       // note's place (onDisappear) and starts the new one with its own zoom and place.
-      ReaderScreen(note: note, dependencies: dependencies, actions: actions(for: note))
-        .id(note.id)
+      ReaderScreen(
+        note: note, dependencies: dependencies, actions: actions(for: note),
+        isCovered: router.isPresenting
+      )
+      .id(note.id)
     } else {
       CenteredScrollView {
         if model.hasLoaded {

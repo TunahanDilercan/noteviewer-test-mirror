@@ -68,6 +68,9 @@ def check(path):
     captions = page["captions"].splitlines()
     if len(captions) != CAPTIONS:
         errors.append(f"captions: {len(captions)} of {CAPTIONS}")
+    # Picture 3 is the library, picture 4 the share sheet (gorseller.mjs).
+    elif "HTML" not in captions[2] or "PDF" not in captions[3].upper():
+        errors.append("captions: the third names the HTML file, the fourth the PDF")
     errors += [f"caption too long ({len(c)}): {c}" for c in captions if len(c) > CAPTION_LIMIT]
     if "Apple Pencil" not in page["description"]:
         errors.append("description: Apple Pencil is the main feature")

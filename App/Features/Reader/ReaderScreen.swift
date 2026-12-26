@@ -18,6 +18,8 @@ struct ReaderScreen: View {
   let note: NoteSummary
   let dependencies: AppDependencies
   let actions: ReaderNoteActions
+  /// The library shows a sheet or a question over the note.
+  let isCovered: Bool
 
   @Environment(\.scenePhase) private var scenePhase
   @Environment(\.horizontalSizeClass) private var sizeClass
@@ -43,10 +45,13 @@ struct ReaderScreen: View {
   @State private var inkController = InkController()
   @State private var places = WritingPlaceKeeper()
 
-  init(note: NoteSummary, dependencies: AppDependencies, actions: ReaderNoteActions) {
+  init(
+    note: NoteSummary, dependencies: AppDependencies, actions: ReaderNoteActions, isCovered: Bool
+  ) {
     self.note = note
     self.dependencies = dependencies
     self.actions = actions
+    self.isCovered = isCovered
     _pageZoom = State(initialValue: note.pageZoom)
     _position = State(initialValue: ReadingPosition(libraryValue: note.scrollPosition))
   }
@@ -65,6 +70,9 @@ struct ReaderScreen: View {
       // Leaving the app (then maybe closing it) must keep the place too.
       .onChange(of: scenePhase) { _, newPhase in
         if newPhase != .active { saveReadingState(zoom: pageZoom) }
+      }
+      .onChange(of: isCovered || isPresenting, initial: true) { _, isCovered in
+        inkController.isCovered = isCovered
       }
       .sheet(item: $exportedPDF) { file in ActivitySheet(items: [file.url]) }
       .userFacingErrorAlert($pdfError)
@@ -171,6 +179,11 @@ struct ReaderScreen: View {
   }
 
   private var isCompact: Bool { sizeClass != .regular }
+
+  /// Something of the reader's own is shown over the note.
+  private var isPresenting: Bool {
+    exportedPDF != nil || pdfError != nil || isProSheetPresented || externalLink != nil
+  }
 
   private var toolbarContent: some ToolbarContent {
     ReaderToolbar(
@@ -412,7 +425,7 @@ struct ReaderScreen: View {
       pdfError = PresentedError(error: UserFacingError(markedPDF: result))
       return
     }
-    let base = (note.shareFilename as NSString).deletingPathExtension
+    let base = note.shareBasename
     let filename = String(localized: .Reader.inkMarkedFilename(base)) + ".pdf"
     Task { await offer(data, filename: filename) }
   }
@@ -434,7 +447,7 @@ struct ReaderScreen: View {
       isProSheetPresented = true
       return
     }
-    let filename = (note.shareFilename as NSString).deletingPathExtension + ".pdf"
+    let filename = note.pdfFilename
     Task {
       guard let data = await controller.pagedPDF() else {
         pdfError = PresentedError(error: .pdfFailure)

@@ -36,6 +36,12 @@ final class InkController {
   func undo() { coordinator?.undo() }
   func redo() { coordinator?.redo() }
 
+  /// A sheet or a question is over the pages. The tools float above everything in the window,
+  /// so they make way and come back with the page.
+  @ObservationIgnored var isCovered = false {
+    didSet { coordinator?.isCovered = isCovered }
+  }
+
   /// Puts the tools away. Called before the pages leave the screen.
   func stop() { coordinator?.stop() }
 
@@ -148,6 +154,7 @@ struct InkDocumentView: UIViewRepresentable {
     controller.pdfView = view
     controller.coordinator = context.coordinator
     context.coordinator.controller = controller
+    context.coordinator.isCovered = controller.isCovered
     context.coordinator.start()
     return view
   }
@@ -176,6 +183,17 @@ struct InkDocumentView: UIViewRepresentable {
     private let undoManager = InkUndoManager()
     /// Writing ended: no page may bring the tool picker back.
     private var isStopped = false
+    /// Something is shown over the pages (`InkController.isCovered`).
+    var isCovered = false {
+      didSet {
+        guard isCovered != oldValue, !isStopped else { return }
+        for overlay in overlays.values {
+          toolPicker.setVisible(!isCovered, forFirstResponder: overlay.canvas)
+        }
+        // What was on top may have taken the focus.
+        if !isCovered { keepToolPicker() }
+      }
+    }
     private var zoomObserver: (any NSObjectProtocol)?
     private var zoomEnd: Task<Void, Never>?
 
@@ -295,7 +313,7 @@ struct InkDocumentView: UIViewRepresentable {
       if let stored = session.drawing(page: index) { overlay.show(storedDrawing: stored) }
 
       toolPicker.addObserver(canvas)
-      if !isStopped { toolPicker.setVisible(true, forFirstResponder: canvas) }
+      if !isStopped { toolPicker.setVisible(!isCovered, forFirstResponder: canvas) }
       // After PDFKit finished putting the page on screen.
       overlay.onMoveToWindow = { [weak self] in Task { self?.keepToolPicker() } }
       overlays[index] = overlay
@@ -306,7 +324,8 @@ struct InkDocumentView: UIViewRepresentable {
     /// come and go while scrolling (and the note may open on a later page), so another
     /// visible page takes over when that canvas is gone.
     private func keepToolPicker() {
-      guard !isStopped, !overlays.values.contains(where: { $0.canvas.isFirstResponder })
+      // Under a sheet it would take the focus from what is typed there.
+      guard !isStopped, !isCovered, !overlays.values.contains(where: { $0.canvas.isFirstResponder })
       else { return }
       overlays.values.first { $0.window != nil }?.canvas.becomeFirstResponder()
     }

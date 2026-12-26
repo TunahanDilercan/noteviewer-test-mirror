@@ -1,3 +1,4 @@
+import Core
 import CoreTransferable
 import Persistence
 import UniformTypeIdentifiers
@@ -16,12 +17,8 @@ struct NoteFile: Transferable {
 }
 
 extension NoteSummary {
-  /// The received file name, or the title, or a neutral name, always ending in `.html`.
-  var shareFilename: String {
-    let base = originalFilename ?? (title.isEmpty ? "note" : title)
-    let safe = base.map { "/:\\?%*|\"<>".contains($0) ? "-" : $0 }
-    let name = String(safe).trimmingCharacters(in: .whitespacesAndNewlines)
-    let lowered = name.lowercased()
-    return lowered.hasSuffix(".html") || lowered.hasSuffix(".htm") ? name : name + ".html"
-  }
+  var shareFilename: String { SharedFileName.html(originalFilename, title: title) }
+  /// Without an ending.
+  var shareBasename: String { SharedFileName.base(originalFilename, title: title) }
+  var pdfFilename: String { SharedFileName.pdf(originalFilename, title: title) }
 }

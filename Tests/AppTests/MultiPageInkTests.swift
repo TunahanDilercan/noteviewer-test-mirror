@@ -243,6 +243,21 @@ struct MultiPageInkTests {
     }
     try #require(coordinator.isToolPickerVisible, "writing shows the tools")
 
+    // Over the share sheet they covered its lower part. Pages coming on screen under it
+    // leave them hidden too.
+    coordinator.isCovered = true
+    #expect(!coordinator.isToolPickerVisible)
+    view.go(to: try #require(view.document?.page(at: 1)))
+    view.layoutIfNeeded()
+    try await Task.sleep(for: .milliseconds(500))
+    #expect(!coordinator.isToolPickerVisible, "hidden while something is over the pages")
+    coordinator.isCovered = false
+    let back = ContinuousClock.now + .seconds(15)
+    while !coordinator.isToolPickerVisible, ContinuousClock.now < back {
+      try await Task.sleep(for: .milliseconds(50))
+    }
+    #expect(coordinator.isToolPickerVisible, "back with the page")
+
     coordinator.stop()
     // A page that comes on screen late must not bring the tools back.
     view.go(to: try #require(view.document?.page(at: 2)))

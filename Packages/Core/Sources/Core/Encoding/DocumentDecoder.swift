@@ -84,13 +84,18 @@ public enum DocumentDecoder {
   /// Legacy encodings to try for undeclared, non-UTF-8 files, by ISO 639-1 language code.
   public static func legacyFallbacks(forLanguageCode code: String?) -> [String.Encoding] {
     switch (code ?? "").lowercased() {
-    case "tr": [.windowsCP1254]
+    case "tr", "az": [.windowsCP1254]
     case "ja": [.shiftJIS, .japaneseEUC]
     case "zh": [.gb18030, .big5]
     case "ko": [.eucKR]
-    case "ru", "uk", "bg", "sr": [.windowsCP1251]
-    case "pl", "cs", "sk", "hu", "hr", "ro", "sl": [.windowsCP1250]
+    case "ru", "uk", "bg", "sr", "be", "mk", "kk", "ky", "mn": [.windowsCP1251]
+    case "pl", "cs", "sk", "hu", "hr", "ro", "sl", "bs", "sq": [.windowsCP1250]
     case "el": [.windowsCP1253]
+    case "ar", "fa", "ur": [.windowsArabic]
+    case "he", "iw", "yi": [.windowsHebrew]
+    case "th": [.windowsThai]
+    case "lt", "lv", "et": [.windowsBaltic]
+    case "vi": [.windowsVietnamese]
     default: [.windowsCP1252]
     }
   }
