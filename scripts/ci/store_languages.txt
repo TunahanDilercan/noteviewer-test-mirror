@@ -1,3 +1,6 @@
-# One-off: pictures that failed or changed.
-en he fr-CA ro
-el tr ar
+# Languages the next pictures run takes (`sync.sh --pictures`): every store page.
+# For a quick look, comment the lines out and name one language.
+en de es es-419 fr fr-CA nl nb pt-BR pt-PT it ca
+ro el tr ar he ur ru uk pl cs sk sl
+hr hu da sv fi id ms vi th ja ko zh-Hans
+zh-Hant hi bn gu kn ml mr or pa ta te

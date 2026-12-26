@@ -80,7 +80,7 @@ struct SandboxPreparerTests {
     let out = SandboxPreparer.prepare(Fixtures.quizSite)
     #expect(out.contains("<style media=\"print\">"))
     #expect(out.contains("break-inside:avoid"))
-    #expect(out.contains("h1,h2,h3,h4,h5,h6{break-inside:avoid;break-after:avoid}"))
+    #expect(out.contains("h1,h2,h3,h4,h5,h6{break-inside:avoid}"))
     // The rule comes before the note's own styles, so the note can override it.
     let rule = try #require(out.range(of: SandboxPreparer.printRule))
     let noteStyle = try #require(out.range(of: "<style>"))

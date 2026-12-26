@@ -18,9 +18,10 @@ public enum SandboxPreparer {
 
   /// Only for printing and the paged PDF (the working copy for writing, PDF export):
   /// a diagram, picture, table or code block that would straddle a page break starts
-  /// on the next page instead of being cut in two. A heading is not cut either, and does
-  /// not stay alone at the bottom of a page. Element selectors only, so a note's own print
-  /// rules (classes, ids) win.
+  /// on the next page instead of being cut in two, and so does a heading of several lines.
+  /// A heading can still stay alone at the bottom of a page: WebKit ignores
+  /// `break-after:avoid`. Element selectors only, so a note's own print rules (classes,
+  /// ids) win.
   ///
   /// In Turkish and Azerbaijani the system font draws "i" with a glyph of its own that a
   /// PDF does not name: "bir" came out as "b!r" when searched or copied. Without a
@@ -33,8 +34,8 @@ public enum SandboxPreparer {
   /// text came out as signs. In Serbian it is one letter, "\u{431}". A PDF shows the general
   /// shapes instead and can be read back.
   public static let printRule =
-    "<style media=\"print\">svg,img,canvas,video,figure,table,pre,blockquote"
-    + "{break-inside:avoid}h1,h2,h3,h4,h5,h6{break-inside:avoid;break-after:avoid}"
+    "<style media=\"print\">svg,img,canvas,video,figure,table,pre,blockquote,"
+    + "h1,h2,h3,h4,h5,h6{break-inside:avoid}"
     + ":lang(tr),:lang(az),:lang(bg),:lang(sr){-webkit-locale:auto}</style>"
 
   /// Whether a render copy was made by this version. `head` is the start of the file;

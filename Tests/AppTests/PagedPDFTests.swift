@@ -34,18 +34,16 @@ struct PagedPDFTests {
       ("svg", Self.redSquareSVG, false),
       ("lines of text (control)", "<div class=\"lines\">1<br>2<br>3<br>4<br>5</div>", true),
       ("heading of several lines", "<h2 class=\"lines\">1<br>2<br>3<br>4<br>5</h2>", false),
-      ("heading with its table", "<h2 class=\"line\">1</h2><table><tr><td>2</table>", false),
     ])
   func diagramIsNotCut(name: String, diagram: String, expectCut: Bool) async throws {
     let html = """
       <!DOCTYPE html><html><head><style>
       body { margin: 0 }
       .spacer { height: 700px }
-      .box, .lines, .line { background: #ff0000; margin: 0;
+      .box, .lines { background: #ff0000; margin: 0;
         -webkit-print-color-adjust: exact; print-color-adjust: exact }
-      .box, table { height: 300px }
+      .box { height: 300px }
       .lines { font-size: 20px; line-height: 60px }
-      .line { font-size: 20px; line-height: 30px }
       </style></head><body><div class="spacer"></div>\(diagram)</body></html>
       """
     // The render copy the reader loads, with the sandbox prefix and its print rule.

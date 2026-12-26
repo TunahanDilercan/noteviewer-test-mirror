@@ -8,13 +8,13 @@ struct WaitingSharesNotice: View {
 
   var body: some View {
     VStack(alignment: .leading) {
-      Label {
+      // Not a Label: in the iPad sidebar its title is cut at large text sizes.
+      HStack(alignment: .firstTextBaseline) {
+        Image(systemName: "tray.and.arrow.down")
+          .accessibilityHidden(true)
         Text(.Library.waitingSharesTitle)
           .font(.headline)
           .fixedSize(horizontal: false, vertical: true)
-      } icon: {
-        Image(systemName: "tray.and.arrow.down")
-          .accessibilityHidden(true)
       }
       Text(.Library.waitingSharesMessage)
         .font(.subheadline)
