@@ -27,6 +27,9 @@ enum UITestSupport {
   /// A test of the real library before it can have used the tip up for good.
   static var forgetsTips: Bool { arguments.contains("-UITestTips") }
 
+  /// `-UITestShareFile`: Share Note hands over the address of a file, as most other apps do.
+  static var sharesFile: Bool { isInMemory && arguments.contains("-UITestShareFile") }
+
   /// `-UITestContacts` and `-UITestNoContacts`: Privacy & Feedback with example addresses
   /// or with none, whatever this build is configured with. Nil outside these tests.
   static var contacts: (policy: String, address: String)? {

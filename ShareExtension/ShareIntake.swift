@@ -68,7 +68,7 @@ enum ShareIntake {
   @MainActor
   static func items(in items: [NSExtensionItem]) -> [SharedItem] {
     let providers = items.flatMap { $0.attachments ?? [] }
-    let files = providers.filter { $0.offers(.html) }
+    let files = providers.filter { $0.offers(.html) || $0.offers(.fileURL) }
     if !files.isEmpty { return files.map { SharedItem(providers: [$0]) } }
     let texts = providers.filter { $0.offers(.plainText) }
     return texts.isEmpty ? [] : [SharedItem(providers: texts)]
@@ -95,6 +95,21 @@ enum ShareIntake {
           // The plain text knows better what a shared message is than its rich text does.
           refusal = error
         }
+      }
+    }
+    for provider in item.providers where provider.offers(.fileURL) {
+      do {
+        guard let file = try await SharedContent.loadFile(provider, maxBytes: maxBytes) else {
+          hasUnread = true
+          continue
+        }
+        let type = SharedContent.kind(of: file.url) ?? .html
+        let name = provider.suggestedName ?? file.url.lastPathComponent
+        let payload = try await decoded(file.data, type: type, name: name)
+        try await validate(payload)
+        return payload
+      } catch {
+        refusal = error
       }
     }
     // What did not arrive may have been the page: trying again can still help.

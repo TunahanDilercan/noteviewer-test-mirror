@@ -35,6 +35,37 @@ enum SharedContent {
     return nil
   }
 
+  /// The file behind an address, for apps that hand over nothing but where their file is.
+  /// `nil` when it could not be read.
+  @MainActor
+  static func loadFile(
+    _ provider: NSItemProvider, maxBytes: Int
+  ) async throws(ShareIntakeError) -> (data: Data, url: URL)? {
+    let type = UTType.fileURL.identifier
+    do {
+      let file: (data: Data, url: URL) = try await withCheckedThrowingContinuation { continuation in
+        provider.loadItem(forTypeIdentifier: type) { @Sendable item, error in
+          continuation.resume(
+            with: Result {
+              let written = (item as? Data).flatMap { URL(dataRepresentation: $0, relativeTo: nil) }
+              guard let url = item as? URL ?? written else { throw error ?? Missing() }
+              guard kind(of: url) != nil else { throw ShareIntakeError.nothingSupported }
+              return (try contents(of: url, maxBytes: maxBytes), url)
+            })
+        }
+      }
+      return file
+    } catch ShareIntakeError.tooLarge {
+      throw .tooLarge
+    } catch ShareIntakeError.nothingSupported {
+      throw .nothingSupported
+    } catch {
+      let codes = codes(of: error)
+      log.error("\(type, privacy: .public) by address: \(codes, privacy: .public)")
+      return nil
+    }
+  }
+
   @MainActor
   private static func load(
     _ provider: NSItemProvider, type: UTType, by route: Route, maxBytes: Int
@@ -68,6 +99,12 @@ enum SharedContent {
         }
       }
     }
+  }
+
+  /// HTML or text, going by the file's ending; nil for anything else (a photo, a PDF).
+  static func kind(of url: URL) -> UTType? {
+    guard let type = UTType(filenameExtension: url.pathExtension) else { return nil }
+    return [UTType.html, .plainText].first { type.conforms(to: $0) }
   }
 
   private static func result(_ data: Data?, _ error: (any Error)?) -> Result<Data, any Error> {

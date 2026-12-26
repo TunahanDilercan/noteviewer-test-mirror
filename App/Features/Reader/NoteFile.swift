@@ -9,19 +9,12 @@ struct NoteFile: Transferable {
   let filename: String
 
   static var transferRepresentation: some TransferRepresentation {
-    FileRepresentation(exportedContentType: .html) { file in
-      // A copy of ours, handed over as it is. The system's own temporary copy was gone
-      // before a share extension came to read it, and it was called "original.html".
-      SentTransferredFile(try file.copy(), allowAccessingOriginalFile: true)
+    // The bytes, not the file: of a file the system hands over a temporary copy, and that was
+    // gone before a share extension came to read it (seen on iOS 26.5, `ShareExtensionTests`).
+    DataRepresentation(exportedContentType: .html) { file in
+      try Data(contentsOf: file.url, options: .mappedIfSafe)
     }
     .suggestedFileName { $0.filename }
-  }
-
-  /// Goes with the exports of this launch (`PDFExportLocation.removeOld`).
-  private func copy() throws -> URL {
-    let copy = try PDFExportLocation.makeURL(filename: filename)
-    try FileManager.default.copyItem(at: url, to: copy)
-    return copy
   }
 }
 

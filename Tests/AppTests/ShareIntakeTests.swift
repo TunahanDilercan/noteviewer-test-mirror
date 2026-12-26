@@ -92,6 +92,32 @@ struct ShareIntakeTests {
     #expect(Set(saved) == [original, Data(string.utf8)])
   }
 
+  @Test("Only the address of a file: a page is saved under the file's name, a photo refused")
+  func fileAddress() async throws {
+    let folder = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
+    try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+    let original = page("Cells")
+    let note = folder.appending(path: "Cells.html")
+    try original.write(to: note)
+    let photo = folder.appending(path: "photo.png")
+    try Data([1, 2, 3]).write(to: photo)
+    func address(_ url: URL) -> NSItemProvider {
+      NSItemProvider(item: url as NSURL, typeIdentifier: UTType.fileURL.identifier)
+    }
+
+    let share = ShareModel(inbox: inbox)
+    await share.start(with: [item(address(note))])
+    #expect(share.state == .saved(except: nil))
+    let delivery = try #require(try inbox.readyDeliveries().first)
+    #expect(try delivery.payload() == original)
+    #expect(delivery.info.filename == "Cells.html")
+
+    await share.start(with: [item(address(photo))])
+    #expect(!share.canRetry, "a photo never becomes a note")
+    await share.start(with: [item(address(folder.appending(path: "gone.html")))])
+    #expect(share.canRetry, "a file that is not there yet can still come")
+  }
+
   // MARK: - Several files
 
   @Test("Every shared file is saved, not only the first", arguments: [true, false])

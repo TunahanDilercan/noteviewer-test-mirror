@@ -212,19 +212,27 @@ struct ReaderScreen: View {
       resetAnswers: { Task { await resetAnswers() } })
   }
 
-  private var originalShareLink: some View {
-    ShareLink(
-      item: NoteFile(
-        url: dependencies.files.originalURL(for: note.id), filename: note.shareFilename),
-      preview: SharePreview(title)
-    ) {
-      Label {
+  @ViewBuilder private var originalShareLink: some View {
+    let url = dependencies.files.originalURL(for: note.id)
+    if UITestSupport.sharesFile {
+      Button {
+        exportedPDF = ExportedFile(url: url)
+      } label: {
         Text(.Reader.share)
-      } icon: {
-        Image(systemName: "square.and.arrow.up")
       }
+      .accessibilityIdentifier("reader.share")
+    } else {
+      ShareLink(
+        item: NoteFile(url: url, filename: note.shareFilename), preview: SharePreview(title)
+      ) {
+        Label {
+          Text(.Reader.share)
+        } icon: {
+          Image(systemName: "square.and.arrow.up")
+        }
+      }
+      .accessibilityIdentifier("reader.share")
     }
-    .accessibilityIdentifier("reader.share")
   }
 
   // MARK: - Actions
