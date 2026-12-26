@@ -131,6 +131,9 @@ enum UITestSupport {
   /// `-UITestWaitingShares`: a shared note that cannot be added yet (`UITestInbox`).
   static var hasWaitingShare: Bool { isInMemory && arguments.contains("-UITestWaitingShares") }
 
+  /// `-UITestRemindersOff`: notifications are not allowed (`UITestReminders`).
+  static var hasRemindersOff: Bool { isInMemory && arguments.contains("-UITestRemindersOff") }
+
   /// `-UITestStoreFailsOnce`: the first attempt to open the library fails, as a full or
   /// damaged store would; Try Again opens it.
   @MainActor private static var storeFailuresLeft =

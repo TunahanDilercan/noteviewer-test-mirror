@@ -189,7 +189,8 @@ final class AppDependencies {
     if UITestSupport.isInMemory {
       if UITestSupport.takeStoreFailure() { throw StoreUnavailable() }
       return .inMemory(
-        UITestSupport.seededNotes, pro: .fromBundle(), inbox: UITestInbox.make())
+        UITestSupport.seededNotes, pro: .fromBundle(), inbox: UITestInbox.make(),
+        reminders: UITestReminders.make())
     }
     return try live()
   }

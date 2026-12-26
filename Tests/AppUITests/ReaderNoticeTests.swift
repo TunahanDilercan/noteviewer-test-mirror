@@ -42,6 +42,23 @@ final class ReaderNoticeTests: XCTestCase {
     XCTAssertFalse(remove.exists, "the reminder is gone")
   }
 
+  /// Without the permission nothing is set, and the app says where to change that.
+  @MainActor
+  func testRefusedReminderLeadsToTheSettings() throws {
+    let app = launch(extra: ["-UITestRemindersOff"])
+    XCTAssertTrue(app.webViews.staticTexts["Care probe note"].waitForExistence(timeout: 60))
+    openReminders(in: app)
+    app.buttons[Self.tomorrow].tap()
+    let alert = app.alerts.firstMatch
+    XCTAssertTrue(alert.waitForExistence(timeout: 30), "says that notifications are off")
+    XCTAssertEqual(alert.buttons.count, 2, "the settings, or not now")
+    picture(of: app, "reminder-refused")
+    alert.buttons["Cancel"].tap()
+    XCTAssertTrue(alert.waitForNonExistence(timeout: 15))
+    openReminders(in: app)
+    XCTAssertFalse(app.buttons["reader.remind.remove"].exists, "nothing was set")
+  }
+
   /// The number is that of days (`ReviewDelay`).
   private static let tomorrow = "reader.remind.1"
 
