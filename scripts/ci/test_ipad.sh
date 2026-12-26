@@ -1,10 +1,12 @@
 #!/usr/bin/env bash
 # UI tests on the newest iPad simulator, with the build `test_iphone.sh` made.
 # IPAD_ONLY (optional): test identifiers separated by spaces; default: all UI tests.
+# REPEAT (optional): runs every test this many times, to measure one that fails now and then.
 set -uo pipefail
 
 selected=()
 for name in ${IPAD_ONLY:-HTMLAIViewerUITests}; do selected+=("-only-testing:$name"); done
+[ -n "${REPEAT:-}" ] && selected+=(-test-iterations "$REPEAT")
 
 if ! scripts/ci/ipad_ready.sh; then
   echo "| UI tests (iPad): no test products | 0 | 1 |" >>build/timings.md

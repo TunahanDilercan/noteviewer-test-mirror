@@ -23,17 +23,21 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: share-iphone
+          - name: share-copy
             only: >-
-              HTMLAIViewerTests/ShareIntakeTests HTMLAIViewerUITests/ShareExtensionTests
-          - name: share-ipad
-            only: none
-            ipad: >-
+              HTMLAIViewerTests/ShareIntakeTests HTMLAIViewerTests/IncomingFileTests
+              HTMLAIViewerUITests/ReviewPathTests HTMLAIViewerUITests/ScreenTourTests/testWelcomeLeadsToTheSampleNote
               HTMLAIViewerUITests/ShareExtensionTests
-          - name: release-iphone
-            release: iPhone
-          - name: release-ipad
-            release: iPad
+          - name: share-copy-ipad
+            only: none
+            ipad: HTMLAIViewerUITests/ShareExtensionTests
+          # Two other ways to hand the same note over, compared in the same run.
+          - name: share-bytes
+            only: HTMLAIViewerUITests/ShareExtensionTests
+            variant: bytes
+          - name: share-address
+            only: HTMLAIViewerUITests/ShareExtensionTests
+            variant: address
     defaults:
       run:
         shell: bash
@@ -44,6 +48,26 @@ jobs:
       SETTLE_MINUTES: 12
     steps:
       - uses: actions/checkout@v4
+      - name: Another way to share
+        if: matrix.variant
+        env:
+          VARIANT: ${{ matrix.variant }}
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, re
+          note = pathlib.Path("App/Features/Reader/NoteFile.swift")
+          text = note.read_text()
+          if os.environ["VARIANT"] == "bytes":
+              new = re.sub(r"FileRepresentation\(exportedContentType: \.html\) \{.*?\n    \}",
+                  "DataRepresentation(exportedContentType: .html) { file in\n"
+                  "      try Data(contentsOf: file.copy())\n    }", text, flags=re.S)
+          else:
+              new = re.sub(r"FileRepresentation\(exportedContentType: \.html\) \{.*?\n    \}\n    \.suggestedFileName \{ \$0\.filename \}",
+                  "ProxyRepresentation { file in try file.copy() }", text, flags=re.S)
+          assert new != text
+          note.write_text(new)
+          print(new)
+          PY
       - name: Prepare
         run: |
           sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | grep -vi beta | sort -V | tail -n 1)"

@@ -3,9 +3,11 @@ import OSLog
 import UniformTypeIdentifiers
 
 /// Gets the bytes of one shared attachment. Apps hand files over in different ways, and one
-/// way can fail where another works, so all three of the system's are tried in turn.
+/// way can fail where another works, so all three of the system's are tried in turn. The item
+/// comes first: when an app gives only its file's address, the others return that address as
+/// if it were the text of the page.
 enum SharedContent {
-  private enum Route: String, CaseIterable, Sendable { case data, file, item }
+  private enum Route: String, CaseIterable, Sendable { case item, data, file }
 
   private struct Missing: Error {}
 

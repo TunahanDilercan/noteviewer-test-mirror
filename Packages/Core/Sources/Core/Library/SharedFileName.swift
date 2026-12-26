@@ -19,6 +19,12 @@ public enum SharedFileName {
     base(name, title: title) + ".pdf"
   }
 
+  /// The PDF's name from a translated phrase around `base`. The system puts invisible marks
+  /// around a name that is written in the other direction; they do not belong in a file name.
+  public static func pdf(phrase: String) -> String {
+    cleaned(phrase) + ".pdf"
+  }
+
   /// The same name without an ending.
   public static func base(_ name: String?, title: String) -> String {
     parts(name, title: title).base

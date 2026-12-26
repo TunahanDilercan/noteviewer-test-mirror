@@ -60,7 +60,8 @@ struct IncomingFileTests {
     for letter in ["光", "क्षि", "ع"] {
       let title = String(repeating: letter, count: 120)
       let base = SharedFileName.base(nil, title: title)
-      let filename = String(localized: .Reader.inkMarkedFilename(base)) + ".pdf"
+      let filename = SharedFileName.pdf(
+        phrase: String(localized: .Reader.inkMarkedFilename(base)))
       let url = try await PDFExportLocation.write(Data("%PDF".utf8), filename: filename)
       #expect(url.lastPathComponent.hasPrefix(letter))
       #expect(try Data(contentsOf: url) == Data("%PDF".utf8))

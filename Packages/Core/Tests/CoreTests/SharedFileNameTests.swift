@@ -68,6 +68,14 @@ struct SharedFileNameTests {
     }
   }
 
+  @Test("The marks the system puts around an Arabic name in an English phrase are left out")
+  func phrase() {
+    #expect(
+      SharedFileName.pdf(phrase: "\u{2068}القلب\u{2069} (with handwriting)")
+        == "القلب (with handwriting).pdf")
+    #expect(SharedFileName.pdf(phrase: "Kalp (el yazısıyla)") == "Kalp (el yazısıyla).pdf")
+  }
+
   @Test("Any title gives a name that can be written")
   func anything() throws {
     let folder = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)

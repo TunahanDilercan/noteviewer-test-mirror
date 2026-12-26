@@ -22,6 +22,12 @@ BRANDS = [
     "chatgpt", "openai", "ielts", "claude", "anthropic", "gemini", "google", "whatsapp", "goodnotes",
     "notability", "onenote", "microsoft", "notion", "android", "copilot", "telegram",
 ]
+# Entrance exams and the bodies that hold them: names that belong to others, and the app does
+# not prepare for them (App Review 2.3.7).
+EXAMS = {
+    "neet", "jee", "upsc", "gpsc", "kpsc", "mpsc", "opsc", "tnpsc", "tspsc", "psc", "keam", "eamcet",
+    "chse", "mdcat", "css", "utbk", "spm", "stpm", "enem", "atar", "hsc", "нмт", "sat", "yks",
+}
 
 
 def parse(path):
@@ -60,6 +66,7 @@ def check(path):
     keywords = page["keywords"].split(",")
     errors += [f"keyword with a space at its edge: '{k}'" for k in keywords if k != k.strip()]
     errors += [f"keyword too short: '{k}'" for k in keywords if len(k) < 3 and k.isascii()]
+    errors += [f"exam name: {k}" for k in keywords if k.lower() in EXAMS]
     errors += [f"keyword twice: {k}" for k in set(keywords) if keywords.count(k) > 1]
     used = words(page["name"].replace(BRAND, "") + " " + page["subtitle"])
     errors += [f"keyword already in the name or subtitle: {k}" for k in keywords if k.lower() in used]

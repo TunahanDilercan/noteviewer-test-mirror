@@ -59,7 +59,12 @@ final class StorePictureTests: ScreenTourCase {
     if !share.exists { app.buttons["reader.more"].firstMatch.tap() }
     XCTAssertTrue(share.waitForExistence(timeout: 10))
     share.tap()
-    XCTAssertTrue(app.otherElements["ActivityListView"].waitForExistence(timeout: 30))
+    let sheet = app.otherElements["ActivityListView"]
+    XCTAssertTrue(sheet.waitForExistence(timeout: 30))
+    // The small picture and "PDF Document · 1.1 MB" come a moment after the file's name.
+    let isReady = NSPredicate(format: "label CONTAINS 'PDF' AND NOT label CONTAINS '.pdf'")
+    _ = sheet.descendants(matching: .any).matching(isReady).firstMatch
+      .waitForExistence(timeout: 15)
     pause()
     picture(of: app, "store-\(language)-4-share")
   }

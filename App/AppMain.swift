@@ -12,6 +12,7 @@ struct HTMLAIViewerApp: App {
   init() {
     ReminderTaps.shared.listen()
     // Without a store tips stay hidden, which is right for UI tests that do not ask.
+    if UITestSupport.forgetsTips { try? Tips.resetDatastore() }
     if UITestSupport.allowsTips { try? Tips.configure() }
   }
 

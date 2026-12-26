@@ -70,6 +70,7 @@ struct ShareIntakeTests {
     #expect(share.state == .saved(except: nil))
     let delivery = try #require(try inbox.readyDeliveries().first)
     #expect(try delivery.payload() == original)
+    #expect(delivery.info.filename == "Cells.html")
   }
 
   @Test("An app that hands over only the address of its file, or only a string")

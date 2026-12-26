@@ -425,8 +425,7 @@ struct ReaderScreen: View {
       pdfError = PresentedError(error: UserFacingError(markedPDF: result))
       return
     }
-    let base = note.shareBasename
-    let filename = String(localized: .Reader.inkMarkedFilename(base)) + ".pdf"
+    let filename = note.markedPDFFilename
     Task { await offer(data, filename: filename) }
   }
 

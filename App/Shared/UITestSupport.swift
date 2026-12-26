@@ -24,6 +24,9 @@ enum UITestSupport {
   /// Tips cover other controls, so tests see them only with `-UITestTips`.
   static var allowsTips: Bool { !isInMemory || arguments.contains("-UITestTips") }
 
+  /// A test of the real library before it can have used the tip up for good.
+  static var forgetsTips: Bool { arguments.contains("-UITestTips") }
+
   /// `-UITestContacts` and `-UITestNoContacts`: Privacy & Feedback with example addresses
   /// or with none, whatever this build is configured with. Nil outside these tests.
   static var contacts: (policy: String, address: String)? {
