@@ -43,7 +43,13 @@ final class ReadAndShareTests: XCTestCase {
     XCTAssertTrue(heart.waitForExistence(timeout: 30))
     XCTAssertEqual(heart.label, "The heart")
     heart.tap()
-    let cut = app.webViews.buttons["Cut open"]
+    // A button that stays pressed: iOS 26 calls it a button, iOS 27 a switch.
+    let cut = app.webViews.descendants(matching: .any)
+      .matching(
+        NSPredicate(
+          format: "label == %@ AND elementType IN %@", "Cut open",
+          [XCUIElement.ElementType.button.rawValue, XCUIElement.ElementType.switch.rawValue])
+      ).firstMatch
     XCTAssertTrue(cut.waitForExistence(timeout: 60), "the heart note")
     cut.tap()
     let names = XCTAttachment(screenshot: app.screenshot())
@@ -194,7 +200,7 @@ final class ReadAndShareTests: XCTestCase {
     expectation(for: NSPredicate(format: "isHittable == true"), evaluatedWith: more)
     waitForExpectations(timeout: 30)
     more.tap()
-    XCTAssertTrue(app.buttons["reader.exportPDF"].waitForExistence(timeout: 30))
+    XCTAssertTrue(app.exportPDFButton.waitForExistence(timeout: 30))
   }
 
   /// iPhone: back to the library. iPad (regular width): the library is already beside

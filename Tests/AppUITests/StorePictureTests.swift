@@ -57,7 +57,7 @@ final class StorePictureTests: ScreenTourCase {
     pause()
     picture(of: app, "store-\(language)-2-write")
 
-    let share = app.buttons["ink.shareMarked"]
+    let share = app.shareMarkedButton
     if !share.exists { app.buttons["reader.more"].firstMatch.tap() }
     XCTAssertTrue(share.waitForExistence(timeout: 10))
     share.tap()

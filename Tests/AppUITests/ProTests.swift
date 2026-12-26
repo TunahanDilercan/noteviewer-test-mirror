@@ -40,7 +40,7 @@ final class ProTests: XCTestCase {
     let app = launch(extra: ["-NSDoubleLocalizedStrings", "YES"])
     XCTAssertTrue(app.webViews.staticTexts["Pro probe note"].waitForExistence(timeout: 30))
     app.buttons.matching(identifier: "reader.more").firstMatch.tap()
-    app.buttons.matching(identifier: "reader.exportPDF").firstMatch.tap()
+    app.exportPDFButton.tap()
     XCTAssertTrue(app.buttons["pro.restore"].waitForExistence(timeout: 30))
     try AccessibilityAudit.run(on: app, overSheet: true)
   }

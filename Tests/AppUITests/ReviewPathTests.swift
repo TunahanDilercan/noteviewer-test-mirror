@@ -68,7 +68,7 @@ final class ReviewPathTests: XCTestCase {
   /// 5. The PDF with the handwriting. In the bar on iPad, in More on iPhone.
   @MainActor
   private func sharePDF(in app: XCUIApplication) {
-    let share = app.buttons["ink.shareMarked"]
+    let share = app.shareMarkedButton
     if !share.waitForExistence(timeout: 5) { app.buttons["reader.more"].firstMatch.tap() }
     XCTAssertTrue(share.waitForExistence(timeout: Self.patience))
     share.tap()
