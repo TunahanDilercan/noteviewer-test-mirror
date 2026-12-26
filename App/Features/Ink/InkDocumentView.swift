@@ -213,7 +213,10 @@ struct InkDocumentView: UIViewRepresentable {
       // The pen, its colour and width are the same in the next note and after a relaunch.
       // UI tests always start with the pen, whatever the test before them did.
       if UITestSupport.isInMemory {
-        toolPicker.selectedTool = PKInkingTool(.pen, color: .black)
+        let pen = toolPicker.toolItems.first {
+          ($0 as? PKToolPickerInkingItem)?.inkingTool.inkType == .pen
+        }
+        if let pen { toolPicker.selectedToolItem = pen }
       } else {
         toolPicker.stateAutosaveName = "ink"
       }
