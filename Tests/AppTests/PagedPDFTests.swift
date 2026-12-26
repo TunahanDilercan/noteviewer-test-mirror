@@ -78,8 +78,16 @@ struct PagedPDFTests {
       #expect(
         pages.contains { page in group.allSatisfy(page.contains) }, "\(group): \(pages)")
     }
-    // The last line of the footer alone took a third sheet in 60 of 75 languages.
-    #expect(pages.count == 2, "\(pages.count) sheets")
+  }
+
+  /// The last line alone took a third sheet in 60 of 75 languages, and in all of them once
+  /// the quiz was solved. Every answer wrong is the longest page.
+  @Test("The solved sample takes two sheets", arguments: SampleNote.languages)
+  func solvedSampleTakesTwoSheets(language: String) async throws {
+    let sample = try SampleNote(language: language)
+    let pdf = try await pagedPDF(SandboxPreparer.prepare(sample.solved(wrongly: true)))
+    let document = try #require(PDFDocument(data: pdf))
+    #expect(document.pageCount == 2, "\(document.page(at: 2)?.string ?? "")")
   }
 
   /// What a student searches or copies in the exported PDF. In the scripts below a letter

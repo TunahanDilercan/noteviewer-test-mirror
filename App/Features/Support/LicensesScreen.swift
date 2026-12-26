@@ -21,8 +21,7 @@ struct LicensesScreen: View {
             Text(verbatim: paragraph)
               .font(.footnote)
               .fixedSize(horizontal: false, vertical: true)
-              // Two licenses share whole paragraphs: without a name of its own, a test takes
-              // the one below the screen for the one on it.
+              // Two licenses share whole paragraphs: the name tells a test which one it has.
               .accessibilityIdentifier("licenses.\(license.name).\(index)")
           }
         }

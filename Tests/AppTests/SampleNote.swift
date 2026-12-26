@@ -61,6 +61,22 @@ struct SampleNote {
     return marked.replacing(json, with: String(decoding: data, as: UTF8.self))
   }
 
+  /// The same page after every question was answered.
+  func solved(wrongly: Bool) -> String {
+    let answers = """
+      <script>
+        var given = {};
+        load = function () { return given; };
+        save = function (answers) { given = answers; };
+        QUESTIONS.forEach(function (question, index) {
+          given[index] = (question.answer + \(wrongly ? 1 : 0)) % question.options.length;
+        });
+        render();
+      </script>
+      """
+    return html.replacing("</body>", with: answers + "</body>")
+  }
+
   private func questions() throws -> [(text: String, options: [String])] {
     try rawQuestions().map {
       (try #require($0["q"] as? String), try #require($0["options"] as? [String]))

@@ -90,7 +90,10 @@ enum AccessibilityAudit {
   @MainActor
   private static func visibleArea(in app: XCUIApplication) -> CGRect {
     var area = app.windows.firstMatch.frame
-    if let scroll = app.scrollViews.allElementsBoundByIndex.last?.frame, !scroll.isEmpty {
+    // Behind a sheet nothing can be tapped. The last one alone is not enough: on iOS 27 it
+    // can be the library behind the sheet of an iPad.
+    let scrolls = app.scrollViews.allElementsBoundByIndex
+    if let scroll = (scrolls.last { $0.isHittable } ?? scrolls.last)?.frame, !scroll.isEmpty {
       area = area.intersection(scroll)
     }
     let barsBottom = app.navigationBars.allElementsBoundByIndex
@@ -120,9 +123,11 @@ enum AccessibilityAudit {
       return true
     }
     // The shadow of the glass toolbar falls behind this text, and the audit takes the
-    // shadow for the background. It is measured here instead.
+    // shadow for the background. On iOS 27 it also reported black license text on a white
+    // sheet (run 51942033815). Both are measured here instead.
     if issue.auditType == .contrast, let element = issue.element,
-      element.identifier == "reader.onlineNotice",
+      element.identifier == "reader.onlineNotice" || element.identifier.hasPrefix("licenses."),
+      element.isHittable,
       let contrast = PixelContrast.lowest(in: element.screenshot().image)
     {
       return contrast >= 4.5
