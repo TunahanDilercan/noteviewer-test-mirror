@@ -75,6 +75,16 @@ struct LibraryToolbar: ToolbarContent {
         }
       }
       .accessibilityIdentifier("library.menuSample")
+      Button {
+        Task { await model.importHeart() }
+      } label: {
+        Label {
+          Text(.Library.heartSample)
+        } icon: {
+          Image(systemName: "heart")
+        }
+      }
+      .accessibilityIdentifier("library.menuHeart")
     } label: {
       Label {
         Text(.Library.addMenu)

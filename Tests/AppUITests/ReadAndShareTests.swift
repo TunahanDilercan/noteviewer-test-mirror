@@ -34,6 +34,26 @@ final class ReadAndShareTests: XCTestCase {
     XCTAssertEqual(app.cells.staticTexts.matching(identifier: "The Water Cycle").count, 1)
   }
 
+  /// The second sample is the 3D heart: it opens from the Add menu and answers a tap.
+  @MainActor
+  func testHeartOpensFromTheAddMenuAndAnswersATap() throws {
+    let app = launch()
+    app.buttons["library.add"].tap()
+    let heart = app.buttons["library.menuHeart"]
+    XCTAssertTrue(heart.waitForExistence(timeout: 30))
+    XCTAssertEqual(heart.label, "The heart")
+    heart.tap()
+    let cut = app.webViews.buttons["Cut open"]
+    XCTAssertTrue(cut.waitForExistence(timeout: 60), "the heart note")
+    cut.tap()
+    let names = XCTAttachment(screenshot: app.screenshot())
+    names.name = "heart-cut-open"
+    names.lifetime = .keepAlways
+    add(names)
+    showLibrary(in: app)
+    XCTAssertEqual(app.cells.staticTexts.matching(identifier: "The heart").count, 1)
+  }
+
   /// With notes in the library, Open Note comes first in the Add menu.
   @MainActor
   func testOpenNoteStaysInAddMenuWhenLibraryHasNotes() throws {

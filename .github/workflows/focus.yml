@@ -23,17 +23,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: notices-iphone
+          - name: heart-iphone
             only: >-
-              HTMLAIViewerTests/InkNoticeTests HTMLAIViewerTests/InkSessionTests
-              HTMLAIViewerTests/PagedPDFTests HTMLAIViewerTests/DroppedNoteTests
-              HTMLAIViewerUITests/InkTests HTMLAIViewerUITests/WaitingShareNoticeTests
-              HTMLAIViewerUITests/ReaderNoticeTests HTMLAIViewerUITests/ShareExtensionTests
-          - name: notices-ipad
+              HTMLAIViewerTests/HeartSampleTests HTMLAIViewerTests/HeartNoteTests
+              HTMLAIViewerTests/SampleNoteTests HTMLAIViewerUITests/ReadAndShareTests
+          - name: heart-ipad
             only: none
-            ipad: >-
-              HTMLAIViewerUITests/InkTests HTMLAIViewerUITests/WaitingShareNoticeTests
-              HTMLAIViewerUITests/ReaderNoticeTests HTMLAIViewerUITests/ShareExtensionTests
+            ipad: HTMLAIViewerUITests/ReadAndShareTests
     defaults:
       run:
         shell: bash

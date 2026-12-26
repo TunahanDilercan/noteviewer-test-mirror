@@ -187,20 +187,37 @@ final class LibraryModel {
       router.present(.storageFailure)
       return
     }
-    // A fixed delivery id: the importer maps it to one note, so tapping again (or twice
-    // quickly) opens the existing sample instead of adding copies. Deleted, it can
-    // be added again.
-    _ = await save(
-      ImportRequest(
-        payload: .file(file.data, filename: nil), source: .sample,
-        deliveryID: Self.sampleDeliveryID))
+    await addSample(file.data, id: Self.sampleDeliveryID)
   }
 
-  /// Stable id of the bundled sample note (any language: one sample per library).
+  /// Opens the bundled 3D heart the same way.
+  func importHeart() async {
+    guard let page = await HeartNote.page(in: Bundle.main.preferredLocalizations.first ?? "en")
+    else {
+      router.present(.storageFailure)
+      return
+    }
+    await addSample(page, id: Self.heartDeliveryID)
+  }
+
+  /// A fixed delivery id: the importer maps it to one note, so tapping again (or twice
+  /// quickly) opens the existing sample instead of adding copies. Deleted, it can
+  /// be added again.
+  private func addSample(_ page: Data, id: UUID) async {
+    _ = await save(
+      ImportRequest(payload: .file(page, filename: nil), source: .sample, deliveryID: id))
+  }
+
+  /// Stable ids of the bundled notes (any language: one of each per library).
   static let sampleDeliveryID = UUID(
     uuid: (
       0x5A, 0x3D, 0x1E, 0x00, 0x7C, 0x0B, 0x4F, 0x5E,
       0x9A, 0x11, 0x5A, 0x3B, 0x1E, 0x00, 0x00, 0x01
+    ))
+  static let heartDeliveryID = UUID(
+    uuid: (
+      0x5A, 0x3D, 0x1E, 0x00, 0x7C, 0x0B, 0x4F, 0x5E,
+      0x9A, 0x11, 0x5A, 0x3B, 0x1E, 0x00, 0x00, 0x02
     ))
 
   /// Returns whether the paste became a note (the sheet closes only then).

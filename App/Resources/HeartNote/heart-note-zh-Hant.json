@@ -1,0 +1,23 @@
+{
+ "canvasLabel": "可以轉動的心臟。部位清單在下方。",
+ "credit": "3D 模型：BodyParts3D, © The Database Center for Life Science, CC Attribution 4.0 International。為本筆記做了修改：挑選部位，並進行平滑、剖切和上色。",
+ "cut": "打開剖面",
+ "dir": "ltr",
+ "disclaimer": "僅供學習，不能用於診斷。剖面中兩個心室在不同平面切開，這樣四個腔室可以同時看到。心室壁是根據腔室的大小重建的。",
+ "flow": "血液流動",
+ "hint": "用手指轉動，點一下任何部位。",
+ "lang": "zh-Hant",
+ "listTitle": "部位清單和轉動按鈕",
+ "names": "顯示名稱",
+ "pathText": "全身的血液從右側流入，到肺部後返回，再從左側流向全身。心臟的右側在你的左邊，因為你和這個人面對面。",
+ "pathTitle": "血液的路線",
+ "showMe": "告訴我",
+ "stageLabel": "立體心臟",
+ "startQuiz": "在心臟上做測驗",
+ "strings": "{\"lowOxygen\":\"含氧少的血\",\"highOxygen\":\"含氧多的血\",\"tapHint\":\"不確定？可以轉動心臟看一看。\",\"right\":\"正確\",\"wrong\":\"那是：%@\",\"answer\":\"正確答案：%@\",\"here\":\"在這裡\",\"next\":\"下一題\",\"finish\":\"查看結果\",\"score\":\"答對 %1 題，共 %2 題\",\"perfect\":\"你全都找到了。\",\"tryAgain\":\"在心臟上再找一找答錯的部位，然後重做測驗。\",\"welcome\":\"點一下任何部位\",\"welcomeText\":\"這裡會顯示名稱、作用和拉丁名。打開剖面可以看到四個腔室和瓣膜。\",\"short\":{\"papillaryLeft\":\"乳頭肌\"},\"parts\":{\"rightAtrium\":[\"右心房\",\"Atrium dextrum\",\"收集從全身流回的含氧少的血。上腔靜脈、下腔靜脈和心臟自身的主要靜脈都通入這裡。\"],\"tricuspid\":[\"三尖瓣\",\"Valva tricuspidalis\",\"位於右心房和右心室之間，通常有三個瓣葉。心室收縮時它會關閉，防止血液流回心房。\"],\"rightVentricle\":[\"右心室\",\"Ventriculus dexter\",\"把血液送往肺部。路程短、壓力低，所以壁比左心室薄。它構成心臟前面的大部分。\"],\"pulmonaryValve\":[\"肺動脈瓣\",\"Valva trunci pulmonalis\",\"由三個半月形瓣葉組成。防止流向肺部的血液流回右心室。\"],\"pulmonaryTrunk\":[\"肺動脈\",\"Truncus pulmonalis\",\"把含氧少的血送到肺部，並分為右支和左支。它離開心臟，所以是動脈。\"],\"pulmonaryVeins\":[\"肺靜脈\",\"Venae pulmonales\",\"通常有四條。把在肺部獲得氧氣的血液送到左心房。\"],\"leftAtrium\":[\"左心房\",\"Atrium sinistrum\",\"充滿來自肺部的含氧多的血。它構成心臟後面的大部分，所以從前面幾乎看不到。\"],\"mitral\":[\"二尖瓣\",\"Valva mitralis\",\"位於左心房和左心室之間，有兩個瓣葉。也叫僧帽瓣。\"],\"leftVentricle\":[\"左心室\",\"Ventriculus sinister\",\"經由主動脈把血液送往全身。它產生的壓力最高，所以壁最厚。心尖屬於左心室。\"],\"aorticValve\":[\"主動脈瓣\",\"Valva aortae\",\"由三個半月形瓣葉組成。防止流入主動脈的血液流回左心室。\"],\"aorta\":[\"主動脈\",\"Aorta\",\"人體最粗的動脈。把左心室含氧多的血分配到全身。\"],\"septum\":[\"心室中膈\",\"Septum interventriculare\",\"隔開右心室和左心室，使含氧少的血和含氧多的血不會混合。\"],\"papillaryRight\":[\"乳頭肌（右）\",\"Musculi papillares\",\"透過細細的腱索與瓣葉相連。心室收縮時它們拉緊，防止瓣膜翻向心房。\"],\"papillaryLeft\":[\"乳頭肌（左）\",\"Musculi papillares\",\"透過細細的腱索與二尖瓣相連。心室收縮時它們拉緊，防止瓣膜翻向心房。\"],\"superiorVenaCava\":[\"上腔靜脈\",\"Vena cava superior\",\"把頭部、手臂和上胸部的血液送到右心房。\"],\"inferiorVenaCava\":[\"下腔靜脈\",\"Vena cava inferior\",\"把腹部和腿部的血液送到右心房。\"],\"coronaryArteries\":[\"冠狀動脈\",\"Arteriae coronariae\",\"為心肌本身供血。它們從主動脈的起始處發出，就在主動脈瓣上方。\"],\"cardiacVeins\":[\"心臟靜脈\",\"Venae cordis\",\"收集供應過心肌的血液。其中大部分經心臟後面的冠狀竇流入右心房。\"]},\"path\":[[\"superiorVenaCava\",\"blue\",\"血液經由兩條大靜脈從全身返回。\"],[\"rightAtrium\",\"blue\",\"返回的血液在這裡匯集。\"],[\"tricuspid\",\"blue\",\"瓣膜打開，血液進入心室。\"],[\"rightVentricle\",\"blue\",\"它收縮，把血液推向肺部。\"],[\"pulmonaryTrunk\",\"blue\",\"血液到達肺部，獲得氧氣。\"],[\"pulmonaryVeins\",\"red\",\"含氧多的血回到心臟。\"],[\"leftAtrium\",\"red\",\"來自肺部的血液在這裡匯集。\"],[\"mitral\",\"red\",\"瓣膜打開，血液進入心室。\"],[\"leftVentricle\",\"red\",\"這裡的收縮最有力。\"],[\"aorta\",\"red\",\"血液流遍全身。\"]],\"quiz\":[[\"點一下把血液送往全身的腔室。\",[\"leftVentricle\"],\"ic\",0,\"\",\"左心室把血液送往最長的路程，所以壁最厚。\"],[\"點一下右心房和右心室之間的瓣膜。\",[\"tricuspid\"],\"ic\",0,\"\",\"「三尖」就是三個尖：這個瓣膜通常有三個瓣葉。\"],[\"點一下把含氧少的血送到肺部的血管。\",[\"pulmonaryTrunk\"],\"dis\",0,\"\",\"裡面的血含氧少，但它離開心臟，所以是動脈。\"],[\"點選任一條為心肌本身供血的血管。\",[\"coronaryArteries\"],\"dis\",0,\"\",\"冠狀動脈阻塞時，一部分心肌得不到氧氣。大多數心肌梗塞就是這樣發生的。\"],[\"點一下隔開兩個心室的壁。\",[\"septum\"],\"ic\",0,\"\",\"這面壁防止含氧少的血和含氧多的血混合。\"],[\"來自肺部的血液最先充滿哪個腔室？找到並點一下。\",[\"leftAtrium\"],\"dis\",0,\"提示：轉動心臟，看看後面。\",\"左心房在後面。肺靜脈通入這裡。\"],[\"點選任一塊用腱索拉住瓣葉的肌肉。\",[\"papillaryRight\",\"papillaryLeft\"],\"ic\",0,\"\",\"乳頭肌不負責打開瓣膜。它們在心室收縮時防止瓣葉外翻。\"],[\"點一下人體最粗的動脈。\",[\"aorta\"],\"dis\",0,\"\",\"主動脈從左心室發出，彎成弓形後向下走。\"]],\"startQuiz\":\"在心臟上做測驗\",\"keepCapitals\":false,\"view\":{\"aorta\":[\"dis\",0],\"aorticValve\":[\"ic\",6],\"cardiacVeins\":[\"dis\",12],\"coronaryArteries\":[\"dis\",0],\"inferiorVenaCava\":[\"dis\",0],\"leftAtrium\":[\"dis\",19],\"leftVentricle\":[\"ic\",0],\"mitral\":[\"ic\",4],\"papillaryLeft\":[\"ic\",0],\"papillaryRight\":[\"ic\",0],\"pulmonaryTrunk\":[\"dis\",0],\"pulmonaryValve\":[\"ic\",0],\"pulmonaryVeins\":[\"dis\",13],\"rightAtrium\":[\"ic\",0],\"rightVentricle\":[\"ic\",0],\"superiorVenaCava\":[\"dis\",0],\"tricuspid\":[\"ic\",0],\"septum\":[\"ic\",0]}}",
+ "title": "心臟",
+ "trapText": "肺動脈裡是含氧少的血，肺靜脈裡是含氧多的血。血管按方向命名，不按血液命名：離開心臟的是動脈，回到心臟的是靜脈。",
+ "trapTitle": "考試常考的一點",
+ "turnLeft": "向左轉",
+ "turnRight": "向右轉"
+}
