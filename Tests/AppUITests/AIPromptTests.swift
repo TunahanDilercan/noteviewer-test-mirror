@@ -49,7 +49,7 @@ final class AIPromptTests: XCTestCase {
     XCTAssertTrue(
       app.webViews.staticTexts["Mitosis makes two cells."].waitForExistence(timeout: 60))
     app.buttons["reader.more"].firstMatch.tap()
-    let item = app.buttons["reader.makeQuiz"]
+    let item = app.makeQuizButton
     XCTAssertTrue(item.waitForExistence(timeout: 30))
     item.tap()
 

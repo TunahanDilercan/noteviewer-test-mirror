@@ -11,9 +11,24 @@ extension XCUIApplication {
     menuButton("ink.shareMarked", label: "Share with Handwriting")
   }
 
-  @MainActor private func menuButton(_ identifier: String, label: String) -> XCUIElement {
+  @MainActor var renameButton: XCUIElement { menuButton("note.rename", label: "Rename…") }
+
+  @MainActor var makeQuizButton: XCUIElement {
+    menuButton("reader.makeQuiz", label: "Make a Quiz from This Note")
+  }
+
+  @MainActor var remindersButton: XCUIElement {
+    menuButton("reader.remind", label: "Remind Me to Review")
+  }
+
+  @MainActor var removeReminderButton: XCUIElement {
+    menuButton("reader.remind.remove", label: "Remove Reminder")
+  }
+
+  /// The label's beginning: tests with double-length strings show it twice.
+  @MainActor func menuButton(_ identifier: String, label: String) -> XCUIElement {
     buttons.matching(
-      NSPredicate(format: "identifier == %@ OR label == %@", identifier, label)
+      NSPredicate(format: "identifier == %@ OR label BEGINSWITH %@", identifier, label)
     ).firstMatch
   }
 }

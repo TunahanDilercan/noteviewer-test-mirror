@@ -23,10 +23,13 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: links-iphone
+          - name: menus-iphone
             only: >-
-              HTMLAIViewerTests/SharedNoteLoaderTests HTMLAIViewerTests/OpenedFileTests
-              HTMLAIViewerTests/LibraryModelTests
+              HTMLAIViewerUITests/AIPromptTests/testQuizFromANote HTMLAIViewerUITests/NoteCareTests/testRenamedNoteIsNamedInTheReader HTMLAIViewerUITests/ReaderNoticeTests HTMLAIViewerUITests/ProTests/testProScreenWithLongStringsPassesAudit HTMLAIViewerUITests/InkTests/testWritingWhileZoomedIsKept
+          - name: menus-ipad
+            only: none
+            ipad: >-
+              HTMLAIViewerUITests/AIPromptTests/testQuizFromANote HTMLAIViewerUITests/NoteCareTests/testRenamedNoteIsNamedInTheReader HTMLAIViewerUITests/ReaderNoticeTests HTMLAIViewerUITests/ProTests/testProScreenWithLongStringsPassesAudit HTMLAIViewerUITests/InkTests/testWritingWhileZoomedIsKept HTMLAIViewerUITests/LaunchTests/testDoubleLengthStringsPassAccessibilityAudit HTMLAIViewerUITests/WaitingShareNoticeTests
     defaults:
       run:
         shell: bash

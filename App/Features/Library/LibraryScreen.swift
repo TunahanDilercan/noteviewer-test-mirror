@@ -275,8 +275,8 @@ struct LibraryScreen: View {
             }
             if sizeClass == .regular {
               // The ways to add a note are beside it (`LibraryStartView`).
+              // In full strength: secondary text is too faint on the sidebar's glass.
               Text(.Library.emptyTitle)
-                .foregroundStyle(.secondary)
                 .padding()
                 .accessibilityIdentifier("library.emptySidebar")
             } else {

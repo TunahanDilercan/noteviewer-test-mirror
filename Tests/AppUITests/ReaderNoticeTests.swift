@@ -28,17 +28,17 @@ final class ReaderNoticeTests: XCTestCase {
     let app = launch()
     XCTAssertTrue(app.webViews.staticTexts["Care probe note"].waitForExistence(timeout: 60))
     openReminders(in: app)
-    app.buttons[Self.tomorrow].tap()
+    tomorrow(in: app).tap()
     let allow = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Allow"]
     if allow.waitForExistence(timeout: 15) { allow.tap() }
 
-    let remove = app.buttons["reader.remind.remove"]
+    let remove = app.removeReminderButton
     openReminders(in: app)
     XCTAssertTrue(remove.waitForExistence(timeout: 15), "the reminder is set")
     picture(of: app, "reminder-set")
     remove.tap()
     openReminders(in: app)
-    XCTAssertTrue(app.buttons[Self.tomorrow].waitForExistence(timeout: 15))
+    XCTAssertTrue(tomorrow(in: app).waitForExistence(timeout: 15))
     XCTAssertFalse(remove.exists, "the reminder is gone")
   }
 
@@ -48,7 +48,7 @@ final class ReaderNoticeTests: XCTestCase {
     let app = launch(extra: ["-UITestRemindersOff"])
     XCTAssertTrue(app.webViews.staticTexts["Care probe note"].waitForExistence(timeout: 60))
     openReminders(in: app)
-    app.buttons[Self.tomorrow].tap()
+    tomorrow(in: app).tap()
     let alert = app.alerts.firstMatch
     XCTAssertTrue(alert.waitForExistence(timeout: 30), "says that notifications are off")
     XCTAssertEqual(alert.buttons.count, 2, "the settings, or not now")
@@ -56,21 +56,24 @@ final class ReaderNoticeTests: XCTestCase {
     alert.buttons["Cancel"].tap()
     XCTAssertTrue(alert.waitForNonExistence(timeout: 15))
     openReminders(in: app)
-    XCTAssertFalse(app.buttons["reader.remind.remove"].exists, "nothing was set")
+    XCTAssertFalse(app.removeReminderButton.exists, "nothing was set")
   }
 
   /// The number is that of days (`ReviewDelay`).
-  private static let tomorrow = "reader.remind.1"
+  @MainActor
+  private func tomorrow(in app: XCUIApplication) -> XCUIElement {
+    app.menuButton("reader.remind.1", label: "Tomorrow")
+  }
 
   @MainActor
   private func openReminders(in app: XCUIApplication) {
     let menu = app.buttons["reader.more"].firstMatch
     XCTAssertTrue(menu.waitForExistence(timeout: 30))
     menu.tap()
-    let reminders = app.buttons["reader.remind"].firstMatch
+    let reminders = app.remindersButton
     XCTAssertTrue(reminders.waitForExistence(timeout: 15))
     reminders.tap()
-    XCTAssertTrue(app.buttons[Self.tomorrow].waitForExistence(timeout: 15))
+    XCTAssertTrue(tomorrow(in: app).waitForExistence(timeout: 15))
   }
 
   @MainActor

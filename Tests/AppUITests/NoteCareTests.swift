@@ -8,7 +8,7 @@ final class NoteCareTests: ScreenTourCase {
     let app = open(
       "<!DOCTYPE html><html><head><title>Document</title></head><body>Cell</body></html>")
     app.buttons["reader.more"].firstMatch.tap()
-    let rename = app.buttons["note.rename"].firstMatch
+    let rename = app.renameButton
     XCTAssertTrue(rename.waitForExistence(timeout: 30))
     rename.tap()
 
