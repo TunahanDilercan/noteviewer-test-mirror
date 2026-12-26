@@ -222,16 +222,8 @@ struct ReaderScreen: View {
       }
       .accessibilityIdentifier("reader.share")
     } else {
-      ShareLink(
-        item: NoteFile(url: url, filename: note.shareFilename), preview: SharePreview(title)
-      ) {
-        Label {
-          Text(.Reader.share)
-        } icon: {
-          Image(systemName: "square.and.arrow.up")
-        }
-      }
-      .accessibilityIdentifier("reader.share")
+      NoteShareLink(file: NoteFile(url: url, filename: note.shareFilename), title: title)
+        .accessibilityIdentifier("reader.share")
     }
   }
 
