@@ -211,7 +211,12 @@ struct InkDocumentView: UIViewRepresentable {
       // show black ink as white on it. Colors in the picker match what is drawn.
       toolPicker.colorUserInterfaceStyle = .light
       // The pen, its colour and width are the same in the next note and after a relaunch.
-      if !UITestSupport.isInMemory { toolPicker.stateAutosaveName = "ink" }
+      // UI tests always start with the pen, whatever the test before them did.
+      if UITestSupport.isInMemory {
+        toolPicker.selectedTool = PKInkingTool(.pen, color: .black)
+      } else {
+        toolPicker.stateAutosaveName = "ink"
+      }
       undoManager.canUndoStep = { [weak self] in self?.history.canUndo ?? false }
       undoManager.canRedoStep = { [weak self] in self?.history.canRedo ?? false }
       undoManager.undoStep = { [weak self] in self?.undo() }

@@ -2738,7 +2738,7 @@
       }
     },
     "inkConflictMessage" : {
-      "comment" : "Bar while writing on a note: the same page was saved from somewhere else at the same time. Both versions are kept; the user chooses which one to show.",
+      "comment" : "Box at the top of the page while writing on a note: the same page was saved from somewhere else at the same time. Both versions are kept; the user chooses which one to show.",
       "extractionState" : "manual",
       "localizations" : {
         "af" : {
@@ -11402,7 +11402,7 @@
       }
     },
     "inkSaveFailed" : {
-      "comment" : "Bar at the bottom while writing on a note when saving the handwriting failed (disk full etc.). The writing is still on screen.",
+      "comment" : "Box at the top of the page while writing on a note when saving the handwriting failed (disk full etc.). The writing is still on screen.",
       "extractionState" : "manual",
       "localizations" : {
         "af" : {

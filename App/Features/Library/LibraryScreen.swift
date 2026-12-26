@@ -276,7 +276,8 @@ struct LibraryScreen: View {
       }
     }
     .acceptsDroppedNotes(importDropped)
-    .safeAreaInset(edge: .bottom) {
+    // Not below: on iPad the tool picker floats over the lower edge of the list too.
+    .safeAreaInset(edge: .top) {
       if model.hasWaitingShares {
         WaitingSharesNotice(isRetrying: model.isRetryingShares) {
           Task { await model.retryWaitingShares() }

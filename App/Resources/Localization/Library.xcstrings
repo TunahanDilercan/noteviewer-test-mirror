@@ -20066,7 +20066,7 @@
       }
     },
     "waitingSharesTitle" : {
-      "comment" : "Title of a notice at the bottom of the library: a note the user shared to the app (from another app's Share menu) has not been added to the library yet. It is kept and can be tried again.",
+      "comment" : "Title of a notice above the notes in the library: a note the user shared to the app (from another app's Share menu) has not been added to the library yet. It is kept and can be tried again.",
       "extractionState" : "manual",
       "localizations" : {
         "af" : {

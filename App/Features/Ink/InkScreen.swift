@@ -32,13 +32,7 @@ struct InkScreen: View {
     .overlay {
       if UITestSupport.isInMemory { strokeProbe }
     }
-    .safeAreaInset(edge: .bottom) {
-      switch session.saveState {
-      case .failed: saveFailedBar
-      case .conflict: conflictBar
-      default: EmptyView()
-      }
-    }
+    .overlay(alignment: .top) { InkNotice(session: session) }
     .toolbar {
       if !session.recoveredPages.isEmpty {
         ToolbarItem(placement: .primaryAction) { recoverMenu }
@@ -122,67 +116,6 @@ struct InkScreen: View {
     case let problem:
       recoveryProblem = problem
     }
-  }
-
-  /// Another writer saved this page first. Both versions are on disk; nothing is
-  /// reported as saved until the user picks one.
-  private var conflictBar: some View {
-    VStack(alignment: .leading, spacing: Spacing.s) {
-      Label {
-        Text(.Reader.inkConflictMessage)
-          .fixedSize(horizontal: false, vertical: true)
-      } icon: {
-        Image(systemName: "exclamationmark.2")
-          .foregroundStyle(.orange)
-      }
-      AdaptiveStack(spacing: Spacing.s) {
-        Button {
-          Task { for page in session.conflictedPages { await session.keepMine(page: page) } }
-        } label: {
-          Text(.Reader.inkKeepMine)
-        }
-        .mainActionStyle()
-        .accessibilityIdentifier("ink.keepMine")
-        Button {
-          Task { for page in session.conflictedPages { await session.useOther(page: page) } }
-        } label: {
-          Text(.Reader.inkUseOther)
-        }
-        .buttonStyle(.bordered)
-        .accessibilityIdentifier("ink.useOther")
-      }
-    }
-    .frame(maxWidth: .infinity, alignment: .leading)
-    .padding(.horizontal, Spacing.m)
-    .padding(.vertical, Spacing.s)
-    .background(.bar)
-    .accessibilityElement(children: .contain)
-    .accessibilityIdentifier("ink.conflict")
-  }
-
-  private var saveFailedBar: some View {
-    AdaptiveStack(spacing: Spacing.s) {
-      Label {
-        Text(.Reader.inkSaveFailed)
-          .fixedSize(horizontal: false, vertical: true)
-      } icon: {
-        Image(systemName: "exclamationmark.triangle.fill")
-          .foregroundStyle(.orange)
-      }
-      .frame(maxWidth: .infinity, alignment: .leading)
-      Button {
-        session.retry()
-      } label: {
-        Text(.Reader.inkRetry)
-      }
-      .mainActionStyle()
-      .accessibilityIdentifier("ink.retry")
-    }
-    .padding(.horizontal, Spacing.m)
-    .padding(.vertical, Spacing.s)
-    .background(.bar)
-    .accessibilityElement(children: .contain)
-    .accessibilityIdentifier("ink.saveFailed")
   }
 }
 

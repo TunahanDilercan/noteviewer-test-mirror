@@ -110,6 +110,9 @@ enum UITestSupport {
   /// first stroke made here meets them (`UITestInkSeed`).
   static var hasOtherWindow: Bool { isInMemory && arguments.contains("-UITestOtherWindow") }
 
+  /// `-UITestWaitingShares`: a shared note that cannot be added yet (`UITestInbox`).
+  static var hasWaitingShare: Bool { isInMemory && arguments.contains("-UITestWaitingShares") }
+
   /// `-UITestStoreFailsOnce`: the first attempt to open the library fails, as a full or
   /// damaged store would; Try Again opens it.
   @MainActor private static var storeFailuresLeft =

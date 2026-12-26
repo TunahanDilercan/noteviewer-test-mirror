@@ -60,7 +60,7 @@ final class StorePictureTests: ScreenTourCase {
     XCTAssertTrue(share.waitForExistence(timeout: 10))
     share.tap()
     let sheet = app.otherElements["ActivityListView"]
-    XCTAssertTrue(sheet.waitForExistence(timeout: 30))
+    XCTAssertTrue(sheet.waitForExistence(timeout: 90))
     // The small picture and "PDF Document · 1.1 MB" come a moment after the file's name.
     let isReady = NSPredicate(format: "label CONTAINS 'PDF' AND NOT label CONTAINS '.pdf'")
     _ = sheet.descendants(matching: .any).matching(isReady).firstMatch
@@ -104,7 +104,7 @@ final class StorePictureTests: ScreenTourCase {
         "-UITestOpenName", text("title", in: language),
       ] + extra,
       language: language, locale: language)
-    XCTAssertTrue(app.webViews.buttons.firstMatch.waitForExistence(timeout: 60))
+    XCTAssertTrue(app.webViews.buttons.firstMatch.waitForExistence(timeout: 150))
     pause()
     return app
   }

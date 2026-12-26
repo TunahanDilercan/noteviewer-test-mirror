@@ -7,11 +7,13 @@ enum AccessibilityAudit {
   /// - Parameter overSheet: the screen under test is a sheet; on iPad the dimmed content
   ///   behind it stays visible but is (correctly) hidden from accessibility while the
   ///   sheet is modal. Only that case — visible text with no element — is accepted.
+  /// - Parameter part: reports only what lies inside this element, for our own notice over
+  ///   a page and tools that are not ours.
   static func run(
-    on app: XCUIApplication, overSheet: Bool = false,
+    on app: XCUIApplication, overSheet: Bool = false, inside part: XCUIElement? = nil,
     file: StaticString = #filePath, line: UInt = #line
   ) throws {
-    var problems = try Self.problems(on: app, for: .all, overSheet: overSheet)
+    var problems = try Self.problems(on: app, for: .all, overSheet: overSheet, inside: part)
     // The full audit changes the text size and measures while things move: it reported text
     // that had grown (run 51645305583), black on light gray in the middle of a scrolled page
     // as poor contrast (run 51819134302), and a whole sheet it had passed half a minute
@@ -20,7 +22,7 @@ enum AccessibilityAudit {
     for type in [XCUIAccessibilityAuditType.dynamicType, .contrast] {
       for pause in [0.0, 2, 4] where problems.contains(where: { $0.type == type }) {
         if pause > 0 { Thread.sleep(forTimeInterval: pause) }
-        let again = try Self.problems(on: app, for: type, overSheet: overSheet)
+        let again = try Self.problems(on: app, for: type, overSheet: overSheet, inside: part)
         problems.removeAll { problem in
           problem.type == type && !again.contains { $0.message == problem.message }
         }
@@ -46,12 +48,17 @@ enum AccessibilityAudit {
 
   @MainActor
   private static func problems(
-    on app: XCUIApplication, for types: XCUIAccessibilityAuditType, overSheet: Bool
+    on app: XCUIApplication, for types: XCUIAccessibilityAuditType, overSheet: Bool,
+    inside part: XCUIElement?
   ) throws -> [Problem] {
     var problems: [Problem] = []
     let visible = visibleArea(in: app)
+    let area = part?.frame
     try app.performAccessibilityAudit(for: types) { issue in
       if isAccepted(issue) { return true }
+      if let area {
+        guard let element = issue.element, area.contains(element.frame) else { return true }
+      }
       if issue.auditType == .contrast, let element = issue.element,
         !visible.contains(element.frame)
       {

@@ -188,7 +188,8 @@ final class AppDependencies {
   static func open() throws -> AppDependencies {
     if UITestSupport.isInMemory {
       if UITestSupport.takeStoreFailure() { throw StoreUnavailable() }
-      return .inMemory(UITestSupport.seededNotes, pro: .fromBundle())
+      return .inMemory(
+        UITestSupport.seededNotes, pro: .fromBundle(), inbox: UITestInbox.make())
     }
     return try live()
   }

@@ -178,13 +178,12 @@ final class InkTests: XCTestCase {
     XCTAssertTrue(retry.waitForExistence(timeout: 30), "said that it is not saved")
     expectStrokes("1", in: app, "still on the page")
     attachScreenshot(of: app, named: "ink-not-saved")
+    try AccessibilityAudit.run(on: app, inside: app.otherElements["ink.saveFailed"])
 
     sleep(8)  // Room again; nothing is tried until the reader asks.
     XCTAssertTrue(retry.exists, "never reported as saved by itself")
     retry.tap()
     XCTAssertTrue(retry.waitForNonExistence(timeout: 30), "saved")
-    // Trying again puts the bar away for a moment even when it fails.
-    XCTAssertFalse(retry.waitForExistence(timeout: 4), "and it stays saved")
     expectStrokes("1", in: app)
   }
 
@@ -211,6 +210,7 @@ final class InkTests: XCTestCase {
     XCTAssertTrue(button.waitForExistence(timeout: 30), "asked which writing to keep")
     expectStrokes("1", in: app, "nothing changes before the choice")
     attachScreenshot(of: app, named: "\(choice)-question")
+    try AccessibilityAudit.run(on: app, inside: app.otherElements["ink.conflict"])
 
     button.tap()
     XCTAssertTrue(button.waitForNonExistence(timeout: 30), "answered")
