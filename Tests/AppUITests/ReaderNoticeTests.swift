@@ -28,7 +28,7 @@ final class ReaderNoticeTests: XCTestCase {
     let app = launch()
     XCTAssertTrue(app.webViews.staticTexts["Care probe note"].waitForExistence(timeout: 60))
     openReminders(in: app)
-    app.buttons["reader.remind.tomorrow"].tap()
+    app.buttons[Self.tomorrow].tap()
     let allow = XCUIApplication(bundleIdentifier: "com.apple.springboard").buttons["Allow"]
     if allow.waitForExistence(timeout: 15) { allow.tap() }
 
@@ -38,9 +38,12 @@ final class ReaderNoticeTests: XCTestCase {
     picture(of: app, "reminder-set")
     remove.tap()
     openReminders(in: app)
-    XCTAssertTrue(app.buttons["reader.remind.tomorrow"].waitForExistence(timeout: 15))
+    XCTAssertTrue(app.buttons[Self.tomorrow].waitForExistence(timeout: 15))
     XCTAssertFalse(remove.exists, "the reminder is gone")
   }
+
+  /// The number is that of days (`ReviewDelay`).
+  private static let tomorrow = "reader.remind.1"
 
   @MainActor
   private func openReminders(in app: XCUIApplication) {
@@ -50,7 +53,7 @@ final class ReaderNoticeTests: XCTestCase {
     let reminders = app.buttons["reader.remind"].firstMatch
     XCTAssertTrue(reminders.waitForExistence(timeout: 15))
     reminders.tap()
-    XCTAssertTrue(app.buttons["reader.remind.tomorrow"].waitForExistence(timeout: 15))
+    XCTAssertTrue(app.buttons[Self.tomorrow].waitForExistence(timeout: 15))
   }
 
   @MainActor

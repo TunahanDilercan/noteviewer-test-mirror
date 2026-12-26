@@ -52,6 +52,8 @@ final class StorePictureTests: ScreenTourCase {
     XCTAssertTrue(strokes.waitForExistence(timeout: 60))
     XCTAssertTrue(
       Poll.until(timeout: 30) { (strokes.value as? String) != "0" }, "the handwriting is there")
+    // On a slow machine PencilKit draws it seconds after the canvas has it.
+    XCTAssertTrue(Poll.until(timeout: 60) { showsYellowInk(app) }, "the handwriting is drawn")
     pause()
     picture(of: app, "store-\(language)-2-write")
 
@@ -123,6 +125,30 @@ final class StorePictureTests: ScreenTourCase {
   private func folder() throws -> String {
     try XCTUnwrap(
       ProcessInfo.processInfo.environment["HEART_NOTES"], "no folder of heart notes named")
+  }
+
+  /// The ring around the ventricle. Only the upper part of the screen counts: one of the
+  /// pens in the tool picker is yellow too.
+  @MainActor
+  private func showsYellowInk(_ app: XCUIApplication) -> Bool {
+    guard let image = app.screenshot().image.cgImage else { return false }
+    let (width, height) = (image.width, image.height)
+    var pixels = [UInt8](repeating: 0, count: width * height * 4)
+    let isDrawn = pixels.withUnsafeMutableBytes { buffer in
+      guard
+        let context = CGContext(
+          data: buffer.baseAddress, width: width, height: height, bitsPerComponent: 8,
+          bytesPerRow: width * 4, space: CGColorSpaceCreateDeviceRGB(),
+          bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)
+      else { return false }
+      context.draw(image, in: CGRect(x: 0, y: 0, width: width, height: height))
+      return true
+    }
+    guard isDrawn else { return false }
+    let yellow = stride(from: 0, to: width * (height * 6 / 10) * 4, by: 4).count { start in
+      pixels[start] > 230 && pixels[start + 1] > 180 && pixels[start + 2] < 110
+    }
+    return yellow > 300
   }
 
   /// Animations end and previews load before the picture.

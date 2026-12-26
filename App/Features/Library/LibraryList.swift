@@ -12,6 +12,11 @@ struct LibraryList: View {
   var body: some View {
     let sections = RecencyGroup.split(model.visibleNotes) { $0.recency }
     List(selection: $router.selectedNoteID) {
+      // A row that scrolls: beside the list it hid the title above it. First, because on iPad
+      // the tool picker floats over the lower edge.
+      if model.hasWaitingShares, !sections.isEmpty {
+        Section { WaitingSharesNotice(model: model).selectionDisabled() }
+      }
       ForEach(sections) { section in
         Section {
           ForEach(section.items) { note in row(note) }

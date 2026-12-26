@@ -15,9 +15,10 @@ final class WaitingShareNoticeTests: XCTestCase {
     let tryAgain = app.buttons["library.waitingShares.tryAgain"]
     XCTAssertTrue(tryAgain.waitForExistence(timeout: 60), "said that a note is waiting")
     picture(of: app, "waiting-shares")
+    expectTitleAbove(tryAgain, in: app)
     try AccessibilityAudit.run(on: app)
 
-    if UIDevice.current.userInterfaceIdiom == .pad { startWritingOnTheSample(in: app) }
+    if UIDevice.current.userInterfaceIdiom == .pad { try startWritingOnTheSample(in: app) }
 
     // Trying too early changes nothing: the notice stays until the note is in.
     let isAdded = Poll.until(timeout: 60) {
@@ -30,7 +31,7 @@ final class WaitingShareNoticeTests: XCTestCase {
   }
 
   @MainActor
-  private func startWritingOnTheSample(in app: XCUIApplication) {
+  private func startWritingOnTheSample(in app: XCUIApplication) throws {
     app.buttons["library.add"].tap()
     app.buttons["library.menuSample"].tap()
     XCTAssertTrue(app.webViews.staticTexts["The Water Cycle"].waitForExistence(timeout: 30))
@@ -38,6 +39,18 @@ final class WaitingShareNoticeTests: XCTestCase {
     XCTAssertTrue(
       app.descendants(matching: .any)["ink.document"].waitForExistence(timeout: 30))
     picture(of: app, "waiting-shares-writing")
+    let notice = app.descendants(matching: .any)["library.waitingShares"].firstMatch
+    expectTitleAbove(notice, in: app)
+    try AccessibilityAudit.run(on: app, inside: notice)
+  }
+
+  /// The notice once lay over the title and hid it.
+  @MainActor
+  private func expectTitleAbove(_ element: XCUIElement, in app: XCUIApplication) {
+    let title = app.staticTexts["Notes"].firstMatch
+    XCTAssertTrue(title.waitForExistence(timeout: 15))
+    XCTAssertTrue(title.isHittable, "the title can be seen")
+    XCTAssertLessThanOrEqual(title.frame.maxY, element.frame.minY + 1)
   }
 
   @MainActor

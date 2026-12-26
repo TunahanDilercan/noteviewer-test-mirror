@@ -10,15 +10,17 @@ public enum SandboxPreparer {
   /// (`isCurrent`). 2: print rule for diagrams and the version marker. 3: bundled
   /// libraries (`OfflineLibrary`). 4: Turkish text in a PDF can be searched and copied.
   /// 5: Bulgarian text too. 6: Serbian. 7: bundled Chart.js and Tailwind.
-  public static let version = 7
+  /// 8: headings stay whole and with their text.
+  public static let version = 8
 
   /// Names the prefix version inside the render copy.
   public static var marker: String { "<meta name=\"note-sandbox\" content=\"\(version)\">" }
 
   /// Only for printing and the paged PDF (the working copy for writing, PDF export):
   /// a diagram, picture, table or code block that would straddle a page break starts
-  /// on the next page instead of being cut in two. Element selectors only, so a note's
-  /// own print rules (classes, ids) win.
+  /// on the next page instead of being cut in two. A heading is not cut either, and does
+  /// not stay alone at the bottom of a page. Element selectors only, so a note's own print
+  /// rules (classes, ids) win.
   ///
   /// In Turkish and Azerbaijani the system font draws "i" with a glyph of its own that a
   /// PDF does not name: "bir" came out as "b!r" when searched or copied. Without a
@@ -32,7 +34,8 @@ public enum SandboxPreparer {
   /// shapes instead and can be read back.
   public static let printRule =
     "<style media=\"print\">svg,img,canvas,video,figure,table,pre,blockquote"
-    + "{break-inside:avoid}:lang(tr),:lang(az),:lang(bg),:lang(sr){-webkit-locale:auto}</style>"
+    + "{break-inside:avoid}h1,h2,h3,h4,h5,h6{break-inside:avoid;break-after:avoid}"
+    + ":lang(tr),:lang(az),:lang(bg),:lang(sr){-webkit-locale:auto}</style>"
 
   /// Whether a render copy was made by this version. `head` is the start of the file;
   /// the prefix sits within the first few hundred bytes.

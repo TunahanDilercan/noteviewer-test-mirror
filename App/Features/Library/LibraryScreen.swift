@@ -260,15 +260,25 @@ struct LibraryScreen: View {
       if model.hasLoaded && model.notes.isEmpty {
         // Scrollable, so large text sizes and long translations never get clipped.
         CenteredScrollView {
-          if sizeClass == .regular {
-            // The ways to add a note are beside it (`LibraryStartView`).
-            Text(.Library.emptyTitle)
-              .foregroundStyle(.secondary)
-              .padding()
-              .accessibilityIdentifier("library.emptySidebar")
-          } else {
-            EmptyLibraryView(
-              router: router, model: model, isLinkHelpPresented: $isLinkHelpPresented)
+          VStack {
+            if model.hasWaitingShares {
+              WaitingSharesNotice(model: model)
+                .padding()
+                .background(
+                  Color(uiColor: .secondarySystemBackground), in: .rect(cornerRadius: Radius.card)
+                )
+                .padding()
+            }
+            if sizeClass == .regular {
+              // The ways to add a note are beside it (`LibraryStartView`).
+              Text(.Library.emptyTitle)
+                .foregroundStyle(.secondary)
+                .padding()
+                .accessibilityIdentifier("library.emptySidebar")
+            } else {
+              EmptyLibraryView(
+                router: router, model: model, isLinkHelpPresented: $isLinkHelpPresented)
+            }
           }
         }
       } else {
@@ -276,14 +286,6 @@ struct LibraryScreen: View {
       }
     }
     .acceptsDroppedNotes(importDropped)
-    // Not below: on iPad the tool picker floats over the lower edge of the list too.
-    .safeAreaInset(edge: .top) {
-      if model.hasWaitingShares {
-        WaitingSharesNotice(isRetrying: model.isRetryingShares) {
-          Task { await model.retryWaitingShares() }
-        }
-      }
-    }
     .navigationTitle(Text(.Library.title))
     // On its own line: beside the buttons of the iPad sidebar it was cut to one letter.
     .navigationBarTitleDisplayMode(.large)

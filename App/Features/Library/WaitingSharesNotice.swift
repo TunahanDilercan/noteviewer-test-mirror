@@ -4,35 +4,36 @@ import SwiftUI
 /// with no file names, paths or content, and offers Try Again. It needs no dismissing:
 /// it is gone after an attempt that leaves nothing waiting.
 struct WaitingSharesNotice: View {
-  let isRetrying: Bool
-  let retry: () -> Void
+  let model: LibraryModel
 
   var body: some View {
     VStack(alignment: .leading) {
       Label {
         Text(.Library.waitingSharesTitle)
           .font(.headline)
+          .fixedSize(horizontal: false, vertical: true)
       } icon: {
         Image(systemName: "tray.and.arrow.down")
           .accessibilityHidden(true)
       }
       Text(.Library.waitingSharesMessage)
         .font(.subheadline)
-      Button(action: retry) {
+        .fixedSize(horizontal: false, vertical: true)
+      Button {
+        Task { await model.retryWaitingShares() }
+      } label: {
         Text(.Library.storageTryAgain)
       }
-      .buttonStyle(.bordered)
-      .disabled(isRetrying)
+      .mainActionStyle()
+      .disabled(model.isRetryingShares)
       .accessibilityIdentifier("library.waitingShares.tryAgain")
     }
     .frame(maxWidth: .infinity, alignment: .leading)
-    .padding()
-    .background(.regularMaterial)
     .accessibilityElement(children: .contain)
     .accessibilityIdentifier("library.waitingShares")
   }
 }
 
 #Preview {
-  WaitingSharesNotice(isRetrying: false) {}
+  WaitingSharesNotice(model: LibraryModel(dependencies: .inMemory(), router: AppRouter()))
 }

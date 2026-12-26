@@ -34,16 +34,23 @@ struct InkNotice: View {
   let session: InkSession
   @State private var kind: Kind?
   @State private var failedRetries = 0
+  @State private var contentHeight: CGFloat = 0
 
   var body: some View {
     // Not a Group: an empty Group has no view for `onChange` to run on.
     ZStack {
       if let kind {
-        // Scrolls when large text needs more than the screen has.
-        ViewThatFits(in: .vertical) {
+        // As tall as its text; scrolls when large text needs more than the screen has.
+        ScrollView {
           content(of: kind)
-          ScrollView { content(of: kind) }
+            .onGeometryChange(for: CGFloat.self) {
+              $0.size.height
+            } action: {
+              contentHeight = $0
+            }
         }
+        .scrollBounceBehavior(.basedOnSize)
+        .frame(maxHeight: contentHeight)
         .background(
           Color(uiColor: .secondarySystemBackground), in: .rect(cornerRadius: Radius.card)
         )

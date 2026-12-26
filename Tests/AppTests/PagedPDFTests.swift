@@ -27,19 +27,25 @@ struct PagedPDFTests {
   /// working copy (or the exported PDF). The red block starts about 700 pt down, so it
   /// straddles the A4 break; the plain `div` shows the test can see a cut at all.
   @Test(
-    "A diagram at the page break moves whole to the next page",
+    "A diagram or a heading at the page break moves whole to the next page",
     arguments: [
       ("plain div (control)", #"<div class="box"></div>"#, true),
       ("figure", #"<figure style="margin:0"><div class="box"></div></figure>"#, false),
       ("svg", Self.redSquareSVG, false),
+      ("lines of text (control)", "<div class=\"lines\">1<br>2<br>3<br>4<br>5</div>", true),
+      ("heading of several lines", "<h2 class=\"lines\">1<br>2<br>3<br>4<br>5</h2>", false),
+      ("heading with its table", "<h2 class=\"line\">1</h2><table><tr><td>2</table>", false),
     ])
   func diagramIsNotCut(name: String, diagram: String, expectCut: Bool) async throws {
     let html = """
       <!DOCTYPE html><html><head><style>
       body { margin: 0 }
       .spacer { height: 700px }
-      .box { height: 300px; background: #ff0000;
+      .box, .lines, .line { background: #ff0000; margin: 0;
         -webkit-print-color-adjust: exact; print-color-adjust: exact }
+      .box, table { height: 300px }
+      .lines { font-size: 20px; line-height: 60px }
+      .line { font-size: 20px; line-height: 30px }
       </style></head><body><div class="spacer"></div>\(diagram)</body></html>
       """
     // The render copy the reader loads, with the sandbox prefix and its print rule.

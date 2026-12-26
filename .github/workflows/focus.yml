@@ -26,6 +26,7 @@ jobs:
           - name: notices-iphone
             only: >-
               HTMLAIViewerTests/InkNoticeTests HTMLAIViewerTests/InkSessionTests
+              HTMLAIViewerTests/PagedPDFTests
               HTMLAIViewerUITests/InkTests HTMLAIViewerUITests/WaitingShareNoticeTests
               HTMLAIViewerUITests/ReaderNoticeTests HTMLAIViewerUITests/ShareExtensionTests
           - name: notices-ipad
