@@ -4,7 +4,7 @@ import SwiftUI
 /// draws an empty grid.
 struct NoteShareLink: View {
   let file: NoteFile
-  let title: String
+  let title: Text
 
   var body: some View {
     ShareLink(item: file, preview: SharePreview(title, icon: Image(.shareIcon))) {
