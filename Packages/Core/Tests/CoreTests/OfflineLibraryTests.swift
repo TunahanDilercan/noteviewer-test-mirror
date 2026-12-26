@@ -249,10 +249,10 @@ struct OfflineLibraryTests {
     ])
   func largeNote(start: String, piece: String, count: Int, end: String) {
     let html = start + String(repeating: piece, count: count) + end
-    let began = ContinuousClock.now
-    let isUnchanged = OfflineLibrary.localize(html) == html
+    var isUnchanged = false
+    let time = processorTime { isUnchanged = OfflineLibrary.localize(html) == html }
     #expect(isUnchanged)
-    #expect(ContinuousClock.now - began < .seconds(5))
+    #expect(time < .seconds(5))
   }
 
   // MARK: - The files themselves (carried by ReaderKit)

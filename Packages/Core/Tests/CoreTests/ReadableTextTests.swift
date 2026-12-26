@@ -122,9 +122,8 @@ struct ReadableTextTests {
     ])
   func staysInProportion(piece: String) {
     let html = String(repeating: piece, count: 2_000_000 / piece.utf8.count)
-    let start = ContinuousClock.now
-    _ = ReadableText(html: html)
-    #expect(ContinuousClock.now - start < .seconds(20))
+    let time = processorTime { _ = ReadableText(html: html) }
+    #expect(time < .seconds(20))
   }
 
   @Test(

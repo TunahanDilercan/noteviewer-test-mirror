@@ -42,10 +42,11 @@ struct HTMLBytesTests {
     arguments: ["<img src=data:, ", "<script src=data:, ", "<meta name=a "])
   func sharedEnd(tag: String) {
     let html = String(repeating: tag, count: 4_000_000 / tag.utf8.count) + ">"
-    let started = ContinuousClock.now
-    _ = DependencyScanner.scan(html)
-    _ = DocumentInspector.hasViewport(html)
-    #expect(ContinuousClock.now - started < .seconds(20))
+    let time = processorTime {
+      _ = DependencyScanner.scan(html)
+      _ = DocumentInspector.hasViewport(html)
+    }
+    #expect(time < .seconds(20))
   }
 
   private func compare(_ html: String) {
@@ -74,9 +75,10 @@ struct HTMLBytesTests {
     ])
   func staysInProportion(piece: String) {
     let html = "<html><body>" + String(repeating: piece, count: 500_000 / piece.utf8.count)
-    let start = ContinuousClock.now
-    _ = try? DocumentPreparer.prepare(.file(Data(html.utf8), filename: nil))
-    #expect(ContinuousClock.now - start < .seconds(20))
+    let time = processorTime {
+      _ = try? DocumentPreparer.prepare(.file(Data(html.utf8), filename: nil))
+    }
+    #expect(time < .seconds(20))
   }
 }
 

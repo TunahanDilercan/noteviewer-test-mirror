@@ -1,3 +1,9 @@
+#if canImport(Darwin)
+import Darwin
+#else
+import Glibc
+#endif
+
 /// Shared sample documents. `quizSite` is the webapp test fixture
 /// (`C:\FilesHan\Note\test\core\site\site_document_test.dart`).
 enum Fixtures {
@@ -43,4 +49,17 @@ enum Fixtures {
     </body>
     </html>
     """
+}
+
+/// Processor time `work` took on this thread. Unlike a clock on the wall it does not grow
+/// when other tests, or other programs, keep the machine busy.
+func processorTime(of work: () -> Void) -> Duration {
+  func now() -> Duration {
+    var time = timespec()
+    clock_gettime(CLOCK_THREAD_CPUTIME_ID, &time)
+    return .seconds(Int(time.tv_sec)) + .nanoseconds(Int(time.tv_nsec))
+  }
+  let start = now()
+  work()
+  return now() - start
 }
