@@ -3,7 +3,7 @@
 import json
 import pathlib
 
-SIZE = 6
+SIZE = 4  # A language takes 9 minutes, and a job may take 90.
 lines = pathlib.Path(__file__).with_name("store_languages.txt").read_text(encoding="utf-8").splitlines()
 languages = [word for line in lines if not line.startswith("#") for word in line.split()]
 groups = [" ".join(languages[i : i + SIZE]) for i in range(0, len(languages), SIZE)]

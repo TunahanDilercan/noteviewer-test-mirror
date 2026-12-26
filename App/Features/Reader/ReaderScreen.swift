@@ -74,7 +74,7 @@ struct ReaderScreen: View {
       .onChange(of: isCovered || isPresenting, initial: true) { _, isCovered in
         inkController.isCovered = isCovered
       }
-      .sheet(item: $exportedPDF) { file in ActivitySheet(items: [file.url]) }
+      .sheet(item: $exportedPDF) { file in ShareSheet(items: [file.url]) }
       .userFacingErrorAlert($pdfError)
       .alert(Text(.Reader.inkLoadFailedTitle), isPresented: $isInkLoadFailed) {
         Button {

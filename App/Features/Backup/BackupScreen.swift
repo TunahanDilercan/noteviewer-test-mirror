@@ -47,7 +47,7 @@ struct BackupScreen: View {
       }
     }
     .interactiveDismissDisabled(model.work != nil)
-    .sheet(item: $file) { ActivitySheet(items: [$0.url]) }
+    .sheet(item: $file) { ShareSheet(items: [$0.url]) }
     .fileImporter(isPresented: $isChoosingFile, allowedContentTypes: [.zip]) { result in
       if case .success(let url) = result { restore(url) }
     }

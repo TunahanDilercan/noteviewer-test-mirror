@@ -8,7 +8,18 @@ struct ExportedFile: Identifiable {
 }
 
 /// The system share sheet for items produced on demand (`ShareLink` needs them up front).
-struct ActivitySheet: UIViewControllerRepresentable {
+/// On iPhone it opens half-way, as in other apps, so what is being shared stays in view.
+struct ShareSheet: View {
+  let items: [Any]
+
+  var body: some View {
+    ActivitySheet(items: items)
+      .ignoresSafeArea(edges: .bottom)
+      .presentationDetents([.medium, .large])
+  }
+}
+
+private struct ActivitySheet: UIViewControllerRepresentable {
   let items: [Any]
 
   func makeUIViewController(context: Context) -> UIActivityViewController {
