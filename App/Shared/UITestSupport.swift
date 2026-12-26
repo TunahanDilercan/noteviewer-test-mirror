@@ -28,7 +28,25 @@ enum UITestSupport {
   static var forgetsTips: Bool { arguments.contains("-UITestTips") }
 
   /// `-UITestShareFile`: Share Note hands over the address of a file, as most other apps do.
-  static var sharesFile: Bool { isInMemory && arguments.contains("-UITestShareFile") }
+  /// `-UITestShareWords`: a text file that is no note, which the share extension refuses.
+  static func sharedFile(original: URL) -> URL? {
+    guard isInMemory else { return nil }
+    if arguments.contains("-UITestShareFile") { return original }
+    guard arguments.contains("-UITestShareWords") else { return nil }
+    let words = FileManager.default.temporaryDirectory.appending(path: "Shopping.txt")
+    try? Data("Milk, bread and two lemons".utf8).write(to: words)
+    return words
+  }
+
+  /// `-UITestCrashPage`: the page's process seems to end (once) as soon as the page is there.
+  @MainActor private static var crashesLeft =
+    isInMemory && arguments.contains("-UITestCrashPage") ? 1 : 0
+
+  @MainActor static func takeCrash() -> Bool {
+    guard crashesLeft > 0 else { return false }
+    crashesLeft -= 1
+    return true
+  }
 
   /// `-UITestContacts` and `-UITestNoContacts`: Privacy & Feedback with example addresses
   /// or with none, whatever this build is configured with. Nil outside these tests.

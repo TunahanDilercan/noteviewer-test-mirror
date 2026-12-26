@@ -16,6 +16,7 @@ struct ReaderCrashCard: View {
         Text(.Reader.reload)
       }
       .mainActionStyle()
+      .accessibilityIdentifier("reader.crash.reload")
     }
     .readableContentWidth()
     .padding()

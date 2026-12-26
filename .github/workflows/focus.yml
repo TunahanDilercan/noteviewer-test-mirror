@@ -18,7 +18,7 @@ jobs:
   focus:
     name: ${{ matrix.name }}
     runs-on: macos-26
-    timeout-minutes: 60
+    timeout-minutes: 80
     strategy:
       fail-fast: false
       matrix:
@@ -27,9 +27,12 @@ jobs:
             only: >-
               HTMLAIViewerTests/InkNoticeTests HTMLAIViewerTests/InkSessionTests
               HTMLAIViewerUITests/InkTests HTMLAIViewerUITests/WaitingShareNoticeTests
+              HTMLAIViewerUITests/ReaderNoticeTests HTMLAIViewerUITests/ShareExtensionTests
           - name: notices-ipad
             only: none
-            ipad: HTMLAIViewerUITests/InkTests HTMLAIViewerUITests/WaitingShareNoticeTests
+            ipad: >-
+              HTMLAIViewerUITests/InkTests HTMLAIViewerUITests/WaitingShareNoticeTests
+              HTMLAIViewerUITests/ReaderNoticeTests HTMLAIViewerUITests/ShareExtensionTests
     defaults:
       run:
         shell: bash

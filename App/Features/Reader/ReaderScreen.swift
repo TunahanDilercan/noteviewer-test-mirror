@@ -214,9 +214,9 @@ struct ReaderScreen: View {
 
   @ViewBuilder private var originalShareLink: some View {
     let url = dependencies.files.originalURL(for: note.id)
-    if UITestSupport.sharesFile {
+    if let file = UITestSupport.sharedFile(original: url) {
       Button {
-        exportedPDF = ExportedFile(url: url)
+        exportedPDF = ExportedFile(url: file)
       } label: {
         Text(.Reader.share)
       }
@@ -273,6 +273,7 @@ struct ReaderScreen: View {
       hasCrashed = true
       pageWillReload(from: controller.offsetBeforeCrash)
     case .loaded:
+      if UITestSupport.takeCrash() { return handle(.contentProcessTerminated) }
       hasCrashed = false
       hasLoadFailed = false
       isPageLoaded = true

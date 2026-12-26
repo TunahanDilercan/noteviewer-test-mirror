@@ -14,9 +14,22 @@ final class ShareExtensionTests: XCTestCase {
     try share(["-UITestShareFile"], "file")
   }
 
+  /// Words that are no note: refused with a reason, and nothing to try again.
   @MainActor
-  private func share(_ extra: [String], _ kind: String) throws {
-    let title = "Shared \(Int.random(in: 1000...9999))"
+  func testPlainWordsAreRefusedWithAReason() throws {
+    let app = open("Shared words", ["-UITestShareWords"])
+    sendToNoteviewer(from: app, "words")
+    let reason = app.descendants(matching: .any)["share.error"].firstMatch
+    XCTAssertTrue(reason.waitForExistence(timeout: 60), "says why")
+    picture(of: app, "share-words-refused")
+    XCTAssertFalse(app.descendants(matching: .any)["share.saved"].firstMatch.exists)
+    XCTAssertFalse(app.buttons["share.retry"].exists, "trying again would change nothing")
+    app.buttons["Done"].firstMatch.tap()
+    XCTAssertTrue(reason.waitForNonExistence(timeout: 30), "back in the app that shared")
+  }
+
+  @MainActor
+  private func open(_ title: String, _ extra: [String]) -> XCUIApplication {
     let app = XCUIApplication()
     let html =
       "<!DOCTYPE html><html><head><title>\(title)</title></head><body><p>From a friend</p></body></html>"
@@ -24,14 +37,25 @@ final class ShareExtensionTests: XCTestCase {
     app.launchArguments += ["-UITestImportHTML", Data(html.utf8).base64EncodedString()]
     app.launch()
     XCTAssertTrue(app.webViews.staticTexts["From a friend"].waitForExistence(timeout: 60))
+    return app
+  }
 
+  @MainActor
+  private func sendToNoteviewer(from app: XCUIApplication, _ kind: String) {
     app.buttons["reader.share"].firstMatch.tap()
     let sheet = app.otherElements["ActivityListView"].firstMatch
     XCTAssertTrue(sheet.waitForExistence(timeout: 30))
     let ours = sheet.cells["Noteviewer"].firstMatch
-    XCTAssertTrue(ours.waitForExistence(timeout: 30), "offered for an HTML file")
+    XCTAssertTrue(ours.waitForExistence(timeout: 30), "offered")
     picture(of: app, "share-\(kind)-offered")
     ours.tap()
+  }
+
+  @MainActor
+  private func share(_ extra: [String], _ kind: String) throws {
+    let title = "Shared \(Int.random(in: 1000...9999))"
+    let app = open(title, extra)
+    sendToNoteviewer(from: app, kind)
 
     // The extension's screen is a process of its own, shown inside the app.
     let saved = app.descendants(matching: .any)["share.saved"].firstMatch

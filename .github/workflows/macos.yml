@@ -39,7 +39,7 @@ jobs:
               HTMLAIViewerUITests/AIPromptTests HTMLAIViewerUITests/ExternalLinkTests
               HTMLAIViewerUITests/ScreenTourTests HTMLAIViewerUITests/SupportTests
               HTMLAIViewerUITests/ShareExtensionTests HTMLAIViewerUITests/ReviewPathTests
-              HTMLAIViewerUITests/WaitingShareNoticeTests
+              HTMLAIViewerUITests/WaitingShareNoticeTests HTMLAIViewerUITests/ReaderNoticeTests
           # The build that goes to the store, on both devices.
           - name: release-iphone
             release: iPhone
@@ -60,7 +60,7 @@ jobs:
               HTMLAIViewerUITests/ReadAndShareTests HTMLAIViewerUITests/ReaderTests
               HTMLAIViewerUITests/ScreenTourTests HTMLAIViewerUITests/SecurityTests
               HTMLAIViewerUITests/SupportTests HTMLAIViewerUITests/ShareExtensionTests
-              HTMLAIViewerUITests/WaitingShareNoticeTests
+              HTMLAIViewerUITests/WaitingShareNoticeTests HTMLAIViewerUITests/ReaderNoticeTests
               HTMLAIViewerUITests/ReviewPathTests
     defaults:
       run:
